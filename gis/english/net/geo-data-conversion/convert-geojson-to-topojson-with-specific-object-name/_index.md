@@ -1,7 +1,6 @@
 ---
 date: 2026-07-19
-description: Learn how to convert GeoJSON to TopoJSON with a specific object name
-  using Aspose.GIS for .NET – a complete guide for Aspose GIS conversion.
+description: Learn how to convert GeoJSON to TopoJSON with a custom object name using .NET – a complete guide.
 images:
 - /net/geo-data-conversion/convert-geojson-to-topojson-with-specific-object-name/og-image.png
 keywords:
@@ -12,46 +11,35 @@ keywords:
 - aspose gis .net
 lastmod: 2026-12-14
 linktitle: How to Convert GeoJSON to TopoJSON with Specific Object Name
-og_description: Convert GeoJSON to TopoJSON with a custom object name using Aspose.GIS
-  for .NET. Reduce file size, handle large datasets, and streamline web map preparation.
+og_description: Convert GeoJSON to TopoJSON with a custom object name using .NET. Reduce file size, handle large datasets, and streamline web map preparation.
 og_image_alt: 'Tutorial: Convert GeoJSON to TopoJSON with Aspose.GIS for .NET'
 og_title: Convert GeoJSON to TopoJSON – Detailed Guide with Aspose.GIS
 schemas:
 - author: Aspose
   dateModified: '2026-07-19'
-  description: Learn how to convert GeoJSON to TopoJSON with a specific object name
-    using Aspose.GIS for .NET – a complete guide for Aspose GIS conversion.
+  description: Learn how to convert GeoJSON to TopoJSON with a custom object name using .NET – a complete guide.
   headline: How to Convert GeoJSON to TopoJSON with Specific Object Name
   type: TechArticle
-- description: Learn how to convert GeoJSON to TopoJSON with a specific object name
-    using Aspose.GIS for .NET – a complete guide for Aspose GIS conversion.
+- description: Learn how to convert GeoJSON to TopoJSON with a custom object name using .NET – a complete guide.
   name: How to Convert GeoJSON to TopoJSON with Specific Object Name
   steps:
   - name: define file paths
-    text: Replace `"Your Document Directory"` with the actual folder where your input
-      GeoJSON lives and where you want the TopoJSON result saved.
+    text: Replace `"Your Document Directory"` with the actual folder where your input GeoJSON lives and where you want the TopoJSON result saved.
   - name: set conversion options (Aspose GIS conversion)
-    text: The `ConversionOptions` class lets you fine‑tune the conversion process.
-      **Definition anchor:** `ConversionOptions` is a configuration object that controls
-      output format, precision, and object naming for Aspose.GIS conversions. Here
-      we create a `ConversionOptions` instance and set `DefaultObjectName
+    text: The `ConversionOptions` class lets you fine‑tune the conversion process. **Definition anchor:** `ConversionOptions` is a configuration object that controls output format, precision, and object naming. Here we create a `ConversionOptions` instance and set `DefaultObjectName`.
   - name: perform the conversion (convert geojson to topojson)
-    text: The `VectorLayer.Convert` method does the heavy lifting. **Definition anchor:**
-      `VectorLayer.Convert` is a static method that reads a source vector file, applies
-      the supplied `ConversionOptions`, and writes the target format. The method reads
-      the source GeoJSON, applies the options defined above, an
+    text: The `VectorLayer.Convert` method reads a source vector file, applies the supplied `ConversionOptions`, and writes the target format. The method reads the source GeoJSON, applies the options defined above, and creates the TopoJSON file.
   type: HowTo
 - questions:
-  - answer: Yes, Aspose.GIS for .NET can be used in both commercial and personal applications
-      with a valid license.
+  - answer: Yes, Aspose.GIS for .NET can be used in both commercial and personal applications with a valid license.
     question: Can I use Aspose.GIS for .NET in commercial projects?
-  - answer: Yes, you can get a free trial from [here](https://releases.aspose.com/).
+  - answer: Yes, you can get a free trial from the [free trial download page](https://releases.aspose.com/).
     question: Is there a free trial available for Aspose.GIS for .NET?
   - answer: Support is available through the [Aspose.GIS forum](https://forum.aspose.com/c/gis/33).
     question: Where can I find support for Aspose.GIS for .NET?
-  - answer: Licenses can be purchased from [here](https://purchase.aspose.com/buy).
+  - answer: Licenses can be purchased from the [license purchase page](https://purchase.aspose.com/buy).
     question: How do I purchase a license for Aspose.GIS for .NET?
-  - answer: Yes, a temporary evaluation license is available from [here](https://purchase.aspose.com/temporary-license/).
+  - answer: Yes, a temporary evaluation license is available from the [temporary evaluation license page](https://purchase.aspose.com/temporary-license/).
     question: Do I need a temporary license for evaluation?
   type: FAQPage
 second_title: Aspose.GIS .NET API
@@ -126,7 +114,7 @@ Replace `"Your Document Directory"` with the actual folder where your input GeoJ
 
 ### Step 2: set conversion options (Aspose GIS conversion)
 The `ConversionOptions` class lets you fine‑tune the conversion process.  
-**Definition anchor:** `ConversionOptions` is a configuration object that controls output format, precision, and object naming for Aspose.GIS conversions.  
+**Definition anchor:** `ConversionOptions` is a configuration object that controls output format, precision, and object naming.  
 ```csharp
 var options = new ConversionOptions
 {
@@ -145,7 +133,7 @@ The `VectorLayer.Convert` method does the heavy lifting.
 ```csharp
 VectorLayer.Convert(sampleGeoJsonPath, Drivers.GeoJson, outputFilePath, Drivers.TopoJson, options);
 ```  
-The method reads the source GeoJSON, applies the options defined above, and writes a TopoJSON file with the custom object name.
+The method reads the source GeoJSON, applies the options defined above, and creates the TopoJSON file with the custom object name.
 
 ## How to handle large GeoJSON files
 Load large datasets efficiently by streaming the source file and increasing the process’s memory limit. Aspose.GIS can process files larger than 1 GB by reading them in chunks, which prevents out‑of‑memory exceptions on typical server configurations. Additionally, you can adjust the `ConversionOptions` precision and enable geometry simplification to further reduce memory consumption during conversion.
@@ -163,16 +151,16 @@ These practices help you **handle large GeoJSON files** efficiently while conver
 A: Yes, Aspose.GIS for .NET can be used in both commercial and personal applications with a valid license.
 
 **Q: Is there a free trial available for Aspose.GIS for .NET?**  
-A: Yes, you can get a free trial from [here](https://releases.aspose.com/).
+A: Yes, you can get a free trial from the [free trial download page](https://releases.aspose.com/).
 
 **Q: Where can I find support for Aspose.GIS for .NET?**  
 A: Support is available through the [Aspose.GIS forum](https://forum.aspose.com/c/gis/33).
 
 **Q: How do I purchase a license for Aspose.GIS for .NET?**  
-A: Licenses can be purchased from [here](https://purchase.aspose.com/buy).
+A: Licenses can be purchased from the [license purchase page](https://purchase.aspose.com/buy).
 
 **Q: Do I need a temporary license for evaluation?**  
-A: Yes, a temporary evaluation license is available from [here](https://purchase.aspose.com/temporary-license/).
+A: Yes, a temporary evaluation license is available from the [temporary evaluation license page](https://purchase.aspose.com/temporary-license/).
 
 **Q: Can I convert very large GeoJSON datasets without running out of memory?**  
 A: Yes—by streaming the source or increasing the application’s memory allocation, you can handle large files efficiently.
