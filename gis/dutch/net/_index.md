@@ -1,23 +1,24 @@
 ---
-date: 2026-10-26
+date: 2026-12-26
 description: Leer hoe u shapefile naar GeoJSON kunt converteren met Aspose.GIS for
-  .NET. Ontdek tutorials over het maken van geometrie, verwerking van ruimtelijke
+  .NET. Ontdek tutorials over het maken van geometrieën, verwerking van ruimtelijke
   gegevens en kaartvisualisatie.
 keywords:
 - convert shapefile to geojson
 - how to convert shapefile
-- geojson to shapefile conversion
+- convert geojson to shapefile
 - Aspose.GIS .NET
 - geospatial data processing
-lastmod: 2026-10-26
-linktitle: Aspose.GIS for .NET‑tutorials
+lastmod: 2026-12-26
+linktitle: Aspose.GIS for .NET-tutorials
 og_description: Converteer shapefile naar GeoJSON met Aspose.GIS for .NET. Deze gids
-  toont stap‑voor‑stap conversie, streaming voor grote bestanden en coördinatenreprojectie.
+  toont stap‑voor‑stap conversie, streaming voor grote bestanden en coördinatenreprojectie
+  in minder dan 70 woorden.
 og_image_alt: 'Developer guide: Convert Shapefile to GeoJSON with Aspose.GIS for .NET'
 og_title: Converteer shapefile naar GeoJSON met Aspose.GIS for .NET
 schemas:
 - author: Aspose
-  dateModified: '2026-10-26'
+  dateModified: '2026-12-26'
   description: Learn how to convert shapefile to geojson using Aspose.GIS for .NET.
     Explore geometry creation, spatial data processing, and map visualization tutorials.
   headline: How to Convert Shapefile to GeoJSON with Aspose.GIS for .NET – Comprehensive
@@ -48,7 +49,7 @@ tags:
 - Aspose.GIS
 - .NET GIS development
 - GeoJSON conversion
-title: Hoe een shapefile te converteren naar GeoJSON met Aspose.GIS for .NET
+title: Hoe shapefile te converteren naar GeoJSON met Aspose.GIS for .NET
 url: /nl/net/
 weight: 10
 ---
@@ -57,140 +58,154 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Hoe Shapefile naar GeoJSON te converteren met Aspose.GIS voor .NET
+# Hoe shapefile naar GeoJSON converteren met Aspose.GIS voor .NET
 
 ## Introductie
 
-Ben je klaar om **shapefile naar geojson te converteren** en meester te worden in georuimtelijke ontwikkeling met Aspose.GIS voor .NET? Of je nu **shapefile wilt converteren**, interactieve kaarten wilt bouwen, of verbluffende visualisaties wilt genereren, dit hub biedt je een duidelijk stappenplan. We lopen elke belangrijke mogelijkheid door—van GeoData-conversie tot kaartrendering—zodat je direct krachtige GIS-toepassingen kunt bouwen.
+In deze gids leer je hoe je **shapefile naar geojson** kunt converteren met Aspose.GIS voor .NET, waarom de conversie belangrijk is voor moderne web‑mapping, en welke best‑practice patronen het geheugenverbruik laag houden. Of je nu een data‑pipeline, een GIS‑enabled webservice, of een desktop‑analysetool bouwt, het beheersen van deze conversie maakt naadloze integratie met bibliotheken zoals Leaflet, Mapbox en OpenLayers mogelijk.
 
 ## Snelle antwoorden
-- **Wat betekent “convert shapefile to geojson”?** Het transformeert ESRI Shapefile-gegevens naar het veelgebruikte GeoJSON-formaat voor web‑mapping en API's.  
+- **Wat betekent “convert shapefile to geojson”?** Het zet ESRI Shapefile‑gegevens om naar het veelgebruikte GeoJSON‑formaat voor web‑mapping en API's.  
 - **Welke .NET‑versies worden ondersteund?** .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ en .NET 6+.  
 - **Heb ik een licentie nodig?** Een gratis proefversie werkt voor evaluatie; een commerciële licentie is vereist voor productie.  
 - **Kan ik ook GeoJSON terug naar Shapefile converteren?** Ja—Aspose.GIS biedt bidirectionele conversie‑hulpmiddelen.  
-- **Is kaartrendering inbegrepen?** Absoluut—gebruik de kaartrendering‑tutorials om kaartfeatures te stylen en te labelen.
+- **Is kaartrendering inbegrepen?** Absoluut—gebruik de Map Rendering‑handleidingen om kaartfeatures te stylen en te labelen.
 
-## Hoe converteer je een shapefile naar GeoJSON met Aspose.GIS voor .NET?
+## Hoe converteer je shapefile naar GeoJSON met Aspose.GIS voor .NET?
 
-**VectorLayer.Open** opent een Shapefile en retourneert een `VectorLayer`‑object dat de features representeert. **GeoJsonWriter** schrijft vectorgegevens naar een GeoJSON‑bestand. Laad de bron‑Shapefile met `VectorLayer.Open("source.shp")`, maak een `GeoJsonWriter` aan die naar je uitvoerbestand wijst, en roep `writer.Write(layer)` aan. Deze één‑pass‑operatie streamt de data, waardoor het RAM‑gebruik onder 200 MB blijft voor een 1 GB Shapefile, terwijl elk attribuut en elke geometrie exact behouden blijven zoals ze in de bron staan.
+`VectorLayer.Open` opent een vector‑datasource (bijv. een Shapefile) voor lezen. `GeoJsonWriter` serialiseert een `VectorLayer` naar een GeoJSON‑document. Laad de bron‑Shapefile met `VectorLayer.Open("source.shp")`, maak een `GeoJsonWriter` aan die naar het bestemmingsbestand schrijft, en roep `writer.Write(layer)` aan. Deze één‑pass‑operatie streamt features direct naar schijf, waardoor het RAM‑gebruik onder 200 MB blijft voor een 1 GB Shapefile, terwijl elke attribuut en geometrie exact behouden blijft zoals in de bron.
 
 ### Definitie van belangrijke klassen
-`VectorLayer.Open` opent een vector‑databron zoals een Shapefile. `GeoJsonWriter` schrijft vectorgegevens naar een GeoJSON‑bestand.
+`VectorLayer.Open` is het toegangspunt dat vectordata leest uit diverse bronnen, waaronder Shapefile, GeoJSON en KML. `GeoJsonWriter` serialiseert elke `VectorLayer` naar een standaard‑conform GeoJSON‑document.
 
 ## Waarom shapefile naar GeoJSON converteren?
 
-Het converteren van een Shapefile naar GeoJSON creëert een lichtgewicht, tekstgebaseerd formaat dat web‑mapping‑bibliotheken (bijv. Leaflet, Mapbox, OpenLayers) direct kunnen gebruiken, terwijl de bestandsgrootte tot 70 % kleiner wordt ten opzichte van het binaire Shapefile‑pakket. De JSON‑structuur is mens‑leesbaar, wat debugging vereenvoudigt, en de native WGS‑84‑ondersteuning elimineert de meeste reprojectie‑stappen voor webscenario's.
+Het converteren van een Shapefile naar GeoJSON creëert een lichtgewicht, tekst‑gebaseerd formaat dat web‑mapping bibliotheken (bijv. Leaflet, Mapbox, OpenLayers) direct kunnen gebruiken, terwijl de bestandsgrootte tot wel 70 % wordt verminderd ten opzichte van het binaire Shapefile‑pakket. De JSON‑structuur is mens‑leesbaar, wat debugging vereenvoudigt, en de native WGS‑84‑ondersteuning elimineert de meeste reprojection‑stappen voor webscenario's.
 
-## Ontgrendel de wereld van GeoData-conversie
+## Wat is GeoJSON?
+
+GeoJSON is een open standaardformaat gebaseerd op JSON dat geografische features—punten, lijnen, polygonen—en hun attributen codeert. Het is het de‑facto uitwisselingsformaat voor browsers en vele GIS‑API's omdat het natively door JavaScript kan worden geparseerd zonder extra bibliotheken.
+
+## Hoe grote Shapefiles efficiënt verwerken?
+
+Gebruik de streaming‑API van Aspose.GIS: open de bronlaag met `VectorLayer.Open("large.shp", new VectorLayerOptions { Stream = true })`, en schrijf vervolgens elke feature naar een `GeoJsonWriter` binnen een `foreach`‑lus. Deze incrementele aanpak voorkomt het laden van de volledige dataset in het geheugen, waardoor conversie van bestanden groter dan 5 GB op bescheiden servers mogelijk is.
+
+## Ontgrendel de wereld van GeoData‑conversie
 
 #### [GeoData-conversie](./geo-data-conversion/)
 
-In het eerste deel van onze tutorial‑reeks ontrafelen we de mysteries van GeoData-conversie. Leer hoe je naadloos GeoJSON naar TopoJSON, Shapefile naar GeoJSON en nog veel meer kunt converteren. Aspose.GIS voor .NET stelt je in staat georuimtelijke gegevens moeiteloos te manipuleren, waardoor een wereld aan mogelijkheden voor je GIS‑projecten wordt geopend.
+In het eerste deel van onze tutorial‑reeks ontrafelen we de mysteries van GeoData‑conversie. Leer hoe je moeiteloos GeoJSON naar TopoJSON, Shapefile naar GeoJSON en nog veel meer kunt converteren. Aspose.GIS voor .NET stelt je in staat om georuimtelijke data eenvoudig te manipuleren, waardoor een wereld aan mogelijkheden voor je GIS‑projecten wordt geopend.
 
-Klaar om uw GeoData te converteren en te transformeren? [Ontdek nu GeoData-conversietutorials](./geo-data-conversion/).
+Klaar om je GeoData te converteren en te transformeren? [Ontdek GeoData-conversie tutorials nu](./geo-data-conversion/).
 
-## Duik in het domein van geometriecreatie
+## Duik in het domein van geometrie‑creatie
 
-#### [Geometriecreatie](./geometry-creation/)
+#### [Geometrie‑creatie](./geometry-creation/)
 
-Vervolgens op onze reis verkennen we het domein van geometriecreatie. Ontdek de tools en technieken om georuimtelijke gegevens met precisie te creëren, converteren en analyseren. Aspose.GIS voor .NET maakt het eenvoudig om het potentieel van georuimtelijke gegevensmanipulatie te ontsluiten, zodat je je GIS‑projecten precies kunt vormgeven zoals je voor ogen hebt.
+Vervolgens in onze reis verkennen we het domein van geometrie‑creatie. Ontdek de tools en technieken om georuimtelijke data nauwkeurig te creëren, converteren en analyseren. Aspose.GIS voor .NET maakt het eenvoudig om het potentieel van georuimtelijke data‑manipulatie te ontgrendelen, waardoor je de tools krijgt om je GIS‑projecten precies vorm te geven zoals je je voorstelt.
 
-Klaar om uw georuimtelijke gegevens te vormen en te modelleren? [Begin uw reis met Geometriecreatietutorials](./geometry-creation/).
+Klaar om je georuimtelijke data te vormen en te modelleren? [Begin je reis met Geometrie‑creatie tutorials](./geometry-creation/).
 
 ## Beheers geometrie‑analyse voor robuuste GIS‑ontwikkeling
 
 #### [Geometrie‑analyse](./geometry-analysis/)
 
-Geometrie‑analyse is een cruciale vaardigheid voor robuuste GIS‑ontwikkeling, en onze tutorials maken het beheersen ervan een fluitje van een cent. Duik in uitgebreide gidsen over ruimtelijke gegevensverwerking, zodat je georuimtelijke gegevens moeiteloos kunt manipuleren en analyseren. Aspose.GIS voor .NET is jouw sleutel tot het volledig benutten van geometrie‑analyse.
+Geometrie‑analyse is een cruciale vaardigheid voor robuuste GIS‑ontwikkeling, en onze tutorials maken het beheersen ervan een fluitje van een cent. Duik in uitgebreide gidsen over ruimtelijke data‑verwerking, zodat je georuimtelijke data moeiteloos kunt manipuleren en analyseren. Aspose.GIS voor .NET is jouw sleutel om het volledige potentieel van geometrie‑analyse te ontsluiten.
 
-Klaar om een meester te worden in ruimtelijke gegevensverwerking? [Ontdek Geometrie‑analysetutorials](./geometry-analysis/).
+Ontdek Geometrie‑analyse tutorials: [Ontdek Geometrie‑analyse tutorials](./geometry-analysis/).
 
-## Precieze geometrieverwerking en ruimtelijke analyse
+## Nauwkeurige geometrie‑verwerking en ruimtelijke analyse
 
-#### [Geometrieverwerking](./geometry-processing/)
+#### [Geometrie‑verwerking](./geometry-processing/)
 
-Navigeer door de complexe wereld van geometrieverwerking en ruimtelijke analyse met onze diepgaande tutorials. Aspose.GIS voor .NET biedt je de tools om precieze geometrieverwerking uit te voeren, waardoor optimale gegevensmanipulatie voor je GIS‑ontwikkelingsprojecten wordt gegarandeerd.
+Navigeer door de complexe wereld van geometrie‑verwerking en ruimtelijke analyse met onze diepgaande tutorials. Aspose.GIS voor .NET biedt je de tools om nauwkeurige geometrie‑verwerking uit te voeren, waardoor optimale data‑manipulatie voor je GIS‑ontwikkelingsprojecten wordt gegarandeerd.
 
-Klaar om uw GIS‑ontwikkeling te verbeteren met precieze geometrieverwerking? [Begin met het verkennen van Geometrieverwerkingstutorials](./geometry-processing/).
+Begin met het verkennen van Geometrie‑verwerking tutorials: [Begin met het verkennen van Geometrie‑verwerking tutorials](./geometry-processing/).
 
-## Moeiteloze laagbeheer voor georuimtelijke ontwikkeling
+## Moeiteloze laag‑beheer voor georuimtelijke ontwikkeling
 
-#### [Laagbeheer](./layer-management/)
+#### [Laag‑beheer](./layer-management/)
 
-Ontgrendel het potentieel van georuimtelijke ontwikkeling met tutorials over laagbeheer. Leer moeiteloos GIS‑datasets te creëren, beheren en manipuleren met Aspose.GIS voor .NET. Jouw reis naar een bekwame georuimtelijke ontwikkelaar begint hier.
+Ontgrendel het potentieel van georuimtelijke ontwikkeling met tutorials over laag‑beheer. Leer moeiteloos GIS‑datasets te creëren, beheren en manipuleren met Aspose.GIS voor .NET. Je reis om een bekwame georuimtelijke ontwikkelaar te worden begint hier.
 
-Klaar om controle te nemen over uw GIS‑datasets? [Ontdek Laagbeheer‑tutorials](./layer-management/).
+Ontdek Laag‑beheer tutorials: [Ontdek Laag‑beheer tutorials](./layer-management/).
 
-## Verken laaginteractie & gegevens toegang
+## Verken laag‑interactie & data‑toegang
 
-#### [Laaginteractie & Gegevens Toegang](./layer-interaction-and-data-access/)
+#### [Laag‑interactie & data‑toegang](./layer-interaction-and-data-access/)
 
-Duik in de intricaties van laaginteractie en gegevens toegang met onze tutorials. Aspose.GIS voor .NET stelt je in staat georuimtelijke ontwikkeling te verkennen en functies naadloos te manipuleren. Versterk je vaardigheden en breid je begrip van georuimtelijke gegevensverwerking uit.
+Duik in de complexiteit van laag‑interactie en data‑toegang met onze tutorials. Aspose.GIS voor .NET stelt je in staat om georuimtelijke ontwikkeling te verkennen en features naadloos te manipuleren. Versterk je vaardigheden en breid je begrip van georuimtelijke data‑verwerking uit.
 
-Klaar om met GIS‑lagen te interageren en gegevens moeiteloos te benaderen? [Begin uw verkenning met Laaginteractie & Gegevens Toegang‑tutorials](./layer-interaction-and-data-access/).
+Begin je verkenning met Laag‑interactie & data‑toegang tutorials: [Begin je verkenning met Laag‑interactie & data‑toegang tutorials](./layer-interaction-and-data-access/).
 
-## Beheers laaggegevensoperaties
+## Beheers laag‑data‑operaties
 
-#### [Laaggegevensoperaties](./layer-data-operations/)
+#### [Laag‑data‑operaties](./layer-data-operations/)
 
-Ontdek uitgebreide tutorials over laaggegevensoperaties met Aspose.GIS voor .NET. Leer georuimtelijke gegevens te lezen, manipuleren en visualiseren met gemak. Onze tutorials begeleiden je door de complexiteit van laaggegevensoperaties, zodat je de vaardigheden bezit die nodig zijn voor succesvolle GIS‑projecten.
+Ontdek uitgebreide tutorials over laag‑data‑operaties met Aspose.GIS voor .NET. Leer georuimtelijke data eenvoudig te lezen, manipuleren en visualiseren. Onze tutorials leiden je door de complexiteit van laag‑data‑operaties, zodat je de vaardigheden hebt die nodig zijn voor succesvolle GIS‑projecten.
 
-Klaar om geavanceerde operaties op uw GIS‑lagen uit te voeren? [Begin met het beheersen van Laaggegevensoperaties via onze tutorials](./layer-data-operations/).
+Begin met het beheersen van Laag‑data‑operaties met onze tutorials: [Begin met het beheersen van Laag‑data‑operaties met onze tutorials](./layer-data-operations/).
 
 ## Verhoog georuimtelijke datavisualisatie met kaartrendering
 
-#### [Kaartrendering](./map-rendering/)
+#### [Kaart‑rendering](./map-rendering/)
 
-Importeer moeiteloos SLD, label features en render verbluffende kaarten met Aspose.GIS voor .NET. Onze tutorials over kaartrendering leiden je door het proces, zodat je je georuimtelijke gegevens op de meest visueel aantrekkelijke manier kunt presenteren. Ontdek de kunst van kaartrendering en breng uw GIS‑projecten tot leven.
+Importeer moeiteloos SLD, label features en render verbluffende kaarten met Aspose.GIS voor .NET. Onze tutorials over kaart‑rendering leiden je door het proces, zodat je je georuimtelijke data op de meest visueel aantrekkelijke manier kunt presenteren. Ontdek de kunst van kaart‑rendering en breng je GIS‑projecten tot leven.
 
-Klaar om verbluffende kaarten te maken met uw georuimtelijke gegevens? [Begin uw verkenning van Kaartrendering‑tutorials](./map-rendering/).
+Begin je verkenning van Kaart‑rendering tutorials: [Begin je verkenning van Kaart‑rendering tutorials](./map-rendering/).
 
 ## Uitgebreide tutorials en voorbeelden van Aspose.GIS voor .NET 
 ### [GeoData-conversie](./geo-data-conversion/)
 Ontdek naadloze GeoData-conversie met Aspose.GIS voor .NET tutorials. Leer GeoJSON naar TopoJSON, Shapefile naar GeoJSON en meer te converteren.  
-### [Geometriecreatie](./geometry-creation/)
-Ontgrendel het potentieel van georuimtelijke gegevensmanipulatie met Aspose.GIS voor .NET. Duik in onze tutorials, die geometriecreatie, conversie en analyse behandelen.  
+### [Geometrie‑creatie](./geometry-creation/)
+Ontgrendel het potentieel van georuimtelijke data‑manipulatie met Aspose.GIS voor .NET. Duik in onze tutorials, die geometrie‑creatie, conversie en analyse behandelen.  
 ### [Geometrie‑analyse](./geometry-analysis/)
-Ontgrendel het potentieel van Aspose.GIS .NET met uitgebreide tutorials over geometrie‑analyse. Beheers moeiteloos de verwerking van ruimtelijke gegevens voor robuuste GIS‑ontwikkeling.  
-### [Geometrieverwerking](./geometry-processing/)
-Beheers Aspose.GIS voor .NET met onze uitgebreide tutorials. Leer precieze geometrieverwerking, ruimtelijke analyse en gegevensmanipulatie voor optimale GIS‑ontwikkeling.  
-### [Laagbeheer](./layer-management/)
-Ontgrendel het potentieel van georuimtelijke ontwikkeling met Aspose.GIS voor .NET tutorials. Maak, beheer en manipuleer GIS‑datasets moeiteloos.  
-### [Laaginteractie & Gegevens Toegang](./layer-interaction-and-data-access/)
-Ontgrendel het potentieel van Aspose.GIS voor .NET met onze tutorials over Laaginteractie & Gegevens Toegang. Verken georuimtelijke ontwikkeling en manipuleer functies naadloos.  
-### [Laaggegevensoperaties](./layer-data-operations/)
-Ontdek uitgebreide tutorials over laaggegevensoperaties met Aspose.GIS voor .NET. Leer georuimtelijke gegevens te lezen, manipuleren en visualiseren.  
-### [Kaartrendering](./map-rendering/)
+Ontgrendel het potentieel van Aspose.GIS .NET met uitgebreide tutorials over geometrie‑analyse. Beheers ruimtelijke data‑verwerking moeiteloos voor robuuste GIS‑ontwikkeling.  
+### [Geometrie‑verwerking](./geometry-processing/)
+Beheers Aspose.GIS voor .NET met onze uitgebreide tutorials. Leer nauwkeurige geometrie‑verwerking, ruimtelijke analyse en data‑manipulatie voor optimale GIS‑ontwikkeling.  
+### [Laag‑beheer](./layer-management/)
+Ontgrendel het potentieel van georuimtelijke ontwikkeling met Aspose.GIS voor .NET tutorials. Creëer, beheer en manipuleer GIS‑datasets moeiteloos.  
+### [Laag‑interactie & data‑toegang](./layer-interaction-and-data-access/)
+Ontgrendel het potentieel van Aspose.GIS voor .NET met onze Laag‑interactie & data‑toegang tutorials. Verken georuimtelijke ontwikkeling en manipuleer features naadloos.  
+### [Laag‑data‑operaties](./layer-data-operations/)
+Ontdek uitgebreide tutorials over laag‑data‑operaties met Aspose.GIS voor .NET. Leer georuimtelijke data te lezen, manipuleren en visualiseren.  
+### [Kaart‑rendering](./map-rendering/)
 Ontgrendel het potentieel van georuimtelijke datavisualisatie met Aspose.GIS voor .NET. Importeer moeiteloos SLD, label features en render verbluffende kaarten. Ontdek nu!
 
 ## Veelgestelde vragen
 
-**V: Kan ik een grote Shapefile (honderden MB) naar GeoJSON converteren zonder geheugenproblemen?**  
-**A:** Ja. Gebruik de streaming‑API die door Aspose.GIS wordt geleverd, die features incrementeel leest en schrijft om het geheugenverbruik laag te houden.
+**Q: Kan ik een grote Shapefile (honderden MB) naar GeoJSON converteren zonder geheugenproblemen?**  
+A: Ja. Gebruik de streaming‑API van Aspose.GIS, die features incrementeel leest en schrijft om het geheugenverbruik laag te houden.
 
-**V: Ondersteunt de bibliotheek coördinatensysteemtransformaties tijdens conversie?**  
-**A:** Absoluut. Je kunt geometrieën reprojecteren tijdens het converteren, bijvoorbeeld van EPSG:4326 naar EPSG:3857, met behulp van de ingebouwde `CoordinateSystem`‑utilities.
+**Q: Ondersteunt de bibliotheek coördinatensysteem‑transformaties tijdens conversie?**  
+A: Absoluut. Je kunt geometrieën reprojeteren tijdens het converteren, bv. van EPSG:4326 naar EPSG:3857, met de ingebouwde `CoordinateSystem`‑utilities.
 
-**V: Hoe voeg ik aangepaste eigenschappen of stijl‑informatie toe bij het converteren naar GeoJSON?**  
-**A:** Koppel attribuutgegevens aan elke feature vóór export; de bibliotheek serialiseert alle attributen naar het GeoJSON `properties`‑object.
+**Q: Hoe voeg ik aangepaste eigenschappen of stijl‑informatie toe bij het converteren naar GeoJSON?**  
+A: Koppel attribuutdata aan elke feature vóór export; de bibliotheek serialiseert alle attributen naar het GeoJSON `properties`‑object.
 
-**V: Is het mogelijk om GeoJSON terug te converteren naar Shapefile (geojson naar shapefile converteren)?**  
-**A:** Ja—Aspose.GIS biedt een omgekeerde conversiemethode die een Shapefile schrijft terwijl de attribuutschema’s behouden blijven.
+**Q: Is het mogelijk om GeoJSON terug naar Shapefile te converteren (convert geojson to shapefile)?**  
+A: Ja—Aspose.GIS biedt een omgekeerde conversiemethode die een Shapefile schrijft terwijl de attribuutschema’s behouden blijven.
 
-**V: Waar kan ik voorbeeldcode vinden voor het converteren van shapefile naar geojson?**  
-**A:** Voorbeeldprojecten zijn opgenomen in de **GeoData-conversie** tutorial‑sectie die hierboven is gelinkt.
+**Q: Waar kan ik voorbeeldcode vinden voor het converteren van shapefile naar geojson?**  
+A: Voorbeeldprojecten zijn opgenomen in de **GeoData-conversie** tutorial‑sectie hierboven gelinkt.
+
+## Aanvullende best‑practice tips
+
+- **Pro tip:** Bij het converteren van datasets met miljoenen vertices, schakel geometrie‑simplificatie (`SimplifyOptions`) in vóór het schrijven naar GeoJSON om de bestandsgrootte beheersbaar te houden zonder visuele nauwkeurigheid te verliezen.  
+- **Veelvoorkomende valkuil:** Het vergeten instellen van het uitvoer‑coördinatensysteem kan leiden tot verkeerd uitgelijnde features op de webkaart. Controleer altijd dat `writer.Options.CoordinateSystem = CoordinateSystem.Wgs84` (EPSG:4326) tenzij je doelplatform een ander CRS vereist.  
+- **Performance tip:** Voor batch‑conversies, hergebruik een enkele `GeoJsonWriter`‑instantie en roep `writer.Write(feature)` aan binnen een lus; dit voorkomt de overhead van het herhaaldelijk aanmaken van writer‑objecten.
 
 ---
 
-**Laatst bijgewerkt:** 2026-10-26  
-**Getest met:** Aspose.GIS voor .NET 23.12 (latest at time of writing)  
-**Auteur:** Aspose
+**Last Updated:** 2026-12-26  
+**Tested With:** Aspose.GIS for .NET 23.12 (latest at time of writing)  
+**Author:** Aspose
 
 ## Gerelateerde tutorials
 
-- [Hoe Shapefile naar GeoJSON te converteren met Aspose.GIS voor .NET](/gis/net/layer-management/extract-features-to-geojson/)
-- [Hoe GeoJSON naar File GDB te converteren met Aspose.GIS voor .NET](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
-- [Hoe GeoJSON naar TopoJSON te converteren met Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
+- [Hoe Shapefile naar GeoJSON converteren met Aspose.GIS voor .NET](/gis/net/layer-management/extract-features-to-geojson/)
+- [Hoe GeoJSON naar File GDB converteren met Aspose.GIS voor .NET](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
+- [Hoe GeoJSON naar TopoJSON converteren met Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
