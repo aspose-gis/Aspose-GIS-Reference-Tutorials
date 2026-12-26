@@ -1,23 +1,23 @@
 ---
-date: 2026-10-26
-description: Scopri come convertire shapefile in GeoJSON usando Aspose.GIS per .NET.
-  Esplora tutorial su geometry creation, spatial data processing e map visualization.
+date: 2026-12-26
+description: Impara come convertire shapefile in geojson utilizzando Aspose.GIS per
+  .NET. Esplora tutorial su geometry creation, spatial data processing e map visualization.
 keywords:
 - convert shapefile to geojson
 - how to convert shapefile
-- geojson to shapefile conversion
+- convert geojson to shapefile
 - Aspose.GIS .NET
 - geospatial data processing
-lastmod: 2026-10-26
+lastmod: 2026-12-26
 linktitle: Tutorial Aspose.GIS per .NET
-og_description: Converti shapefile in GeoJSON usando Aspose.GIS per .NET. Questa guida
-  ti mostra la conversione passo‑passo, lo streaming per file di grandi dimensioni
-  e il coordinate reprojection.
+og_description: Converti shapefile in GeoJSON con Aspose.GIS per .NET. Questa guida
+  mostra conversione passo‑a‑passo, streaming per file di grandi dimensioni e coordinate
+  reprojection in meno di 70 parole.
 og_image_alt: 'Developer guide: Convert Shapefile to GeoJSON with Aspose.GIS for .NET'
 og_title: Converti shapefile in GeoJSON con Aspose.GIS per .NET
 schemas:
 - author: Aspose
-  dateModified: '2026-10-26'
+  dateModified: '2026-12-26'
   description: Learn how to convert shapefile to geojson using Aspose.GIS for .NET.
     Explore geometry creation, spatial data processing, and map visualization tutorials.
   headline: How to Convert Shapefile to GeoJSON with Aspose.GIS for .NET – Comprehensive
@@ -61,129 +61,143 @@ weight: 10
 
 ## Introduzione
 
-Sei pronto a **convertire shapefile in geojson** e a padroneggiare lo sviluppo geospaziale con Aspose.GIS per .NET? Che tu debba **convertire shapefile**, creare mappe interattive o generare visualizzazioni sorprendenti, questo hub ti offre una roadmap chiara. Ti guideremo attraverso ogni capacità principale — dalla conversione GeoData al rendering di mappe — così potrai iniziare subito a costruire potenti applicazioni GIS.
+In questa guida imparerai a **convertire shapefile in geojson** usando Aspose.GIS per .NET, perché la conversione è importante per il web‑mapping moderno e quali pattern di best‑practice mantengono basso l'uso della memoria. Che tu stia costruendo una pipeline di dati, un servizio web abilitato GIS o uno strumento di analisi desktop, padroneggiare questa conversione consente un'integrazione fluida con librerie come Leaflet, Mapbox e OpenLayers.
 
 ## Risposte rapide
-- **Cosa significa “convertire shapefile in geojson”?** Trasforma i dati ESRI Shapefile nel formato GeoJSON ampiamente utilizzato per il web‑mapping e le API.  
-- **Quali versioni .NET sono supportate?** .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ e .NET 6+.  
-- **È necessaria una licenza?** Una prova gratuita è sufficiente per la valutazione; è richiesta una licenza commerciale per la produzione.  
-- **Posso anche convertire GeoJSON in Shapefile?** Sì — Aspose.GIS fornisce utility di conversione bidirezionali.  
-- **Il rendering delle mappe è incluso?** Assolutamente sì — utilizza i tutorial di Map Rendering per stilizzare e etichettare le feature della mappa.
+- **Cosa significa “convertire shapefile in geojson”?** Trasforma i dati ESRI Shapefile nel formato GeoJSON ampiamente usato per il web‑mapping e le API.  
+- **Quali versioni di .NET sono supportate?** .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ e .NET 6+.  
+- **Ho bisogno di una licenza?** Una prova gratuita è sufficiente per la valutazione; è necessaria una licenza commerciale per la produzione.  
+- **Posso anche convertire GeoJSON in Shapefile?** Sì—Aspose.GIS fornisce utility di conversione bidirezionale.  
+- **Il rendering della mappa è incluso?** Assolutamente—usa i tutorial di Map Rendering per stilizzare e etichettare le feature della mappa.
 
 ## Come convertire shapefile in GeoJSON con Aspose.GIS per .NET?
 
-**VectorLayer.Open** apre uno Shapefile e restituisce un oggetto `VectorLayer` che rappresenta le sue feature. **GeoJsonWriter** scrive i dati vettoriali in un file GeoJSON. Carica lo Shapefile sorgente con `VectorLayer.Open("source.shp")`, crea un `GeoJsonWriter` puntando al tuo output e chiama `writer.Write(layer)`. Questa operazione a passaggio unico trasmette i dati in streaming, mantenendo l'uso di RAM sotto i 200 MB per uno Shapefile da 1 GB, preservando ogni attributo e geometria esattamente come appare nella sorgente.
+`VectorLayer.Open` apre una sorgente di dati vettoriali (ad es., uno Shapefile) per la lettura. `GeoJsonWriter` serializza un `VectorLayer` in un documento GeoJSON. Carica lo Shapefile di origine con `VectorLayer.Open("source.shp")`, crea un `GeoJsonWriter` che punta al file di destinazione e chiama `writer.Write(layer)`. Questa operazione a singolo passaggio trasmette le feature direttamente su disco, mantenendo l'uso della RAM sotto i 200 MB per uno Shapefile da 1 GB, preservando ogni attributo e geometria esattamente come appare nella sorgente.
 
 ### Definizione delle classi chiave
-`VectorLayer.Open` apre una sorgente di dati vettoriali come uno Shapefile. `GeoJsonWriter` scrive dati vettoriali in un file GeoJSON.
+`VectorLayer.Open` è il punto di ingresso che legge dati vettoriali da varie sorgenti, inclusi Shapefile, GeoJSON e KML. `GeoJsonWriter` serializza qualsiasi `VectorLayer` in un documento GeoJSON conforme agli standard.
 
 ## Perché convertire shapefile in GeoJSON?
 
-Convertire uno Shapefile in GeoJSON crea un formato leggero basato su testo che le librerie di web‑mapping (ad es., Leaflet, Mapbox, OpenLayers) possono consumare istantaneamente, riducendo la dimensione del file fino al 70 % rispetto al bundle binario dello Shapefile. La struttura JSON è leggibile dall'uomo, semplificando il debug, e il supporto nativo a WGS‑84 elimina la maggior parte dei passaggi di riproiezione per scenari web.
+Convertire un Shapefile in GeoJSON crea un formato leggero basato su testo che le librerie di web‑mapping (ad es., Leaflet, Mapbox, OpenLayers) possono consumare immediatamente, riducendo la dimensione del file fino al 70 % rispetto al bundle binario Shapefile. La struttura JSON è leggibile dall'uomo, semplificando il debug, e il supporto nativo a WGS‑84 elimina la maggior parte dei passaggi di riproiezione per gli scenari web.
+
+## Cos'è GeoJSON?
+
+GeoJSON è un formato standard aperto basato su JSON che codifica feature geografiche—punti, linee, poligoni—e i loro attributi. È il formato di scambio de‑facto per i browser e molte API GIS perché può essere analizzato nativamente da JavaScript senza librerie aggiuntive.
+
+## Come gestire efficientemente Shapefile di grandi dimensioni?
+
+Utilizza l'API di streaming di Aspose.GIS: apri il layer di origine con `VectorLayer.Open("large.shp", new VectorLayerOptions { Stream = true })`, quindi scrivi ogni feature in un `GeoJsonWriter` all'interno di un ciclo `foreach`. Questo approccio incrementale evita di caricare l'intero dataset in memoria, consentendo la conversione di file più grandi di 5 GB su server modesti.
 
 ## Sblocca il mondo della conversione GeoData
 
-#### [Conversione GeoData](./geo-data-conversion/)
+#### [GeoData Conversion](./geo-data-conversion/)
 
-Nella prima tappa della nostra serie di tutorial, sveliamo i misteri della conversione GeoData. Impara a convertire senza sforzo GeoJSON in TopoJSON, Shapefile in GeoJSON e molto altro. Aspose.GIS per .NET ti consente di manipolare i dati geospaziali con facilità, aprendo un mondo di possibilità per i tuoi progetti GIS.
+Nella prima parte della nostra serie di tutorial, sveliamo i misteri della conversione GeoData. Scopri come convertire senza sforzo GeoJSON in TopoJSON, Shapefile in GeoJSON e molto altro. Aspose.GIS per .NET ti consente di manipolare i dati geospaziali con facilità, aprendo un mondo di possibilità per i tuoi progetti GIS.
 
-Pronto a convertire e trasformare i tuoi GeoData? [Esplora ora i tutorial di Conversione GeoData](./geo-data-conversion/).
+Pronto a convertire e trasformare i tuoi GeoData? [Esplora ora i tutorial di GeoData Conversion](./geo-data-conversion/).
 
-## Immergiti nel regno della creazione di geometrie
+## Immergiti nel campo della creazione di geometrie
 
-#### [Creazione di Geometrie](./geometry-creation/)
+#### [Geometry Creation](./geometry-creation/)
 
-Proseguendo il nostro viaggio, esploriamo il regno della creazione di geometrie. Scopri gli strumenti e le tecniche per creare, convertire e analizzare dati geospaziali con precisione. Aspose.GIS per .NET rende facile sbloccare il potenziale della manipolazione dei dati geospaziali, fornendoti gli strumenti per modellare i tuoi progetti GIS esattamente come li immagini.
+Proseguendo il nostro percorso, esploriamo il campo della creazione di geometrie. Scopri gli strumenti e le tecniche per creare, convertire e analizzare dati geospaziali con precisione. Aspose.GIS per .NET rende facile sbloccare il potenziale della manipolazione dei dati geospaziali, fornendoti gli strumenti per modellare i tuoi progetti GIS esattamente come li immagini.
 
-Pronto a modellare i tuoi dati geospaziali? [Inizia il tuo percorso con i tutorial di Creazione di Geometrie](./geometry-creation/).
+Pronto a modellare e plasmare i tuoi dati geospaziali? [Inizia il tuo percorso con i tutorial di Geometry Creation](./geometry-creation/).
 
-## Padroneggia l'analisi geometrica per uno sviluppo GIS robusto
+## Padroneggia l'analisi delle geometrie per uno sviluppo GIS robusto
 
-#### [Analisi di Geometrie](./geometry-analysis/)
+#### [Geometry Analysis](./geometry-analysis/)
 
-L'analisi delle geometrie è una competenza cruciale per uno sviluppo GIS robusto, e i nostri tutorial ne facilitano il dominio. Immergiti in guide complete sulla gestione dei dati spaziali, assicurandoti di poter manipolare e analizzare i dati geospaziali senza sforzo. Aspose.GIS per .NET è la tua chiave per sbloccare il pieno potenziale dell'analisi geometrica.
+L'analisi delle geometrie è una competenza cruciale per uno sviluppo GIS robusto, e i nostri tutorial rendono facile padroneggiarla. Immergiti in guide complete sulla gestione dei dati spaziali, assicurandoti di poter manipolare e analizzare i dati geospaziali senza sforzo. Aspose.GIS per .NET è la tua chiave per sbloccare il pieno potenziale dell'analisi delle geometrie.
 
-Pronto a diventare un maestro della gestione dei dati spaziali? [Esplora i tutorial di Analisi di Geometrie](./geometry-analysis/).
+Esplora i tutorial di Geometry Analysis: [Esplora i tutorial di Geometry Analysis](./geometry-analysis/).
 
-## Elaborazione geometrica precisa e analisi spaziale
+## Elaborazione precisa delle geometrie e analisi spaziale
 
-#### [Elaborazione di Geometrie](./geometry-processing/)
+#### [Geometry Processing](./geometry-processing/)
 
-Naviga nel mondo intricato dell'elaborazione delle geometrie e dell'analisi spaziale con i nostri tutorial approfonditi. Aspose.GIS per .NET ti fornisce gli strumenti per eseguire un'elaborazione geometrica precisa, garantendo una manipolazione ottimale dei dati per i tuoi progetti di sviluppo GIS.
+Naviga nel complesso mondo dell'elaborazione delle geometrie e dell'analisi spaziale con i nostri tutorial approfonditi. Aspose.GIS per .NET ti fornisce gli strumenti per eseguire un'elaborazione precisa delle geometrie, garantendo una manipolazione ottimale dei dati per i tuoi progetti di sviluppo GIS.
 
-Pronto a elevare il tuo sviluppo GIS con un'elaborazione geometrica precisa? [Inizia a esplorare i tutorial di Elaborazione di Geometrie](./geometry-processing/).
+Inizia a esplorare i tutorial di Geometry Processing: [Inizia a esplorare i tutorial di Geometry Processing](./geometry-processing/).
 
 ## Gestione dei layer senza sforzo per lo sviluppo geospaziale
 
-#### [Gestione dei Layer](./layer-management/)
+#### [Layer Management](./layer-management/)
 
-Sblocca il potenziale dello sviluppo geospaziale con i tutorial sulla gestione dei layer. Impara a creare, gestire e manipolare set di dati GIS senza sforzo usando Aspose.GIS per .NET. Il tuo percorso per diventare uno sviluppatore geospaziale competente inizia qui.
+Sblocca il potenziale dello sviluppo geospaziale con i tutorial sulla gestione dei layer. Impara a creare, gestire e manipolare dataset GIS senza sforzo usando Aspose.GIS per .NET. Il tuo percorso per diventare uno sviluppatore geospaziale competente inizia qui.
 
-Pronto a prendere il controllo dei tuoi set di dati GIS? [Esplora i tutorial di Gestione dei Layer](./layer-management/).
+Esplora i tutorial di Layer Management: [Esplora i tutorial di Layer Management](./layer-management/).
 
 ## Esplora l'interazione dei layer e l'accesso ai dati
 
-#### [Interazione dei Layer & Accesso ai Dati](./layer-interaction-and-data-access/)
+#### [Layer Interaction & Data Access](./layer-interaction-and-data-access/)
 
-Approfondisci le complessità dell'interazione dei layer e dell'accesso ai dati con i nostri tutorial. Aspose.GIS per .NET ti consente di esplorare lo sviluppo geospaziale e di manipolare le feature senza sforzo. Migliora le tue competenze e amplia la tua comprensione della gestione dei dati geospaziali.
+Immergiti nelle complessità dell'interazione dei layer e dell'accesso ai dati con i nostri tutorial. Aspose.GIS per .NET ti consente di esplorare lo sviluppo geospaziale e manipolare le feature senza sforzo. Migliora le tue competenze e amplia la tua comprensione della gestione dei dati geospaziali.
 
-Pronto a interagire con i layer GIS e accedere ai dati senza difficoltà? [Inizia la tua esplorazione con i tutorial di Interazione dei Layer & Accesso ai Dati](./layer-interaction-and-data-access/).
+Inizia la tua esplorazione con i tutorial di Layer Interaction & Data Access: [Inizia la tua esplorazione con i tutorial di Layer Interaction & Data Access](./layer-interaction-and-data-access/).
 
 ## Padroneggia le operazioni sui dati dei layer
 
-#### [Operazioni sui Dati dei Layer](./layer-data-operations/)
+#### [Layer Data Operations](./layer-data-operations/)
 
-Scopri tutorial completi sulle operazioni sui dati dei layer usando Aspose.GIS per .NET. Impara a leggere, manipolare e visualizzare i dati geospaziali con facilità. I nostri tutorial ti guidano attraverso le complessità delle operazioni sui dati dei layer, garantendoti le competenze necessarie per progetti GIS di successo.
+Scopri tutorial completi sulle operazioni dei dati dei layer usando Aspose.GIS per .NET. Impara a leggere, manipolare e visualizzare i dati geospaziali con facilità. I nostri tutorial ti guidano attraverso le complessità delle operazioni sui dati dei layer, assicurandoti le competenze necessarie per progetti GIS di successo.
 
-Pronto a eseguire operazioni avanzate sui tuoi layer GIS? [Inizia a padroneggiare le Operazioni sui Dati dei Layer con i nostri tutorial](./layer-data-operations/).
+Inizia a padroneggiare le Layer Data Operations con i nostri tutorial: [Inizia a padroneggiare le Layer Data Operations con i nostri tutorial](./layer-data-operations/).
 
 ## Eleva la visualizzazione dei dati geospaziali con il rendering delle mappe
 
-#### [Rendering di Mappe](./map-rendering/)
+#### [Map Rendering](./map-rendering/)
 
-Importa SLD, etichetta le feature e rendi mappe sorprendenti con Aspose.GIS per .NET. I nostri tutorial sul rendering di mappe ti guidano passo passo, assicurandoti di poter mostrare i tuoi dati geospaziali nel modo più accattivante possibile. Esplora l'arte del rendering di mappe e porta i tuoi progetti GIS alla vita.
+Importa SLD, etichetta le feature e rendi mappe sorprendenti con Aspose.GIS per .NET senza sforzo. I nostri tutorial sul rendering delle mappe ti guidano attraverso il processo, assicurandoti di poter mostrare i tuoi dati geospaziali nel modo più accattivante possibile. Esplora l'arte del rendering delle mappe e porta i tuoi progetti GIS alla vita.
 
-Pronto a creare mappe spettacolari con i tuoi dati geospaziali? [Inizia la tua esplorazione dei tutorial di Rendering di Mappe](./map-rendering/).
+Inizia la tua esplorazione dei tutorial di Map Rendering: [Inizia la tua esplorazione dei tutorial di Map Rendering](./map-rendering/).
 
 ## Tutorial completi ed esempi di Aspose.GIS per .NET 
-### [Conversione GeoData](./geo-data-conversion/)
-Scopri la conversione fluida di GeoData con i tutorial di Aspose.GIS per .NET. Impara a convertire GeoJSON in TopoJSON, Shapefile in GeoJSON e molto altro.  
-### [Creazione di Geometrie](./geometry-creation/)
-Sblocca il potenziale della manipolazione dei dati geospaziali con Aspose.GIS per .NET. Immergiti nei nostri tutorial, che coprono creazione, conversione e analisi di geometrie.  
-### [Analisi di Geometrie](./geometry-analysis/)
+### [GeoData Conversion](./geo-data-conversion/)
+Scopri la conversione senza soluzione di continuità di GeoData con i tutorial di Aspose.GIS per .NET. Impara a convertire GeoJSON in TopoJSON, Shapefile in GeoJSON e altro.  
+### [Geometry Creation](./geometry-creation/)
+Sblocca il potenziale della manipolazione dei dati geospaziali con Aspose.GIS per .NET. Immergiti nei nostri tutorial, che coprono la creazione, la conversione e l'analisi delle geometrie.  
+### [Geometry Analysis](./geometry-analysis/)
 Sblocca il potenziale di Aspose.GIS .NET con tutorial completi sull'analisi delle geometrie. Padroneggia la gestione dei dati spaziali senza sforzo per uno sviluppo GIS robusto.  
-### [Elaborazione di Geometrie](./geometry-processing/)
-Padroneggia Aspose.GIS per .NET con i nostri tutorial completi. Impara l'elaborazione geometrica precisa, l'analisi spaziale e la manipolazione dei dati per uno sviluppo GIS ottimale.  
-### [Gestione dei Layer](./layer-management/)
-Sblocca il potenziale dello sviluppo geospaziale con i tutorial di Aspose.GIS per .NET. Crea, gestisci e manipola set di dati GIS senza sforzo.  
-### [Interazione dei Layer & Accesso ai Dati](./layer-interaction-and-data-access/)
-Sblocca il potenziale di Aspose.GIS per .NET con i nostri tutorial di Interazione dei Layer & Accesso ai Dati. Esplora lo sviluppo geospaziale e manipola le feature senza sforzo.  
-### [Operazioni sui Dati dei Layer](./layer-data-operations/)
-Scopri tutorial completi sulle operazioni sui dati dei layer usando Aspose.GIS per .NET. Impara a leggere, manipolare e visualizzare i dati geospaziali.  
-### [Rendering di Mappe](./map-rendering/)
-Sblocca il potenziale della visualizzazione dei dati geospaziali con Aspose.GIS per .NET. Importa SLD, etichetta le feature e rendi mappe sorprendenti. Esplora ora!
+### [Geometry Processing](./geometry-processing/)
+Padroneggia Aspose.GIS per .NET con i nostri tutorial completi. Impara l'elaborazione precisa delle geometrie, l'analisi spaziale e la manipolazione dei dati per uno sviluppo GIS ottimale.  
+### [Layer Management](./layer-management/)
+Sblocca il potenziale dello sviluppo geospaziale con i tutorial di Aspose.GIS per .NET. Crea, gestisci e manipola dataset GIS senza sforzo.  
+### [Layer Interaction & Data Access](./layer-interaction-and-data-access/)
+Sblocca il potenziale di Aspose.GIS per .NET con i nostri tutorial di Layer Interaction & Data Access. Esplora lo sviluppo geospaziale e manipola le feature senza sforzo.  
+### [Layer Data Operations](./layer-data-operations/)
+Scopri tutorial completi sulle operazioni dei dati dei layer usando Aspose.GIS per .NET. Impara a leggere, manipolare e visualizzare i dati geospaziali.  
+### [Map Rendering](./map-rendering/)
+Sblocca il potenziale della visualizzazione dei dati geospaziali con Aspose.GIS per .NET. Importa SLD, etichetta le feature e rendi mappe sorprendenti senza sforzo. Esplora ora!
 
 ## Domande frequenti
 
-**Q: Posso convertire un grande Shapefile (centinaia di MB) in GeoJSON senza esaurire la memoria?**  
-A: Sì. Usa l'API di streaming fornita da Aspose.GIS, che legge e scrive le feature in modo incrementale mantenendo basso l'uso di memoria.
+**D: Posso convertire un grande Shapefile (centinaia di MB) in GeoJSON senza esaurire la memoria?**  
+**R:** Sì. Usa l'API di streaming fornita da Aspose.GIS, che legge e scrive le feature in modo incrementale per mantenere basso l'uso della memoria.
 
-**Q: La libreria supporta le trasformazioni del sistema di coordinate durante la conversione?**  
-A: Assolutamente. Puoi riproiettare le geometrie durante la conversione, ad esempio da EPSG:4326 a EPSG:3857, usando le utility integrate `CoordinateSystem`.
+**D: La libreria supporta le trasformazioni del sistema di coordinate durante la conversione?**  
+**R:** Assolutamente. Puoi riproiettare le geometrie durante la conversione, ad es., da EPSG:4326 a EPSG:3857, usando le utility integrate `CoordinateSystem`.
 
-**Q: Come aggiungo proprietà personalizzate o informazioni di stile quando converto in GeoJSON?**  
-A: Allegare i dati attributo a ciascuna feature prima dell'esportazione; la libreria serializza tutti gli attributi nell'oggetto `properties` di GeoJSON.
+**D: Come aggiungo proprietà personalizzate o informazioni di stile durante la conversione in GeoJSON?**  
+**R:** Allega i dati attributo a ogni feature prima dell'esportazione; la libreria serializza tutti gli attributi nell'oggetto `properties` di GeoJSON.
 
-**Q: È possibile convertire GeoJSON in Shapefile (convertire geojson in shapefile)?**  
-A: Sì — Aspose.GIS fornisce un metodo di conversione inversa che scrive uno Shapefile preservando gli schemi degli attributi.
+**D: È possibile convertire GeoJSON in Shapefile (convertire geojson in shapefile)?**  
+**R:** Sì—Aspose.GIS fornisce un metodo di conversione inversa che scrive uno Shapefile preservando gli schemi degli attributi.
 
-**Q: Dove posso trovare il codice di esempio per convertire shapefile in geojson?**  
-A: I progetti di esempio sono inclusi nella sezione tutorial **Conversione GeoData** collegata sopra.
+**D: Dove posso trovare il codice di esempio per convertire shapefile in geojson?**  
+**R:** I progetti di esempio sono inclusi nella sezione tutorial **GeoData Conversion** collegata sopra.
+
+## Ulteriori consigli di best‑practice
+
+- **Suggerimento professionale:** Quando converti dataset che contengono milioni di vertici, abilita la semplificazione delle geometrie (`SimplifyOptions`) prima di scrivere in GeoJSON per mantenere la dimensione del file gestibile senza perdere la fedeltà visiva.  
+- **Errore comune:** Dimenticare di impostare il sistema di coordinate di output può causare feature disallineate sulla mappa web. Verifica sempre che `writer.Options.CoordinateSystem = CoordinateSystem.Wgs84` (EPSG:4326) a meno che la tua piattaforma di destinazione non richieda un altro CRS.  
+- **Suggerimento di performance:** Per conversioni batch, riutilizza una singola istanza di `GeoJsonWriter` e chiama `writer.Write(feature)` all'interno di un ciclo; questo evita l'overhead di creare ripetutamente oggetti writer.
 
 ---
 
-**Ultimo aggiornamento:** 2026-10-26  
-**Testato con:** Aspose.GIS per .NET 23.12 (ultima versione al momento della scrittura)  
+**Ultimo aggiornamento:** 2026-12-26  
+**Testato con:** Aspose.GIS for .NET 23.12 (latest at time of writing)  
 **Autore:** Aspose
 
 ## Tutorial correlati
