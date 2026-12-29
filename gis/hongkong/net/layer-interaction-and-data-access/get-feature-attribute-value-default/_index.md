@@ -191,15 +191,14 @@ using (var layer = Drivers.GeoJson.CreateLayer(dataDir + "data2_out.json"))
 ### 若需測試用的臨時授權，該怎麼取得？
 若需測試用的臨時授權，請前往 [此處](https://purchase.aspose.com/temporary-license/)。
 
-## 其他常見問答
-**Q: 若對不存在的屬性呼叫 `GetValueOrDefault` 會發生什麼？**  
-A: 該方法會拋出 `ArgumentException`。請先使用 `feature.HasAttribute("name")` 確認屬性名稱是否存在。
+### 若對不存在的屬性呼叫 `GetValueOrDefault` 會發生什麼？
+該方法會拋出 `ArgumentException`。請先使用 `feature.HasAttribute("name")` 確認屬性名稱是否存在。
 
-**Q: 建立圖層後可以變更預設值嗎？**  
-A: 可以 — 修改 `attribute.DefaultValue` 後呼叫 `layer.UpdateAttribute(attribute)` 以儲存變更。
+### 建立圖層後可以變更預設值嗎？
+可以 — 修改 `attribute.DefaultValue` 後呼叫 `layer.UpdateAttribute(attribute)` 以儲存變更。
 
-**Q: Aspose.GIS 是否支援批次更新屬性值？**  
-A: 您可以遍歷要素集合，對每個要素呼叫 `SetValue`；對於大型資料集，建議使用 `FeatureCursor` API 以提升效能。
+### Aspose.GIS 是否支援批次更新屬性值？
+您可以遍歷要素集合，對每個要素呼叫 `SetValue`；對於大型資料集，建議使用 `FeatureCursor` API 以提升效能。
 
 ## 結論
 本指南說明了 **如何取得屬性** 值、如何定義與覆寫預設值，以及如何 **建立符合應用需求的 GeoJSON 圖層** 結構。透過這些技巧，您能構建能優雅處理缺失或可選資料的穩健 GIS 解決方案，減少防禦性程式碼，提升整體效能。

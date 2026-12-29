@@ -187,24 +187,27 @@ Gestionar la precisión al leer geometrías es un aspecto crucial de la manipula
 ## Preguntas frecuentes
 ### ¿Puedo usar Aspose.GIS para .NET con otros frameworks .NET como .NET Core o .NET Standard?
 Sí, Aspose.GIS para .NET es compatible con varios frameworks .NET, incluidos .NET Core y .NET Standard.  
+
 ### ¿Hay una versión de prueba disponible para Aspose.GIS para .NET?
 Sí, puedes obtener una versión de prueba gratuita desde la [página de lanzamientos](https://releases.aspose.com/).  
+
 ### ¿Dónde puedo encontrar documentación completa para Aspose.GIS para .NET?
 Puedes consultar la [documentación](https://reference.aspose.com/gis/net/) para obtener información detallada y ejemplos.  
+
 ### ¿Cómo puedo obtener licencias temporales para Aspose.GIS para .NET?
 Las licencias temporales pueden adquirirse en la [página de compra](https://purchase.aspose.com/temporary-license/) para Aspose.GIS.  
+
 ### ¿Dónde puedo buscar asistencia o soporte para Aspose.GIS para .NET?
 Puedes visitar el [foro](https://forum.aspose.com/c/gis/33) de Aspose.GIS para cualquier consulta, discusión o necesidad de soporte.
 
-## Preguntas frecuentes
-**Q: ¿Limitar la precisión afecta al shapefile original?**  
-**A:** No. La precisión se aplica solo al leer la geometría; el archivo fuente permanece sin cambios.  
+### ¿Limitar la precisión afecta al shapefile original?
+No. La precisión se aplica solo al leer la geometría; el archivo fuente permanece sin cambios.  
 
-**Q: ¿Puedo usar un modelo de precisión diferente para las coordenadas X e Y?**  
-**A:** Aspose.GIS actualmente aplica el mismo `XYPrecisionModel` a ambos ejes.  
+### ¿Puedo usar un modelo de precisión diferente para las coordenadas X e Y?
+Aspose.GIS actualmente aplica el mismo `XYPrecisionModel` a ambos ejes.  
 
-**Q: ¿Es posible establecer una función de redondeo personalizada?**  
-**A:** La API solo admite el método incorporado `PrecisionModel.Rounding(int)`. Para lógica personalizada, deberías post‑procesar las coordenadas después de la lectura.
+### ¿Es posible establecer una función de redondeo personalizada?
+La API solo admite el método incorporado `PrecisionModel.Rounding(int)`. Para lógica personalizada, deberías post‑procesar las coordenadas después de la lectura.
 
 ---
 

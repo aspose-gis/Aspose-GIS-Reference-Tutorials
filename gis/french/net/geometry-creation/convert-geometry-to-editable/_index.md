@@ -175,30 +175,30 @@ Console.WriteLine(readOnlyLine.AsText()); // LINESTRING (1 1, 2 2)
 
 ## Questions fréquemment posées
 
-**Q : Aspose.GIS est‑il compatible avec d’autres bibliothèques .NET ?**  
-R : Oui, Aspose.GIS s’intègre parfaitement avec les bibliothèques GIS .NET populaires telles que NetTopologySuite et SharpMap.
+**Q: Aspose.GIS est‑il compatible avec d’autres bibliothèques .NET ?**  
+R: Oui, Aspose.GIS s’intègre parfaitement avec les bibliothèques GIS .NET populaires telles que NetTopologySuite et SharpMap.
 
-**Q : Puis‑je essayer Aspose.GIS avant d’acheter ?**  
-R : Bien sûr ! Vous pouvez obtenir un essai gratuit depuis la [page des releases](https://releases.aspose.com/) pour explorer ses fonctionnalités.
+**Q: Puis‑je essayer Aspose.GIS avant d’acheter ?**  
+R: Bien sûr ! Vous pouvez obtenir un essai gratuit depuis la [page des releases](https://releases.aspose.com/) pour explorer ses fonctionnalités.
 
-**Q : Comment obtenir du support pour Aspose.GIS ?**  
-R : Visitez le [forum Aspose.GIS](https://forum.aspose.com/c/gis/33) pour obtenir de l’aide communautaire et le support officiel.
+**Q: Comment obtenir du support pour Aspose.GIS ?**  
+R: Visitez le [forum Aspose.GIS](https://forum.aspose.com/c/gis/33) pour obtenir de l’aide communautaire et le support officiel.
 
-**Q : Une licence temporaire est‑elle disponible pour l’évaluation ?**  
-R : Oui, une licence temporaire peut être demandée via la [page d’achat Aspose.GIS](https://purchase.aspose.com/temporary-license/).
+**Q: Une licence temporaire est‑elle disponible pour l’évaluation ?**  
+R: Oui, une licence temporaire peut être demandée via la [page d’achat Aspose.GIS](https://purchase.aspose.com/temporary-license/).
 
-**Q : Puis‑je acheter Aspose.GIS directement ?**  
-R : Absolument ! Utilisez la [page d’achat](https://purchase.aspose.com/buy) pour acquérir une licence adaptée à vos besoins.
-
+**Q: Puis‑je acheter Aspose.GIS directement ?**  
+R: Absolument ! Utilisez la [page d’achat](https://purchase.aspose.com/buy) pour acquérir une licence adaptée à vos besoins.
 ### FAQ rapides supplémentaires
-**Q : Que se passe‑t‑il si j’essaie d’ajouter un point à une géométrie en lecture‑seule sans appeler `ToEditable()` ?**  
-R : Une `InvalidOperationException` est levée parce que la géométrie est immuable.
 
-**Q : Puis‑je insérer un point à une position spécifique plutôt qu’à la fin ?**  
-R : Oui, utilisez la surcharge `AddPoint(int index, double x, double y)` pour insérer à l’indice indiqué.
+**Q: Que se passe‑t‑il si j’essaie d’ajouter un point à une géométrie en lecture‑seule sans appeler `ToEditable()` ?**  
+R: Une `InvalidOperationException` est levée parce que la géométrie est immuable.
 
-**Q : `ToEditable()` crée‑t‑il une copie profonde de la géométrie ?**  
-R : Elle crée une copie mutable qui partage les mêmes données de coordonnées ; les modifications apportées à la copie éditable n’affectent pas l’original.
+**Q: Puis‑je insérer un point à une position spécifique plutôt qu’à la fin ?**  
+R: Oui, utilisez la surcharge `AddPoint(int index, double x, double y)` pour insérer à l’indice indiqué.
+
+**Q: `ToEditable()` crée‑t‑il une copie profonde de la géométrie ?**  
+R: Elle crée une copie mutable qui partage les mêmes données de coordonnées ; les modifications apportées à la copie éditable n’affectent pas l’original.
 
 ## Conclusion
 Vous savez maintenant comment **add point to linestring** et convertir une géométrie en lecture‑seule en un format éditable à l’aide d’Aspose.GIS pour .NET. Cette approche garde vos données originales en sécurité tout en vous offrant un contrôle total sur la manipulation des géométries—parfait pour l’édition d’itinéraires, les corrections de cartes ou tout scénario nécessitant des mises à jour dynamiques de géométrie. Explorez davantage en chaînant plusieurs appels `AddPoint`, en insérant des points à des indices spécifiques, ou en combinant cette technique avec d’autres opérations spatiales d’Aspose.GIS.

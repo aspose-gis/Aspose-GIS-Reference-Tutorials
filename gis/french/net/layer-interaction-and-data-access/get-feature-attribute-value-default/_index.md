@@ -193,15 +193,14 @@ Oui, vous pouvez explorer Aspose.GIS avec une version d'essai gratuite. Téléch
 ### Comment obtenir une licence temporaire à des fins de test ?
 Pour les licences temporaires, visitez [ici](https://purchase.aspose.com/temporary-license/).
 
-## FAQ supplémentaires
-**Q : Que se passe-t-il si j'appelle `GetValueOrDefault` sur un attribut qui n'existe pas ?**  
-R : La méthode lève une `ArgumentException`. Vérifiez toujours le nom de l'attribut avec `feature.HasAttribute("name")` au préalable.
+### Que se passe-t-il si j'appelle `GetValueOrDefault` sur un attribut qui n'existe pas ?
+La méthode lève une `ArgumentException`. Vérifiez toujours le nom de l'attribut avec `feature.HasAttribute("name")` au préalable.
 
-**Q : Puis‑je modifier la valeur par défaut après la création de la couche ?**  
-R : Oui – modifiez `attribute.DefaultValue` et appelez `layer.UpdateAttribute(attribute)` pour persister le changement.
+### Puis‑je modifier la valeur par défaut après la création de la couche ?
+Oui – modifiez `attribute.DefaultValue` et appelez `layer.UpdateAttribute(attribute)` pour persister le changement.
 
-**Q : Aspose.GIS prend‑il en charge les mises à jour en masse des valeurs d'attributs ?**  
-R : Vous pouvez parcourir une collection d'entités et appeler `SetValue` sur chaque entité ; pour de grands ensembles de données, utilisez l'API `FeatureCursor` afin d'améliorer les performances.
+### Aspose.GIS prend‑il en charge les mises à jour en masse des valeurs d'attributs ?
+Vous pouvez parcourir une collection d'entités et appeler `SetValue` sur chaque entité ; pour de grands ensembles de données, utilisez l'API `FeatureCursor` afin d'améliorer les performances.
 
 ## Conclusion
 Dans ce guide, nous avons couvert **comment obtenir la valeur d'un attribut**, comment définir et remplacer les valeurs par défaut, et comment **créer des schémas de couche GeoJSON** adaptés aux besoins de votre application. Avec ces techniques, vous pouvez créer des solutions GIS robustes qui gèrent élégamment les données manquantes ou optionnelles, réduisent le code défensif et améliorent les performances globales.

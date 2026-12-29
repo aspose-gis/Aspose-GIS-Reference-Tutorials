@@ -187,8 +187,6 @@ A: Igen, támogató közösséget talál a [Aspose.GIS Forum](https://forum.aspo
 **Q: Próbálhatom az Aspose.GIS‑t licenc vásárlása előtt?**  
 A: Természetesen! Szerezze be a [free trial here](https://releases.aspose.com/) linket, és fedezze fel az Aspose.GIS teljes funkcionalitását.
 
-## További GYIK
-
 **Q: Ez a kód működik .NET Core vagy .NET 5+ környezetben?**  
 A: Igen, ugyanaz az API működik a .NET Framework, a .NET Core és a .NET 5/6 környezetekben is.
 

@@ -193,15 +193,14 @@ Tak, możesz wypróbować Aspose.GIS w wersji próbnej. Pobierz ją [tutaj](http
 ### Jak uzyskać tymczasową licencję do celów testowych?
 Aby uzyskać tymczasową licencję, odwiedź [tutaj](https://purchase.aspose.com/temporary-license/).
 
-## Dodatkowe FAQ
-**Q: Co się stanie, jeśli wywołam `GetValueOrDefault` na atrybucie, który nie istnieje?**  
-A: Metoda rzuca `ArgumentException`. Zawsze najpierw sprawdzaj nazwę atrybutu przy pomocy `feature.HasAttribute("name")`.
+### Co się stanie, jeśli wywołam `GetValueOrDefault` na atrybucie, który nie istnieje?
+Metoda rzuca `ArgumentException`. Zawsze najpierw sprawdzaj nazwę atrybutu przy pomocy `feature.HasAttribute("name")`.
 
-**Q: Czy mogę zmienić wartość domyślną po utworzeniu warstwy?**  
-A: Tak – zmodyfikuj `attribute.DefaultValue` i wywołaj `layer.UpdateAttribute(attribute)`, aby zachować zmianę.
+### Czy mogę zmienić wartość domyślną po utworzeniu warstwy?
+Tak – zmodyfikuj `attribute.DefaultValue` i wywołaj `layer.UpdateAttribute(attribute)`, aby zachować zmianę.
 
-**Q: Czy Aspose.GIS obsługuje masowe aktualizacje wartości atrybutów?**  
-A: Możesz iterować po kolekcji obiektów i wywoływać `SetValue` na każdym z nich; dla dużych zestawów danych użyj API `FeatureCursor`, aby poprawić wydajność.
+### Czy Aspose.GIS obsługuje masowe aktualizacje wartości atrybutów?
+Możesz iterować po kolekcji obiektów i wywoływać `SetValue` na każdym z nich; dla dużych zestawów danych użyj API `FeatureCursor`, aby poprawić wydajność.
 
 ## Podsumowanie
 W tym przewodniku omówiliśmy **jak uzyskać wartości atrybutów**, jak definiować i nadpisywać wartości domyślne oraz jak **tworzyć schematy warstw GeoJSON** dopasowane do potrzeb Twojej aplikacji. Dzięki tym technikom możesz budować solidne rozwiązania GIS, które elegancko radzą sobie z brakującymi lub opcjonalnymi danymi, redukują kod obronny i poprawiają ogólną wydajność.

@@ -193,22 +193,20 @@ Aspose.GIS cho .NET cung cấp khả năng tương tác với các thư viện G
 ### Hỗ trợ kỹ thuật có sẵn cho người dùng Aspose.GIS cho .NET không?
 Có, người dùng Aspose.GIS cho .NET có thể truy cập hỗ trợ kỹ thuật qua các [forums của Aspose](https://forum.aspose.com/c/gis/33).
 
-## Câu hỏi thường gặp
+### Độ chính xác của khoảng cách trả về bởi `GetDistanceTo` như thế nào?
+Phương thức sử dụng phép tính số thực độ chính xác gấp đôi và tuân theo Đặc tả Đặc điểm Đơn giản OGC, cung cấp độ chính xác dưới mét cho các tọa độ phẳng thông thường.
 
-**Q: Độ chính xác của khoảng cách trả về bởi `GetDistanceTo` như thế nào?**  
-**A:** Phương thức sử dụng phép tính số thực độ chính xác gấp đôi và tuân theo Đặc tả Đặc điểm Đơn giản OGC, cung cấp độ chính xác dưới mét cho các tọa độ phẳng thông thường.
+### Tôi có thể tính khoảng cách giữa một `Point` và một `Polygon` không?
+Có—chỉ cần gọi `point.GetDistanceTo(polygon)` (hoặc ngược lại) và Aspose.GIS sẽ trả về khoảng cách ngắn nhất từ điểm tới cạnh của đa giác.
 
-**Q: Tôi có thể tính khoảng cách giữa một `Point` và một `Polygon` không?**  
-**A:** Có—chỉ cần gọi `point.GetDistanceTo(polygon)` (hoặc ngược lại) và Aspose.GIS sẽ trả về khoảng cách ngắn nhất từ điểm tới cạnh của đa giác.
+### API có hỗ trợ tính khoảng cách hàng loạt không?
+Mặc dù không có phương thức hàng loạt duy nhất, bạn có thể lặp qua các bộ sưu tập hình học và tái sử dụng cùng một lời gọi `GetDistanceTo` một cách hiệu quả.
 
-**Q: API có hỗ trợ tính khoảng cách hàng loạt không?**  
-**A:** Mặc dù không có phương thức hàng loạt duy nhất, bạn có thể lặp qua các bộ sưu tập hình học và tái sử dụng cùng một lời gọi `GetDistanceTo` một cách hiệu quả.
+### Điều gì xảy ra nếu các hình học giao nhau?
+Phương thức trả về `0.0` vì khoảng cách ngắn nhất giữa các hình học giao nhau là zero.
 
-**Q: Điều gì xảy ra nếu các hình học giao nhau?**  
-**A:** Phương thức trả về `0.0` vì khoảng cách ngắn nhất giữa các hình học giao nhau là zero.
-
-**Q: Có cách nào để lấy các điểm gần nhất trên mỗi hình học không?**  
-**A:** Có—sử dụng `Geometry.GetNearestPoints(Geometry other)` để nhận một tuple chứa các điểm gần nhất trên cả hai hình học.
+### Có cách nào để lấy các điểm gần nhất trên mỗi hình học không?
+Có—sử dụng `Geometry.GetNearestPoints(Geometry other)` để nhận một tuple chứa các điểm gần nhất trên cả hai hình học.
 
 ## Kết luận
 Tính khoảng cách giữa các hình học là một thao tác cơ bản trong bất kỳ ứng dụng .NET hỗ trợ GIS nào. Bằng cách thực hiện các bước ở trên, bạn đã biết **cách tính khoảng cách** bằng Aspose.GIS, **cách sử dụng Aspose** để tạo và thao tác với các hình học, và **cách lấy khoảng cách tới hình học** chỉ bằng một lời gọi phương thức. Hãy thử nghiệm với các hình dạng, hệ tọa độ và bộ dữ liệu lớn hơn để xem khả năng này có thể nâng cao dự án phân tích không gian tiếp theo của bạn như thế nào.

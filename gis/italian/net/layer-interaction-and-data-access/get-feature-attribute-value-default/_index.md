@@ -193,15 +193,14 @@ Sì, puoi esplorare Aspose.GIS con una versione di prova gratuita. Scaricala [qu
 ### Come posso ottenere una licenza temporanea per scopi di test?
 Per le licenze temporanee, visita [qui](https://purchase.aspose.com/temporary-license/).
 
-## FAQ aggiuntive
-**D: Cosa succede se chiamo `GetValueOrDefault` su un attributo che non esiste?**  
-R: Il metodo lancia un `ArgumentException`. Verifica sempre il nome dell'attributo con `feature.HasAttribute("name")` prima.
+### Cosa succede se chiamo `GetValueOrDefault` su un attributo che non esiste?
+Il metodo lancia un `ArgumentException`. Verifica sempre il nome dell'attributo con `feature.HasAttribute("name")` prima.
 
-**D: Posso cambiare il valore predefinito dopo che il layer è stato creato?**  
-R: Sì – modifica `attribute.DefaultValue` e chiama `layer.UpdateAttribute(attribute)` per persistere la modifica.
+### Posso cambiare il valore predefinito dopo che il layer è stato creato?
+Sì – modifica `attribute.DefaultValue` e chiama `layer.UpdateAttribute(attribute)` per persistere la modifica.
 
-**D: Aspose.GIS supporta aggiornamenti bulk dei valori degli attributi?**  
-R: Puoi iterare su una collezione di feature e chiamare `SetValue` su ciascuna feature; per dataset di grandi dimensioni, usa l'API `FeatureCursor` per migliorare le prestazioni.
+### Aspose.GIS supporta aggiornamenti bulk dei valori degli attributi?
+Puoi iterare su una collezione di feature e chiamare `SetValue` su ciascuna feature; per dataset di grandi dimensioni, usa l'API `FeatureCursor` per migliorare le prestazioni.
 
 ## Conclusione
 In questa guida abbiamo coperto **come ottenere l'attributo** valori, come definire e sovrascrivere i valori predefiniti, e come **creare layer GeoJSON** schemi che soddisfano le esigenze della tua applicazione. Con queste tecniche puoi costruire soluzioni GIS robuste che gestiscono elegantemente dati mancanti o opzionali, riducono il codice difensivo e migliorano le prestazioni complessive.

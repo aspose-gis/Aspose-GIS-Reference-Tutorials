@@ -171,22 +171,20 @@ Sim, você pode explorar os recursos do Aspose.GIS obtendo uma avaliação gratu
 ### Como posso comprar uma licença para Aspose.GIS?
 Para comprar uma licença, visite a **[página de compra](https://purchase.aspose.com/buy)**.
 
-## Perguntas Frequentes (Adicionais)
+### O que acontece se eu tentar adicionar uma geometria com um SRS diferente?
+Aspose.GIS lança um `GisException`. Você deve reprojetar a geometria ou garantir que ela compartilhe o SRS da camada.
 
-**Q: O que acontece se eu tentar adicionar uma geometria com um SRS diferente?**  
-A: Aspose.GIS lança um `GisException`. Você deve reprojetar a geometria ou garantir que ela compartilhe o SRS da camada.
+### Posso mudar o SRS de uma camada existente?
+Sim, você pode criar uma nova camada com o SRS desejado e copiar os recursos, reprojetando‑os conforme necessário.
 
-**Q: Posso mudar o SRS de uma camada existente?**  
-A: Sim, você pode criar uma nova camada com o SRS desejado e copiar os recursos, reprojetando‑os conforme necessário.
+### É possível trabalhar com coordenadas 3D?
+Aspose.GIS suporta coordenadas Z; basta usar construtores de geometria que aceitam um valor Z.
 
-**Q: É possível trabalhar com coordenadas 3D?**  
-A: Aspose.GIS suporta coordenadas Z; basta usar construtores de geometria que aceitam um valor Z.
+### A biblioteca lida com transformações de datum automaticamente?
+Ao reprojetar geometrias usando `Geometry.Transform`, Aspose.GIS realiza a mudança de datum necessária.
 
-**Q: A biblioteca lida com transformações de datum automaticamente?**  
-A: Ao reprojetar geometrias usando `Geometry.Transform`, Aspose.GIS realiza a mudança de datum necessária.
-
-**Q: Quais versões do .NET são oficialmente testadas?**  
-A: A biblioteca é testada com .NET Framework 4.5+, .NET Core 3.1+, e .NET 5/6/7.
+### Quais versões do .NET são oficialmente testadas?
+A biblioteca é testada com .NET Framework 4.5+, .NET Core 3.1+, e .NET 5/6/7.
 
 ## Conclusão
 Você aprendeu agora **como criar camada vetorial** com um sistema de referência espacial personalizado usando Aspose.GIS para .NET. Ao definir o SRS correto, manipular a geometria de forma consistente e verificar os metadados da camada, você pode construir aplicações GIS robustas que interoperam com qualquer software GIS padrão.

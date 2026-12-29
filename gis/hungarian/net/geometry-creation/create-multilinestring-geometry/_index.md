@@ -144,21 +144,20 @@ Bár a próbaverzió elérhető teszteléshez, ha további funkciókra van szük
 ### Az Aspose.GIS for .NET alkalmas mind asztali, mind webalkalmazásokhoz?
 Igen, az Aspose.GIS for .NET különféle alkalmazásokban használható, beleértve az asztali, web és szerveroldali forgatókönyveket, így sokoldalú megoldást nyújt a különböző fejlesztési környezetekhez.
 
-## Gyakran feltett kérdések
-**Q: Exportálhatom a MultiLineString-et GeoJSON formátumba?**  
-A: Igen, a szükséges using direktívák hozzáadása után meghívhatod a `multiLineString.Save("output.geojson", new GeoJsonOptions());` parancsot.
+### Exportálhatom a MultiLineString-et GeoJSON formátumba?
+Igen, a szükséges using direktívák hozzáadása után meghívhatod a `multiLineString.Save("output.geojson", new GeoJsonOptions());` parancsot.
 
-**Q: Hogyan állíthatom be a térbeli referenciát (SRID) a MultiLineString-hez?**  
-A: Használd a `multiLineString.SpatialReference = new SpatialReference(4326);` kifejezést a WGS 84 (EPSG:4326) hozzárendeléséhez.
+### Hogyan állíthatom be a térbeli referenciát (SRID) a MultiLineString-hez?
+Használd a `multiLineString.SpatialReference = new SpatialReference(4326);` kifejezést a WGS 84 (EPSG:4326) hozzárendeléséhez.
 
-**Q: Lehet-e beolvasni egy MultiLineString-et Shapefile-ból?**  
-A: Teljesen. Használd a `FeatureReader`-t a funkciók iterálásához, és cast-olhatod a geometriát `MultiLineString`-re.
+### Lehet-e beolvasni egy MultiLineString-et Shapefile-ból?
+Teljesen. Használd a `FeatureReader`-t a funkciók iterálásához, és cast-olhatod a geometriát `MultiLineString`-re.
 
-**Q: Mi történik, ha duplikált pontokat adok hozzá egy LineString-hez?**  
-A: A duplikált pontok megengedettek, de befolyásolhatják a hossz számítását és a megjelenítést; ha a duplikációk nem szándékosak, érdemes tisztítani az adatokat.
+### Mi történik, ha duplikált pontokat adok hozzá egy LineString-hez?
+A duplikált pontok megengedettek, de befolyásolhatják a hossz számítását és a megjelenítést; ha a duplikációk nem szándékosak, érdemes tisztítani az adatokat.
 
-**Q: Támogatja az Aspose.GIS a 3D koordinátákat a MultiLineString esetén?**  
-A: Igen, a `AddPoint(x, y, z);` segítségével Z értéket is hozzáadhatsz, és a geometria háromdimenziós lesz.
+### Támogatja az Aspose.GIS a 3D koordinátákat a MultiLineString esetén?
+Igen, a `AddPoint(x, y, z);` segítségével Z értéket is hozzáadhatsz, és a geometria háromdimenziós lesz.
 
 ---
 

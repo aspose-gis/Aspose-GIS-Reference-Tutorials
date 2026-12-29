@@ -187,15 +187,13 @@ foreach (FeatureAttribute attribute in layer.Attributes)
 **Q:** 라이선스를 구매하기 전에 Aspose.GIS를 체험해 볼 수 있나요?  
 **A:** 물론입니다! [무료 체험판을 여기서](https://releases.aspose.com/) 받아 전체 기능을 직접 확인해 보세요.
 
-## 추가 FAQ
-
-**Q:** 이 코드는 .NET Core 또는 .NET 5+에서도 작동하나요?  
+**Q: 이 코드는 .NET Core 또는 .NET 5+에서도 작동하나요?**  
 **A:** 예, 동일한 API가 .NET Framework, .NET Core 및 .NET 5/6 전반에 걸쳐 완벽히 호환됩니다.
 
-**Q:** 스키마가 아니라 각 피처의 속성 값을 나열하려면 어떻게 해야 하나요?  
+**Q: 스키마가 아니라 각 피처의 속성 값을 나열하려면 어떻게 해야 하나요?**  
 **A:** 레이어의 `Features` 컬렉션을 순회하고 각 속성에 대해 `feature[attribute.Name]`을 호출하면 피처별 값을 얻을 수 있습니다.
 
-**Q:** shapefile이 다른 좌표계인 경우는 어떻게 처리하나요?  
+**Q: shapefile이 다른 좌표계인 경우는 어떻게 처리하나요?**  
 **A:** `layer.SpatialReference`는 레이어의 좌표 참조 시스템을 반환하며, `layer.TransformTo(targetSpatialReference)`를 사용해 원하는 좌표계로 재투영할 수 있습니다.
 
 ## 결론

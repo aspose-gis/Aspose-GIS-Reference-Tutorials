@@ -182,22 +182,20 @@ Tentu! Lisensi evaluasi sementara tersedia **[di sini](https://purchase.aspose.c
 ### Bagaimana cara menambahkan geometri yang lebih kompleks (misalnya, MultiLineString) ke layer yang sama?
 Buat objek geometri yang sesuai (misalnya `MultiLineString`), isi dengan objek `LineString` individual, tetapkan ke `feature.Geometry`, dan tambahkan fitur seperti yang kita lakukan dengan circular string.
 
-## FAQ (referensi cepat)
+### Bagaimana cara saya create vector layer secara programatis?
+Panggil `VectorLayer.Create(path, Drivers.Shapefile)` (atau driver lain) di dalam blok `using`.
 
-**Q:** Bagaimana cara saya **create vector layer** secara programatis?  
-**A:** Panggil `VectorLayer.Create(path, Drivers.Shapefile)` (atau driver lain) di dalam blok `using`.
+### Metode apa yang menambahkan titik ke circular string?
+Gunakan `circularString.AddPoint(x, y)` untuk setiap koordinat.
 
-**Q:** Metode apa yang menambahkan titik ke circular string?  
-**A:** Gunakan `circularString.AddPoint(x, y)` untuk setiap koordinat.
+### Bisakah saya menyimpan beberapa geometri dalam layer yang sama?
+Ya, buat fitur baru untuk setiap geometri dan tambahkan dengan `layer.Add(feature)`.
 
-**Q:** Bisakah saya menyimpan beberapa geometri dalam layer yang sama?  
-**A:** Ya, buat fitur baru untuk setiap geometri dan tambahkan dengan `layer.Add(feature)`.
+### Apa yang harus saya lakukan jika Shapefile tidak dibuat?
+Verifikasi bahwa direktori output ada, Anda memiliki izin menulis, dan driver (`Drivers.Shapefile`) direferensikan dengan benar.
 
-**Q:** Apa yang harus saya lakukan jika Shapefile tidak dibuat?  
-**A:** Verifikasi bahwa direktori output ada, Anda memiliki izin menulis, dan driver (`Drivers.Shapefile`) direferensikan dengan benar.
-
-**Q:** Apakah lisensi diperlukan untuk build evaluasi?  
-**A:** Lisensi sementara cukup untuk pengembangan dan pengujian; lisensi penuh diperlukan untuk penyebaran produksi.
+### Apakah lisensi diperlukan untuk build evaluasi?
+Lisensi sementara cukup untuk pengembangan dan pengujian; lisensi penuh diperlukan untuk penyebaran produksi.
 
 ## Kesimpulan
 Dengan mengikuti langkah‑langkah ini Anda kini tahu **cara membuat shapefile** dan memperkaya objek tersebut dengan geometri **circular string** menggunakan Aspose.GIS untuk .NET. Dasar ini memungkinkan Anda membangun solusi GIS yang lebih kaya—baik Anda memetakan jaringan transportasi, memvisualisasikan data lingkungan, atau mengembangkan alat analitik spasial khusus.

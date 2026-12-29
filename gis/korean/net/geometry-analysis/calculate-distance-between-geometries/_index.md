@@ -191,22 +191,20 @@ Aspose.GIS for .NET은 다른 GIS 라이브러리와의 상호 운용성을 제�
 ### Aspose.GIS for .NET 사용자에게 기술 지원이 제공되나요?
 예, Aspose.GIS for .NET 사용자는 Aspose [forums](https://forum.aspose.com/c/gis/33)를 통해 기술 지원을 받을 수 있습니다.
 
-## 자주 묻는 질문
+### `GetDistanceTo`가 반환하는 거리의 정확도는 어느 정도인가요?
+이 메서드는 double‑precision 연산을 사용하고 OGC Simple Features Specification을 따르며, 일반적인 평면 좌표에 대해 서브미터 수준의 정확도를 제공합니다.
 
-**Q: `GetDistanceTo`가 반환하는 거리의 정확도는 어느 정도인가요?**  
-**A:** 이 메서드는 double‑precision 연산을 사용하고 OGC Simple Features Specification을 따르며, 일반적인 평면 좌표에 대해 서브미터 수준의 정확도를 제공합니다.
+### `Point`와 `Polygon` 사이의 거리를 계산할 수 있나요?
+예—단순히 `point.GetDistanceTo(polygon)`(또는 역방향) 호출하면 Aspose.GIS가 포인트와 폴리곤 가장자리 사이의 최단 거리를 반환합니다.
 
-**Q: `Point`와 `Polygon` 사이의 거리를 계산할 수 있나요?**  
-**A:** 예—단순히 `point.GetDistanceTo(polygon)`(또는 역방향) 호출하면 Aspose.GIS가 포인트와 폴리곤 가장자리 사이의 최단 거리를 반환합니다.
+### API가 배치 거리 계산을 지원하나요?
+단일 배치 메서드는 없지만, 기하학 컬렉션을 순회하면서 동일한 `GetDistanceTo` 호출을 효율적으로 재사용할 수 있습니다.
 
-**Q: API가 배치 거리 계산을 지원하나요?**  
-**A:** 단일 배치 메서드는 없지만, 기하학 컬렉션을 순회하면서 동일한 `GetDistanceTo` 호출을 효율적으로 재사용할 수 있습니다.
+### 기하학이 교차하면 어떻게 되나요?
+교차하는 경우 최단 거리가 0이므로 메서드는 `0.0`을 반환합니다.
 
-**Q: 기하학이 교차하면 어떻게 되나요?**  
-**A:** 교차하는 경우 최단 거리가 0이므로 메서드는 `0.0`을 반환합니다.
-
-**Q: 각 기하학의 가장 가까운 포인트를 얻는 방법이 있나요?**  
-**A:** 예—`Geometry.GetNearestPoints(Geometry other)`를 사용하면 두 기하학의 가장 가까운 포인트를 포함하는 튜플을 반환합니다.
+### 각 기하학의 가장 가까운 포인트를 얻는 방법이 있나요?
+예—`Geometry.GetNearestPoints(Geometry other)`를 사용하면 두 기하학의 가장 가까운 포인트를 포함하는 튜플을 반환합니다.
 
 ## 결론
 기하학 간 거리 계산은 모든 GIS‑활성 .NET 애플리케이션에서 기본적인 작업입니다. 위 단계들을 따라 하면 Aspose.GIS를 사용해 **거리 계산 방법**을 익히고, **Aspose**를 활용해 기하학을 생성·조작하며, 단일 메서드 호출로 **기하학에 대한 거리**를 얻을 수 있습니다. 다양한 형태, 좌표계 및 대규모 데이터셋으로 실험해 보면서 이 기능이 다음 공간 분석 프로젝트에 어떻게 활용될 수 있는지 확인해 보세요.

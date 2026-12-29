@@ -194,22 +194,20 @@ Aspose.GIS untuk .NET menyediakan interoperabilitas dengan pustaka GIS lain, mem
 ### Apakah dukungan teknis tersedia untuk pengguna Aspose.GIS untuk .NET?
 Ya, pengguna Aspose.GIS untuk .NET dapat mengakses dukungan teknis melalui [forum Aspose](https://forum.aspose.com/c/gis/33).
 
-## Pertanyaan yang Sering Diajukan
+### Seberapa akurat jarak yang dikembalikan oleh `GetDistanceTo`?
+Metode ini menggunakan aritmetika double‑precision dan mengikuti OGC Simple Features Specification, memberikan akurasi sub‑meter untuk koordinat planar tipikal.
 
-**Q: Seberapa akurat jarak yang dikembalikan oleh `GetDistanceTo`?**  
-A: Metode ini menggunakan aritmetika double‑precision dan mengikuti OGC Simple Features Specification, memberikan akurasi sub‑meter untuk koordinat planar tipikal.
+### Bisakah saya menghitung jarak antara `Point` dan `Polygon`?
+Ya—cukup panggil `point.GetDistanceTo(polygon)` (atau sebaliknya) dan Aspose.GIS akan mengembalikan jarak terpendek dari titik ke tepi polygon.
 
-**Q: Bisakah saya menghitung jarak antara `Point` dan `Polygon`?**  
-A: Ya—cukup panggil `point.GetDistanceTo(polygon)` (atau sebaliknya) dan Aspose.GIS akan mengembalikan jarak terpendek dari titik ke tepi polygon.
+### Apakah API mendukung perhitungan jarak batch?
+Meskipun tidak ada metode batch tunggal, Anda dapat melakukan loop pada koleksi geometri dan menggunakan panggilan `GetDistanceTo` yang sama secara efisien.
 
-**Q: Apakah API mendukung perhitungan jarak batch?**  
-A: Meskipun tidak ada metode batch tunggal, Anda dapat melakukan loop pada koleksi geometri dan menggunakan panggilan `GetDistanceTo` yang sama secara efisien.
+### Apa yang terjadi jika geometri saling berpotongan?
+Metode mengembalikan `0.0` karena jarak terpendek antara geometri yang berpotongan adalah nol.
 
-**Q: Apa yang terjadi jika geometri saling berpotongan?**  
-A: Metode mengembalikan `0.0` karena jarak terpendek antara geometri yang berpotongan adalah nol.
-
-**Q: Apakah ada cara untuk mendapatkan titik terdekat pada masing‑masing geometri?**  
-A: Ya—gunakan `Geometry.GetNearestPoints(Geometry other)` yang mengembalikan tuple berisi titik terdekat pada kedua geometri.
+### Apakah ada cara untuk mendapatkan titik terdekat pada masing‑masing geometri?
+Ya—gunakan `Geometry.GetNearestPoints(Geometry other)` yang mengembalikan tuple berisi titik terdekat pada kedua geometri.
 
 ## Kesimpulan
 Menghitung jarak antara geometri adalah operasi fundamental dalam aplikasi .NET yang mendukung GIS. Dengan mengikuti langkah‑langkah di atas, Anda kini tahu **cara menghitung jarak** menggunakan Aspose.GIS, **cara menggunakan Aspose** untuk membuat dan memanipulasi geometri, serta **cara mendapatkan jarak ke geometri** dengan satu pemanggilan metode. Bereksperimenlah dengan bentuk berbeda, sistem koordinat, dan dataset yang lebih besar untuk melihat bagaimana kemampuan ini dapat memperkuat proyek analisis spasial Anda selanjutnya.

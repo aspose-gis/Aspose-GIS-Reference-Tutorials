@@ -191,8 +191,6 @@ A: 可以。将数据导出为 GeoJSON 或 Shapefile 后，您可以将文件加
 **Q: 我可以在哪里寻求帮助或讨论最佳实践？**  
 A: 加入 [Aspose.GIS 论坛](https://forum.aspose.com/c/gis/33) 社区，分享想法、提问并向其他开发者学习。
 
-## 其他常见问题
-
 **Q: 如何将几何集合导出为 GeoJSON？**  
 A: 调用 `collection.Export("output.geojson", ExportFormat.GeoJson)`。此操作会生成可直接在浏览器中使用 JavaScript 地图库渲染的文件。
 

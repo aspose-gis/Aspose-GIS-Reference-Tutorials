@@ -182,22 +182,20 @@ Certamente! Uma licença de avaliação temporária está disponível **[aqui](h
 ### Como adiciono geometrias mais complexas (por exemplo, MultiLineString) à mesma camada?
 Crie o objeto de geometria apropriado (por exemplo, `MultiLineString`), preencha‑o com objetos `LineString` individuais, atribua‑o a `feature.Geometry` e adicione o recurso da mesma forma que fizemos com a string circular.
 
-## FAQ (referência rápida)
+### Como faço para create vector layer programaticamente?
+Chame `VectorLayer.Create(path, Drivers.Shapefile)` (ou outro driver) dentro de um bloco `using`.
 
-**Q:** Como faço para **create vector layer** programaticamente?  
-**A:** Chame `VectorLayer.Create(path, Drivers.Shapefile)` (ou outro driver) dentro de um bloco `using`.
+### Qual método adiciona pontos a uma string circular?
+Use `circularString.AddPoint(x, y)` para cada coordenada.
 
-**Q:** Qual método adiciona pontos a uma string circular?  
-**A:** Use `circularString.AddPoint(x, y)` para cada coordenada.
+### Posso armazenar múltiplas geometrias na mesma camada?
+Sim, construa um novo recurso para cada geometria e adicione‑o com `layer.Add(feature)`.
 
-**Q:** Posso armazenar múltiplas geometrias na mesma camada?  
-**A:** Sim, construa um novo recurso para cada geometria e adicione‑o com `layer.Add(feature)`.
+### O que devo fazer se o Shapefile não for criado?
+Verifique se o diretório de saída existe, se você tem permissões de gravação e se o driver (`Drivers.Shapefile`) está referenciado corretamente.
 
-**Q:** O que devo fazer se o Shapefile não for criado?  
-**A:** Verifique se o diretório de saída existe, se você tem permissões de gravação e se o driver (`Drivers.Shapefile`) está referenciado corretamente.
-
-**Q:** É necessária uma licença para a versão de avaliação?  
-**A:** Uma licença temporária é suficiente para desenvolvimento e testes; uma licença completa é necessária para implantações em produção.
+### É necessária uma licença para a versão de avaliação?
+Uma licença temporária é suficiente para desenvolvimento e testes; uma licença completa é necessária para implantações em produção.
 
 ## Conclusão
 Seguindo estas etapas, você agora sabe **como criar shapefile** e enriquecê‑los com uma geometria de **string circular** usando Aspose.GIS para .NET. Essa base permite construir soluções GIS mais avançadas — seja mapeando redes de transporte, visualizando dados ambientais ou desenvolvendo ferramentas personalizadas de análise espacial.

@@ -174,22 +174,20 @@ Evet, test ve değerlendirme amaçlı olarak Aspose web sitesinden geçici bir l
 ### Aspose.GIS for .NET için kapsamlı belgeler nerede bulunur?
 Aspose.GIS API’leri ve özellikleri hakkında ayrıntılı bilgi için [belgelere](https://reference.aspose.com/gis/net/) göz atabilirsiniz.
 
-## Sıkça Sorulan Sorular
+### Katmanım benzersiz tanımlayıcı için farklı bir alan adı kullanıyorsa ne yapmalıyım?
+`GetValue<int>("OBJECTID")` ifadesindeki `"OBJECTID"` kısmını gerçek alan adıyla (ör. `"FID"` veya `"ID"`) değiştirin.
 
-**S: Katmanım benzersiz tanımlayıcı için farklı bir alan adı kullanıyorsa ne yapmalıyım?**  
-C: `GetValue<int>("OBJECTID")` ifadesindeki `"OBJECTID"` kısmını gerçek alan adıyla (ör. `"FID"` veya `"ID"`) değiştirin.
+### ObjectID değerlerini başka bir dosyaya yazabilir miyim?
+Evet, ID’leri aldıktan sonra yeni bir `Feature` koleksiyonu oluşturabilir veya standart .NET I/O kullanarak CSV’ye dışa aktarabilirsiniz.
 
-**S: ObjectID değerlerini başka bir dosyaya yazabilir miyim?**  
-C: Evet, ID’leri aldıktan sonra yeni bir `Feature` koleksiyonu oluşturabilir veya standart .NET I/O kullanarak CSV’ye dışa aktarabilirsiniz.
+### Aspose.GIS shapefile’lardan da ObjectID okuyabiliyor mu?
+Kesinlikle. `Drivers.Shapefile` kullanın ve aynı `GetValue<int>("OBJECTID")` desenini uygulayın.
 
-**S: Aspose.GIS shapefile’lardan da ObjectID okuyabiliyor mu?**  
-C: Kesinlikle. `Drivers.Shapefile` kullanın ve aynı `GetValue<int>("OBJECTID")` desenini uygulayın.
+### Şifre korumalı bir File GDB nasıl açılır?
+Veri setini açarken şifreyi sağlayın: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
 
-**S: Şifre korumalı bir File GDB nasıl açılır?**  
-C: Veri setini açarken şifreyi sağlayın: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
-
-**S: Bu kodu Linux üzerinde çalıştırabilir miyim?**  
-C: Evet, Aspose.GIS for .NET çapraz platformdur ve .NET Core/5+ ile Linux’da çalışır.
+### Bu kodu Linux üzerinde çalıştırabilir miyim?
+Evet, Aspose.GIS for .NET çapraz platformdur ve .NET Core/5+ ile Linux’da çalışır.
 
 ---
 

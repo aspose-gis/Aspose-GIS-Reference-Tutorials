@@ -171,22 +171,20 @@ Oui, vous pouvez explorer les fonctionnalités d’Aspose.GIS en obtenant une ve
 ### Comment puis‑je acheter une licence pour Aspose.GIS ?
 Pour acheter une licence, rendez‑vous sur la **[page d’achat](https://purchase.aspose.com/buy)**.
 
-## Questions fréquentes (supplémentaires)
+### Que se passe‑t‑il si j’essaie d’ajouter une géométrie avec un SRS différent ?
+Aspose.GIS lance une `GisException`. Vous devez soit reprojeter la géométrie, soit vous assurer qu’elle partage le SRS de la couche.
 
-**Q : Que se passe‑t‑il si j’essaie d’ajouter une géométrie avec un SRS différent ?**  
-R : Aspose.GIS lance une `GisException`. Vous devez soit reprojeter la géométrie, soit vous assurer qu’elle partage le SRS de la couche.
+### Puis‑je changer le SRS d’une couche existante ?
+Oui, vous pouvez créer une nouvelle couche avec le SRS souhaité et copier les entités, en les reprojetant si nécessaire.
 
-**Q : Puis‑je changer le SRS d’une couche existante ?**  
-R : Oui, vous pouvez créer une nouvelle couche avec le SRS souhaité et copier les entités, en les reprojetant si nécessaire.
+### Est‑il possible de travailler avec des coordonnées 3D ?
+Aspose.GIS prend en charge les coordonnées Z ; utilisez simplement les constructeurs de géométrie qui acceptent une valeur Z.
 
-**Q : Est‑il possible de travailler avec des coordonnées 3D ?**  
-R : Aspose.GIS prend en charge les coordonnées Z ; utilisez simplement les constructeurs de géométrie qui acceptent une valeur Z.
+### La bibliothèque gère‑t‑elle automatiquement les transformations de datum ?
+Lorsque vous reprojetez des géométries avec `Geometry.Transform`, Aspose.GIS effectue le décalage de datum nécessaire.
 
-**Q : La bibliothèque gère‑t‑elle automatiquement les transformations de datum ?**  
-R : Lorsque vous reprojetez des géométries avec `Geometry.Transform`, Aspose.GIS effectue le décalage de datum nécessaire.
-
-**Q : Quelles versions de .NET sont officiellement testées ?**  
-R : La bibliothèque est testée avec .NET Framework 4.5+, .NET Core 3.1+, et .NET 5/6/7.
+### Quelles versions de .NET sont officiellement testées ?
+La bibliothèque est testée avec .NET Framework 4.5+, .NET Core 3.1+, et .NET 5/6/7.
 
 ## Conclusion
 Vous avez maintenant appris **comment créer une couche vectorielle** avec un système de référence spatiale personnalisé en utilisant Aspose.GIS pour .NET. En définissant le SRS correct, en gérant les géométries de manière cohérente et en vérifiant les métadonnées de la couche, vous pouvez créer des applications SIG robustes qui interopèrent avec tout logiciel SIG standard.

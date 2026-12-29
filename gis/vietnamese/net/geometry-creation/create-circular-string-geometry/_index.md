@@ -181,22 +181,20 @@ Chắc chắn! Giấy phép đánh giá tạm thời có sẵn **[here](https://
 ### Làm thế nào để tôi thêm các hình học phức tạp hơn (ví dụ, MultiLineString) vào cùng một lớp?
 Tạo đối tượng hình học phù hợp (ví dụ, `MultiLineString`), điền nó bằng các đối tượng `LineString` riêng lẻ, gán nó cho `feature.Geometry`, và thêm feature giống như chúng ta đã làm với circular string.
 
-## FAQ (tham khảo nhanh)
+### Làm thế nào để tôi create vector layer một cách lập trình?
+Gọi `VectorLayer.Create(path, Drivers.Shapefile)` (hoặc driver khác) trong một khối `using`.
 
-**Q:** Làm thế nào để tôi **create vector layer** một cách lập trình?  
-**A:** Gọi `VectorLayer.Create(path, Drivers.Shapefile)` (hoặc driver khác) trong một khối `using`.
+### Phương thức nào thêm điểm vào circular string?
+Sử dụng `circularString.AddPoint(x, y)` cho mỗi tọa độ.
 
-**Q:** Phương thức nào thêm điểm vào circular string?  
-**A:** Sử dụng `circularString.AddPoint(x, y)` cho mỗi tọa độ.
+### Tôi có thể lưu nhiều hình học trong cùng một lớp không?
+Có, tạo một feature mới cho mỗi hình học và thêm nó bằng `layer.Add(feature)`.
 
-**Q:** Tôi có thể lưu nhiều hình học trong cùng một lớp không?  
-**A:** Có, tạo một feature mới cho mỗi hình học và thêm nó bằng `layer.Add(feature)`.
+### Tôi nên làm gì nếu Shapefile không được tạo?
+Kiểm tra xem thư mục đầu ra có tồn tại, bạn có quyền ghi, và driver (`Drivers.Shapefile`) đã được tham chiếu đúng chưa.
 
-**Q:** Tôi nên làm gì nếu Shapefile không được tạo?  
-**A:** Kiểm tra xem thư mục đầu ra có tồn tại, bạn có quyền ghi, và driver (`Drivers.Shapefile`) đã được tham chiếu đúng chưa.
-
-**Q:** Có cần giấy phép cho bản đánh giá không?  
-**A:** Một giấy phép tạm thời đủ cho phát triển và thử nghiệm; giấy phép đầy đủ cần thiết cho triển khai sản xuất.
+### Có cần giấy phép cho bản đánh giá không?
+Một giấy phép tạm thời đủ cho phát triển và thử nghiệm; giấy phép đầy đủ cần thiết cho triển khai sản xuất.
 
 ## Kết luận
 Bằng cách thực hiện các bước này, bạn đã biết **cách tạo shapefile** và làm phong phú chúng bằng hình học **circular string** sử dụng Aspose.GIS cho .NET. Nền tảng này cho phép bạn xây dựng các giải pháp GIS phong phú hơn—cho dù bạn đang lập bản đồ mạng lưới giao thông, trực quan hoá dữ liệu môi trường, hoặc phát triển các công cụ phân tích không gian tùy chỉnh.

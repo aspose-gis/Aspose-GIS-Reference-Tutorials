@@ -174,22 +174,20 @@ Aspose.GIS لـ .NET مصمم خصيصًا لتطبيقات .NET. ومع ذلك�
 ### أين يمكنني العثور على وثائق شاملة لـ Aspose.GIS لـ .NET؟
 يمكنك الرجوع إلى [الوثائق](https://reference.aspose.com/gis/net/) للحصول على معلومات مفصلة حول استخدام واجهات Aspose.GIS البرمجية والميزات.
 
-## الأسئلة المتكررة
+### ماذا لو كانت طبقتي تستخدم اسم حقل مختلف للمُعرّف الفريد؟
+استبدل `"OBJECTID"` في `GetValue<int>("OBJECTID")` باسم الحقل الفعلي (مثال: `"FID"` أو `"ID"`).
 
-**س: ماذا لو كانت طبقتي تستخدم اسم حقل مختلف للمُعرّف الفريد؟**  
-ج: استبدل `"OBJECTID"` في `GetValue<int>("OBJECTID")` باسم الحقل الفعلي (مثال: `"FID"` أو `"ID"`).
+### هل يمكن كتابة قيم ObjectID مرة أخرى إلى ملف آخر؟
+نعم، يمكنك إنشاء مجموعة `Feature` جديدة أو تصدير إلى CSV باستخدام I/O القياسي في .NET بعد استرجاع المعرفات.
 
-**س: هل يمكن كتابة قيم ObjectID مرة أخرى إلى ملف آخر؟**  
-ج: نعم، يمكنك إنشاء مجموعة `Feature` جديدة أو تصدير إلى CSV باستخدام I/O القياسي في .NET بعد استرجاع المعرفات.
+### هل يدعم Aspose.GIS قراءة ObjectIDs من ملفات shapefile أيضًا؟
+بالتأكيد. استخدم `Drivers.Shapefile` بدلاً من `Drivers.FileGdb` ونمط `GetValue<int>("OBJECTID")` نفسه يعمل.
 
-**س: هل يدعم Aspose.GIS قراءة ObjectIDs من ملفات shapefile أيضًا؟**  
-ج: بالتأكيد. استخدم `Drivers.Shapefile` بدلاً من `Drivers.FileGdb` ونمط `GetValue<int>("OBJECTID")` نفسه يعمل.
+### كيف أتعامل مع File GDB محمي بكلمة مرور؟
+قدم كلمة المرور عند فتح مجموعة البيانات: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
 
-**س: كيف أتعامل مع File GDB محمي بكلمة مرور؟**  
-ج: قدم كلمة المرور عند فتح مجموعة البيانات: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
-
-**س: هل يمكن تشغيل هذا الكود على Linux؟**  
-ج: نعم، Aspose.GIS لـ .NET متعدد المنصات ويعمل على Linux مع .NET Core/5+.
+### هل يمكن تشغيل هذا الكود على Linux؟
+نعم، Aspose.GIS لـ .NET متعدد المنصات ويعمل على Linux مع .NET Core/5+.
 
 **آخر تحديث:** 2026-10-05  
 **تم الاختبار مع:** Aspose.GIS لـ .NET 24.11 (أحدث نسخة وقت الكتابة)  

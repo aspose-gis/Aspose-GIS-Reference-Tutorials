@@ -189,22 +189,20 @@ Yes, you can obtain a temporary license from the Aspose website for testing and 
 ### ฉันจะหาเอกสารประกอบที่ครอบคลุมสำหรับ Aspose.GIS for .NET ได้จากที่ไหน?
 You can refer to the [เอกสาร](https://reference.aspose.com/gis/net/) for detailed information on using Aspose.GIS APIs and features.
 
-## คำถามที่พบบ่อย
+### ถ้าชั้นของฉันใช้ชื่อฟิลด์ที่แตกต่างสำหรับตัวระบุที่ไม่ซ้ำกันจะทำอย่างไร?
+แทนที่ `"OBJECTID"` ใน `GetValue<int>("OBJECTID")` ด้วยชื่อฟิลด์จริง (เช่น `"FID"` หรือ `"ID"`).
 
-**Q: ถ้าชั้นของฉันใช้ชื่อฟิลด์ที่แตกต่างสำหรับตัวระบุที่ไม่ซ้ำกันจะทำอย่างไร?**  
-A: แทนที่ `"OBJECTID"` ใน `GetValue<int>("OBJECTID")` ด้วยชื่อฟิลด์จริง (เช่น `"FID"` หรือ `"ID"`).
+### สามารถเขียนค่าของ ObjectID กลับไปยังไฟล์อื่นได้หรือไม่?
+ได้, คุณสามารถสร้างคอลเลกชัน `Feature` ใหม่หรือส่งออกเป็น CSV ด้วยการใช้ I/O ของ .NET มาตรฐานหลังจากดึงค่า ID แล้ว.
 
-**Q: สามารถเขียนค่าของ ObjectID กลับไปยังไฟล์อื่นได้หรือไม่?**  
-A: ได้, คุณสามารถสร้างคอลเลกชัน `Feature` ใหม่หรือส่งออกเป็น CSV ด้วยการใช้ I/O ของ .NET มาตรฐานหลังจากดึงค่า ID แล้ว.
+### Aspose.GIS รองรับการอ่าน ObjectID จาก shapefile ด้วยหรือไม่?
+แน่นอน. ใช้ `Drivers.Shapefile` แทน `Drivers.FileGdb` และรูปแบบ `GetValue<int>("OBJECTID")` จะทำงานเช่นเดียวกัน.
 
-**Q: Aspose.GIS รองรับการอ่าน ObjectID จาก shapefile ด้วยหรือไม่?**  
-A: แน่นอน. ใช้ `Drivers.Shapefile` แทน `Drivers.FileGdb` และรูปแบบ `GetValue<int>("OBJECTID")` จะทำงานเช่นเดียวกัน.
+### ฉันจะจัดการกับ File GDB ที่มีการป้องกันด้วยรหัสผ่านอย่างไร?
+ให้ระบุรหัสผ่านเมื่อเปิดชุดข้อมูล: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
 
-**Q: ฉันจะจัดการกับ File GDB ที่มีการป้องกันด้วยรหัสผ่านอย่างไร?**  
-A: ให้ระบุรหัสผ่านเมื่อเปิดชุดข้อมูล: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
-
-**Q: ฉันสามารถรันโค้ดนี้บน Linux ได้หรือไม่?**  
-A: ได้, Aspose.GIS for .NET เป็นแบบข้ามแพลตฟอร์มและทำงานบน Linux กับ .NET Core/5+.
+### ฉันสามารถรันโค้ดนี้บน Linux ได้หรือไม่?
+ได้, Aspose.GIS for .NET เป็นแบบข้ามแพลตฟอร์มและทำงานบน Linux กับ .NET Core/5+.
 
 ---
 

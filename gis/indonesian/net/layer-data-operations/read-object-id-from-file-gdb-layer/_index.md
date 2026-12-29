@@ -177,22 +177,20 @@ Ya, Anda dapat memperoleh lisensi sementara dari situs web Aspose untuk tujuan p
 ### Di mana saya dapat menemukan dokumentasi lengkap untuk Aspose.GIS untuk .NET?
 Anda dapat merujuk ke [dokumentasi](https://reference.aspose.com/gis/net/) untuk informasi detail tentang penggunaan API dan fitur Aspose.GIS.
 
-## Pertanyaan yang Sering Diajukan
+### Bagaimana jika layer saya menggunakan nama field yang berbeda untuk pengidentifikasi unik?
+Ganti `"OBJECTID"` dalam `GetValue<int>("OBJECTID")` dengan nama field yang sebenarnya (misalnya `"FID"` atau `"ID"`).
 
-**Q: Bagaimana jika layer saya menggunakan nama field yang berbeda untuk pengidentifikasi unik?**  
-**A:** Ganti `"OBJECTID"` dalam `GetValue<int>("OBJECTID")` dengan nama field yang sebenarnya (misalnya `"FID"` atau `"ID"`).
+### Apakah memungkinkan menulis nilai ObjectID kembali ke file lain?
+Ya, Anda dapat membuat koleksi `Feature` baru atau mengekspor ke CSV menggunakan I/O .NET standar setelah mengambil ID.
 
-**Q: Apakah memungkinkan menulis nilai ObjectID kembali ke file lain?**  
-**A:** Ya, Anda dapat membuat koleksi `Feature` baru atau mengekspor ke CSV menggunakan I/O .NET standar setelah mengambil ID.
+### Apakah Aspose.GIS mendukung pembacaan ObjectID dari shapefile juga?
+Tentu saja. Gunakan `Drivers.Shapefile` alih-alih `Drivers.FileGdb` dan pola `GetValue<int>("OBJECTID")` yang sama akan berfungsi.
 
-**Q: Apakah Aspose.GIS mendukung pembacaan ObjectID dari shapefile juga?**  
-**A:** Tentu saja. Gunakan `Drivers.Shapefile` alih-alih `Drivers.FileGdb` dan pola `GetValue<int>("OBJECTID")` yang sama akan berfungsi.
+### Bagaimana cara menangani File GDB yang dilindungi kata sandi?
+Berikan kata sandi saat membuka dataset: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
 
-**Q: Bagaimana cara menangani File GDB yang dilindungi kata sandi?**  
-**A:** Berikan kata sandi saat membuka dataset: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
-
-**Q: Bisakah saya menjalankan kode ini di Linux?**  
-**A:** Ya, Aspose.GIS untuk .NET bersifat lintas‑platform dan dapat berjalan di Linux dengan .NET Core/5+.
+### Bisakah saya menjalankan kode ini di Linux?
+Ya, Aspose.GIS untuk .NET bersifat lintas‑platform dan dapat berjalan di Linux dengan .NET Core/5+.
 
 ---
 

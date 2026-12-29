@@ -180,22 +180,20 @@ using (VectorLayer layer = VectorLayer.Create(path, Drivers.Shapefile))
 ### 如何向同一图层添加更复杂的几何（例如 MultiLineString）？
 创建相应的几何对象（例如 `MultiLineString`），用单独的 `LineString` 对象填充它，将其分配给 `feature.Geometry`，然后像对圆弧字符串的处理一样将 feature 添加到图层。
 
-## FAQ（快速参考）
+### 我如何以编程方式 create vector layer？
+在 `using` 块中调用 `VectorLayer.Create(path, Drivers.Shapefile)`（或其他驱动）。
 
-**Q:** 我如何以编程方式 **create vector layer**？  
-**A:** 在 `using` 块中调用 `VectorLayer.Create(path, Drivers.Shapefile)`（或其他驱动）。
+### 哪个方法向圆弧字符串添加点？
+对每个坐标使用 `circularString.AddPoint(x, y)`。
 
-**Q:** 哪个方法向圆弧字符串添加点？  
-**A:** 对每个坐标使用 `circularString.AddPoint(x, y)`。
+### 我可以在同一图层中存储多个几何吗？
+可以，为每个几何构建一个新 feature，并使用 `layer.Add(feature)` 添加。
 
-**Q:** 我可以在同一图层中存储多个几何吗？  
-**A:** 可以，为每个几何构建一个新 feature，并使用 `layer.Add(feature)` 添加。
+### 如果 Shapefile 未创建，我该怎么办？
+确认输出目录存在，您拥有写入权限，并且驱动 (`Drivers.Shapefile`) 已正确引用。
 
-**Q:** 如果 Shapefile 未创建，我该怎么办？  
-**A:** 确认输出目录存在，您拥有写入权限，并且驱动 (`Drivers.Shapefile`) 已正确引用。
-
-**Q:** 评估版是否需要许可证？  
-**A:** 临时许可证足以用于开发和测试；生产部署需要正式许可证。
+### 评估版是否需要许可证？
+临时许可证足以用于开发和测试；生产部署需要正式许可证。
 
 ## 结论
 通过遵循这些步骤，您现在了解如何使用 Aspose.GIS for .NET **创建 shapefile** 对象并使用 **圆弧字符串** 几何进行丰富。此基础使您能够构建更强大的 GIS 解决方案——无论是绘制交通网络、可视化环境数据，还是开发自定义空间分析工具。

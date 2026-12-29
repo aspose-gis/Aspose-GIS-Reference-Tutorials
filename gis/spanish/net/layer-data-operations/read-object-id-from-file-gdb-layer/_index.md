@@ -175,22 +175,20 @@ Sí, puede obtener una licencia temporal en el sitio web de Aspose para propósi
 ### ¿Dónde puedo encontrar documentación completa para Aspose.GIS for .NET?
 Puede consultar la [documentación](https://reference.aspose.com/gis/net/) para obtener información detallada sobre el uso de las API y características de Aspose.GIS.
 
-## Preguntas frecuentes
+### ¿Qué pasa si mi capa usa un nombre de campo diferente para el identificador único?
+Reemplace `"OBJECTID"` en `GetValue<int>("OBJECTID")` con el nombre real del campo (p.ej., `"FID"` o `"ID"`).
 
-**P: ¿Qué pasa si mi capa usa un nombre de campo diferente para el identificador único?**  
-R: Reemplace `"OBJECTID"` en `GetValue<int>("OBJECTID")` con el nombre real del campo (p.ej., `"FID"` o `"ID"`).
+### ¿Es posible escribir los valores ObjectID de vuelta a otro archivo?
+Sí, puede crear una nueva colección `Feature` o exportar a CSV usando I/O estándar de .NET después de obtener los IDs.
 
-**P: ¿Es posible escribir los valores ObjectID de vuelta a otro archivo?**  
-R: Sí, puede crear una nueva colección `Feature` o exportar a CSV usando I/O estándar de .NET después de obtener los IDs.
+### ¿Aspose.GIS admite la lectura de ObjectIDs desde shapefiles también?
+Absolutamente. Use `Drivers.Shapefile` en lugar de `Drivers.FileGdb` y el mismo patrón `GetValue<int>("OBJECTID")` funciona.
 
-**P: ¿Aspose.GIS admite la lectura de ObjectIDs desde shapefiles también?**  
-R: Absolutamente. Use `Drivers.Shapefile` en lugar de `Drivers.FileGdb` y el mismo patrón `GetValue<int>("OBJECTID")` funciona.
+### ¿Cómo manejo un File GDB protegido con contraseña?
+Proporcione la contraseña al abrir el conjunto de datos: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
 
-**P: ¿Cómo manejo un File GDB protegido con contraseña?**  
-R: Proporcione la contraseña al abrir el conjunto de datos: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
-
-**P: ¿Puedo ejecutar este código en Linux?**  
-R: Sí, Aspose.GIS for .NET es multiplataforma y funciona en Linux con .NET Core/5+.
+### ¿Puedo ejecutar este código en Linux?
+Sí, Aspose.GIS for .NET es multiplataforma y funciona en Linux con .NET Core/5+.
 
 ---
 

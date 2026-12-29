@@ -192,15 +192,14 @@ using (var layer = Drivers.GeoJson.CreateLayer(dataDir + "data2_out.json"))
 ### テスト目的の一時ライセンスはどう取得しますか？
 一時ライセンスについては、[こちら](https://purchase.aspose.com/temporary-license/) をご覧ください。
 
-## 追加の FAQ
-**Q: 存在しない属性に対して `GetValueOrDefault` を呼び出した場合はどうなりますか？**  
-A: メソッドは `ArgumentException` をスローします。必ず `feature.HasAttribute("name")` で属性名を確認してください。
+### 存在しない属性に対して `GetValueOrDefault` を呼び出した場合はどうなりますか？
+メソッドは `ArgumentException` をスローします。必ず `feature.HasAttribute("name")` で属性名を確認してください。
 
-**Q: レイヤー作成後にデフォルト値を変更できますか？**  
-A: はい – `attribute.DefaultValue` を変更し、`layer.UpdateAttribute(attribute)` を呼び出して変更を永続化します。
+### レイヤー作成後にデフォルト値を変更できますか？
+はい – `attribute.DefaultValue` を変更し、`layer.UpdateAttribute(attribute)` を呼び出して変更を永続化します。
 
-**Q: Aspose.GIS は属性値の一括更新をサポートしていますか？**  
-A: フィーチャ コレクションを反復処理し、各フィーチャで `SetValue` を呼び出すことができます。大規模データセットの場合は、`FeatureCursor` API を使用してパフォーマンスを向上させてください。
+### Aspose.GIS は属性値の一括更新をサポートしていますか？
+フィーチャ コレクションを反復処理し、各フィーチャで `SetValue` を呼び出すことができます。大規模データセットの場合は、`FeatureCursor` API を使用してパフォーマンスを向上させてください。
 
 ## 結論
 このガイドでは **属性を取得する** 方法、デフォルトの定義と上書き方法、そして **GeoJSON レイヤーを作成** するスキーマについて解説しました。これらの手法を用いることで、欠損またはオプションデータを優雅に処理し、防御的コーディングを削減し、全体的なパフォーマンスを向上させた堅牢な GIS ソリューションを構築できます。

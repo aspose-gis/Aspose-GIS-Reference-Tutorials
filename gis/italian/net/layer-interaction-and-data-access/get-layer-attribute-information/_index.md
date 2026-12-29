@@ -190,8 +190,6 @@ R: Sì, puoi trovare una community di supporto su [Aspose.GIS Forum](https://for
 **D: Posso provare Aspose.GIS prima di acquistare una licenza?**  
 R: Certamente! Ottieni la tua [prova gratuita qui](https://releases.aspose.com/) e scopri tutte le potenzialità di Aspose.GIS.
 
-## FAQ Aggiuntive
-
 **D: Questo codice funziona con .NET Core o .NET 5+?**  
 R: Sì, la stessa API funziona su .NET Framework, .NET Core e .NET 5/6.
 

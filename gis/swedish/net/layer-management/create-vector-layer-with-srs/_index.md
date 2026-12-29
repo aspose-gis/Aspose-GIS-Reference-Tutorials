@@ -168,22 +168,20 @@ Ja, du kan utforska funktionerna i Aspose.GIS genom att skaffa en gratis provver
 ### Hur kan jag köpa en licens för Aspose.GIS?
 För att köpa en licens, besök **[köpsidan](https://purchase.aspose.com/buy)**.
 
-## Vanliga frågor (tillägg)
+### Vad händer om jag försöker lägga till en geometri med ett annat SRS?
+Aspose.GIS kastar en `GisException`. Du måste antingen reprojicera geometrin eller säkerställa att den delar lagrets SRS.
 
-**Q: Vad händer om jag försöker lägga till en geometri med ett annat SRS?**  
-A: Aspose.GIS kastar en `GisException`. Du måste antingen reprojicera geometrin eller säkerställa att den delar lagrets SRS.
+### Kan jag ändra SRS för ett befintligt lager?
+Ja, du kan skapa ett nytt lager med önskat SRS och kopiera funktioner dit, reprojicera dem vid behov.
 
-**Q: Kan jag ändra SRS för ett befintligt lager?**  
-A: Ja, du kan skapa ett nytt lager med önskat SRS och kopiera funktioner dit, reprojicera dem vid behov.
+### Är det möjligt att arbeta med 3D‑koordinater?
+Aspose.GIS stödjer Z‑koordinater; använd bara geometrikonstruktörer som accepterar ett Z‑värde.
 
-**Q: Är det möjligt att arbeta med 3D‑koordinater?**  
-A: Aspose.GIS stödjer Z‑koordinater; använd bara geometrikonstruktörer som accepterar ett Z‑värde.
+### Hanterar biblioteket datumtransformeringar automatiskt?
+När du reprojicerar geometrier med `Geometry.Transform` utför Aspose.GIS den nödvändiga datumförskjutningen.
 
-**Q: Hanterar biblioteket datumtransformeringar automatiskt?**  
-A: När du reprojicerar geometrier med `Geometry.Transform` utför Aspose.GIS den nödvändiga datumförskjutningen.
-
-**Q: Vilka .NET‑versioner är officiellt testade?**  
-A: Biblioteket är testat med .NET Framework 4.5+, .NET Core 3.1+, och .NET 5/6/7.
+### Vilka .NET‑versioner är officiellt testade?
+Biblioteket är testat med .NET Framework 4.5+, .NET Core 3.1+, och .NET 5/6/7.
 
 ## Slutsats
 Du har nu lärt dig **how to create vector layer** med ett anpassat spatialt referenssystem med Aspose.GIS för .NET. Genom att ställa in rätt SRS, hantera geometri konsekvent och verifiera lagrets metadata kan du bygga robusta GIS‑aktiverade applikationer som samverkar med vilken standard‑GIS‑programvara som helst.

@@ -193,15 +193,14 @@ Ya, Anda dapat menjelajahi Aspose.GIS dengan trial gratis. Unduh di [sini](https
 ### Bagaimana cara mendapatkan lisensi sementara untuk tujuan pengujian?
 Untuk lisensi sementara, kunjungi [sini](https://purchase.aspose.com/temporary-license/).
 
-## FAQ Tambahan
-**T: Apa yang terjadi jika saya memanggil `GetValueOrDefault` pada atribut yang tidak ada?**  
-J: Metode ini akan melempar `ArgumentException`. Selalu verifikasi nama atribut dengan `feature.HasAttribute("name")` terlebih dahulu.
+### Apa yang terjadi jika saya memanggil `GetValueOrDefault` pada atribut yang tidak ada?
+Metode ini akan melempar `ArgumentException`. Selalu verifikasi nama atribut dengan `feature.HasAttribute("name")` terlebih dahulu.
 
-**T: Bisakah saya mengubah nilai default setelah layer dibuat?**  
-J: Ya – ubah `attribute.DefaultValue` dan panggil `layer.UpdateAttribute(attribute)` untuk menyimpan perubahan.
+### Bisakah saya mengubah nilai default setelah layer dibuat?
+Ya – ubah `attribute.DefaultValue` dan panggil `layer.UpdateAttribute(attribute)` untuk menyimpan perubahan.
 
-**T: Apakah Aspose.GIS mendukung pembaruan massal nilai atribut?**  
-J: Anda dapat mengiterasi koleksi fitur dan memanggil `SetValue` pada setiap fitur; untuk dataset besar, gunakan API `FeatureCursor` untuk meningkatkan kinerja.
+### Apakah Aspose.GIS mendukung pembaruan massal nilai atribut?
+Anda dapat mengiterasi koleksi fitur dan memanggil `SetValue` pada setiap fitur; untuk dataset besar, gunakan API `FeatureCursor` untuk meningkatkan kinerja.
 
 ## Kesimpulan
 Dalam panduan ini kami membahas **cara mendapatkan nilai atribut**, cara mendefinisikan dan menimpa default, serta cara **membuat skema layer GeoJSON** yang sesuai dengan kebutuhan aplikasi Anda. Dengan teknik ini Anda dapat membangun solusi GIS yang kuat, menangani data yang hilang atau opsional dengan elegan, mengurangi kode defensif, dan meningkatkan kinerja secara keseluruhan.

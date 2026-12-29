@@ -182,24 +182,27 @@ Gestire la precisione durante la lettura delle geometrie è un aspetto cruciale 
 ## FAQ
 ### Posso usare Aspose.GIS per .NET con altri framework .NET come .NET Core o .NET Standard?
 Sì, Aspose.GIS per .NET è compatibile con vari framework .NET, inclusi .NET Core e .NET Standard.  
+
 ### È disponibile una versione di prova per Aspose.GIS per .NET?
 Sì, puoi ottenere una versione di prova gratuita dalla [pagina dei rilasci](https://releases.aspose.com/).  
+
 ### Dove posso trovare la documentazione completa per Aspose.GIS per .NET?
 Puoi consultare la [documentazione](https://reference.aspose.com/gis/net/) per informazioni dettagliate ed esempi.  
+
 ### Come posso ottenere licenze temporanee per Aspose.GIS per .NET?
 Le licenze temporanee possono essere acquisite dalla [pagina di acquisto](https://purchase.aspose.com/temporary-license/) per Aspose.GIS.  
+
 ### Dove posso cercare assistenza o supporto per Aspose.GIS per .NET?
 Puoi visitare il [forum](https://forum.aspose.com/c/gis/33) di Aspose.GIS per domande, discussioni o richieste di supporto.
 
-## Domande frequenti
-**D: Limitare la precisione influisce sullo shapefile originale?**  
-R: No. La precisione viene applicata solo durante la lettura della geometria; il file sorgente rimane invariato.  
+### Limitare la precisione influisce sullo shapefile originale?
+No. La precisione viene applicata solo durante la lettura della geometria; il file sorgente rimane invariato.  
 
-**D: Posso usare un modello di precisione diverso per le coordinate X e Y?**  
-R: Attualmente Aspose.GIS applica lo stesso `XYPrecisionModel` a entrambi gli assi.  
+### Posso usare un modello di precisione diverso per le coordinate X e Y?
+Attualmente Aspose.GIS applica lo stesso `XYPrecisionModel` a entrambi gli assi.  
 
-**D: È possibile impostare una funzione di arrotondamento personalizzata?**  
-R: L'API supporta solo il metodo integrato `PrecisionModel.Rounding(int)`. Per logiche personalizzate, dovresti post‑processare le coordinate dopo la lettura.
+### È possibile impostare una funzione di arrotondamento personalizzata?
+L'API supporta solo il metodo integrato `PrecisionModel.Rounding(int)`. Per logiche personalizzate, dovresti post‑processare le coordinate dopo la lettura.
 
 **Ultimo aggiornamento:** 2026-09-10  
 **Testato con:** Aspose.GIS 24.11 per .NET  

@@ -194,22 +194,20 @@ Aspose.GIS for .NET, diğer GIS kütüphaneleriyle birlikte çalışabilirlik sa
 ### Aspose.GIS for .NET kullanıcıları için teknik destek mevcut mu?
 Evet, Aspose.GIS for .NET kullanıcıları Aspose [forumları](https://forum.aspose.com/c/gis/33) üzerinden teknik desteğe erişebilir.
 
-## Sıkça Sorulan Sorular
+### `GetDistanceTo` tarafından döndürülen mesafe ne kadar doğrudur?
+Yöntem çift duyarlıklı aritmetik kullanır ve OGC Simple Features Specification'ı izler; tipik düzlemsel koordinatlar için alt metrelik doğruluk sağlar.
 
-**S: `GetDistanceTo` tarafından döndürülen mesafe ne kadar doğrudur?**  
-C: Yöntem çift duyarlıklı aritmetik kullanır ve OGC Simple Features Specification'ı izler; tipik düzlemsel koordinatlar için alt metrelik doğruluk sağlar.
+### `Point` ile `Polygon` arasındaki mesafeyi hesaplayabilir miyim?
+Evet—sadece `point.GetDistanceTo(polygon)` (veya tersini) çağırın, Aspose.GIS noktanın poligon kenarına olan en kısa mesafeyi döndürür.
 
-**S: `Point` ile `Polygon` arasındaki mesafeyi hesaplayabilir miyim?**  
-C: Evet—sadece `point.GetDistanceTo(polygon)` (veya tersini) çağırın, Aspose.GIS noktanın poligon kenarına olan en kısa mesafeyi döndürür.
+### API toplu mesafe hesaplamalarını destekliyor mu?
+Tek bir toplu yöntem olmasa da, geometri koleksiyonları üzerinde döngü kurabilir ve aynı `GetDistanceTo` çağrısını verimli bir şekilde yeniden kullanabilirsiniz.
 
-**S: API toplu mesafe hesaplamalarını destekliyor mu?**  
-C: Tek bir toplu yöntem olmasa da, geometri koleksiyonları üzerinde döngü kurabilir ve aynı `GetDistanceTo` çağrısını verimli bir şekilde yeniden kullanabilirsiniz.
+### Geometriler kesişirse ne olur?
+Yöntem `0.0` döndürür çünkü kesişen geometriler arasındaki en kısa mesafe sıfırdır.
 
-**S: Geometriler kesişirse ne olur?**  
-C: Yöntem `0.0` döndürür çünkü kesişen geometriler arasındaki en kısa mesafe sıfırdır.
-
-**S: Her iki geometri üzerindeki en yakın noktaları alma yolu var mı?**  
-C: Evet—`Geometry.GetNearestPoints(Geometry other)` kullanın; bu, her iki geometri üzerindeki en yakın noktaları içeren bir tuple döndürür.
+### Her iki geometri üzerindeki en yakın noktaları alma yolu var mı?
+Evet—`Geometry.GetNearestPoints(Geometry other)` kullanın; bu, her iki geometri üzerindeki en yakın noktaları içeren bir tuple döndürür.
 
 ## Sonuç
 Geometriler arasındaki mesafeyi hesaplamak, GIS‑destekli herhangi bir .NET uygulamasında temel bir işlemdir. Yukarıdaki adımları izleyerek artık Aspose.GIS kullanarak **mesafeyi nasıl hesaplayacağınızı**, **geometrileri oluşturmak ve manipüle etmek için Aspose'u nasıl kullanacağınızı** ve tek bir yöntem çağrısıyla **geometriye olan mesafeyi** nasıl alacağınızı biliyorsunuz. Farklı şekiller, koordinat sistemleri ve daha büyük veri setleriyle deney yaparak bu yeteneğin bir sonraki mekansal analiz projenizi nasıl güçlendirebileceğini görebilirsiniz.

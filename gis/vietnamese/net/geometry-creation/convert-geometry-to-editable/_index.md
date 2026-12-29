@@ -172,6 +172,7 @@ Console.WriteLine(readOnlyLine.AsText()); // LINESTRING (1 1, 2 2)
 - **An toàn đa luồng** – các hình học có thể chỉnh sửa không an toàn cho đa luồng; chỉnh sửa chúng trên một luồng duy nhất hoặc sử dụng đồng bộ phù hợp.
 
 ## Câu hỏi thường gặp
+
 **Q: Aspose.GIS có tương thích với các thư viện .NET khác không?**  
 A: Có, Aspose.GIS tích hợp mượt mà với các thư viện GIS .NET phổ biến như NetTopologySuite và SharpMap.
 
@@ -186,8 +187,8 @@ A: Có, bạn có thể yêu cầu giấy phép tạm thời qua [trang mua Aspo
 
 **Q: Tôi có thể mua Aspose.GIS trực tiếp không?**  
 A: Chắc chắn! Sử dụng [trang mua](https://purchase.aspose.com/buy) để mua giấy phép phù hợp với nhu cầu của bạn.
-
 ### Các câu hỏi nhanh bổ sung
+
 **Q: Điều gì xảy ra nếu tôi cố gắng thêm điểm vào một hình học chỉ‑đọc mà không gọi `ToEditable()`?**  
 A: Một `InvalidOperationException` sẽ được ném ra vì hình học là bất biến.
 

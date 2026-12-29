@@ -169,22 +169,20 @@ Yes, you can explore the features of Aspose.GIS by obtaining a free trial **[her
 ### How can I purchase a license for Aspose.GIS?
 To purchase a license, visit the **[purchase page](https://purchase.aspose.com/buy)**.
 
-## Frequently Asked Questions (Additional)
+### What happens if I try to add a geometry with a different SRS?
+Aspose.GIS throws a `GisException`. You must either reproject the geometry or ensure it shares the layer’s SRS.
 
-**Q: What happens if I try to add a geometry with a different SRS?**  
-A: Aspose.GIS throws a `GisException`. You must either reproject the geometry or ensure it shares the layer’s SRS.
+### Can I change the SRS of an existing layer?
+Yes, you can create a new layer with the desired SRS and copy features over, reprojecting them as needed.
 
-**Q: Can I change the SRS of an existing layer?**  
-A: Yes, you can create a new layer with the desired SRS and copy features over, reprojecting them as needed.
+### Is it possible to work with 3D coordinates?
+Aspose.GIS supports Z‑coordinates; just use geometry constructors that accept a Z value.
 
-**Q: Is it possible to work with 3D coordinates?**  
-A: Aspose.GIS supports Z‑coordinates; just use geometry constructors that accept a Z value.
+### Does the library handle datum transformations automatically?
+When you reproject geometries using `Geometry.Transform`, Aspose.GIS performs the necessary datum shift.
 
-**Q: Does the library handle datum transformations automatically?**  
-A: When you reproject geometries using `Geometry.Transform`, Aspose.GIS performs the necessary datum shift.
-
-**Q: Which .NET versions are officially tested?**  
-A: The library is tested with .NET Framework 4.5+, .NET Core 3.1+, and .NET 5/6/7.
+### Which .NET versions are officially tested?
+The library is tested with .NET Framework 4.5+, .NET Core 3.1+, and .NET 5/6/7.
 
 ## Conclusion
 You’ve now learned **how to create vector layer** with a custom spatial reference system using Aspose.GIS for .NET. By setting the correct SRS, handling geometry consistently, and verifying the layer’s metadata, you can build robust GIS‑enabled applications that interoperate with any standard GIS software.

@@ -194,15 +194,14 @@ Ideiglenes licenceket a [purchase page](https://purchase.aspose.com/temporary-li
 ### Hol kérhetek segítséget vagy támogatást az Aspose.GIS for .NET-hez?
 Bármilyen kérdés, vita vagy támogatási igény esetén felkeresheted az Aspose.GIS [forum](https://forum.aspose.com/c/gis/33) oldalát.
 
-## Gyakran feltett kérdések
-**Q: Befolyásolja a pontosság korlátozása az eredeti shapefile-t?**  
-A: Nem. A pontosság csak a geometria olvasásakor kerül alkalmazásra; a forrásfájl változatlan marad.
+### Befolyásolja a pontosság korlátozása az eredeti shapefile-t?
+Nem. A pontosság csak a geometria olvasásakor kerül alkalmazásra; a forrásfájl változatlan marad.
 
-**Q: Használhatok különböző pontossági modelleket az X és Y koordinátákhoz?**  
-A: Az Aspose.GIS jelenleg ugyanazt az `XYPrecisionModel`-t alkalmazza mindkét tengelyre.
+### Használhatok különböző pontossági modelleket az X és Y koordinátákhoz?
+Az Aspose.GIS jelenleg ugyanazt az `XYPrecisionModel`-t alkalmazza mindkét tengelyre.
 
-**Q: Lehetséges egy egyedi kerekítési függvényt beállítani?**  
-A: Az API csak a beépített `PrecisionModel.Rounding(int)` metódust támogatja. Egyedi logikához a koordinátákat az olvasás után kell utófeldolgozni.
+### Lehetséges egy egyedi kerekítési függvényt beállítani?
+Az API csak a beépített `PrecisionModel.Rounding(int)` metódust támogatja. Egyedi logikához a koordinátákat az olvasás után kell utófeldolgozni.
 
 ---
 

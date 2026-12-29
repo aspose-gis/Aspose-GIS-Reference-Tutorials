@@ -189,8 +189,8 @@ A: Ja, eine temporäre Lizenz kann über die [Aspose.GIS‑Kaufseite](https://pu
 
 **Q: Kann ich Aspose.GIS direkt kaufen?**  
 A: Selbstverständlich! Nutzen Sie die [Kaufseite](https://purchase.aspose.com/buy), um eine Lizenz zu erwerben, die Ihren Bedürfnissen entspricht.
-
 ### Zusätzliche schnelle FAQs
+
 **Q: Was passiert, wenn ich versuche, einen Punkt zu einer schreibgeschützten Geometrie hinzuzufügen, ohne `ToEditable()` aufzurufen?**  
 A: Es wird eine `InvalidOperationException` ausgelöst, weil die Geometrie unveränderlich ist.
 

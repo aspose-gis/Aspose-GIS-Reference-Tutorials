@@ -185,21 +185,19 @@ A: Ja, umfassende Dokumentation für Aspose.GIS für .NET ist auf der [documenta
 ### Q: Wie kann ich Unterstützung erhalten oder mit der Community zu Aspose.GIS für .NET interagieren?
 A: Für Anfragen, Support oder Community‑Engagement können Sie das dedizierte Aspose.GIS‑[forum](https://forum.aspose.com/c/gis/33) besuchen.
 
-## Weitere häufig gestellte Fragen
-
-**Q: Kann ich den Schwerpunkt eines MultiPolygons berechnen?**  
+### Q: Kann ich den Schwerpunkt eines MultiPolygons berechnen?
 A: Ja. Rufen Sie `GetCentroid()` für jedes einzelne Polygon oder für das `MultiPolygon`‑Objekt auf; die API gibt den Schwerpunkt der kombinierten Form zurück.
 
-**Q: Berücksichtigt die Schwerpunktberechnung die Erdkrümmung?**  
+### Q: Berücksichtigt die Schwerpunktberechnung die Erdkrümmung?
 A: Das eingebaute `GetCentroid()` arbeitet im Koordinatenraum der Geometrie (planar). Für geodätische Daten sollten Sie vor der Berechnung des Schwerpunkts in ein geeignetes planäres CRS reprojizieren.
 
-**Q: Gibt es eine Möglichkeit, den Schwerpunkt einer Geometriesammlung in einem Aufruf zu erhalten?**  
+### Q: Gibt es eine Möglichkeit, den Schwerpunkt einer Geometriesammlung in einem Aufruf zu erhalten?
 A: Sie können über die Sammlung iterieren und Schwerpunkte einzeln berechnen oder die `GeometryFactory` verwenden, um Geometrien zu verschmelzen und anschließend `GetCentroid()` auf dem zusammengeführten Ergebnis aufzurufen.
 
-**Q: Wie genau ist der Schwerpunkt bei sehr großen Polygonen?**  
+### Q: Wie genau ist der Schwerpunkt bei sehr großen Polygonen?
 A: Die Genauigkeit hängt von der Koordinatenpräzision und der Projektion ab. Bei extrem großen oder komplexen Polygonen sollten Sie die Geometrie zunächst vereinfachen, um die Leistung zu verbessern und dennoch akzeptable Genauigkeit zu erhalten.
 
-**Q: Kann ich die Schwerpunktausgabe als GeoJSON formatieren?**  
+### Q: Kann ich die Schwerpunktausgabe als GeoJSON formatieren?
 A: Ja. Nachdem Sie das `IPoint` erhalten haben, können Sie es mit Aspose.GIS's `GeoJsonWriter` oder einem beliebigen JSON‑Serializer Ihrer Wahl serialisieren.
 
 **Zuletzt aktualisiert:** 2026-08-08  

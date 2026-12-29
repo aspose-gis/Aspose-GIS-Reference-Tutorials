@@ -142,21 +142,20 @@ Aspose.GIS สำหรับ .NET มอบ API ที่กระชับแ�
 ### Aspose.GIS สำหรับ .NET เหมาะกับแอปพลิเคชันเดสก์ท็อปและเว็บหรือไม่?
 ใช่, Aspose.GIS สำหรับ .NET สามารถใช้ได้ในแอปพลิเคชันหลากหลาย รวมถึงเดสก์ท็อป, เว็บ, และสถานการณ์ฝั่งเซิร์ฟเวอร์, ให้ความหลากหลายในการพัฒนาตามสภาพแวดล้อมต่าง ๆ.
 
-## คำถามที่พบบ่อยบ่อยครั้ง
-**ถาม: ฉันสามารถส่งออก MultiLineString เป็น GeoJSON ได้หรือไม่?**  
-**ตอบ:** ใช่, คุณสามารถเรียก `multiLineString.Save("output.geojson", new GeoJsonOptions());` หลังจากเพิ่ม using directives ที่จำเป็น
+### ฉันสามารถส่งออก MultiLineString เป็น GeoJSON ได้หรือไม่?
+ใช่, คุณสามารถเรียก `multiLineString.Save("output.geojson", new GeoJsonOptions());` หลังจากเพิ่ม using directives ที่จำเป็น
 
-**ถาม: ฉันจะตั้งค่า spatial reference (SRID) สำหรับ MultiLineString อย่างไร?**  
-**ตอบ:** ใช้ `multiLineString.SpatialReference = new SpatialReference(4326);` เพื่อกำหนด WGS 84 (EPSG:4326).
+### ฉันจะตั้งค่า spatial reference (SRID) สำหรับ MultiLineString อย่างไร?
+ใช้ `multiLineString.SpatialReference = new SpatialReference(4326);` เพื่อกำหนด WGS 84 (EPSG:4326).
 
-**ถาม: สามารถอ่าน MultiLineString จาก Shapefile ได้หรือไม่?**  
-**ตอบ:** แน่นอน. ใช้ `FeatureReader` เพื่อวนลูปฟีเจอร์และแคสต์เรขาคณิตเป็น `MultiLineString`.
+### สามารถอ่าน MultiLineString จาก Shapefile ได้หรือไม่?
+แน่นอน. ใช้ `FeatureReader` เพื่อวนลูปฟีเจอร์และแคสต์เรขาคณิตเป็น `MultiLineString`.
 
-**ถาม: จะเกิดอะไรขึ้นหากฉันเพิ่มจุดซ้ำใน LineString?**  
-**ตอบ:** จุดซ้ำได้รับอนุญาตแต่อาจส่งผลต่อการคำนวณความยาวและการแสดงผล; ควรทำความสะอาดข้อมูลหากจุดซ้ำไม่ได้ตั้งใจ.
+### จะเกิดอะไรขึ้นหากฉันเพิ่มจุดซ้ำใน LineString?
+จุดซ้ำได้รับอนุญาตแต่อาจส่งผลต่อการคำนวณความยาวและการแสดงผล; ควรทำความสะอาดข้อมูลหากจุดซ้ำไม่ได้ตั้งใจ.
 
-**ถาม: Aspose.GIS รองรับพิกัด 3 มิติสำหรับ MultiLineString หรือไม่?**  
-**ตอบ:** ใช่, คุณสามารถเพิ่มค่า Z ด้วย `AddPoint(x, y, z);` และเรขาคณิตจะถูกเก็บเป็น 3‑มิติ.
+### Aspose.GIS รองรับพิกัด 3 มิติสำหรับ MultiLineString หรือไม่?
+ใช่, คุณสามารถเพิ่มค่า Z ด้วย `AddPoint(x, y, z);` และเรขาคณิตจะถูกเก็บเป็น 3‑มิติ.
 
 ---
 

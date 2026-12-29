@@ -144,21 +144,20 @@ Chociaż wersja próbna jest dostępna do testów, jeśli potrzebujesz dodatkowy
 ### Czy Aspose.GIS dla .NET nadaje się zarówno do aplikacji desktopowych, jak i webowych?
 Tak, Aspose.GIS dla .NET może być używany w różnych typach aplikacji, w tym desktopowych, webowych i scenariuszach po stronie serwera, zapewniając wszechstronność w różnych środowiskach programistycznych.
 
-## Najczęściej zadawane pytania
-**Q: Czy mogę wyeksportować MultiLineString do GeoJSON?**  
-A: Tak, możesz wywołać `multiLineString.Save("output.geojson", new GeoJsonOptions());` po dodaniu niezbędnych dyrektyw using.
+### Czy mogę wyeksportować MultiLineString do GeoJSON?
+Tak, możesz wywołać `multiLineString.Save("output.geojson", new GeoJsonOptions());` po dodaniu niezbędnych dyrektyw using.
 
-**Q: Jak ustawić odniesienie przestrzenne (SRID) dla MultiLineString?**  
-A: Użyj `multiLineString.SpatialReference = new SpatialReference(4326);`, aby przypisać WGS 84 (EPSG:4326).
+### Jak ustawić odniesienie przestrzenne (SRID) dla MultiLineString?
+Użyj `multiLineString.SpatialReference = new SpatialReference(4326);`, aby przypisać WGS 84 (EPSG:4326).
 
-**Q: Czy można odczytać MultiLineString z pliku Shapefile?**  
-A: Oczywiście. Użyj `FeatureReader`, aby iterować po cechach i rzutować geometrię na `MultiLineString`.
+### Czy można odczytać MultiLineString z pliku Shapefile?
+Oczywiście. Użyj `FeatureReader`, aby iterować po cechach i rzutować geometrię na `MultiLineString`.
 
-**Q: Co się stanie, jeśli dodam zduplikowane punkty do LineString?**  
-A: Zduplikowane punkty są dozwolone, ale mogą wpływać na obliczenia długości i renderowanie; warto oczyścić dane, jeśli duplikaty nie są zamierzone.
+### Co się stanie, jeśli dodam zduplikowane punkty do LineString?
+Zduplikowane punkty są dozwolone, ale mogą wpływać na obliczenia długości i renderowanie; warto oczyścić dane, jeśli duplikaty nie są zamierzone.
 
-**Q: Czy Aspose.GIS obsługuje współrzędne 3D dla MultiLineString?**  
-A: Tak, możesz dodać wartość Z przy użyciu `AddPoint(x, y, z);`, a geometria zostanie zapisana jako trójwymiarowa.
+### Czy Aspose.GIS obsługuje współrzędne 3D dla MultiLineString?
+Tak, możesz dodać wartość Z przy użyciu `AddPoint(x, y, z);`, a geometria zostanie zapisana jako trójwymiarowa.
 
 ---
 

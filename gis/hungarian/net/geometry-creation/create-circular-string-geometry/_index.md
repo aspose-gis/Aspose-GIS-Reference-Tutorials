@@ -184,22 +184,20 @@ Természetesen! Ideiglenes értékelő licenc elérhető **[itt](https://purchas
 ### Hogyan adhatok hozzá összetettebb geometriákat (pl. MultiLineString) ugyanahhoz a réteghez?
 Hozz létre egy megfelelő geometriai objektumot (pl. `MultiLineString`), töltsd fel egyedi `LineString` objektumokkal, rendeld hozzá a `feature.Geometry`-hez, és add hozzá a jellemzőt, ahogy a körkörös sztringgel tettük.
 
-## GyIK (gyors‑referencia)
+### Hogyan hozhatok létre programozottan vector layer-t?
+Hívd meg a `VectorLayer.Create(path, Drivers.Shapefile)`-t (vagy más drivert) egy `using` blokkban.
 
-**Q:** Hogyan hozhatok létre programozottan **vector layer**-t?  
-**A:** Hívd meg a `VectorLayer.Create(path, Drivers.Shapefile)`-t (vagy más drivert) egy `using` blokkban.
+### Melyik metódus ad pontokat egy körkörös sztringhez?
+Használd a `circularString.AddPoint(x, y)`-t minden koordinátához.
 
-**Q:** Melyik metódus ad pontokat egy körkörös sztringhez?  
-**A:** Használd a `circularString.AddPoint(x, y)`-t minden koordinátához.
+### Tárolhatok több geometriát ugyanabban a rétegben?
+Igen, hozz létre egy új jellemzőt minden geometriához, és add hozzá a `layer.Add(feature)`-vel.
 
-**Q:** Tárolhatok több geometriát ugyanabban a rétegben?  
-**A:** Igen, hozz létre egy új jellemzőt minden geometriához, és add hozzá a `layer.Add(feature)`-vel.
+### Mit tegyek, ha a Shapefile nem jön létre?
+Ellenőrizd, hogy a kimeneti könyvtár létezik, van írási jogosultságod, és a driver (`Drivers.Shapefile`) helyesen van hivatkozva.
 
-**Q:** Mit tegyek, ha a Shapefile nem jön létre?  
-**A:** Ellenőrizd, hogy a kimeneti könyvtár létezik, van írási jogosultságod, és a driver (`Drivers.Shapefile`) helyesen van hivatkozva.
-
-**Q:** Szükséges licenc az értékelő buildhez?  
-**A:** Ideiglenes licenc elegendő fejlesztéshez és teszteléshez; teljes licenc szükséges a termelési környezethez.
+### Szükséges licenc az értékelő buildhez?
+Ideiglenes licenc elegendő fejlesztéshez és teszteléshez; teljes licenc szükséges a termelési környezethez.
 
 ## Következtetés
 Ezeknek a lépéseknek a követésével most már tudod, **hogyan hozhatsz létre shapefile** objektumokat, és hogyan gazdagíthatod őket **körkörös sztring** geometriával az Aspose.GIS for .NET segítségével. Ez az alap lehetővé teszi gazdagabb GIS megoldások építését – legyen szó közlekedési hálózatok térképezéséről, környezeti adatok vizualizálásáról vagy egyedi térbeli elemző eszközök fejlesztéséről.

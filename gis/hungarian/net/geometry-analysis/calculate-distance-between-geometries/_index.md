@@ -194,22 +194,20 @@ Az Aspose.GIS for .NET interoperabilitást biztosít más GIS könyvtárakkal, l
 ### Elérhető-e technikai támogatás az Aspose.GIS for .NET felhasználók számára?
 Igen, az Aspose.GIS for .NET felhasználók technikai támogatáshoz férhetnek hozzá az Aspose [fórumokon](https://forum.aspose.com/c/gis/33).
 
-## Gyakran Ismételt Kérdések
+### Mennyire pontos a `GetDistanceTo` által visszaadott távolság?
+A metódus dupla pontosságú aritmetikát használ és követi az OGC Simple Features Specification szabványt, tipikus síkbeli koordináták esetén sub‑méter pontosságot biztosít.
 
-**K: Mennyire pontos a `GetDistanceTo` által visszaadott távolság?**  
-**V:** A metódus dupla pontosságú aritmetikát használ és követi az OGC Simple Features Specification szabványt, tipikus síkbeli koordináták esetén sub‑méter pontosságot biztosít.
+### Számíthatok-e távolságot egy `Point` és egy `Polygon` között?
+Igen – egyszerűen hívd a `point.GetDistanceTo(polygon)` (vagy fordítva) metódust, és az Aspose.GIS visszaadja a legrövidebb távolságot a pont és a polygon él között.
 
-**K: Számíthatok-e távolságot egy `Point` és egy `Polygon` között?**  
-**V:** Igen – egyszerűen hívd a `point.GetDistanceTo(polygon)` (vagy fordítva) metódust, és az Aspose.GIS visszaadja a legrövidebb távolságot a pont és a polygon él között.
+### Támogatja-e az API a kötegelt távolság számításokat?
+Bár nincs egyetlen kötegelt metódus, ciklusban végigjárhatod a geometriai gyűjteményeket, és hatékonyan újrahasználhatod a `GetDistanceTo` hívást.
 
-**K: Támogatja-e az API a kötegelt távolság számításokat?**  
-**V:** Bár nincs egyetlen kötegelt metódus, ciklusban végigjárhatod a geometriai gyűjteményeket, és hatékonyan újrahasználhatod a `GetDistanceTo` hívást.
+### Mi történik, ha a geometriai objektumok átfedik egymást?
+A metódus `0.0`‑t ad vissza, mivel a metsző geometriai objektumok közötti legrövidebb távolság nulla.
 
-**K: Mi történik, ha a geometriai objektumok átfedik egymást?**  
-**V:** A metódus `0.0`‑t ad vissza, mivel a metsző geometriai objektumok közötti legrövidebb távolság nulla.
-
-**K: Van mód arra, hogy megkapjam a legközelebbi pontokat minden geometriai objektumon?**  
-**V:** Igen – használd a `Geometry.GetNearestPoints(Geometry other)` metódust, amely egy tuple‑t ad vissza, tartalmazva a legközelebbi pontokat mindkét geometriai objektumon.
+### Van mód arra, hogy megkapjam a legközelebbi pontokat minden geometriai objektumon?
+Igen – használd a `Geometry.GetNearestPoints(Geometry other)` metódust, amely egy tuple‑t ad vissza, tartalmazva a legközelebbi pontokat mindkét geometriai objektumon.
 
 ## Összegzés
 A geometriai objektumok közötti távolság számítása alapvető művelet minden GIS‑támogatott .NET alkalmazásban. A fenti lépések követésével most már tudod, **hogyan számítsuk ki a távolságot** az Aspose.GIS használatával, **hogyan használjuk az Aspose‑t** geometriai objektumok létrehozásához és manipulálásához, és hogyan kapjuk meg a **geometriai távolságot** egyetlen metódushívással. Kísérletezz különböző alakzatokkal, koordináta rendszerekkel és nagyobb adatállományokkal, hogy lásd, ez a képesség hogyan erősítheti a következő térbeli elemzési projektedet.

@@ -168,22 +168,20 @@ Ja, je kunt de functies van Aspose.GIS verkennen door een gratis proefversie te 
 ### Hoe kan ik een licentie voor Aspose.GIS aanschaffen?
 Om een licentie aan te schaffen, bezoek de **[aankooppagina](https://purchase.aspose.com/buy)**.
 
-## Veelgestelde vragen (aanvullend)
+### Wat gebeurt er als ik een geometrie met een andere SRS probeer toe te voegen?
+Aspose.GIS gooit een `GisException`. Je moet de geometrie opnieuw projecteren of ervoor zorgen dat deze dezelfde SRS als de laag heeft.
 
-**Q: Wat gebeurt er als ik een geometrie met een andere SRS probeer toe te voegen?**  
-A: Aspose.GIS gooit een `GisException`. Je moet de geometrie opnieuw projecteren of ervoor zorgen dat deze dezelfde SRS als de laag heeft.
+### Kan ik de SRS van een bestaande laag wijzigen?
+Ja, je kunt een nieuwe laag maken met de gewenste SRS en features kopiëren, waarbij je ze indien nodig opnieuw projecteert.
 
-**Q: Kan ik de SRS van een bestaande laag wijzigen?**  
-A: Ja, je kunt een nieuwe laag maken met de gewenste SRS en features kopiëren, waarbij je ze indien nodig opnieuw projecteert.
+### Is het mogelijk om met 3D‑coördinaten te werken?
+Aspose.GIS ondersteunt Z‑coördinaten; gebruik gewoon geometrie‑constructors die een Z‑waarde accepteren.
 
-**Q: Is het mogelijk om met 3D‑coördinaten te werken?**  
-A: Aspose.GIS ondersteunt Z‑coördinaten; gebruik gewoon geometrie‑constructors die een Z‑waarde accepteren.
+### Handelt de bibliotheek datumtransformaties automatisch af?
+Wanneer je geometrieën opnieuw projecteert met `Geometry.Transform`, voert Aspose.GIS de benodigde datumverschuiving uit.
 
-**Q: Handelt de bibliotheek datumtransformaties automatisch af?**  
-A: Wanneer je geometrieën opnieuw projecteert met `Geometry.Transform`, voert Aspose.GIS de benodigde datumverschuiving uit.
-
-**Q: Welke .NET‑versies zijn officieel getest?**  
-A: De bibliotheek is getest met .NET Framework 4.5+, .NET Core 3.1+, en .NET 5/6/7.
+### Welke .NET‑versies zijn officieel getest?
+De bibliotheek is getest met .NET Framework 4.5+, .NET Core 3.1+, en .NET 5/6/7.
 
 ## Conclusie
 Je hebt nu geleerd **hoe je een vectorlaag maakt** met een aangepast ruimtelijk referentiesysteem met Aspose.GIS voor .NET. Door de juiste SRS in te stellen, geometrie consistent te verwerken en de metadata van de laag te verifiëren, kun je robuuste GIS‑toepassingen bouwen die met elke standaard GIS‑software interopereren.

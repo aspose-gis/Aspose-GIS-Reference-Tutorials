@@ -193,15 +193,14 @@ Ja, du kan utforska Aspose.GIS med en gratis provversion. Ladda ner den [här](h
 ### Hur får jag en tillfällig licens för teständamål?
 För tillfälliga licenser, besök [här](https://purchase.aspose.com/temporary-license/).
 
-## Ytterligare FAQ
-**Q: Vad händer om jag anropar `GetValueOrDefault` på ett attribut som inte finns?**  
-A: Metoden kastar ett `ArgumentException`. Verifiera alltid attributnamnet med `feature.HasAttribute("name")` först.
+### Vad händer om jag anropar `GetValueOrDefault` på ett attribut som inte finns?
+Metoden kastar ett `ArgumentException`. Verifiera alltid attributnamnet med `feature.HasAttribute("name")` först.
 
-**Q: Kan jag ändra standardvärdet efter att lagret har skapats?**  
-A: Ja – ändra `attribute.DefaultValue` och anropa `layer.UpdateAttribute(attribute)` för att spara ändringen.
+### Kan jag ändra standardvärdet efter att lagret har skapats?
+Ja – ändra `attribute.DefaultValue` och anropa `layer.UpdateAttribute(attribute)` för att spara ändringen.
 
-**Q: Stöder Aspose.GIS massuppdateringar av attributvärden?**  
-A: Du kan iterera över en funktionssamling och anropa `SetValue` på varje objekt; för stora dataset, använd `FeatureCursor`‑API:n för att förbättra prestanda.
+### Stöder Aspose.GIS massuppdateringar av attributvärden?
+Du kan iterera över en funktionssamling och anropa `SetValue` på varje objekt; för stora dataset, använd `FeatureCursor`‑API:n för att förbättra prestanda.
 
 ## Slutsats
 I den här guiden täckte vi **hur man får attribut**‑värden, hur man definierar och åsidosätter standardvärden, och hur man **skapar GeoJSON‑lager**‑scheman som passar dina applikationsbehov. Med dessa tekniker kan du bygga robusta GIS‑lösningar som elegant hanterar saknade eller valfria data, minskar defensiv kodning och förbättrar den totala prestandan.

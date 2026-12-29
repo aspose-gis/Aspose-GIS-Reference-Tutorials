@@ -193,8 +193,6 @@ A: 예. GeoJSON이나 Shapefile로 내보낸 뒤 QGIS, ArcGIS와 같은 뷰어�
 **Q: 도움을 받거나 모범 사례를 논의할 수 있는 곳은 어디인가요?**  
 A: [Aspose.GIS forum](https://forum.aspose.com/c/gis/33)에서 커뮤니티에 참여해 아이디어를 공유하고 질문하며 다른 개발자들의 경험을 배울 수 있습니다.
 
-## 추가 자주 묻는 질문
-
 **Q: 지오메트리 컬렉션을 GeoJSON으로 내보내려면 어떻게 하나요?**  
 A: `collection.Export("output.geojson", ExportFormat.GeoJson)`를 호출하면 브라우저에서 JavaScript 지도 라이브러리로 직접 렌더링할 수 있는 파일이 생성됩니다.
 

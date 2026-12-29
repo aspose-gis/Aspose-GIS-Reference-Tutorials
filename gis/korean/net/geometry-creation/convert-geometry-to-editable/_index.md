@@ -185,8 +185,8 @@ A: 예, [Aspose.GIS 구매 페이지](https://purchase.aspose.com/temporary-lice
 
 **Q: Aspose.GIS를 직접 구매할 수 있나요?**  
 A: 물론입니다! 필요에 맞는 라이선스를 구매하려면 [구매 페이지](https://purchase.aspose.com/buy)를 이용하십시오.
-
 ### 추가 빠른 FAQ
+
 **Q: `ToEditable()`을 호출하지 않고 읽기 전용 지오메트리에 포인트를 추가하려 하면 어떻게 되나요?**  
 A: 지오메트리가 불변이므로 `InvalidOperationException`이 발생합니다.
 

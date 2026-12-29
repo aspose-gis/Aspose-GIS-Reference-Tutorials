@@ -174,22 +174,20 @@ Oui, vous pouvez obtenir une licence temporaire sur le site d'Aspose à des fins
 ### Où puis-je trouver une documentation complète pour Aspose.GIS pour .NET ?
 Vous pouvez consulter la [documentation](https://reference.aspose.com/gis/net/) pour des informations détaillées sur l'utilisation des API et des fonctionnalités d'Aspose.GIS.
 
-## Questions fréquemment posées
+### Et si ma couche utilise un nom de champ différent pour l'identifiant unique ?
+Remplacez `"OBJECTID"` dans `GetValue<int>("OBJECTID")` par le nom réel du champ (par ex., `"FID"` ou `"ID"`).
 
-**Q : Et si ma couche utilise un nom de champ différent pour l'identifiant unique ?**  
-R : Remplacez `"OBJECTID"` dans `GetValue<int>("OBJECTID")` par le nom réel du champ (par ex., `"FID"` ou `"ID"`).
+### Est-il possible d'écrire les valeurs d'ObjectID dans un autre fichier ?
+Oui, vous pouvez créer une nouvelle collection `Feature` ou exporter vers CSV en utilisant les I/O standard de .NET après avoir récupéré les ID.
 
-**Q : Est-il possible d'écrire les valeurs d'ObjectID dans un autre fichier ?**  
-R : Oui, vous pouvez créer une nouvelle collection `Feature` ou exporter vers CSV en utilisant les I/O standard de .NET après avoir récupéré les ID.
+### Aspose.GIS prend-il en charge la lecture des ObjectID à partir de shapefiles également ?
+Absolument. Utilisez `Drivers.Shapefile` au lieu de `Drivers.FileGdb` et le même modèle `GetValue<int>("OBJECTID")` fonctionne.
 
-**Q : Aspose.GIS prend-il en charge la lecture des ObjectID à partir de shapefiles également ?**  
-R : Absolument. Utilisez `Drivers.Shapefile` au lieu de `Drivers.FileGdb` et le même modèle `GetValue<int>("OBJECTID")` fonctionne.
+### Comment gérer un File GDB protégé par mot de passe ?
+Fournissez le mot de passe lors de l'ouverture du jeu de données : `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
 
-**Q : Comment gérer un File GDB protégé par mot de passe ?**  
-R : Fournissez le mot de passe lors de l'ouverture du jeu de données : `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
-
-**Q : Puis-je exécuter ce code sous Linux ?**  
-R : Oui, Aspose.GIS pour .NET est multiplateforme et fonctionne sous Linux avec .NET Core/5+.
+### Puis-je exécuter ce code sous Linux ?
+Oui, Aspose.GIS pour .NET est multiplateforme et fonctionne sous Linux avec .NET Core/5+.
 
 ---
 

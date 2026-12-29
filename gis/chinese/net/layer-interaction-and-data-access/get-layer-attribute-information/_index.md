@@ -187,8 +187,6 @@ A: 有，您可以在 [Aspose.GIS Forum](https://forum.aspose.com/c/gis/33) 找�
 **Q: 我可以在购买许可证前试用 Aspose.GIS 吗？**  
 A: 当然！获取您的 [免费试用 here](https://releases.aspose.com/) ，尽情探索 Aspose.GIS 的全部功能。
 
-## 其他常见问题
-
 **Q: 这段代码在 .NET Core 或 .NET 5+ 上能运行吗？**  
 A: 能，相同的 API 在 .NET Framework、.NET Core 以及 .NET 5/6 上均可使用。
 

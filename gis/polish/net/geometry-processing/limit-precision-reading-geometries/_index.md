@@ -194,15 +194,14 @@ Tymczasowe licencje można nabyć na [stronie zakupu](https://purchase.aspose.co
 ### Gdzie mogę uzyskać pomoc lub wsparcie dla Aspose.GIS for .NET?
 Możesz odwiedzić [forum Aspose.GIS](https://forum.aspose.com/c/gis/33) w celu zadawania pytań, dyskusji lub uzyskania wsparcia.
 
-## Najczęściej zadawane pytania
-**Q: Czy ograniczanie precyzji wpływa na oryginalny shapefile?**  
-A: Nie. Precyzja jest stosowana tylko podczas odczytu geometrii; plik źródłowy pozostaje niezmieniony.
+### Czy ograniczanie precyzji wpływa na oryginalny shapefile?
+Nie. Precyzja jest stosowana tylko podczas odczytu geometrii; plik źródłowy pozostaje niezmieniony.
 
-**Q: Czy mogę używać innego modelu precyzji dla współrzędnych X i Y?**  
-A: Aspose.GIS obecnie stosuje ten sam `XYPrecisionModel` dla obu osi.
+### Czy mogę używać innego modelu precyzji dla współrzędnych X i Y?
+Aspose.GIS obecnie stosuje ten sam `XYPrecisionModel` dla obu osi.
 
-**Q: Czy można ustawić własną funkcję zaokrąglania?**  
-A: API obsługuje tylko wbudowaną metodę `PrecisionModel.Rounding(int)`. Dla własnej logiki musiałbyś przetworzyć współrzędne po odczycie.
+### Czy można ustawić własną funkcję zaokrąglania?
+API obsługuje tylko wbudowaną metodę `PrecisionModel.Rounding(int)`. Dla własnej logiki musiałbyś przetworzyć współrzędne po odczycie.
 
 ---
 

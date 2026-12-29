@@ -170,22 +170,20 @@ Ya, Anda dapat menjelajahi fitur Aspose.GIS dengan mendapatkan percobaan gratis 
 ### Bagaimana cara membeli lisensi untuk Aspose.GIS?
 Untuk membeli lisensi, kunjungi **[halaman pembelian](https://purchase.aspose.com/buy)**.
 
-## Pertanyaan yang Sering Diajukan (Tambahan)
+### Apa yang terjadi jika saya mencoba menambahkan geometri dengan SRS yang berbeda?
+Aspose.GIS melempar `GisException`. Anda harus melakukan reproyeksi geometri atau memastikan geometri tersebut menggunakan SRS yang sama dengan layer.
 
-**Q: Apa yang terjadi jika saya mencoba menambahkan geometri dengan SRS yang berbeda?**  
-A: Aspose.GIS melempar `GisException`. Anda harus melakukan reproyeksi geometri atau memastikan geometri tersebut menggunakan SRS yang sama dengan layer.
+### Bisakah saya mengubah SRS layer yang sudah ada?
+Ya, Anda dapat membuat layer baru dengan SRS yang diinginkan dan menyalin fitur ke dalamnya, sekaligus melakukan reproyeksi bila diperlukan.
 
-**Q: Bisakah saya mengubah SRS layer yang sudah ada?**  
-A: Ya, Anda dapat membuat layer baru dengan SRS yang diinginkan dan menyalin fitur ke dalamnya, sekaligus melakukan reproyeksi bila diperlukan.
+### Apakah memungkinkan bekerja dengan koordinat 3D?
+Aspose.GIS mendukung koordinat Z; cukup gunakan konstruktor geometri yang menerima nilai Z.
 
-**Q: Apakah memungkinkan bekerja dengan koordinat 3D?**  
-A: Aspose.GIS mendukung koordinat Z; cukup gunakan konstruktor geometri yang menerima nilai Z.
+### Apakah perpustakaan menangani transformasi datum secara otomatis?
+Saat Anda melakukan reproyeksi geometri menggunakan `Geometry.Transform`, Aspose.GIS melakukan pergeseran datum yang diperlukan.
 
-**Q: Apakah perpustakaan menangani transformasi datum secara otomatis?**  
-A: Saat Anda melakukan reproyeksi geometri menggunakan `Geometry.Transform`, Aspose.GIS melakukan pergeseran datum yang diperlukan.
-
-**Q: Versi .NET apa yang secara resmi diuji?**  
-A: Perpustakaan ini diuji dengan .NET Framework 4.5+, .NET Core 3.1+, dan .NET 5/6/7.
+### Versi .NET apa yang secara resmi diuji?
+Perpustakaan ini diuji dengan .NET Framework 4.5+, .NET Core 3.1+, dan .NET 5/6/7.
 
 ## Kesimpulan
 Anda kini telah mempelajari **cara membuat layer vektor** dengan sistem referensi spasial khusus menggunakan Aspose.GIS untuk .NET. Dengan mengatur SRS yang tepat, menangani geometri secara konsisten, dan memverifikasi metadata layer, Anda dapat membangun aplikasi GIS yang kuat dan dapat berinteroperasi dengan perangkat lunak GIS standar mana pun.

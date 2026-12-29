@@ -168,22 +168,20 @@ Evet, Aspose.GIS özelliklerini **[buradan](https://releases.aspose.com/)** ücr
 ### Aspose.GIS için lisans nasıl satın alınır?
 Lisans satın almak için **[satın alma sayfasını](https://purchase.aspose.com/buy)** ziyaret edin.
 
-## Sıkça Sorulan Sorular (Ek)
+### Farklı bir SRS ile geometri eklemeye çalışırsam ne olur?
+Aspose.GIS bir `GisException` fırlatır. Geometriyi yeniden projekte etmeniz ya da katmanın SRS'siyle aynı olmasını sağlamanız gerekir.
 
-**Q: Farklı bir SRS ile geometri eklemeye çalışırsam ne olur?**  
-A: Aspose.GIS bir `GisException` fırlatır. Geometriyi yeniden projekte etmeniz ya da katmanın SRS'siyle aynı olmasını sağlamanız gerekir.
+### Mevcut bir katmanın SRS'sini değiştirebilir miyim?
+Evet, istenen SRS ile yeni bir katman oluşturup, özellikleri gerektiğinde yeniden projekte ederek kopyalayabilirsiniz.
 
-**Q: Mevcut bir katmanın SRS'sini değiştirebilir miyim?**  
-A: Evet, istenen SRS ile yeni bir katman oluşturup, özellikleri gerektiğinde yeniden projekte ederek kopyalayabilirsiniz.
+### 3D koordinatlarla çalışmak mümkün mü?
+Aspose.GIS Z‑koordinatlarını destekler; Z değeri kabul eden geometri yapıcılarını kullanmanız yeterlidir.
 
-**Q: 3D koordinatlarla çalışmak mümkün mü?**  
-A: Aspose.GIS Z‑koordinatlarını destekler; Z değeri kabul eden geometri yapıcılarını kullanmanız yeterlidir.
+### Kütüphane datum dönüşümlerini otomatik olarak yönetiyor mu?
+Geometrileri `Geometry.Transform` ile yeniden projekte ettiğinizde, Aspose.GIS gerekli datum kaymasını otomatik olarak gerçekleştirir.
 
-**Q: Kütüphane datum dönüşümlerini otomatik olarak yönetiyor mu?**  
-A: Geometrileri `Geometry.Transform` ile yeniden projekte ettiğinizde, Aspose.GIS gerekli datum kaymasını otomatik olarak gerçekleştirir.
-
-**Q: Hangi .NET sürümleri resmi olarak test edilmiştir?**  
-A: Kütüphane .NET Framework 4.5+, .NET Core 3.1+, ve .NET 5/6/7 ile test edilmiştir.
+### Hangi .NET sürümleri resmi olarak test edilmiştir?
+Kütüphane .NET Framework 4.5+, .NET Core 3.1+, ve .NET 5/6/7 ile test edilmiştir.
 
 ## Sonuç
 Artık Aspose.GIS for .NET kullanarak özel bir mekansal referans sistemiyle **vektör katman oluşturma** konusunda bilgi sahibisiniz. Doğru SRS'yi ayarlayarak, geometrileri tutarlı bir şekilde işleyerek ve katmanın meta verilerini doğrulayarak, herhangi bir standart GIS yazılımıyla sorunsuz çalışan sağlam GIS‑entegre uygulamalar geliştirebilirsiniz.

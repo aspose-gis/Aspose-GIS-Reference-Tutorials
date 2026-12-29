@@ -187,24 +187,27 @@ Managing precision when reading geometries is a crucial aspect of geospatial dat
 ## FAQ's
 ### Can I use Aspose.GIS for .NET with other .NET frameworks like .NET Core or .NET Standard?
 Yes, Aspose.GIS for .NET is compatible with various .NET frameworks, including .NET Core and .NET Standard.  
+
 ### Is there a trial version available for Aspose.GIS for .NET?
 Yes, you can obtain a free trial version from the [releases page](https://releases.aspose.com/).  
+
 ### Where can I find comprehensive documentation for Aspose.GIS for .NET?
 You can refer to the [documentation](https://reference.aspose.com/gis/net/) for detailed information and examples.  
+
 ### How can I obtain temporary licenses for Aspose.GIS for .NET?
 Temporary licenses can be acquired from the [purchase page](https://purchase.aspose.com/temporary-license/) for Aspose.GIS.  
+
 ### Where can I seek assistance or support for Aspose.GIS for .NET?
 You can visit the Aspose.GIS [forum](https://forum.aspose.com/c/gis/33) for any queries, discussions, or support needs.
 
-## Frequently asked questions
-**Q: Does limiting precision affect the original shapefile?**  
-A: No. Precision is applied only when reading the geometry; the source file remains unchanged.  
+### Does limiting precision affect the original shapefile?
+No. Precision is applied only when reading the geometry; the source file remains unchanged.  
 
-**Q: Can I use a different precision model for X and Y coordinates?**  
-A: Aspose.GIS currently applies the same `XYPrecisionModel` to both axes.  
+### Can I use a different precision model for X and Y coordinates?
+Aspose.GIS currently applies the same `XYPrecisionModel` to both axes.  
 
-**Q: Is it possible to set a custom rounding function?**  
-A: The API supports only the built‑in `PrecisionModel.Rounding(int)` method. For custom logic, you would need to post‑process the coordinates after reading.
+### Is it possible to set a custom rounding function?
+The API supports only the built‑in `PrecisionModel.Rounding(int)` method. For custom logic, you would need to post‑process the coordinates after reading.
 
 ---
 

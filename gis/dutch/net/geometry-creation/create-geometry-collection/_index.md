@@ -193,8 +193,6 @@ A: Ja. Na export naar GeoJSON of Shapefile kun je het bestand laden in populaire
 **V: Waar kan ik hulp vragen of best practices bespreken?**  
 A: Word lid van de community op het [Aspose.GIS forum](https://forum.aspose.com/c/gis/33) om ideeën te delen, vragen te stellen en te leren van andere ontwikkelaars.
 
-## Aanvullende veelgestelde vragen
-
 **V: Hoe exporteer ik een geometry collection naar GeoJSON?**  
 A: Roep `collection.Export("output.geojson", ExportFormat.GeoJson)` aan. Dit produceert een bestand dat direct kan worden weergegeven in browsers met JavaScript‑mapping‑bibliotheken.
 

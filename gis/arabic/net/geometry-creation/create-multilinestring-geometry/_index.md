@@ -142,21 +142,20 @@ multiLineString.Add(secondLine);
 ### هل Aspose.GIS لـ .NET مناسب لتطبيقات سطح المكتب والويب؟
 نعم، يمكن استخدام Aspose.GIS لـ .NET في مجموعة متنوعة من التطبيقات، بما في ذلك سطح المكتب، الويب، وسيناريوهات الخادم، مما يوفر مرونة عبر بيئات التطوير المختلفة.
 
-## الأسئلة الشائعة
-**س: هل يمكنني تصدير MultiLineString إلى GeoJSON؟**  
-ج: نعم، يمكنك استدعاء `multiLineString.Save("output.geojson", new GeoJsonOptions());` بعد إضافة توجيهات `using` اللازمة.
+### هل يمكنني تصدير MultiLineString إلى GeoJSON؟
+نعم، يمكنك استدعاء `multiLineString.Save("output.geojson", new GeoJsonOptions());` بعد إضافة توجيهات `using` اللازمة.
 
-**س: كيف أضبط مرجع مكاني (SRID) لـ MultiLineString؟**  
-ج: استخدم `multiLineString.SpatialReference = new SpatialReference(4326);` لتعيين WGS 84 (EPSG:4326).
+### كيف أضبط مرجع مكاني (SRID) لـ MultiLineString؟
+استخدم `multiLineString.SpatialReference = new SpatialReference(4326);` لتعيين WGS 84 (EPSG:4326).
 
-**س: هل يمكن قراءة MultiLineString من Shapefile؟**  
-ج: بالتأكيد. استخدم `FeatureReader` لت iterating over features وتحويل الهندسة إلى `MultiLineString`.
+### هل يمكن قراءة MultiLineString من Shapefile؟
+بالتأكيد. استخدم `FeatureReader` لت iterating over features وتحويل الهندسة إلى `MultiLineString`.
 
-**س: ماذا يحدث إذا أضفت نقاطًا مكررة إلى LineString؟**  
-ج: النقاط المكررة مسموح بها لكنها قد تؤثر على حساب الطول وعرض الرسم؛ يفضَّل تنظيف البيانات إذا لم تكن التكرارات مقصودة.
+### ماذا يحدث إذا أضفت نقاطًا مكررة إلى LineString؟
+النقاط المكررة مسموح بها لكنها قد تؤثر على حساب الطول وعرض الرسم؛ يفضَّل تنظيف البيانات إذا لم تكن التكرارات مقصودة.
 
-**س: هل يدعم Aspose.GIS إحداثيات ثلاثية الأبعاد لـ MultiLineString؟**  
-ج: نعم، يمكنك إضافة قيمة Z باستخدام `AddPoint(x, y, z);` وستُخزن الهندسة ككيان ثلاثي الأبعاد.
+### هل يدعم Aspose.GIS إحداثيات ثلاثية الأبعاد لـ MultiLineString؟
+نعم، يمكنك إضافة قيمة Z باستخدام `AddPoint(x, y, z);` وستُخزن الهندسة ككيان ثلاثي الأبعاد.
 
 ---
 

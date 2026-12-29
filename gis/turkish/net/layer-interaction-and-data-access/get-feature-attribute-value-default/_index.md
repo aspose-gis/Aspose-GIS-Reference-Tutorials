@@ -193,15 +193,14 @@ Evet, Aspose.GIS'i ücretsiz deneme ile keşfedebilirsiniz. [Buradan](https://re
 ### Test amaçları için geçici lisansı nasıl alabilirim?
 Geçici lisanslar için [burayı](https://purchase.aspose.com/temporary-license/) ziyaret edin.
 
-## Ek SSS
-**S: `GetValueOrDefault` metodunu var olmayan bir öznitelik üzerinde çağırırsam ne olur?**  
-A: Metod bir `ArgumentException` fırlatır. Önce `feature.HasAttribute("name")` ile öznitelik adını doğrulayın.
+### `GetValueOrDefault` metodunu var olmayan bir öznitelik üzerinde çağırırsam ne olur?
+Metod bir `ArgumentException` fırlatır. Önce `feature.HasAttribute("name")` ile öznitelik adını doğrulayın.
 
-**S: Katman oluşturulduktan sonra varsayılan değeri değiştirebilir miyim?**  
-A: Evet – `attribute.DefaultValue`'ı değiştirin ve değişikliği kalıcı kılmak için `layer.UpdateAttribute(attribute)` çağırın.
+### Katman oluşturulduktan sonra varsayılan değeri değiştirebilir miyim?
+Evet – `attribute.DefaultValue`'ı değiştirin ve değişikliği kalıcı kılmak için `layer.UpdateAttribute(attribute)` çağırın.
 
-**S: Aspose.GIS öznitelik değerlerinin toplu güncellemelerini destekliyor mu?**  
-A: Bir özellik koleksiyonunu döngüyle gezebilir ve her özellik üzerinde `SetValue` çağırabilirsiniz; büyük veri setleri için performansı artırmak amacıyla `FeatureCursor` API'sini kullanın.
+### Aspose.GIS öznitelik değerlerinin toplu güncellemelerini destekliyor mu?
+Bir özellik koleksiyonunu döngüyle gezebilir ve her özellik üzerinde `SetValue` çağırabilirsiniz; büyük veri setleri için performansı artırmak amacıyla `FeatureCursor` API'sini kullanın.
 
 ## Sonuç
 Bu rehberde **öz nitelik değerlerini nasıl alacağınızı**, varsayılanları nasıl tanımlayıp üzerine yazacağınızı ve uygulama ihtiyaçlarınıza uygun **GeoJSON katmanı** şemalarını nasıl **oluşturacağınızı** ele aldık. Bu tekniklerle eksik veya isteğe bağlı verileri zarifçe yöneten, savunma kodunu azaltan ve genel performansı artıran sağlam GIS çözümleri geliştirebilirsiniz.

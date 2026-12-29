@@ -144,21 +144,20 @@ Hoewel de proefversie beschikbaar is voor testen, kun je een tijdelijke licentie
 ### Is Aspose.GIS voor .NET geschikt voor zowel desktop- als webapplicaties?
 Ja, Aspose.GIS voor .NET kan worden gebruikt in diverse toepassingen, inclusief desktop, web en server‑side scenario’s, en biedt veelzijdigheid over verschillende ontwikkelomgevingen heen.
 
-## Veelgestelde vragen
-**Q: Kan ik de MultiLineString exporteren naar GeoJSON?**  
-A: Ja, je kunt `multiLineString.Save("output.geojson", new GeoJsonOptions());` aanroepen nadat je de benodigde using‑directives hebt toegevoegd.
+### Kan ik de MultiLineString exporteren naar GeoJSON?
+Ja, je kunt `multiLineString.Save("output.geojson", new GeoJsonOptions());` aanroepen nadat je de benodigde using‑directives hebt toegevoegd.
 
-**Q: Hoe stel ik een ruimtelijke referentie (SRID) in voor de MultiLineString?**  
-A: Gebruik `multiLineString.SpatialReference = new SpatialReference(4326);` om WGS 84 (EPSG:4326) toe te wijzen.
+### Hoe stel ik een ruimtelijke referentie (SRID) in voor de MultiLineString?
+Gebruik `multiLineString.SpatialReference = new SpatialReference(4326);` om WGS 84 (EPSG:4326) toe te wijzen.
 
-**Q: Is het mogelijk een MultiLineString uit een Shapefile te lezen?**  
-A: Zeker. Gebruik `FeatureReader` om over features te itereren en cast de geometry naar `MultiLineString`.
+### Is het mogelijk een MultiLineString uit een Shapefile te lezen?
+Zeker. Gebruik `FeatureReader` om over features te itereren en cast de geometry naar `MultiLineString`.
 
-**Q: Wat gebeurt er als ik dubbele punten aan een LineString toevoeg?**  
-A: Dubbele punten zijn toegestaan, maar kunnen lengtes berekeningen en weergave beïnvloeden; overweeg de data te schonen als duplicaten onbedoeld zijn.
+### Wat gebeurt er als ik dubbele punten aan een LineString toevoeg?
+Dubbele punten zijn toegestaan, maar kunnen lengtes berekeningen en weergave beïnvloeden; overweeg de data te schonen als duplicaten onbedoeld zijn.
 
-**Q: Ondersteunt Aspose.GIS 3D‑coördinaten voor MultiLineString?**  
-A: Ja, je kunt een Z‑waarde toevoegen met `AddPoint(x, y, z);` en de geometry wordt opgeslagen als 3‑dimensionaal.
+### Ondersteunt Aspose.GIS 3D‑coördinaten voor MultiLineString?
+Ja, je kunt een Z‑waarde toevoegen met `AddPoint(x, y, z);` en de geometry wordt opgeslagen als 3‑dimensionaal.
 
 ---
 

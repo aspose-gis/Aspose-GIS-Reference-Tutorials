@@ -194,8 +194,6 @@ A: Có. Sau khi xuất sang GeoJSON hoặc Shapefile, bạn có thể tải file
 **Q: Tôi có thể hỏi trợ giúp hoặc thảo luận các thực tiễn tốt nhất ở đâu?**  
 A: Tham gia cộng đồng tại [diễn đàn Aspose.GIS](https://forum.aspose.com/c/gis/33) để chia sẻ ý tưởng, đặt câu hỏi và học hỏi từ các nhà phát triển khác.
 
-## Các câu hỏi thường gặp bổ sung
-
 **Q: Làm sao để xuất geometry collection sang GeoJSON?**  
 A: Gọi `collection.Export("output.geojson", ExportFormat.GeoJson)`. Lệnh này tạo ra một file có thể được render trực tiếp trong trình duyệt bằng các thư viện bản đồ JavaScript.
 

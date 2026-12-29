@@ -169,29 +169,29 @@ Console.WriteLine(readOnlyLine.AsText()); // LINESTRING (1 1, 2 2)
 
 ## 常見問答
 
-**Q:** Aspose.GIS 是否相容於其他 .NET 函式庫？  
+**Q: Aspose.GIS 是否相容於其他 .NET 函式庫？**  
 **A:** 是的，Aspose.GIS 可順利整合流行的 .NET GIS 函式庫，如 NetTopologySuite 與 SharpMap。
 
-**Q:** 我可以在購買前試用 Aspose.GIS 嗎？  
+**Q: 我可以在購買前試用 Aspose.GIS 嗎？**  
 **A:** 當然！您可從 [releases page](https://releases.aspose.com/) 取得免費試用版，探索其功能。
 
-**Q:** 如何取得 Aspose.GIS 的支援？  
+**Q: 如何取得 Aspose.GIS 的支援？**  
 **A:** 請前往 [Aspose.GIS forum](https://forum.aspose.com/c/gis/33) 獲得社群協助與官方支援。
 
-**Q:** 是否提供臨時授權供評估使用？  
+**Q: 是否提供臨時授權供評估使用？**  
 **A:** 是的，可透過 [Aspose.GIS purchase page](https://purchase.aspose.com/temporary-license/) 申請臨時授權。
 
-**Q:** 我可以直接購買 Aspose.GIS 嗎？  
+**Q: 我可以直接購買 Aspose.GIS 嗎？**  
 **A:** 當然！請使用 [purchase page](https://purchase.aspose.com/buy) 取得符合需求的授權。
-
 ### 其他快速問答
-**Q:** 如果在未呼叫 `ToEditable()` 的情況下嘗試將點新增至唯讀幾何，會發生什麼？  
+
+**Q: 如果在未呼叫 `ToEditable()` 的情況下嘗試將點新增至唯讀幾何，會發生什麼？**  
 **A:** 會拋出 `InvalidOperationException`，因為該幾何是不可變的。
 
-**Q:** 我可以在特定位置插入點，而不是在末端嗎？  
+**Q: 我可以在特定位置插入點，而不是在末端嗎？**  
 **A:** 可以，使用重載 `AddPoint(int index, double x, double y)` 於指定索引插入。
 
-**Q:** `ToEditable()` 會建立幾何的深層拷貝嗎？  
+**Q: `ToEditable()` 會建立幾何的深層拷貝嗎？**  
 **A:** 它會建立共享相同座標資料的可變副本；對可編輯副本的變更不會影響原始資料。
 
 ## 結論

@@ -195,15 +195,14 @@ Tijdelijke licenties kunnen worden verkregen via de [purchase page](https://purc
 ### Waar kan ik hulp of ondersteuning vinden voor Aspose.GIS voor .NET?
 Je kunt het Aspose.GIS [forum](https://forum.aspose.com/c/gis/33) bezoeken voor vragen, discussies of ondersteuningsbehoeften.
 
-## Veelgestelde vragen
-**Q: Heeft het beperken van precisie invloed op het originele shapefile?**  
-A: Nee. Precisie wordt alleen toegepast bij het lezen van de geometrie; het bronbestand blijft ongewijzigd.  
+### Heeft het beperken van precisie invloed op het originele shapefile?
+Nee. Precisie wordt alleen toegepast bij het lezen van de geometrie; het bronbestand blijft ongewijzigd.  
 
-**Q: Kan ik een ander precisiemodel gebruiken voor X‑ en Y‑coördinaten?**  
-A: Aspose.GIS past momenteel hetzelfde `XYPrecisionModel` toe op beide assen.  
+### Kan ik een ander precisiemodel gebruiken voor X‑ en Y‑coördinaten?
+Aspose.GIS past momenteel hetzelfde `XYPrecisionModel` toe op beide assen.  
 
-**Q: Is het mogelijk om een aangepaste afrondingsfunctie in te stellen?**  
-A: De API ondersteunt alleen de ingebouwde `PrecisionModel.Rounding(int)`‑methode. Voor aangepaste logica moet je de coördinaten na het lezen post‑processen.
+### Is het mogelijk om een aangepaste afrondingsfunctie in te stellen?
+De API ondersteunt alleen de ingebouwde `PrecisionModel.Rounding(int)`‑methode. Voor aangepaste logica moet je de coördinaten na het lezen post‑processen.
 
 ---
 

@@ -170,22 +170,20 @@ Sì, puoi esplorare le funzionalità di Aspose.GIS ottenendo una prova gratuita 
 ### Come posso acquistare una licenza per Aspose.GIS?
 Per acquistare una licenza, visita la **[pagina di acquisto](https://purchase.aspose.com/buy)**.
 
-## Domande frequenti (aggiuntive)
+### Cosa succede se provo ad aggiungere una geometria con un SRS diverso?
+Aspose.GIS lancia una `GisException`. Devi riproiettare la geometria o assicurarti che condivida il SRS del layer.
 
-**D: Cosa succede se provo ad aggiungere una geometria con un SRS diverso?**  
-R: Aspose.GIS lancia una `GisException`. Devi riproiettare la geometria o assicurarti che condivida il SRS del layer.
+### Posso cambiare il SRS di un layer esistente?
+Sì, puoi creare un nuovo layer con il SRS desiderato e copiare le feature, riproiettandole se necessario.
 
-**D: Posso cambiare il SRS di un layer esistente?**  
-R: Sì, puoi creare un nuovo layer con il SRS desiderato e copiare le feature, riproiettandole se necessario.
+### È possibile lavorare con coordinate 3D?
+Aspose.GIS supporta le coordinate Z; basta usare i costruttori di geometria che accettano un valore Z.
 
-**D: È possibile lavorare con coordinate 3D?**  
-R: Aspose.GIS supporta le coordinate Z; basta usare i costruttori di geometria che accettano un valore Z.
+### La libreria gestisce automaticamente le trasformazioni di datum?
+Quando reproietti le geometrie usando `Geometry.Transform`, Aspose.GIS esegue lo spostamento di datum necessario.
 
-**D: La libreria gestisce automaticamente le trasformazioni di datum?**  
-R: Quando reproietti le geometrie usando `Geometry.Transform`, Aspose.GIS esegue lo spostamento di datum necessario.
-
-**D: Quali versioni di .NET sono testate ufficialmente?**  
-R: La libreria è testata con .NET Framework 4.5+, .NET Core 3.1+, e .NET 5/6/7.
+### Quali versioni di .NET sono testate ufficialmente?
+La libreria è testata con .NET Framework 4.5+, .NET Core 3.1+, e .NET 5/6/7.
 
 ## Conclusione
 Ora sai **come creare un layer vettoriale** con un sistema di riferimento spaziale personalizzato usando Aspose.GIS per .NET. Impostando il SRS corretto, gestendo le geometrie in modo coerente e verificando i metadati del layer, puoi costruire applicazioni GIS robuste che interoperano con qualsiasi software GIS standard.

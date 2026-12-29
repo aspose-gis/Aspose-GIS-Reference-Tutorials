@@ -172,22 +172,20 @@ Aspose.GIS for .NET 專為 .NET 應用程式設計。然而，Aspose 亦提供 J
 ### 我在哪裡可以找到 Aspose.GIS for .NET 的完整文件？
 您可參考 [documentation](https://reference.aspose.com/gis/net/) 取得關於使用 Aspose.GIS API 與功能的詳細資訊。
 
-## 常見問題
+### 如果我的圖層使用不同的欄位名稱作為唯一識別碼呢？
+將 `GetValue<int>("OBJECTID")` 中的 `"OBJECTID"` 替換為實際的欄位名稱（例如 `"FID"` 或 `"ID"`）。
 
-**Q: 如果我的圖層使用不同的欄位名稱作為唯一識別碼呢？**  
-A: 將 `GetValue<int>("OBJECTID")` 中的 `"OBJECTID"` 替換為實際的欄位名稱（例如 `"FID"` 或 `"ID"`）。
+### 是否可以將 ObjectID 值寫回其他檔案？
+可以，在取得 ID 後，您可建立新的 `Feature` 集合或使用標準 .NET I/O 匯出為 CSV。
 
-**Q: 是否可以將 ObjectID 值寫回其他檔案？**  
-A: 可以，在取得 ID 後，您可建立新的 `Feature` 集合或使用標準 .NET I/O 匯出為 CSV。
+### Aspose.GIS 是否支援從 shapefile 讀取 ObjectID？
+當然。使用 `Drivers.Shapefile` 取代 `Drivers.FileGdb`，相同的 `GetValue<int>("OBJECTID")` 方式即可使用。
 
-**Q: Aspose.GIS 是否支援從 shapefile 讀取 ObjectID？**  
-A: 當然。使用 `Drivers.Shapefile` 取代 `Drivers.FileGdb`，相同的 `GetValue<int>("OBJECTID")` 方式即可使用。
+### 如何處理受密碼保護的 File GDB？
+在開啟資料集時提供密碼：`Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`。
 
-**Q: 如何處理受密碼保護的 File GDB？**  
-A: 在開啟資料集時提供密碼：`Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`。
-
-**Q: 我可以在 Linux 上執行此程式碼嗎？**  
-A: 可以，Aspose.GIS for .NET 為跨平台，支援在 Linux 上使用 .NET Core/5+ 執行。
+### 我可以在 Linux 上執行此程式碼嗎？
+可以，Aspose.GIS for .NET 為跨平台，支援在 Linux 上使用 .NET Core/5+ 執行。
 
 ---
 

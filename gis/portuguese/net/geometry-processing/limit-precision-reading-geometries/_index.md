@@ -186,24 +186,27 @@ Gerenciar a precisão ao ler geometrias é um aspecto crucial da manipulação d
 ## Perguntas frequentes
 ### Posso usar Aspose.GIS para .NET com outros frameworks .NET como .NET Core ou .NET Standard?
 Sim, Aspose.GIS para .NET é compatível com vários frameworks .NET, incluindo .NET Core e .NET Standard.  
+
 ### Existe uma versão de avaliação disponível para Aspose.GIS para .NET?
 Sim, você pode obter uma versão de avaliação gratuita na [releases page](https://releases.aspose.com/).  
+
 ### Onde posso encontrar documentação abrangente para Aspose.GIS para .NET?
 Você pode consultar a [documentation](https://reference.aspose.com/gis/net/) para informações detalhadas e exemplos.  
+
 ### Como posso obter licenças temporárias para Aspose.GIS para .NET?
 Licenças temporárias podem ser adquiridas na [purchase page](https://purchase.aspose.com/temporary-license/) para Aspose.GIS.  
+
 ### Onde posso buscar assistência ou suporte para Aspose.GIS para .NET?
 Você pode visitar o [forum](https://forum.aspose.com/c/gis/33) da Aspose.GIS para dúvidas, discussões ou necessidades de suporte.
 
-## Perguntas frequentes
-**Q: Limitar a precisão afeta o shapefile original?**  
-A: Não. A precisão é aplicada apenas ao ler a geometria; o arquivo fonte permanece inalterado.  
+### Limitar a precisão afeta o shapefile original?
+Não. A precisão é aplicada apenas ao ler a geometria; o arquivo fonte permanece inalterado.  
 
-**Q: Posso usar um modelo de precisão diferente para as coordenadas X e Y?**  
-A: Atualmente, a Aspose.GIS aplica o mesmo `XYPrecisionModel` a ambos os eixos.  
+### Posso usar um modelo de precisão diferente para as coordenadas X e Y?
+Atualmente, a Aspose.GIS aplica o mesmo `XYPrecisionModel` a ambos os eixos.  
 
-**Q: É possível definir uma função de arredondamento personalizada?**  
-A: A API suporta apenas o método interno `PrecisionModel.Rounding(int)`. Para lógica personalizada, você precisaria pós‑processar as coordenadas após a leitura.
+### É possível definir uma função de arredondamento personalizada?
+A API suporta apenas o método interno `PrecisionModel.Rounding(int)`. Para lógica personalizada, você precisaria pós‑processar as coordenadas após a leitura.
 
 ---
 

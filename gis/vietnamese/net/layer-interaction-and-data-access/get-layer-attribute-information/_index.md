@@ -188,8 +188,6 @@ A: Có, bạn có thể tham gia cộng đồng tại [Aspose.GIS Forum](https:/
 **Q: Tôi có thể thử Aspose.GIS trước khi mua giấy phép không?**  
 A: Tất nhiên! Lấy [free trial here](https://releases.aspose.com/) và khám phá đầy đủ khả năng của Aspose.GIS.
 
-## Câu hỏi thường gặp bổ sung
-
 **Q: Đoạn mã này có hoạt động với .NET Core hoặc .NET 5+ không?**  
 A: Có, cùng một API hoạt động trên .NET Framework, .NET Core và .NET 5/6.
 

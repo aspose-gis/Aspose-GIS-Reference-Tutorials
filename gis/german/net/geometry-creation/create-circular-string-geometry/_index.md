@@ -182,22 +182,20 @@ Natürlich! Eine temporäre Evaluierungslizenz ist **[hier](https://purchase.asp
 ### Wie füge ich komplexere Geometrien (z. B. MultiLineString) zum selben Layer hinzu?
 Erstellen Sie das passende Geometrie‑Objekt (z. B. `MultiLineString`), füllen Sie es mit einzelnen `LineString`‑Objekten, weisen Sie es `feature.Geometry` zu und fügen Sie das Feature genauso hinzu wie beim Circular String.
 
-## FAQ (Kurzreferenz)
+### Wie erstelle ich create vector layer programmgesteuert?
+Rufen Sie `VectorLayer.Create(path, Drivers.Shapefile)` (oder einen anderen Treiber) innerhalb eines `using`‑Blocks auf.
 
-**Q:** Wie erstelle ich **create vector layer** programmgesteuert?  
-**A:** Rufen Sie `VectorLayer.Create(path, Drivers.Shapefile)` (oder einen anderen Treiber) innerhalb eines `using`‑Blocks auf.
+### Welche Methode fügt Punkte zu einem Circular String hinzu?
+Verwenden Sie `circularString.AddPoint(x, y)` für jede Koordinate.
 
-**Q:** Welche Methode fügt Punkte zu einem Circular String hinzu?  
-**A:** Verwenden Sie `circularString.AddPoint(x, y)` für jede Koordinate.
+### Kann ich mehrere Geometrien im selben Layer speichern?
+Ja, erstellen Sie für jede Geometrie ein neues Feature und fügen Sie es mit `layer.Add(feature)` hinzu.
 
-**Q:** Kann ich mehrere Geometrien im selben Layer speichern?  
-**A:** Ja, erstellen Sie für jede Geometrie ein neues Feature und fügen Sie es mit `layer.Add(feature)` hinzu.
+### Was soll ich tun, wenn das Shapefile nicht erstellt wird?
+Überprüfen Sie, ob das Ausgabeverzeichnis existiert, Sie Schreibrechte haben und der Treiber (`Drivers.Shapefile`) korrekt referenziert ist.
 
-**Q:** Was soll ich tun, wenn das Shapefile nicht erstellt wird?  
-**A:** Überprüfen Sie, ob das Ausgabeverzeichnis existiert, Sie Schreibrechte haben und der Treiber (`Drivers.Shapefile`) korrekt referenziert ist.
-
-**Q:** Wird für das Evaluierungs‑Build eine Lizenz benötigt?  
-**A:** Eine temporäre Lizenz reicht für Entwicklung und Tests aus; für den Produktionseinsatz ist eine Volllizenz erforderlich.
+### Wird für das Evaluierungs‑Build eine Lizenz benötigt?
+Eine temporäre Lizenz reicht für Entwicklung und Tests aus; für den Produktionseinsatz ist eine Volllizenz erforderlich.
 
 ## Fazit
 Durch das Befolgen dieser Schritte wissen Sie jetzt **wie man ein Shapefile** erstellt und es mit einer **Circular String**‑Geometrie mithilfe von Aspose.GIS für .NET anreichert. Diese Grundlage ermöglicht es Ihnen, umfangreichere GIS‑Lösungen zu entwickeln – egal, ob Sie Verkehrsnetze kartieren, Umweltdaten visualisieren oder benutzerdefinierte räumliche Analyse‑Tools erstellen.

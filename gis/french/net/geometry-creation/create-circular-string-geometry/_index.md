@@ -183,22 +183,20 @@ Certainement ! Une licence d’évaluation temporaire est disponible **[here](
 ### Comment ajouter des géométries plus complexes (p. ex., MultiLineString) à la même couche ?
 Créez l’objet géométrique approprié (p. ex., `MultiLineString`), remplissez‑le avec des objets `LineString` individuels, assignez‑le à `feature.Geometry`, puis ajoutez l’entité de la même manière que nous l’avons fait avec la chaîne circulaire.
 
-## FAQ (référence rapide)
+### Comment créer une couche vectorielle programmatique ?
+Appelez `VectorLayer.Create(path, Drivers.Shapefile)` (ou un autre pilote) à l’intérieur d’un bloc `using`.
 
-**Q:** Comment créer une **couche vectorielle** programmatique ?  
-**A:** Appelez `VectorLayer.Create(path, Drivers.Shapefile)` (ou un autre pilote) à l’intérieur d’un bloc `using`.
+### Quelle méthode ajoute des points à une chaîne circulaire ?
+Utilisez `circularString.AddPoint(x, y)` pour chaque coordonnée.
 
-**Q:** Quelle méthode ajoute des points à une chaîne circulaire ?  
-**A:** Utilisez `circularString.AddPoint(x, y)` pour chaque coordonnée.
+### Puis‑je stocker plusieurs géométries dans la même couche ?
+Oui, créez une nouvelle entité pour chaque géométrie et ajoutez‑la avec `layer.Add(feature)`.
 
-**Q:** Puis‑je stocker plusieurs géométries dans la même couche ?  
-**A:** Oui, créez une nouvelle entité pour chaque géométrie et ajoutez‑la avec `layer.Add(feature)`.
+### Que faire si le Shapefile n’est pas créé ?
+Vérifiez que le répertoire de sortie existe, que vous avez les permissions d’écriture, et que le pilote (`Drivers.Shapefile`) est correctement référencé.
 
-**Q:** Que faire si le Shapefile n’est pas créé ?  
-**A:** Vérifiez que le répertoire de sortie existe, que vous avez les permissions d’écriture, et que le pilote (`Drivers.Shapefile`) est correctement référencé.
-
-**Q:** Une licence est‑elle requise pour la version d’évaluation ?  
-**A:** Une licence temporaire suffit pour le développement et les tests ; une licence complète est nécessaire pour les déploiements en production.
+### Une licence est‑elle requise pour la version d’évaluation ?
+Une licence temporaire suffit pour le développement et les tests ; une licence complète est nécessaire pour les déploiements en production.
 
 ## Conclusion
 En suivant ces étapes, vous savez maintenant **comment créer des objets shapefile** et les enrichir avec une géométrie **circular string** en utilisant Aspose.GIS pour .NET. Cette base vous permet de créer des solutions SIG plus riches — que vous cartographiiez des réseaux de transport, visualisiez des données environnementales ou développiez des outils d’analyse spatiale personnalisés.

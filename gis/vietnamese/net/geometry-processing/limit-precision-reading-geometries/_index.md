@@ -179,24 +179,27 @@ Quản lý độ chính xác khi đọc hình học là một khía cạnh quan 
 ## Câu hỏi thường gặp
 ### Tôi có thể sử dụng Aspose.GIS cho .NET với các framework .NET khác như .NET Core hoặc .NET Standard không?
 Có, Aspose.GIS cho .NET tương thích với nhiều framework .NET, bao gồm .NET Core và .NET Standard.  
+
 ### Có phiên bản dùng thử cho Aspose.GIS cho .NET không?
 Có, bạn có thể lấy phiên bản dùng thử miễn phí từ [trang releases](https://releases.aspose.com/).  
+
 ### Tôi có thể tìm tài liệu đầy đủ cho Aspose.GIS cho .NET ở đâu?
 Bạn có thể tham khảo [tài liệu](https://reference.aspose.com/gis/net/) để biết thông tin chi tiết và các ví dụ.  
+
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.GIS cho .NET?
 Giấy phép tạm thời có thể được mua từ [trang mua hàng](https://purchase.aspose.com/temporary-license/) cho Aspose.GIS.  
+
 ### Tôi có thể tìm trợ giúp hoặc hỗ trợ cho Aspose.GIS cho .NET ở đâu?
 Bạn có thể truy cập diễn đàn Aspose.GIS [forum](https://forum.aspose.com/c/gis/33) để đặt câu hỏi, thảo luận hoặc yêu cầu hỗ trợ.
 
-## Câu hỏi thường gặp
-**Q: Việc giới hạn độ chính xác có ảnh hưởng đến shapefile gốc không?**  
-A: Không. Độ chính xác chỉ được áp dụng khi đọc hình học; tệp nguồn vẫn không thay đổi.  
+### Việc giới hạn độ chính xác có ảnh hưởng đến shapefile gốc không?
+Không. Độ chính xác chỉ được áp dụng khi đọc hình học; tệp nguồn vẫn không thay đổi.  
 
-**Q: Tôi có thể sử dụng mô hình độ chính xác khác cho các tọa độ X và Y không?**  
-A: Aspose.GIS hiện đang áp dụng cùng một `XYPrecisionModel` cho cả hai trục.  
+### Tôi có thể sử dụng mô hình độ chính xác khác cho các tọa độ X và Y không?
+Aspose.GIS hiện đang áp dụng cùng một `XYPrecisionModel` cho cả hai trục.  
 
-**Q: Có thể thiết lập hàm làm tròn tùy chỉnh không?**  
-A: API chỉ hỗ trợ phương thức tích hợp sẵn `PrecisionModel.Rounding(int)`. Đối với logic tùy chỉnh, bạn sẽ cần xử lý hậu kỳ các tọa độ sau khi đọc.
+### Có thể thiết lập hàm làm tròn tùy chỉnh không?
+API chỉ hỗ trợ phương thức tích hợp sẵn `PrecisionModel.Rounding(int)`. Đối với logic tùy chỉnh, bạn sẽ cần xử lý hậu kỳ các tọa độ sau khi đọc.
 
 ---
 

@@ -193,16 +193,14 @@ R : Oui. Après l’exportation en GeoJSON ou Shapefile, vous pouvez charger l
 **Q : Où puis‑je demander de l’aide ou discuter des meilleures pratiques ?**  
 R : Rejoignez la communauté sur le [Aspose.GIS forum](https://forum.aspose.com/c/gis/33) pour partager des idées, poser des questions et apprendre des autres développeurs.
 
-## Questions fréquentes supplémentaires
+**Q: Comment exporter une collection de géométrie vers GeoJSON ?**  
+R: Appelez `collection.Export("output.geojson", ExportFormat.GeoJson)`. Cela produit un fichier qui peut être rendu directement dans les navigateurs avec des bibliothèques de cartographie JavaScript.
 
-**Q : Comment exporter une collection de géométrie vers GeoJSON ?**  
-R : Appelez `collection.Export("output.geojson", ExportFormat.GeoJson)`. Cela produit un fichier qui peut être rendu directement dans les navigateurs avec des bibliothèques de cartographie JavaScript.
+**Q: Puis‑je ajouter d’autres types de géométrie, comme des polygones, à la même collection ?**  
+R: Oui. `GeometryCollection` accepte tout objet dérivé de `Geometry`, vous pouvez donc mélanger points, lignes, polygones et même des collections imbriquées.
 
-**Q : Puis‑je ajouter d’autres types de géométrie, comme des polygones, à la même collection ?**  
-R : Oui. `GeometryCollection` accepte tout objet dérivé de `Geometry`, vous pouvez donc mélanger points, lignes, polygones et même des collections imbriquées.
-
-**Q : Ai‑je besoin d’une licence pour exécuter le code d’exemple ?**  
-R : Un essai gratuit suffit pour le développement et les tests, mais une licence commerciale est requise pour les déploiements en production.
+**Q: Ai‑je besoin d’une licence pour exécuter le code d’exemple ?**  
+R: Un essai gratuit suffit pour le développement et les tests, mais une licence commerciale est requise pour les déploiements en production.
 
 ## Pourquoi c’est important : combiner plusieurs géométries efficacement
 

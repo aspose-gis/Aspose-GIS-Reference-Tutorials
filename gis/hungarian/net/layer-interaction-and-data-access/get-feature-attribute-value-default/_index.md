@@ -194,14 +194,13 @@ Igen, az Aspose.GIS ingyenes próba verzióval is kipróbálható. Töltse le [i
 ### Hogyan szerezhetek ideiglenes licencet teszteléshez?
 Ideiglenes licencekért látogasson el [ide](https://purchase.aspose.com/temporary-license/).
 
-## További GYIK
-**K: Mi történik, ha a `GetValueOrDefault`-ot egy nem létező attribútumra hívom?**  
-A: A metódus `ArgumentException`-t dob. Mindig ellenőrizze az attribútum nevét a `feature.HasAttribute("name")` metódussal először.
+### Mi történik, ha a `GetValueOrDefault`-ot egy nem létező attribútumra hívom?
+A metódus `ArgumentException`-t dob. Mindig ellenőrizze az attribútum nevét a `feature.HasAttribute("name")` metódussal először.
 
-**K: Módosíthatom az alapértelmezett értéket a réteg létrehozása után?**  
+### Módosíthatom az alapértelmezett értéket a réteg létrehozása után?
 Igen – módosítsa az `attribute.DefaultValue`-t, majd hívja meg a `layer.UpdateAttribute(attribute)`-t a változás mentéséhez.
 
-**K: Támogatja az Aspose.GIS az attribútumértékek tömeges frissítését?**  
+### Támogatja az Aspose.GIS az attribútumértékek tömeges frissítését?
 Igen – iterálhat egy funkciógyűjteményen, és minden funkción meghívhatja a `SetValue`-t; nagy adatállományok esetén használja a `FeatureCursor` API-t a teljesítmény javítása érdekében.
 
 ## Összegzés

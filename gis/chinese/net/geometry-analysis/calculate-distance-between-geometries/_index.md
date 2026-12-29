@@ -189,22 +189,20 @@ Aspose.GIS for .NET 提供与其他 GIS 库的互操作性，允许您利用额�
 ### Aspose.GIS for .NET 用户是否可以获得技术支持？
 是的，Aspose.GIS for .NET 用户可以通过 Aspose [forums](https://forum.aspose.com/c/gis/33) 获取技术支持。
 
-## 常见问答
+### `GetDistanceTo` 返回的距离有多准确？
+该方法使用双精度算术并遵循 OGC Simple Features Specification，针对典型平面坐标提供亚米级精度。
 
-**Q: `GetDistanceTo` 返回的距离有多准确？**  
-A: 该方法使用双精度算术并遵循 OGC Simple Features Specification，针对典型平面坐标提供亚米级精度。
+### 我可以计算 `Point` 与 `Polygon` 之间的距离吗？
+可以——只需调用 `point.GetDistanceTo(polygon)`（或反向调用），Aspose.GIS 将返回点到多边形边缘的最短距离。
 
-**Q: 我可以计算 `Point` 与 `Polygon` 之间的距离吗？**  
-A: 可以——只需调用 `point.GetDistanceTo(polygon)`（或反向调用），Aspose.GIS 将返回点到多边形边缘的最短距离。
+### API 是否支持批量距离计算？
+虽然没有单独的批量方法，但您可以遍历几何体集合并高效地重复使用 `GetDistanceTo` 调用。
 
-**Q: API 是否支持批量距离计算？**  
-A: 虽然没有单独的批量方法，但您可以遍历几何体集合并高效地重复使用 `GetDistanceTo` 调用。
+### 如果几何体相交会怎样？
+方法返回 `0.0`，因为相交几何体之间的最短距离为零。
 
-**Q: 如果几何体相交会怎样？**  
-A: 方法返回 `0.0`，因为相交几何体之间的最短距离为零。
-
-**Q: 有办法获取每个几何体上的最近点吗？**  
-A: 有——使用 `Geometry.GetNearestPoints(Geometry other)`，它返回一个元组，包含两几何体上的最近点。
+### 有办法获取每个几何体上的最近点吗？
+有——使用 `Geometry.GetNearestPoints(Geometry other)`，它返回一个元组，包含两几何体上的最近点。
 
 ## 结论
 在任何基于 GIS 的 .NET 应用程序中，计算几何体之间的距离都是基础操作。通过上述步骤，您现在已经掌握了 **如何使用 Aspose.GIS 计算距离**，了解了 **如何使用 Aspose** 创建和操作几何体，并通过单一方法调用检索 **几何体之间的距离**。尝试不同的形状、坐标系统和更大的数据集，看看此功能如何为您的下一个空间分析项目提供动力。

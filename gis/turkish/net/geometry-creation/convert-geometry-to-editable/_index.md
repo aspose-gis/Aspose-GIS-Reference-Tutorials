@@ -186,8 +186,8 @@ A: Evet, geçici bir lisans [Aspose.GIS purchase page](https://purchase.aspose.c
 
 **Q: Aspose.GIS'i doğrudan satın alabilir miyim?**  
 A: Kesinlikle! İhtiyacınıza uygun bir lisans edinmek için [purchase page](https://purchase.aspose.com/buy) adresini kullanın.
-
 ### Ek hızlı SSS
+
 **Q: `ToEditable()` çağırmadan yalnızca‑okunur bir geometriye nokta eklemeye çalışırsam ne olur?**  
 A: Geometri değiştirilemez olduğundan bir `InvalidOperationException` fırlatılır.
 

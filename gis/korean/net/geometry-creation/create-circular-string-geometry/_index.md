@@ -181,22 +181,20 @@ using (VectorLayer layer = VectorLayer.Create(path, Drivers.Shapefile))
 ### 동일한 레이어에 더 복잡한 기하학(예: MultiLineString)을 추가하려면 어떻게 해야 하나요?
 적절한 기하학 객체(예: `MultiLineString`)를 생성하고 개별 `LineString` 객체로 채운 뒤, `feature.Geometry`에 할당하고 원형 문자열과 동일하게 피처를 추가합니다.
 
-## FAQ (빠른 참고)
+### 프로그래밍 방식으로 create vector layer를 어떻게 만들나요?
+`using` 블록 안에서 `VectorLayer.Create(path, Drivers.Shapefile)`(또는 다른 드라이버)를 호출합니다.
 
-**Q:** 프로그래밍 방식으로 **create vector layer**를 어떻게 만들나요?  
-**A:** `using` 블록 안에서 `VectorLayer.Create(path, Drivers.Shapefile)`(또는 다른 드라이버)를 호출합니다.
+### 원형 문자열에 점을 추가하는 메서드는 무엇인가요?
+각 좌표에 대해 `circularString.AddPoint(x, y)`를 사용합니다.
 
-**Q:** 원형 문자열에 점을 추가하는 메서드는 무엇인가요?  
-**A:** 각 좌표에 대해 `circularString.AddPoint(x, y)`를 사용합니다.
+### 동일한 레이어에 여러 기하학을 저장할 수 있나요?
+예, 각 기하학마다 새 피처를 구성하고 `layer.Add(feature)`로 추가합니다.
 
-**Q:** 동일한 레이어에 여러 기하학을 저장할 수 있나요?  
-**A:** 예, 각 기하학마다 새 피처를 구성하고 `layer.Add(feature)`로 추가합니다.
+### Shapefile이 생성되지 않으면 어떻게 해야 하나요?
+출력 디렉터리가 존재하고 쓰기 권한이 있으며, 드라이버(`Drivers.Shapefile`)가 올바르게 참조되는지 확인하십시오.
 
-**Q:** Shapefile이 생성되지 않으면 어떻게 해야 하나요?  
-**A:** 출력 디렉터리가 존재하고 쓰기 권한이 있으며, 드라이버(`Drivers.Shapefile`)가 올바르게 참조되는지 확인하십시오.
-
-**Q:** 평가 빌드에 라이선스가 필요합니까?  
-**A:** 개발 및 테스트에는 임시 라이선스로 충분하며, 프로덕션 배포에는 정식 라이선스가 필요합니다.
+### 평가 빌드에 라이선스가 필요합니까?
+개발 및 테스트에는 임시 라이선스로 충분하며, 프로덕션 배포에는 정식 라이선스가 필요합니다.
 
 ## 결론
 이 단계들을 따라 하면 Aspose.GIS for .NET을 사용하여 **shapefile** 객체를 만들고 **원형 문자열** 기하학으로 풍부하게 할 수 있다는 것을 알게 됩니다. 이 기반을 통해 교통망 매핑, 환경 데이터 시각화, 맞춤형 공간 분석 도구 개발 등 보다 풍부한 GIS 솔루션을 구축할 수 있습니다.

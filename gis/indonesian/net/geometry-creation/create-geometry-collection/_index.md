@@ -194,8 +194,6 @@ A: Ya. Setelah mengekspor ke GeoJSON atau Shapefile, Anda dapat memuat file ters
 **Q: Di mana saya dapat meminta bantuan atau mendiskusikan praktik terbaik?**  
 A: Bergabunglah dengan komunitas di [forum Aspose.GIS](https://forum.aspose.com/c/gis/33) untuk berbagi ide, mengajukan pertanyaan, dan belajar dari pengembang lain.
 
-## Pertanyaan tambahan yang sering diajukan
-
 **Q: Bagaimana cara mengekspor koleksi geometri ke GeoJSON?**  
 A: Panggil `collection.Export("output.geojson", ExportFormat.GeoJson)`. Ini menghasilkan file yang dapat dirender langsung di browser dengan pustaka pemetaan JavaScript.
 

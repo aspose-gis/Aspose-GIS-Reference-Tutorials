@@ -194,8 +194,6 @@ Koleksiyonu belleğe yükleyin ve `Export` metodunu çağırarak çıktı format
 **S: Yardım almak veya en iyi uygulamaları tartışmak için nereden ulaşabilirim?**  
 **C:** Fikirlerinizi paylaşmak, soru sormak ve diğer geliştiricilerden öğrenmek için [Aspose.GIS forumuna](https://forum.aspose.com/c/gis/33) katılın.
 
-## Ek sıkça sorulan sorular
-
 **S: Geometri koleksiyonunu GeoJSON olarak nasıl dışa aktarırım?**  
 **C:** `collection.Export("output.geojson", ExportFormat.GeoJson)` çağrısını yapın. Bu, tarayıcılarda JavaScript harita kütüphaneleriyle doğrudan render edilebilen bir dosya üretir.
 

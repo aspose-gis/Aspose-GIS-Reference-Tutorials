@@ -175,22 +175,20 @@ Igen, ideiglenes licencet szerezhet az Aspose weboldaláról tesztelési és ér
 ### Hol találhatok átfogó dokumentációt az Aspose.GIS for .NET‑hez?
 A részletes információkért az Aspose.GIS API‑k és funkciók használatáról tekintse meg a [dokumentációt](https://reference.aspose.com/gis/net/).
 
-## Gyakran feltett kérdések
+### Mi van, ha a rétegem más mezőnevet használ az egyedi azonosítóhoz?
+Cserélje le a `"OBJECTID"`‑t a `GetValue<int>("OBJECTID")`‑ben a tényleges mezőnévre (pl. `"FID"` vagy `"ID"`).
 
-**Q: Mi van, ha a rétegem más mezőnevet használ az egyedi azonosítóhoz?**  
-A: Cserélje le a `"OBJECTID"`‑t a `GetValue<int>("OBJECTID")`‑ben a tényleges mezőnévre (pl. `"FID"` vagy `"ID"`).
+### Lehetőség van az ObjectID értékeket egy másik fájlba írni?
+Igen, a lekért azonosítók után létrehozhat egy új `Feature` gyűjteményt vagy exportálhat CSV‑be a szokásos .NET I/O‑val.
 
-**Q: Lehetőség van az ObjectID értékeket egy másik fájlba írni?**  
-A: Igen, a lekért azonosítók után létrehozhat egy új `Feature` gyűjteményt vagy exportálhat CSV‑be a szokásos .NET I/O‑val.
+### Az Aspose.GIS támogatja az ObjectID‑k olvasását shapefile‑okból is?
+Teljes mértékben. Használja a `Drivers.Shapefile`‑t a `Drivers.FileGdb` helyett, és ugyanaz a `GetValue<int>("OBJECTID")` minta működik.
 
-**Q: Az Aspose.GIS támogatja az ObjectID‑k olvasását shapefile‑okból is?**  
-A: Teljes mértékben. Használja a `Drivers.Shapefile`‑t a `Drivers.FileGdb` helyett, és ugyanaz a `GetValue<int>("OBJECTID")` minta működik.
+### Hogyan kezeljem a jelszóval védett File GDB‑t?
+Adja meg a jelszót az adatkészlet megnyitásakor: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
 
-**Q: Hogyan kezeljem a jelszóval védett File GDB‑t?**  
-A: Adja meg a jelszót az adatkészlet megnyitásakor: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
-
-**Q: Futtatható ez a kód Linuxon?**  
-A: Igen, az Aspose.GIS for .NET keresztplatformos, és Linuxon is működik .NET Core/5+ környezetben.
+### Futtatható ez a kód Linuxon?
+Igen, az Aspose.GIS for .NET keresztplatformos, és Linuxon is működik .NET Core/5+ környezetben.
 
 ---
 

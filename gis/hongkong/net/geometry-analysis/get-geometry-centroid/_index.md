@@ -183,21 +183,19 @@ A: 有，完整的 Aspose.GIS for .NET 文件說明可於 [documentation page](h
 ### Q: 我該如何尋求協助或參與 Aspose.GIS for .NET 的社群？
 A: 如有任何問題、支援需求或想參與社群，請前往 Aspose.GIS 專屬的 [forum](https://forum.aspose.com/c/gis/33)。
 
-## 常見問題
-
-**Q: 我可以計算 MultiPolygon 的質心嗎？**  
+### Q: 我可以計算 MultiPolygon 的質心嗎？
 A: 可以。對每個單獨的多邊形或對 `MultiPolygon` 物件呼叫 `GetCentroid()`；API 會返回合併形狀的質心。
 
-**Q: 質心計算是否考慮地球曲率？**  
+### Q: 質心計算是否考慮地球曲率？
 A: 內建的 `GetCentroid()` 於幾何的座標空間（平面）中運作。若處理測地資料，請先重新投影至適當的平面座標參考系（CRS），再計算質心。
 
-**Q: 有沒有辦法一次呼叫就取得 geometry collection 的質心？**  
+### Q: 有沒有辦法一次呼叫就取得 geometry collection 的質心？
 A: 您可以遍歷集合分別計算質心，或使用 `GeometryFactory` 合併幾何後，再對合併結果呼叫 `GetCentroid()`。
 
-**Q: 對於非常大的多邊形，質心的精確度如何？**  
+### Q: 對於非常大的多邊形，質心的精確度如何？
 A: 精確度取決於座標精度與投影。對於極大或複雜的多邊形，建議先簡化幾何以提升效能，同時保有可接受的精確度。
 
-**Q: 我可以將質心輸出格式化為 GeoJSON 嗎？**  
+### Q: 我可以將質心輸出格式化為 GeoJSON 嗎？
 A: 可以。取得 `IPoint` 後，您可使用 Aspose.GIS 的 `GeoJsonWriter` 或任意您選擇的 JSON 序列化工具進行序列化。
 
 ---

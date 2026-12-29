@@ -193,8 +193,6 @@ A: はい。GeoJSON または Shapefile にエクスポートした後、QGIS、
 **Q: サポートを求めたりベストプラクティスを議論したりするにはどこへ行けばよいですか？**  
 A: コミュニティは [Aspose.GIS forum](https://forum.aspose.com/c/gis/33) で参加できます。アイデアを共有し、質問し、他の開発者から学びましょう。
 
-## 追加のよくある質問
-
 **Q: ジオメトリコレクションを GeoJSON にエクスポートするにはどうすればよいですか？**  
 A: `collection.Export("output.geojson", ExportFormat.GeoJson)` を呼び出します。これにより、JavaScript マッピングライブラリを使用したブラウザで直接レンダリングできるファイルが生成されます。
 

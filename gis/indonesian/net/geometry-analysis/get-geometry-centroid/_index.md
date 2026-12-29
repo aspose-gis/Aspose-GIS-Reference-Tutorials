@@ -184,20 +184,19 @@ A: Ya, dokumentasi lengkap untuk Aspose.GIS untuk .NET tersedia di [halaman doku
 ### Q: Bagaimana saya dapat mencari bantuan atau berinteraksi dengan komunitas mengenai Aspose.GIS untuk .NET?
 A: Untuk pertanyaan, dukungan, atau keterlibatan komunitas, Anda dapat mengunjungi [forum](https://forum.aspose.com/c/gis/33) khusus Aspose.GIS.
 
-## Pertanyaan yang Sering Diajukan
-**Q: Bisakah saya menghitung centroid dari MultiPolygon?**  
+### Q: Bisakah saya menghitung centroid dari MultiPolygon?
 A: Ya. Panggil `GetCentroid()` pada setiap poligon individual atau pada objek `MultiPolygon`; API akan mengembalikan centroid dari bentuk gabungan.
 
-**Q: Apakah perhitungan centroid mempertimbangkan kelengkungan Bumi?**  
+### Q: Apakah perhitungan centroid mempertimbangkan kelengkungan Bumi?
 A: `GetCentroid()` bawaan bekerja dalam ruang koordinat geometri (planar). Untuk data geodetik, lakukan reproyeksi ke CRS planar yang sesuai sebelum menghitung centroid.
 
-**Q: Apakah ada cara untuk mendapatkan centroid dari koleksi geometri dalam satu panggilan?**  
+### Q: Apakah ada cara untuk mendapatkan centroid dari koleksi geometri dalam satu panggilan?
 A: Anda dapat mengiterasi koleksi dan menghitung centroid secara individual, atau menggunakan `GeometryFactory` untuk menggabungkan geometri dan kemudian memanggil `GetCentroid()` pada hasil yang digabungkan.
 
-**Q: Seberapa akurat centroid untuk poligon yang sangat besar?**  
+### Q: Seberapa akurat centroid untuk poligon yang sangat besar?
 A: Akurasi tergantung pada presisi koordinat dan proyeksi. Untuk poligon yang sangat besar atau kompleks, pertimbangkan untuk menyederhanakan geometri terlebih dahulu guna meningkatkan kinerja sambil mempertahankan akurasi yang dapat diterima.
 
-**Q: Bisakah saya memformat output centroid sebagai GeoJSON?**  
+### Q: Bisakah saya memformat output centroid sebagai GeoJSON?
 A: Ya. Setelah memperoleh `IPoint`, Anda dapat menyerialisasikannya menggunakan `GeoJsonWriter` milik Aspose.GIS atau serializer JSON apa pun yang Anda pilih.
 
 ---

@@ -184,21 +184,19 @@ A: Evet, Aspose.GIS for .NET için kapsamlı dokümantasyon [documentation page]
 ### Q: Aspose.GIS for .NET ile ilgili yardım nasıl alabilirim veya toplulukla nasıl etkileşime geçebilirim?
 A: Herhangi bir soru, destek veya topluluk etkileşimi için Aspose.GIS'e özel [forum](https://forum.aspose.com/c/gis/33) adresini ziyaret edebilirsiniz.
 
-## Sıkça sorulan sorular
-
-**Q: Bir MultiPolygon'un centroid'ini hesaplayabilir miyim?**  
+### Q: Bir MultiPolygon'un centroid'ini hesaplayabilir miyim?
 A: Evet. `GetCentroid()`'i her bir poligon üzerinde ya da `MultiPolygon` nesnesi üzerinde çağırın; API birleşik şeklin centroid'ini döndürecektir.
 
-**Q: Centroid hesabı Dünya'nın eğriliğini dikkate alıyor mu?**  
+### Q: Centroid hesabı Dünya'nın eğriliğini dikkate alıyor mu?
 A: Yerleşik `GetCentroid()` geometri (düzlemsel) koordinat uzayında çalışır. Jeodetik veriler için centroid'i hesaplamadan önce uygun bir düzlemsel CRS'ye yeniden projekte edin.
 
-**Q: Bir geometry collection'ın centroid'ini tek bir çağrıyla almanın bir yolu var mı?**  
+### Q: Bir geometry collection'ın centroid'ini tek bir çağrıyla almanın bir yolu var mı?
 A: Koleksiyonu döngüyle gezerek centroid'leri ayrı ayrı hesaplayabilir veya `GeometryFactory`'yi kullanarak geometrileri birleştirip ardından birleştirilmiş sonuç üzerinde `GetCentroid()` çağırabilirsiniz.
 
-**Q: Çok büyük poligonlar için centroid ne kadar doğrudur?**  
+### Q: Çok büyük poligonlar için centroid ne kadar doğrudur?
 A: Doğruluk, koordinat hassasiyeti ve projeksiyona bağlıdır. Aşırı büyük veya karmaşık poligonlar için, performansı artırmak ve kabul edilebilir doğruluğu korumak amacıyla önce geometrinin basitleştirilmesini düşünün.
 
-**Q: Centroid çıktısını GeoJSON olarak biçimlendirebilir miyim?**  
+### Q: Centroid çıktısını GeoJSON olarak biçimlendirebilir miyim?
 A: Evet. `IPoint` elde edildikten sonra, Aspose.GIS'in `GeoJsonWriter`'ını veya tercih ettiğiniz herhangi bir JSON serileştiricisini kullanarak serileştirebilirsiniz.
 
 ---

@@ -168,22 +168,20 @@ Aspose.GIS 支持 **20+** 种 GIS 格式，包括 Shapefile、GeoJSON、KML、GM
 ### 如何购买 Aspose.GIS 的许可证？
 要购买许可证，请访问 **[购买页面](https://purchase.aspose.com/buy)**。
 
-## 常见问题（补充）
+### 如果尝试添加具有不同 SRS 的几何对象会怎样？
+Aspose.GIS 会抛出 `GisException`。您必须重新投影该几何对象，或确保其使用与图层相同的 SRS。
 
-**Q:** 如果尝试添加具有不同 SRS 的几何对象会怎样？  
-**A:** Aspose.GIS 会抛出 `GisException`。您必须重新投影该几何对象，或确保其使用与图层相同的 SRS。
+### 我可以更改现有图层的 SRS 吗？
+可以，您可以创建一个具有所需 SRS 的新图层，并将要素复制过去，必要时进行重新投影。
 
-**Q:** 我可以更改现有图层的 SRS 吗？  
-**A:** 可以，您可以创建一个具有所需 SRS 的新图层，并将要素复制过去，必要时进行重新投影。
+### 能够处理 3D 坐标吗？
+Aspose.GIS 支持 Z 坐标；只需使用接受 Z 值的几何构造函数即可。
 
-**Q:** 能够处理 3D 坐标吗？  
-**A:** Aspose.GIS 支持 Z 坐标；只需使用接受 Z 值的几何构造函数即可。
+### 该库会自动处理基准面转换吗？
+当使用 `Geometry.Transform` 重新投影几何时，Aspose.GIS 会执行必要的基准面平移。
 
-**Q:** 该库会自动处理基准面转换吗？  
-**A:** 当使用 `Geometry.Transform` 重新投影几何时，Aspose.GIS 会执行必要的基准面平移。
-
-**Q:** 官方测试了哪些 .NET 版本？  
-**A:** 该库已在 .NET Framework 4.5+、.NET Core 3.1+ 和 .NET 5/6/7 上进行测试。
+### 官方测试了哪些 .NET 版本？
+该库已在 .NET Framework 4.5+、.NET Core 3.1+ 和 .NET 5/6/7 上进行测试。
 
 ## 结论
 您现在已经学习了如何使用 Aspose.GIS for .NET **create vector layer** 并设置自定义空间参考系统。通过正确设置 SRS、统一处理几何对象并验证图层元数据，您可以构建强大的 GIS 功能应用程序，实现与任何标准 GIS 软件的互操作。

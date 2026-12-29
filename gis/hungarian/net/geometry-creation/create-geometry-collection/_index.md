@@ -194,8 +194,6 @@ A: Igen. GeoJSON vagy Shapefile formátumba exportálás után betöltheti a fá
 **Q: Hol kérhetek segítséget vagy vitathatom a legjobb gyakorlatokat?**  
 A: Csatlakozzon a közösséghez a [Aspose.GIS fórumon](https://forum.aspose.com/c/gis/33), ahol ötleteket oszthat meg, kérdéseket tehet fel, és más fejlesztőktől tanulhat.
 
-## További gyakran ismételt kérdések
-
 **Q: Hogyan exportálhatok egy geometriai gyűjteményt GeoJSON‑ba?**  
 A: Hívja meg a `collection.Export("output.geojson", ExportFormat.GeoJson)` metódust. Ez egy olyan fájlt hoz létre, amely közvetlenül a böngészőkben JavaScript térképkönyvtárakkal renderelhető.
 

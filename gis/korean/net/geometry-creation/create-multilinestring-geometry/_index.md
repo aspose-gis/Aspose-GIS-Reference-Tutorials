@@ -142,21 +142,20 @@ Aspose.GIS for .NET은 복잡한 라인 지오메트리를 구축하고 조작�
 ### Aspose.GIS for .NET이 데스크톱 및 웹 애플리케이션 모두에 적합합니까?
 예, Aspose.GIS for .NET은 데스크톱, 웹, 서버‑사이드 시나리오 등 다양한 애플리케이션에서 사용할 수 있어 다양한 개발 환경에 대한 다재다능함을 제공합니다.
 
-## 자주 묻는 질문
-**Q: MultiLineString을 GeoJSON으로 내보낼 수 있나요?**  
-A: 예, 필요한 using 지시문을 추가한 후 `multiLineString.Save("output.geojson", new GeoJsonOptions());`를 호출하면 됩니다.
+### MultiLineString을 GeoJSON으로 내보낼 수 있나요?
+예, 필요한 using 지시문을 추가한 후 `multiLineString.Save("output.geojson", new GeoJsonOptions());`를 호출하면 됩니다.
 
-**Q: MultiLineString에 공간 참조(SRID)를 설정하려면 어떻게 해야 하나요?**  
-A: `multiLineString.SpatialReference = new SpatialReference(4326);`를 사용하여 WGS 84(EPSG:4326)를 할당합니다.
+### MultiLineString에 공간 참조(SRID)를 설정하려면 어떻게 해야 하나요?
+`multiLineString.SpatialReference = new SpatialReference(4326);`를 사용하여 WGS 84(EPSG:4326)를 할당합니다.
 
-**Q: Shapefile에서 MultiLineString을 읽을 수 있나요?**  
-A: 물론입니다. `FeatureReader`를 사용하여 피처를 순회하고 지오메트리를 `MultiLineString`으로 캐스팅하십시오.
+### Shapefile에서 MultiLineString을 읽을 수 있나요?
+물론입니다. `FeatureReader`를 사용하여 피처를 순회하고 지오메트리를 `MultiLineString`으로 캐스팅하십시오.
 
-**Q: LineString에 중복 포인트를 추가하면 어떻게 되나요?**  
-A: 중복 포인트는 허용되지만 길이 계산 및 렌더링에 영향을 줄 수 있습니다; 중복이 의도되지 않은 경우 데이터를 정제하는 것이 좋습니다.
+### LineString에 중복 포인트를 추가하면 어떻게 되나요?
+중복 포인트는 허용되지만 길이 계산 및 렌더링에 영향을 줄 수 있습니다; 중복이 의도되지 않은 경우 데이터를 정제하는 것이 좋습니다.
 
-**Q: Aspose.GIS가 MultiLineString에 대한 3D 좌표를 지원합니까?**  
-A: 예, `AddPoint(x, y, z);`를 사용하여 Z 값을 추가하면 지오메트리가 3차원으로 저장됩니다.
+### Aspose.GIS가 MultiLineString에 대한 3D 좌표를 지원합니까?
+예, `AddPoint(x, y, z);`를 사용하여 Z 값을 추가하면 지오메트리가 3차원으로 저장됩니다.
 
 ---
 

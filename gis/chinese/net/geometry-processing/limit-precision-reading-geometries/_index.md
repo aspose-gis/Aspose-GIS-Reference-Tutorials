@@ -194,15 +194,14 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.Shapefile, options))
 ### 在哪里可以寻求 Aspose.GIS for .NET 的帮助或支持？
 您可以访问 Aspose.GIS 的 [forum](https://forum.aspose.com/c/gis/33) 提出任何疑问、讨论或获取支持。
 
-## 常见问答
-**Q: 限制精度会影响原始 shapefile 吗？**  
-A: 不会。精度仅在读取几何时应用；源文件保持不变。  
+### 限制精度会影响原始 shapefile 吗？
+不会。精度仅在读取几何时应用；源文件保持不变。  
 
-**Q: 我可以为 X 和 Y 坐标使用不同的 precision model 吗？**  
-A: Aspose.GIS 目前对两个轴使用相同的 `XYPrecisionModel`。  
+### 我可以为 X 和 Y 坐标使用不同的 precision model 吗？
+Aspose.GIS 目前对两个轴使用相同的 `XYPrecisionModel`。  
 
-**Q: 能否设置自定义的四舍五入函数？**  
-A: API 仅支持内置的 `PrecisionModel.Rounding(int)` 方法。若需自定义逻辑，需在读取后对坐标进行后处理。
+### 能否设置自定义的四舍五入函数？
+API 仅支持内置的 `PrecisionModel.Rounding(int)` 方法。若需自定义逻辑，需在读取后对坐标进行后处理。
 
 ---
 

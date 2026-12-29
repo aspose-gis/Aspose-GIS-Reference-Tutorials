@@ -181,8 +181,8 @@ A: 是的，可通过 [Aspose.GIS 购买页面](https://purchase.aspose.com/temp
 
 **Q: 我可以直接购买 Aspose.GIS 吗？**  
 A: 当然！请使用 [购买页面](https://purchase.aspose.com/buy) 获取适合您需求的许可证。
-
 ### 其他快速常见问题
+
 **Q: 如果在未调用 `ToEditable()` 的情况下尝试向只读几何体添加点会怎样？**  
 A: 会抛出 `InvalidOperationException`，因为几何体是不可变的。
 

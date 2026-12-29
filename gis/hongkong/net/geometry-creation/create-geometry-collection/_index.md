@@ -189,8 +189,6 @@ A: 可以。將資料匯出為 GeoJSON 或 Shapefile 後，您可在 QGIS、ArcG
 **Q: 我可以在哪裡尋求協助或討論最佳實踐？**  
 A: 加入 [Aspose.GIS 論壇](https://forum.aspose.com/c/gis/33) 社群，分享想法、提問並向其他開發者學習。
 
-## 其他常見問答
-
 **Q: 如何將幾何集合匯出為 GeoJSON？**  
 A: 呼叫 `collection.Export("output.geojson", ExportFormat.GeoJson)`。此方法會產生可直接在瀏覽器的 JavaScript 地圖函式庫中渲染的檔案。
 

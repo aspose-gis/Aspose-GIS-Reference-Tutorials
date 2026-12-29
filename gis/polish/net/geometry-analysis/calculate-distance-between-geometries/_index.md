@@ -193,22 +193,20 @@ Aspose.GIS for .NET zapewnia interoperacyjność z innymi bibliotekami GIS, umo�
 ### Czy dostępne jest wsparcie techniczne dla użytkowników Aspose.GIS for .NET?
 Tak, użytkownicy Aspose.GIS for .NET mogą uzyskać wsparcie techniczne poprzez [fora Aspose](https://forum.aspose.com/c/gis/33).
 
-## Najczęściej zadawane pytania
+### Jak dokładny jest wynik zwracany przez `GetDistanceTo`?
+Metoda używa arytmetyki podwójnej precyzji i jest zgodna ze Specyfikacją OGC Simple Features, zapewniając dokładność podmetrów dla typowych współrzędnych płaskich.
 
-**P: Jak dokładny jest wynik zwracany przez `GetDistanceTo`?**  
-O: Metoda używa arytmetyki podwójnej precyzji i jest zgodna ze Specyfikacją OGC Simple Features, zapewniając dokładność podmetrów dla typowych współrzędnych płaskich.
+### Czy mogę obliczyć odległość między `Point` a `Polygon`?
+Tak — po prostu wywołaj `point.GetDistanceTo(polygon)` (lub odwrotnie), a Aspose.GIS zwróci najkrótszą odległość od punktu do krawędzi wielokąta.
 
-**P: Czy mogę obliczyć odległość między `Point` a `Polygon`?**  
-O: Tak — po prostu wywołaj `point.GetDistanceTo(polygon)` (lub odwrotnie), a Aspose.GIS zwróci najkrótszą odległość od punktu do krawędzi wielokąta.
+### Czy API obsługuje obliczenia odległości wsadowych?
+Chociaż nie ma jednej metody wsadowej, możesz iterować po kolekcjach geometrii i efektywnie ponownie używać wywołania `GetDistanceTo`.
 
-**P: Czy API obsługuje obliczenia odległości wsadowych?**  
-O: Chociaż nie ma jednej metody wsadowej, możesz iterować po kolekcjach geometrii i efektywnie ponownie używać wywołania `GetDistanceTo`.
+### Co się stanie, jeśli geometrie się przecinają?
+Metoda zwróci `0.0`, ponieważ najkrótsza odległość między przecinającymi się geometriami wynosi zero.
 
-**P: Co się stanie, jeśli geometrie się przecinają?**  
-O: Metoda zwróci `0.0`, ponieważ najkrótsza odległość między przecinającymi się geometriami wynosi zero.
-
-**P: Czy istnieje sposób, aby uzyskać najbliższe punkty na każdej geometrii?**  
-O: Tak — użyj `Geometry.GetNearestPoints(Geometry other)`, który zwraca krotkę zawierającą najbliższe punkty na obu geometriach.
+### Czy istnieje sposób, aby uzyskać najbliższe punkty na każdej geometrii?
+Tak — użyj `Geometry.GetNearestPoints(Geometry other)`, który zwraca krotkę zawierającą najbliższe punkty na obu geometriach.
 
 ## Zakończenie
 Obliczanie odległości między geometriami jest podstawową operacją w każdej aplikacji .NET z obsługą GIS. Postępując zgodnie z powyższymi krokami, teraz wiesz **jak obliczyć odległość** przy użyciu Aspose.GIS, **jak używać Aspose** do tworzenia i manipulacji geometriami oraz **jak uzyskać odległość do geometrii** jednym wywołaniem metody. Eksperymentuj z różnymi kształtami, układami współrzędnych i większymi zestawami danych, aby zobaczyć, jak ta funkcjonalność może napędzać Twój kolejny projekt analizy przestrzennej.

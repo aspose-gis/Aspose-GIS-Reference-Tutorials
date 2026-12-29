@@ -144,21 +144,20 @@ Deneme sürümü test için kullanılabilir, ancak ek özelliklere ihtiyaç duya
 ### Aspose.GIS for .NET hem masaüstü hem web uygulamaları için uygun mu?
 Evet, Aspose.GIS for .NET masaüstü, web ve sunucu‑tarafı senaryolarında kullanılabilir; farklı geliştirme ortamlarında çok yönlülük sağlar.
 
-## Sık Sorulan Sorular
-**S: MultiLineString'i GeoJSON olarak dışa aktarabilir miyim?**  
-C: Evet, gerekli `using` yönergelerini ekledikten sonra `multiLineString.Save("output.geojson", new GeoJsonOptions());` çağrısını yapabilirsiniz.
+### MultiLineString'i GeoJSON olarak dışa aktarabilir miyim?
+Evet, gerekli `using` yönergelerini ekledikten sonra `multiLineString.Save("output.geojson", new GeoJsonOptions());` çağrısını yapabilirsiniz.
 
-**S: MultiLineString için mekânsal referans (SRID) nasıl ayarlanır?**  
-C: `multiLineString.SpatialReference = new SpatialReference(4326);` ifadesiyle WGS 84 (EPSG:4326) atayabilirsiniz.
+### MultiLineString için mekânsal referans (SRID) nasıl ayarlanır?
+`multiLineString.SpatialReference = new SpatialReference(4326);` ifadesiyle WGS 84 (EPSG:4326) atayabilirsiniz.
 
-**S: Bir Shapefile'dan MultiLineString okunabilir mi?**  
-C: Kesinlikle. `FeatureReader` kullanarak özellikler üzerinde döngü kurabilir ve geometriyi `MultiLineString` tipine dönüştürebilirsiniz.
+### Bir Shapefile'dan MultiLineString okunabilir mi?
+Kesinlikle. `FeatureReader` kullanarak özellikler üzerinde döngü kurabilir ve geometriyi `MultiLineString` tipine dönüştürebilirsiniz.
 
-**S: Bir LineString'e aynı noktayı birden fazla eklersem ne olur?**  
-C: Çift noktalar izin verilir ancak uzunluk hesaplamalarını ve renderlamayı etkileyebilir; istenmeyen tekrarlar varsa veriyi temizlemeyi düşünün.
+### Bir LineString'e aynı noktayı birden fazla eklersem ne olur?
+Çift noktalar izin verilir ancak uzunluk hesaplamalarını ve renderlamayı etkileyebilir; istenmeyen tekrarlar varsa veriyi temizlemeyi düşünün.
 
-**S: Aspose.GIS MultiLineString için 3D koordinatları destekliyor mu?**  
-C: Evet, `AddPoint(x, y, z);` ile Z değeri ekleyebilir ve geometri 3‑boyutlu olarak saklanır.
+### Aspose.GIS MultiLineString için 3D koordinatları destekliyor mu?
+Evet, `AddPoint(x, y, z);` ile Z değeri ekleyebilir ve geometri 3‑boyutlu olarak saklanır.
 
 **Son Güncelleme:** 2026-09-25  
 **Test Edilen Versiyon:** Aspose.GIS for .NET 24.11 (yazım anındaki en son sürüm)  

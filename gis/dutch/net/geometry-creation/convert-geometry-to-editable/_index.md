@@ -189,8 +189,8 @@ A: Ja, een tijdelijke licentie kan worden aangevraagd via de [Aspose.GIS purchas
 
 **Q: Kan ik Aspose.GIS direct aanschaffen?**  
 A: Absoluut! Gebruik de [purchase page](https://purchase.aspose.com/buy) om een licentie te verkrijgen die bij je behoeften past.
-
 ### Aanvullende snelle FAQ's
+
 **Q: Wat gebeurt er als ik probeer een punt toe te voegen aan een read‑only geometrie zonder `ToEditable()` aan te roepen?**  
 A: Er wordt een `InvalidOperationException` gegooid omdat de geometrie onveranderlijk is.
 

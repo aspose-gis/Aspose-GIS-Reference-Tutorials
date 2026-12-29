@@ -182,22 +182,20 @@ Elbette! Geçici bir değerlendirme lisansı **[buradan](https://purchase.aspose
 ### Aynı katmana daha karmaşık geometriler (ör. MultiLineString) nasıl eklenir?
 Uygun geometri nesnesini (ör. `MultiLineString`) oluşturun, onu bireysel `LineString` nesneleriyle doldurun, `feature.Geometry`'ye atayın ve özelliği dairesel dize eklediğimiz gibi katmana ekleyin.
 
-## SSS (hızlı‑referans)
+### create vector layer programmatically nasıl oluştururum?
+`VectorLayer.Create(path, Drivers.Shapefile)` (veya başka bir sürücü) kodunu bir `using` bloğu içinde çağırın.
 
-**S:** **create vector layer** programmatically nasıl oluştururum?  
-**C:** `VectorLayer.Create(path, Drivers.Shapefile)` (veya başka bir sürücü) kodunu bir `using` bloğu içinde çağırın.
+### Dairesel dizeye nokta ekleyen yöntem nedir?
+Her koordinat için `circularString.AddPoint(x, y)` kullanın.
 
-**S:** Dairesel dizeye nokta ekleyen yöntem nedir?  
-**C:** Her koordinat için `circularString.AddPoint(x, y)` kullanın.
+### Aynı katmanda birden fazla geometri depolayabilir miyim?
+Evet, her geometri için yeni bir özellik oluşturun ve `layer.Add(feature)` ile ekleyin.
 
-**S:** Aynı katmanda birden fazla geometri depolayabilir miyim?  
-**C:** Evet, her geometri için yeni bir özellik oluşturun ve `layer.Add(feature)` ile ekleyin.
+### Shapefile oluşturulmadıysa ne yapmalıyım?
+Çıktı dizininin mevcut olduğunu, yazma izinlerinizin olduğunu ve sürücünün (`Drivers.Shapefile`) doğru referanslandığını doğrulayın.
 
-**S:** Shapefile oluşturulmadıysa ne yapmalıyım?  
-**C:** Çıktı dizininin mevcut olduğunu, yazma izinlerinizin olduğunu ve sürücünün (`Drivers.Shapefile`) doğru referanslandığını doğrulayın.
-
-**S:** Değerlendirme sürümü için lisans gerekli mi?  
-**C:** Geliştirme ve test için geçici bir lisans yeterlidir; üretim dağıtımları için tam lisans gereklidir.
+### Değerlendirme sürümü için lisans gerekli mi?
+Geliştirme ve test için geçici bir lisans yeterlidir; üretim dağıtımları için tam lisans gereklidir.
 
 ## Sonuç
 Bu adımları izleyerek artık Aspose.GIS for .NET kullanarak **shapefile** nesneleri oluşturmayı ve bunları **circular string** geometrisiyle zenginleştirmeyi biliyorsunuz. Bu temel, ulaşım ağlarını haritalamaktan çevresel verileri görselleştirmeye ya da özel uzamsal analiz araçları geliştirmeye kadar daha zengin GIS çözümleri oluşturmanızı sağlar.

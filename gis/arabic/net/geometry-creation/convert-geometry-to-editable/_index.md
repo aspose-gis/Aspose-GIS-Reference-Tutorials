@@ -170,6 +170,7 @@ Console.WriteLine(readOnlyLine.AsText()); // LINESTRING (1 1, 2 2)
 - **سلامة الخيوط** – الهندسات القابلة للتحرير غير آمنة للاستخدام المتعدد الخيوط؛ حرّرها في خيط واحد أو استخدم التزامن المناسب.
 
 ## الأسئلة المتكررة
+
 **س: هل Aspose.GIS متوافق مع مكتبات .NET الأخرى؟**  
 ج: نعم، يتكامل Aspose.GIS بسلاسة مع مكتبات .NET GIS الشهيرة مثل NetTopologySuite و SharpMap.
 
@@ -184,8 +185,8 @@ Console.WriteLine(readOnlyLine.AsText()); // LINESTRING (1 1, 2 2)
 
 **س: هل يمكنني شراء Aspose.GIS مباشرةً؟**  
 ج: بالتأكيد! استخدم [purchase page](https://purchase.aspose.com/buy) للحصول على رخصة تناسب احتياجاتك.
-
 ### أسئلة سريعة إضافية
+
 **س: ماذا يحدث إذا حاولت إضافة نقطة إلى هندسة للقراءة فقط دون استدعاء `ToEditable()`؟**  
 ج: يتم رمي استثناء `InvalidOperationException` لأن الهندسة غير قابلة للتعديل.
 

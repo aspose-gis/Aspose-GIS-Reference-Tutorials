@@ -185,20 +185,19 @@ A: Igen, átfogó dokumentáció az Aspose.GIS for .NET-hez elérhető a [docume
 ### Q: Hogyan kérhetek segítséget vagy vehetők részt a közösségben az Aspose.GIS for .NET kapcsán?
 A: Bármilyen kérdés, támogatás vagy közösségi részvétel esetén felkeresheti az Aspose.GIS dedikált [forum](https://forum.aspose.com/c/gis/33) oldalát.
 
-## Gyakran ismételt kérdések
-**Q: Kiszámíthatom-e egy MultiPolygon súlypontját?**  
+### Q: Kiszámíthatom-e egy MultiPolygon súlypontját?
 A: Igen. Hívja meg a `GetCentroid()`-ot minden egyes poligonon vagy a `MultiPolygon` objektumon; az API a kombinált alakzat súlypontját adja vissza.
 
-**Q: A súlypont számítás figyelembe veszi a Föld görbületét?**  
+### Q: A súlypont számítás figyelembe veszi a Föld görbületét?
 A: A beépített `GetCentroid()` a geometria koordináta térben (planáris) működik. Geodéziai adatok esetén először projekciót kell alkalmazni egy megfelelő síkbeli CRS-re a súlypont számítása előtt.
 
-**Q: Van mód egy hívással megkapni egy geometria gyűjtemény súlypontját?**  
+### Q: Van mód egy hívással megkapni egy geometria gyűjtemény súlypontját?
 A: Iterálhat a gyűjteményen és egyenként számíthatja ki a súlypontokat, vagy használhatja a `GeometryFactory`-t a geometriák egyesítésére, majd a `GetCentroid()`-ot hívhatja az egyesített eredményen.
 
-**Q: Mennyire pontos a súlypont nagyon nagy poligonok esetén?**  
+### Q: Mennyire pontos a súlypont nagyon nagy poligonok esetén?
 A: A pontosság a koordináta pontosságától és a projekciótól függ. Rendkívül nagy vagy összetett poligonok esetén fontolja meg a geometria egyszerűsítését a teljesítmény javítása és a megfelelő pontosság megtartása érdekében.
 
-**Q: Formázhatom-e a súlypont kimenetet GeoJSON formátumban?**  
+### Q: Formázhatom-e a súlypont kimenetet GeoJSON formátumban?
 A: Igen. A `IPoint` megszerzése után sorosíthatja azt az Aspose.GIS `GeoJsonWriter`-ével vagy bármely választott JSON sorosítóval.
 
 ---  

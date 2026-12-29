@@ -138,20 +138,26 @@ Programatik olarak shapefile oluşturmak, veri boru hatlarını otomatikleştirm
 Tebrikler! Aspose.GIS for .NET kullanarak yeni bir shapefile'i başarıyla oluşturdunuz. Bu öğretici, projenizi kurma, bir vektör katmanı tanımlama ve özellik ekleme (tarih özniteliği dahil) temellerini kapsadı. Daha ileri keşiflerinizde, gelişmiş özellikler ve işlevsellikler için [belgelere](https://reference.aspose.com/gis/net/) başvurun.
 
 ## Sıkça Sorulan Sorular
-**S: Aspose.GIS'i diğer programlama dilleriyle kullanabilir miyim?**  
-**C: Aspose.GIS öncelikle .NET'i destekler, ancak Java için de sürümler mevcuttur.**
 
-**S: Ücretsiz deneme mevcut mu?**  
-**C: Evet, ücretsiz denemeye [buradan](https://releases.aspose.com/) ulaşabilirsiniz.**
+**Aspose.GIS'i diğer programlama dilleriyle kullanabilir miyim?**
 
-**S: Aspose.GIS için desteği nereden bulabilirim?**  
-**C: Topluluk desteği ve tartışmalar için [Aspose.GIS forumunu](https://forum.aspose.com/c/gis/33) ziyaret edin.**
+**Aspose.GIS öncelikle .NET'i destekler, ancak Java için de sürümler mevcuttur.**
 
-**S: Geçici bir lisans nasıl alabilirim?**  
-**C: Geçici lisansınızı [buradan](https://purchase.aspose.com/temporary-license/) edinebilirsiniz.**
+**Ücretsiz deneme mevcut mu?**
 
-**S: Aspose.GIS for .NET'i nereden satın alabilirim?**  
-**C: Kütüphaneyi [buradan](https://purchase.aspose.com/buy) satın alabilirsiniz.**
+**Evet, ücretsiz denemeye [buradan](https://releases.aspose.com/) ulaşabilirsiniz.**
+
+**Aspose.GIS için desteği nereden bulabilirim?**
+
+**Topluluk desteği ve tartışmalar için [Aspose.GIS forumunu](https://forum.aspose.com/c/gis/33) ziyaret edin.**
+
+**Geçici bir lisans nasıl alabilirim?**
+
+**Geçici lisansınızı [buradan](https://purchase.aspose.com/temporary-license/) edinebilirsiniz.**
+
+**Aspose.GIS for .NET'i nereden satın alabilirim?**
+
+**Kütüphaneyi [buradan](https://purchase.aspose.com/buy) satın alabilirsiniz.**
 
 ---
 

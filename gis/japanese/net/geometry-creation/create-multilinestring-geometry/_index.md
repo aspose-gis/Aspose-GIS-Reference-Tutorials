@@ -141,21 +141,20 @@ Aspose.GIS for .NET は、複雑なラインジオメトリの構築と操作の
 ### Aspose.GIS for .NET はデスクトップとウェブの両方のアプリケーションに適していますか？
 はい、Aspose.GIS for .NET はデスクトップ、ウェブ、サーバーサイドシナリオなど、さまざまなアプリケーションで使用でき、異なる開発環境において汎用性を提供します。
 
-## よくある質問
-**Q: MultiLineString を GeoJSON にエクスポートできますか？**  
-A: はい、必要な using ディレクティブを追加した後、`multiLineString.Save("output.geojson", new GeoJsonOptions());` を呼び出すことでエクスポートできます。
+### MultiLineString を GeoJSON にエクスポートできますか？
+はい、必要な using ディレクティブを追加した後、`multiLineString.Save("output.geojson", new GeoJsonOptions());` を呼び出すことでエクスポートできます。
 
-**Q: MultiLineString の空間参照（SRID）を設定するには？**  
-A: `multiLineString.SpatialReference = new SpatialReference(4326);` を使用して、WGS 84（EPSG:4326）を割り当てます。
+### MultiLineString の空間参照（SRID）を設定するには？
+`multiLineString.SpatialReference = new SpatialReference(4326);` を使用して、WGS 84（EPSG:4326）を割り当てます。
 
-**Q: Shapefile から MultiLineString を読み取ることは可能ですか？**  
-A: 可能です。`FeatureReader` を使用してフィーチャを反復処理し、ジオメトリを `MultiLineString` にキャストします。
+### Shapefile から MultiLineString を読み取ることは可能ですか？
+可能です。`FeatureReader` を使用してフィーチャを反復処理し、ジオメトリを `MultiLineString` にキャストします。
 
-**Q: LineString に重複ポイントを追加した場合はどうなりますか？**  
-A: 重複ポイントは許容されますが、長さ計算や描画に影響を与える可能性があります。意図しない重複がある場合はデータをクリーンアップすることを検討してください。
+### LineString に重複ポイントを追加した場合はどうなりますか？
+重複ポイントは許容されますが、長さ計算や描画に影響を与える可能性があります。意図しない重複がある場合はデータをクリーンアップすることを検討してください。
 
-**Q: Aspose.GIS は MultiLineString の 3D 座標をサポートしていますか？**  
-A: はい、`AddPoint(x, y, z);` で Z 値を追加すれば、ジオメトリは 3 次元として保存されます。
+### Aspose.GIS は MultiLineString の 3D 座標をサポートしていますか？
+はい、`AddPoint(x, y, z);` で Z 値を追加すれば、ジオメトリは 3 次元として保存されます。
 
 **最終更新日:** 2026-09-25  
 **テスト環境:** Aspose.GIS for .NET 24.11 (latest at time of writing)  

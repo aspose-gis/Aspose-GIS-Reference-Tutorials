@@ -174,6 +174,7 @@ Console.WriteLine(readOnlyLine.AsText()); // LINESTRING (1 1, 2 2)
 - **Sicurezza dei thread** – le geometrie modificabili non sono thread‑safe; modificale su un singolo thread o utilizza una corretta sincronizzazione.
 
 ## Domande frequenti
+
 **Q: Aspose.GIS è compatibile con altre librerie .NET?**  
 A: Sì, Aspose.GIS si integra perfettamente con le popolari librerie .NET GIS come NetTopologySuite e SharpMap.
 
@@ -188,8 +189,8 @@ A: Sì, è possibile richiedere una licenza temporanea tramite la [pagina di acq
 
 **Q: Posso acquistare Aspose.GIS direttamente?**  
 A: Assolutamente! Usa la [pagina di acquisto](https://purchase.aspose.com/buy) per ottenere una licenza adatta alle tue esigenze.
-
 ### FAQ rapide aggiuntive
+
 **Q: Cosa succede se provo ad aggiungere un punto a una geometria di sola lettura senza chiamare `ToEditable()`?**  
 A: Viene generata un'`InvalidOperationException` perché la geometria è immutabile.
 

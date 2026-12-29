@@ -191,15 +191,14 @@ using (var layer = Drivers.GeoJson.CreateLayer(dataDir + "data2_out.json"))
 ### 如何获取用于测试的临时许可证？
 获取临时许可证，请访问 [here](https://purchase.aspose.com/temporary-license/)。
 
-## 其他常见问题
-**问：如果对不存在的属性调用 `GetValueOrDefault` 会怎样？**  
-答：该方法会抛出 `ArgumentException`。请始终先使用 `feature.HasAttribute("name")` 验证属性名称。
+### 如果对不存在的属性调用 `GetValueOrDefault` 会怎样？
+该方法会抛出 `ArgumentException`。请始终先使用 `feature.HasAttribute("name")` 验证属性名称。
 
-**问：创建图层后我可以更改默认值吗？**  
-答：可以——修改 `attribute.DefaultValue` 并调用 `layer.UpdateAttribute(attribute)` 以持久化更改。
+### 创建图层后我可以更改默认值吗？
+可以——修改 `attribute.DefaultValue` 并调用 `layer.UpdateAttribute(attribute)` 以持久化更改。
 
-**问：Aspose.GIS 是否支持批量更新属性值？**  
-答：您可以遍历要素集合，对每个要素调用 `SetValue`；对于大数据集，使用 `FeatureCursor` API 可提升性能。
+### Aspose.GIS 是否支持批量更新属性值？
+您可以遍历要素集合，对每个要素调用 `SetValue`；对于大数据集，使用 `FeatureCursor` API 可提升性能。
 
 ## 结论
 本指南涵盖了 **how to get attribute** 值的获取、默认值的定义与覆盖，以及如何 **create GeoJSON layer** 以满足应用需求的模式。通过这些技术，您可以构建能够优雅处理缺失或可选数据、减少防御性编码并提升整体性能的稳健 GIS 解决方案。

@@ -119,24 +119,27 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.Shapefile, options))
 ## 常見問答
 ### 我可以將 Aspose.GIS for .NET 與其他 .NET 框架（如 .NET Core 或 .NET Standard）一起使用嗎？
 是的，Aspose.GIS for .NET 相容於多種 .NET 框架，包括 .NET Core 與 .NET Standard。  
+
 ### 是否有 Aspose.GIS for .NET 的試用版可供下載？
 是的，您可從 [releases page](https://releases.aspose.com/) 取得免費試用版。  
+
 ### 我可以在哪裡找到 Aspose.GIS for .NET 的完整文件？
 請參考 [documentation](https://reference.aspose.com/gis/net/) 以取得詳細資訊與範例。  
+
 ### 如何取得 Aspose.GIS for .NET 的臨時授權？
 可從 Aspose.GIS 的 [purchase page](https://purchase.aspose.com/temporary-license/) 取得臨時授權。  
+
 ### 我可以在哪裡尋求 Aspose.GIS for .NET 的協助或支援？
 您可前往 Aspose.GIS [forum](https://forum.aspose.com/c/gis/33) 提問、討論或取得支援。
 
-## 常見問題
-**Q: 限制精度會影響原始 shapefile 嗎？**  
-A: 不會。精度僅在讀取幾何圖形時套用，來源檔案保持不變。  
+### 限制精度會影響原始 shapefile 嗎？
+不會。精度僅在讀取幾何圖形時套用，來源檔案保持不變。  
 
-**Q: 可以為 X 與 Y 座標使用不同的精度模型嗎？**  
-A: Aspose.GIS 目前對兩軸使用相同的 `XYPrecisionModel`。  
+### 可以為 X 與 Y 座標使用不同的精度模型嗎？
+Aspose.GIS 目前對兩軸使用相同的 `XYPrecisionModel`。  
 
-**Q: 能否設定自訂的四捨五入函式？**  
-A: API 僅支援內建的 `PrecisionModel.Rounding(int)` 方法。若需自訂邏輯，必須在讀取後自行處理座標。
+### 能否設定自訂的四捨五入函式？
+API 僅支援內建的 `PrecisionModel.Rounding(int)` 方法。若需自訂邏輯，必須在讀取後自行處理座標。
 
 ---
 

@@ -171,22 +171,20 @@ Ja, Sie können die Funktionen von Aspose.GIS durch einen kostenlosen Test **[hi
 ### Wie kann ich eine Lizenz für Aspose.GIS erwerben?
 Um eine Lizenz zu erwerben, besuchen Sie die **[Kaufseite](https://purchase.aspose.com/buy)**.
 
-## Häufig gestellte Fragen (Zusätzlich)
+### Was passiert, wenn ich versuche, eine Geometrie mit einem anderen SRS hinzuzufügen?
+Aspose.GIS wirft eine `GisException`. Sie müssen entweder die Geometrie reprojizieren oder sicherstellen, dass sie das SRS des Layers teilt.
 
-**Q: Was passiert, wenn ich versuche, eine Geometrie mit einem anderen SRS hinzuzufügen?**  
-A: Aspose.GIS wirft eine `GisException`. Sie müssen entweder die Geometrie reprojizieren oder sicherstellen, dass sie das SRS des Layers teilt.
+### Kann ich das SRS eines bestehenden Layers ändern?
+Ja, Sie können einen neuen Layer mit dem gewünschten SRS erstellen und Features übernehmen, wobei Sie sie bei Bedarf reprojizieren.
 
-**Q: Kann ich das SRS eines bestehenden Layers ändern?**  
-A: Ja, Sie können einen neuen Layer mit dem gewünschten SRS erstellen und Features übernehmen, wobei Sie sie bei Bedarf reprojizieren.
+### Ist es möglich, mit 3D‑Koordinaten zu arbeiten?
+Aspose.GIS unterstützt Z‑Koordinaten; verwenden Sie einfach Geometriekonstruktoren, die einen Z‑Wert akzeptieren.
 
-**Q: Ist es möglich, mit 3D‑Koordinaten zu arbeiten?**  
-A: Aspose.GIS unterstützt Z‑Koordinaten; verwenden Sie einfach Geometriekonstruktoren, die einen Z‑Wert akzeptieren.
+### Führt die Bibliothek Datumstransformationen automatisch durch?
+Beim Reprojizieren von Geometrien mittels `Geometry.Transform` führt Aspose.GIS die erforderliche Datumverschiebung aus.
 
-**Q: Führt die Bibliothek Datumstransformationen automatisch durch?**  
-A: Beim Reprojizieren von Geometrien mittels `Geometry.Transform` führt Aspose.GIS die erforderliche Datumverschiebung aus.
-
-**Q: Welche .NET‑Versionen sind offiziell getestet?**  
-A: Die Bibliothek wird mit .NET Framework 4.5+, .NET Core 3.1+ und .NET 5/6/7 getestet.
+### Welche .NET‑Versionen sind offiziell getestet?
+Die Bibliothek wird mit .NET Framework 4.5+, .NET Core 3.1+ und .NET 5/6/7 getestet.
 
 ## Fazit
 Sie haben nun gelernt **wie man einen Vektorlayer** mit einem benutzerdefinierten räumlichen Referenzsystem unter Verwendung von Aspose.GIS für .NET erstellt. Durch das Festlegen des korrekten SRS, die konsistente Handhabung von Geometrien und die Überprüfung der Metadaten des Layers können Sie robuste GIS‑fähige Anwendungen erstellen, die mit jeder Standard‑GIS‑Software interoperabel sind.

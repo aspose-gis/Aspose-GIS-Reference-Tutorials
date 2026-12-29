@@ -184,24 +184,27 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.Shapefile, options))
 ## FAQ
 ### Aspose.GIS for .NET를 .NET Core 또는 .NET Standard와 같은 다른 .NET 프레임워크와 함께 사용할 수 있나요?
 예, Aspose.GIS for .NET는 .NET Core 및 .NET Standard를 포함한 다양한 .NET 프레임워크와 호환됩니다.
+
 ### Aspose.GIS for .NET의 체험판이 제공되나요?
 예, [releases page](https://releases.aspose.com/)에서 무료 체험판을 받을 수 있습니다.
+
 ### Aspose.GIS for .NET에 대한 포괄적인 문서는 어디에서 찾을 수 있나요?
 자세한 정보와 예제는 [documentation](https://reference.aspose.com/gis/net/)을 참고하십시오.
+
 ### Aspose.GIS for .NET의 임시 라이선스는 어떻게 얻을 수 있나요?
 임시 라이선스는 Aspose.GIS의 [purchase page](https://purchase.aspose.com/temporary-license/)에서 얻을 수 있습니다.
+
 ### Aspose.GIS for .NET에 대한 지원이나 도움은 어디에서 받을 수 있나요?
 질문, 토론 또는 지원이 필요하면 Aspose.GIS [forum](https://forum.aspose.com/c/gis/33)을 방문하십시오.
 
-## 자주 묻는 질문
-**Q: 정밀도 제한이 원본 shapefile에 영향을 줍니까?**  
-A: 아닙니다. 정밀도는 지오메트리를 읽을 때만 적용되며, 원본 파일은 변경되지 않습니다.  
+### 정밀도 제한이 원본 shapefile에 영향을 줍니까?
+아닙니다. 정밀도는 지오메트리를 읽을 때만 적용되며, 원본 파일은 변경되지 않습니다.  
 
-**Q: X와 Y 좌표에 서로 다른 정밀도 모델을 사용할 수 있나요?**  
-A: Aspose.GIS는 현재 두 축에 동일한 `XYPrecisionModel`을 적용합니다.  
+### X와 Y 좌표에 서로 다른 정밀도 모델을 사용할 수 있나요?
+Aspose.GIS는 현재 두 축에 동일한 `XYPrecisionModel`을 적용합니다.  
 
-**Q: 사용자 정의 반올림 함수를 설정할 수 있나요?**  
-A: API는 내장된 `PrecisionModel.Rounding(int)` 메서드만 지원합니다. 사용자 정의 로직이 필요하면 읽은 후 좌표를 후처리해야 합니다.
+### 사용자 정의 반올림 함수를 설정할 수 있나요?
+API는 내장된 `PrecisionModel.Rounding(int)` 메서드만 지원합니다. 사용자 정의 로직이 필요하면 읽은 후 좌표를 후처리해야 합니다.
 
 ---
 

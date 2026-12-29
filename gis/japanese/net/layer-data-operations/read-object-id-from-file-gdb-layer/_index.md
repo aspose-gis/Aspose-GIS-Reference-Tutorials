@@ -173,22 +173,20 @@ Aspose.GIS for .NET は .NET アプリケーション向けに設計されてい
 ### Aspose.GIS for .NET の包括的なドキュメントはどこで見つけられますか？
 詳細な API 情報や機能の使い方は、[ドキュメント](https://reference.aspose.com/gis/net/) を参照してください。
 
-## よくある質問
+### レイヤーが一意の識別子として別のフィールド名を使用している場合はどうすればよいですか？
+`GetValue<int>("OBJECTID")` の `"OBJECTID"` を実際のフィールド名（例: `"FID"` や `"ID"`）に置き換えてください。
 
-**Q: レイヤーが一意の識別子として別のフィールド名を使用している場合はどうすればよいですか？**  
-A: `GetValue<int>("OBJECTID")` の `"OBJECTID"` を実際のフィールド名（例: `"FID"` や `"ID"`）に置き換えてください。
+### ObjectID の値を別のファイルに書き出すことは可能ですか？
+はい、取得した ID を使用して新しい `Feature` コレクションを作成するか、標準的な .NET I/O で CSV などにエクスポートできます。
 
-**Q: ObjectID の値を別のファイルに書き出すことは可能ですか？**  
-A: はい、取得した ID を使用して新しい `Feature` コレクションを作成するか、標準的な .NET I/O で CSV などにエクスポートできます。
+### Aspose.GIS は shapefile からの ObjectID 読み取りもサポートしていますか？
+もちろんです。`Drivers.Shapefile` を使用し、同じ `GetValue<int>("OBJECTID")` パターンで取得できます。
 
-**Q: Aspose.GIS は shapefile からの ObjectID 読み取りもサポートしていますか？**  
-A: もちろんです。`Drivers.Shapefile` を使用し、同じ `GetValue<int>("OBJECTID")` パターンで取得できます。
+### パスワードで保護された File GDB を扱うにはどうすればよいですか？
+データセットを開く際にパスワードを指定します: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`。
 
-**Q: パスワードで保護された File GDB を扱うにはどうすればよいですか？**  
-A: データセットを開く際にパスワードを指定します: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`。
-
-**Q: このコードを Linux で実行できますか？**  
-A: はい、Aspose.GIS for .NET はクロスプラットフォームで、.NET Core/5+ 環境の Linux 上でも動作します。
+### このコードを Linux で実行できますか？
+はい、Aspose.GIS for .NET はクロスプラットフォームで、.NET Core/5+ 環境の Linux 上でも動作します。
 
 **最終更新日:** 2026-10-05  
 **テスト環境:** Aspose.GIS for .NET 24.11（執筆時点での最新バージョン）  

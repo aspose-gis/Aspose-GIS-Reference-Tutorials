@@ -187,8 +187,6 @@ A: Ya, Anda dapat menemukan komunitas yang mendukung di [Aspose.GIS Forum](https
 **Q: Bisakah saya mencoba Aspose.GIS sebelum membeli lisensi?**  
 A: Tentu! Dapatkan [versi percobaan gratis di sini](https://releases.aspose.com/) dan jelajahi semua kemampuan Aspose.GIS.
 
-## FAQ Tambahan
-
 **Q: Apakah kode ini bekerja dengan .NET Core atau .NET 5+?**  
 A: Ya, API yang sama bekerja di .NET Framework, .NET Core, dan .NET 5/6.
 

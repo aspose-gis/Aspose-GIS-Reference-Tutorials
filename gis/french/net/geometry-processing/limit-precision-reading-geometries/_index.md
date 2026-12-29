@@ -187,24 +187,27 @@ Gérer la précision lors de la lecture des géométries est un aspect crucial d
 ## FAQ's
 ### Puis‑je utiliser Aspose.GIS pour .NET avec d’autres frameworks .NET comme .NET Core ou .NET Standard ?
 Oui, Aspose.GIS pour .NET est compatible avec divers frameworks .NET, y compris .NET Core et .NET Standard.  
+
 ### Existe‑t‑il une version d’essai disponible pour Aspose.GIS pour .NET ?
 Oui, vous pouvez obtenir une version d’essai gratuite depuis la [page des releases](https://releases.aspose.com/).  
+
 ### Où puis‑je trouver une documentation complète pour Aspose.GIS pour .NET ?
 Vous pouvez consulter la [documentation](https://reference.aspose.com/gis/net/) pour des informations détaillées et des exemples.  
+
 ### Comment obtenir des licences temporaires pour Aspose.GIS pour .NET ?
 Des licences temporaires sont disponibles sur la [page d’achat](https://purchase.aspose.com/temporary-license/) d’Aspose.GIS.  
+
 ### Où puis‑je obtenir de l’aide ou du support pour Aspose.GIS pour .NET ?
 Vous pouvez visiter le [forum](https://forum.aspose.com/c/gis/33) d’Aspose.GIS pour toute question, discussion ou besoin de support.
 
-## Questions fréquemment posées
-**Q : La limitation de précision affecte‑t‑elle le shapefile original ?**  
-R : Non. La précision n’est appliquée que lors de la lecture de la géométrie ; le fichier source reste inchangé.  
+### La limitation de précision affecte‑t‑elle le shapefile original ?
+Non. La précision n’est appliquée que lors de la lecture de la géométrie ; le fichier source reste inchangé.  
 
-**Q : Puis‑je utiliser un modèle de précision différent pour les coordonnées X et Y ?**  
-R : Aspose.GIS applique actuellement le même `XYPrecisionModel` aux deux axes.  
+### Puis‑je utiliser un modèle de précision différent pour les coordonnées X et Y ?
+Aspose.GIS applique actuellement le même `XYPrecisionModel` aux deux axes.  
 
-**Q : Est‑il possible de définir une fonction d’arrondi personnalisée ?**  
-R : L’API ne prend en charge que la méthode intégrée `PrecisionModel.Rounding(int)`. Pour une logique personnalisée, vous devez post‑traiter les coordonnées après la lecture.
+### Est‑il possible de définir une fonction d’arrondi personnalisée ?
+L’API ne prend en charge que la méthode intégrée `PrecisionModel.Rounding(int)`. Pour une logique personnalisée, vous devez post‑traiter les coordonnées après la lecture.
 
 ---
 

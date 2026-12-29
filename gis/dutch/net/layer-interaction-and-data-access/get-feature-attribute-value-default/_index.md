@@ -193,15 +193,14 @@ Ja, je kunt Aspose.GIS verkennen met een gratis proefversie. Download het [hier]
 ### Hoe verkrijg ik een tijdelijke licentie voor testdoeleinden?
 Voor tijdelijke licenties, ga naar [hier](https://purchase.aspose.com/temporary-license/).
 
-## Aanvullende FAQ
-**Q: Wat gebeurt er als ik `GetValueOrDefault` aanroep op een attribuut dat niet bestaat?**  
-A: De methode gooit een `ArgumentException`. Controleer altijd eerst de attribuutnaam met `feature.HasAttribute("name")`.
+### Wat gebeurt er als ik `GetValueOrDefault` aanroep op een attribuut dat niet bestaat?
+De methode gooit een `ArgumentException`. Controleer altijd eerst de attribuutnaam met `feature.HasAttribute("name")`.
 
-**Q: Kan ik de standaardwaarde wijzigen nadat de laag is aangemaakt?**  
-A: Ja – wijzig `attribute.DefaultValue` en roep `layer.UpdateAttribute(attribute)` aan om de wijziging te bewaren.
+### Kan ik de standaardwaarde wijzigen nadat de laag is aangemaakt?
+Ja – wijzig `attribute.DefaultValue` en roep `layer.UpdateAttribute(attribute)` aan om de wijziging te bewaren.
 
-**Q: Ondersteunt Aspose.GIS bulk‑updates van attribuutwaarden?**  
-A: Je kunt itereren over een feature‑collectie en `SetValue` aanroepen op elke feature; voor grote datasets kun je de `FeatureCursor`‑API gebruiken om de prestaties te verbeteren.
+### Ondersteunt Aspose.GIS bulk‑updates van attribuutwaarden?
+Je kunt itereren over een feature‑collectie en `SetValue` aanroepen op elke feature; voor grote datasets kun je de `FeatureCursor`‑API gebruiken om de prestaties te verbeteren.
 
 ## Conclusie
 In deze gids hebben we **hoe je attribuut** waarden behandeld, hoe je standaarden definieert en overschrijft, en hoe je **GeoJSON‑laag**‑schema's maakt die passen bij je toepassingsbehoeften. Met deze technieken kun je robuuste GIS‑oplossingen bouwen die op elegante wijze ontbrekende of optionele gegevens afhandelen, defensieve code verminderen en de algehele prestaties verbeteren.

@@ -187,8 +187,8 @@ A: Ya, lisensi sementara dapat diminta melalui [halaman pembelian Aspose.GIS](ht
 
 **Q: Dapatkah saya membeli Aspose.GIS secara langsung?**  
 A: Tentu! Gunakan [halaman pembelian](https://purchase.aspose.com/buy) untuk memperoleh lisensi yang sesuai dengan kebutuhan Anda.
-
 ### FAQ cepat tambahan
+
 **Q: Apa yang terjadi jika saya mencoba menambahkan titik ke geometri read‑only tanpa memanggil `ToEditable()`?**  
 A: `InvalidOperationException` akan dilempar karena geometri bersifat immutable.
 

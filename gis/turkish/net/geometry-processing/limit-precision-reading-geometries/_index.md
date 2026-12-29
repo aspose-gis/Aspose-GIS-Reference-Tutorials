@@ -186,24 +186,27 @@ Geometrileri okurken hassasiyeti yönetmek, coğrafi veri manipülasyonunun krit
 ## SSS'ler
 ### Aspose.GIS for .NET'i .NET Core veya .NET Standard gibi diğer .NET framework'leriyle kullanabilir miyim?
 Evet, Aspose.GIS for .NET, .NET Core ve .NET Standard dahil olmak üzere çeşitli .NET framework'leriyle uyumludur.  
+
 ### Aspose.GIS for .NET için deneme sürümü mevcut mu?
 Evet, ücretsiz bir deneme sürümünü [releases page](https://releases.aspose.com/) adresinden edinebilirsiniz.  
+
 ### Aspose.GIS for .NET için kapsamlı belgeleri nerede bulabilirim?
 Detaylı bilgi ve örnekler için [documentation](https://reference.aspose.com/gis/net/) adresine başvurabilirsiniz.  
+
 ### Aspose.GIS for .NET için geçici lisansları nasıl temin edebilirim?
 Geçici lisanslar, Aspose.GIS için [purchase page](https://purchase.aspose.com/temporary-license/) adresinden temin edilebilir.  
+
 ### Aspose.GIS for .NET için yardım veya destek nereden alınabilir?
 Herhangi bir soru, tartışma veya destek ihtiyacı için Aspose.GIS [forum](https://forum.aspose.com/c/gis/33) adresini ziyaret edebilirsiniz.
 
-## Sıkça Sorulan Sorular
-**S: Precision sınırlaması orijinal shapefile'i etkiler mi?**  
-C: Hayır. Hassasiyet yalnızca geometri okunurken uygulanır; kaynak dosya değişmeden kalır.  
+### Precision sınırlaması orijinal shapefile'i etkiler mi?
+Hayır. Hassasiyet yalnızca geometri okunurken uygulanır; kaynak dosya değişmeden kalır.  
 
-**S: X ve Y koordinatları için farklı bir precision modeli kullanabilir miyim?**  
-C: Aspose.GIS şu anda aynı `XYPrecisionModel`'i her iki eksene de uygular.  
+### X ve Y koordinatları için farklı bir precision modeli kullanabilir miyim?
+Aspose.GIS şu anda aynı `XYPrecisionModel`'i her iki eksene de uygular.  
 
-**S: Özel bir yuvarlama fonksiyonu ayarlamak mümkün mü?**  
-C: API yalnızca yerleşik `PrecisionModel.Rounding(int)` metodunu destekler. Özel mantık için, koordinatları okuduktan sonra sonradan işlemek gerekir.
+### Özel bir yuvarlama fonksiyonu ayarlamak mümkün mü?
+API yalnızca yerleşik `PrecisionModel.Rounding(int)` metodunu destekler. Özel mantık için, koordinatları okuduktan sonra sonradan işlemek gerekir.
 
 **Last Updated:** 2026-09-10  
 **Tested With:** Aspose.GIS 24.11 for .NET  

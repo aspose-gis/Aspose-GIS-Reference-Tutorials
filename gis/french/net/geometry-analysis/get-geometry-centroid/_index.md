@@ -184,22 +184,20 @@ R : Oui, une documentation complète pour Aspose.GIS pour .NET est disponible 
 ### Q : Comment puis‑je obtenir de l'aide ou interagir avec la communauté concernant Aspose.GIS pour .NET ?
 R : Pour toute question, support ou participation communautaire, vous pouvez visiter le [forum dédié à Aspose.GIS](https://forum.aspose.com/c/gis/33).
 
-## Questions fréquemment posées
+### Q: Puis‑je calculer le centroïde d'un MultiPolygon ?
+R: Oui. Appelez `GetCentroid()` sur chaque polygone individuel ou sur l'objet `MultiPolygon ; l'API renverra le centroïde de la forme combinée.
 
-**Q : Puis‑je calculer le centroïde d'un MultiPolygon ?**  
-R : Oui. Appelez `GetCentroid()` sur chaque polygone individuel ou sur l'objet `MultiPolygon ; l'API renverra le centroïde de la forme combinée.
+### Q: Le calcul du centroïde prend‑il en compte la courbure de la Terre ?
+R: Le `GetCentroid()` intégré fonctionne dans l'espace de coordonnées de la géométrie (plan). Pour les données géodésiques, reprojetez vers un CRS plan approprié avant de calculer le centroïde.
 
-**Q : Le calcul du centroïde prend‑il en compte la courbure de la Terre ?**  
-R : Le `GetCentroid()` intégré fonctionne dans l'espace de coordonnées de la géométrie (plan). Pour les données géodésiques, reprojetez vers un CRS plan approprié avant de calculer le centroïde.
+### Q: Existe‑t‑il un moyen d'obtenir le centroïde d'une collection de géométries en un seul appel ?
+R: Vous pouvez parcourir la collection et calculer les centroïdes individuellement, ou utiliser le `GeometryFactory` pour fusionner les géométries puis appeler `GetCentroid()` sur le résultat fusionné.
 
-**Q : Existe‑t‑il un moyen d'obtenir le centroïde d'une collection de géométries en un seul appel ?**  
-R : Vous pouvez parcourir la collection et calculer les centroïdes individuellement, ou utiliser le `GeometryFactory` pour fusionner les géométries puis appeler `GetCentroid()` sur le résultat fusionné.
+### Q: Quelle est la précision du centroïde pour des polygones très grands ?
+R: La précision dépend de la précision des coordonnées et de la projection. Pour des polygones extrêmement grands ou complexes, envisagez de simplifier la géométrie d'abord afin d'améliorer les performances tout en conservant une précision acceptable.
 
-**Q : Quelle est la précision du centroïde pour des polygones très grands ?**  
-R : La précision dépend de la précision des coordonnées et de la projection. Pour des polygones extrêmement grands ou complexes, envisagez de simplifier la géométrie d'abord afin d'améliorer les performances tout en conservant une précision acceptable.
-
-**Q : Puis‑je formater la sortie du centroïde en GeoJSON ?**  
-R : Oui. Après avoir obtenu le `IPoint`, vous pouvez le sérialiser en utilisant le `GeoJsonWriter` d'Aspose.GIS ou tout autre sérialiseur JSON de votre choix.
+### Q: Puis‑je formater la sortie du centroïde en GeoJSON ?
+R: Oui. Après avoir obtenu le `IPoint`, vous pouvez le sérialiser en utilisant le `GeoJsonWriter` d'Aspose.GIS ou tout autre sérialiseur JSON de votre choix.
 
 ---
 

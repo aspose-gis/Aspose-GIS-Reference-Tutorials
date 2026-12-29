@@ -182,22 +182,20 @@ Sí, puede visitar el foro de Aspose.GIS **[here](https://forum.aspose.com/c/gis
 ### ¿Cómo añado geometrías más complejas (p.ej., MultiLineString) a la misma capa?
 Cree el objeto de geometría apropiado (p.ej., `MultiLineString`), pueblelo con objetos `LineString` individuales, asígnelo a `feature.Geometry` y añada la característica de la misma manera que lo hicimos con la cadena circular.
 
-## FAQ (referencia rápida)
+### ¿Cómo creo una create vector layer programáticamente?
+Llame a `VectorLayer.Create(path, Drivers.Shapefile)` (u otro controlador) dentro de un bloque `using`.
 
-**P:** ¿Cómo creo una **create vector layer** programáticamente?  
-**R:** Llame a `VectorLayer.Create(path, Drivers.Shapefile)` (u otro controlador) dentro de un bloque `using`.
+### ¿Qué método añade puntos a una cadena circular?
+Use `circularString.AddPoint(x, y)` para cada coordenada.
 
-**P:** ¿Qué método añade puntos a una cadena circular?  
-**R:** Use `circularString.AddPoint(x, y)` para cada coordenada.
+### ¿Puedo almacenar múltiples geometrías en la misma capa?
+Sí, construya una nueva característica para cada geometría y añádala con `layer.Add(feature)`.
 
-**P:** ¿Puedo almacenar múltiples geometrías en la misma capa?  
-**R:** Sí, construya una nueva característica para cada geometría y añádala con `layer.Add(feature)`.
+### ¿Qué debo hacer si el Shapefile no se crea?
+Verifique que el directorio de salida exista, que tenga permisos de escritura y que el controlador (`Drivers.Shapefile`) esté referenciado correctamente.
 
-**P:** ¿Qué debo hacer si el Shapefile no se crea?  
-**R:** Verifique que el directorio de salida exista, que tenga permisos de escritura y que el controlador (`Drivers.Shapefile`) esté referenciado correctamente.
-
-**P:** ¿Se requiere una licencia para la compilación de evaluación?  
-**R:** Una licencia temporal es suficiente para desarrollo y pruebas; se necesita una licencia completa para despliegues en producción.
+### ¿Se requiere una licencia para la compilación de evaluación?
+Una licencia temporal es suficiente para desarrollo y pruebas; se necesita una licencia completa para despliegues en producción.
 
 ## Conclusión
 Al seguir estos pasos ahora sabe **cómo crear shapefile** objetos y enriquecerlos con una geometría de **cadena circular** usando Aspose.GIS para .NET. Esta base le permite crear soluciones GIS más completas—ya sea que esté mapeando redes de transporte, visualizando datos ambientales o desarrollando herramientas de análisis espacial personalizadas.

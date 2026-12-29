@@ -169,22 +169,20 @@ Có, bạn có thể khám phá các tính năng của Aspose.GIS bằng cách n
 ### Làm thế nào để mua giấy phép cho Aspose.GIS?
 Để mua giấy phép, hãy truy cập **[trang mua hàng](https://purchase.aspose.com/buy)**.
 
-## Các câu hỏi thường gặp (Bổ sung)
+### Điều gì xảy ra nếu tôi cố thêm một hình học với SRS khác?
+Aspose.GIS ném ra một `GisException`. Bạn phải hoặc chuyển đổi lại hình học hoặc đảm bảo nó có cùng SRS với lớp.
 
-**Q:** Điều gì xảy ra nếu tôi cố thêm một hình học với SRS khác?  
-**A:** Aspose.GIS ném ra một `GisException`. Bạn phải hoặc chuyển đổi lại hình học hoặc đảm bảo nó có cùng SRS với lớp.
+### Tôi có thể thay đổi SRS của một lớp hiện có không?
+Có, bạn có thể tạo một lớp mới với SRS mong muốn và sao chép các đối tượng vào, chuyển đổi chúng khi cần.
 
-**Q:** Tôi có thể thay đổi SRS của một lớp hiện có không?  
-**A:** Có, bạn có thể tạo một lớp mới với SRS mong muốn và sao chép các đối tượng vào, chuyển đổi chúng khi cần.
+### Có thể làm việc với tọa độ 3D không?
+Aspose.GIS hỗ trợ tọa độ Z; chỉ cần sử dụng các hàm khởi tạo hình học chấp nhận giá trị Z.
 
-**Q:** Có thể làm việc với tọa độ 3D không?  
-**A:** Aspose.GIS hỗ trợ tọa độ Z; chỉ cần sử dụng các hàm khởi tạo hình học chấp nhận giá trị Z.
+### Thư viện có tự động xử lý chuyển đổi datum không?
+Khi bạn chuyển đổi hình học bằng `Geometry.Transform`, Aspose.GIS thực hiện việc dịch chuyển datum cần thiết.
 
-**Q:** Thư viện có tự động xử lý chuyển đổi datum không?  
-**A:** Khi bạn chuyển đổi hình học bằng `Geometry.Transform`, Aspose.GIS thực hiện việc dịch chuyển datum cần thiết.
-
-**Q:** Các phiên bản .NET nào đã được kiểm tra chính thức?  
-**A:** Thư viện đã được kiểm tra với .NET Framework 4.5+, .NET Core 3.1+, và .NET 5/6/7.
+### Các phiên bản .NET nào đã được kiểm tra chính thức?
+Thư viện đã được kiểm tra với .NET Framework 4.5+, .NET Core 3.1+, và .NET 5/6/7.
 
 ## Kết luận
 Bạn đã học được **cách tạo lớp vector** với hệ tham chiếu không gian tùy chỉnh bằng Aspose.GIS cho .NET. Bằng cách thiết lập SRS đúng, xử lý hình học một cách nhất quán và xác minh siêu dữ liệu của lớp, bạn có thể xây dựng các ứng dụng GIS mạnh mẽ có khả năng tương tác với bất kỳ phần mềm GIS tiêu chuẩn nào.

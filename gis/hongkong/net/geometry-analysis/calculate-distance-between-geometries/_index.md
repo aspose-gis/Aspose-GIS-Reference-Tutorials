@@ -190,22 +190,20 @@ Aspose.GIS for .NET 提供與其他 GIS 函式庫的互通性，讓您能利用�
 ### Aspose.GIS for .NET 使用者是否有技術支援？
 有，Aspose.GIS for .NET 使用者可透過 Aspose [論壇](https://forum.aspose.com/c/gis/33) 獲得技術支援。
 
-## 常見問答
+### `GetDistanceTo` 回傳的距離有多精確？
+此方法使用雙精度算術，並遵循 OGC Simple Features Specification，對於一般平面座標可提供次米級精度。
 
-**Q: `GetDistanceTo` 回傳的距離有多精確？**  
-A: 此方法使用雙精度算術，並遵循 OGC Simple Features Specification，對於一般平面座標可提供次米級精度。
+### 我可以計算 `Point` 與 `Polygon` 之間的距離嗎？
+可以——只要呼叫 `point.GetDistanceTo(polygon)`（或相反），Aspose.GIS 會回傳點到多邊形邊緣的最短距離。
 
-**Q: 我可以計算 `Point` 與 `Polygon` 之間的距離嗎？**  
-A: 可以——只要呼叫 `point.GetDistanceTo(polygon)`（或相反），Aspose.GIS 會回傳點到多邊形邊緣的最短距離。
+### API 是否支援批次距離計算？
+雖然沒有單一的批次方法，您可以在迴圈中對集合的幾何逐一呼叫 `GetDistanceTo`，仍能有效執行。
 
-**Q: API 是否支援批次距離計算？**  
-A: 雖然沒有單一的批次方法，您可以在迴圈中對集合的幾何逐一呼叫 `GetDistanceTo`，仍能有效執行。
+### 若幾何相交會發生什麼情況？
+方法會回傳 `0.0`，因為相交幾何之間的最短距離為零。
 
-**Q: 若幾何相交會發生什麼情況？**  
-A: 方法會回傳 `0.0`，因為相交幾何之間的最短距離為零。
-
-**Q: 有辦法取得兩個幾何最近的點嗎？**  
-A: 有——使用 `Geometry.GetNearestPoints(Geometry other)`，會回傳一個包含雙方最近點的元組。
+### 有辦法取得兩個幾何最近的點嗎？
+有——使用 `Geometry.GetNearestPoints(Geometry other)`，會回傳一個包含雙方最近點的元組。
 
 ## 結論
 在任何支援 GIS 的 .NET 應用程式中，計算幾何之間的距離都是基本操作。透過上述步驟，您現在已掌握 **如何使用 Aspose.GIS 計算距離**、**如何使用 Aspose 建立與操作幾何**，以及 **如何以單一方法取得距離**。請嘗試不同形狀、座標系統與更大規模的資料集，體驗此功能如何為您的下一個空間分析專案提供動力。

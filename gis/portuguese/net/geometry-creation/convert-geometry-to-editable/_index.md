@@ -189,8 +189,8 @@ A: Sim, uma licença temporária pode ser solicitada através da [página de com
 
 **Q: Posso comprar o Aspose.GIS diretamente?**  
 A: Absolutamente! Use a [página de compra](https://purchase.aspose.com/buy) para adquirir uma licença que atenda às suas necessidades.
-
 ### Perguntas rápidas adicionais
+
 **Q: O que acontece se eu tentar adicionar um ponto a uma geometria somente‑leitura sem chamar `ToEditable()`?**  
 A: Uma `InvalidOperationException` é lançada porque a geometria é imutável.
 

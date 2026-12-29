@@ -183,22 +183,20 @@ Zeker! Een tijdelijke evaluatielicentie is beschikbaar **[here](https://purchase
 ### Hoe voeg ik complexere geometrieën toe (bijv. MultiLineString) aan dezelfde laag?
 Maak het juiste geometrie‑object (bijv. `MultiLineString`), vul het met individuele `LineString`‑objecten, wijs het toe aan `feature.Geometry`, en voeg het object toe zoals we deden met de circular string.
 
-## FAQ (snelle‑referentie)
+### Hoe maak ik een create vector layer programmatisch?
+Roep `VectorLayer.Create(path, Drivers.Shapefile)` (of een andere driver) aan binnen een `using`‑blok.
 
-**Q:** Hoe maak ik een **create vector layer** programmatisch?  
-**A:** Roep `VectorLayer.Create(path, Drivers.Shapefile)` (of een andere driver) aan binnen een `using`‑blok.
+### Welke methode voegt punten toe aan een circular string?
+Gebruik `circularString.AddPoint(x, y)` voor elke coördinaat.
 
-**Q:** Welke methode voegt punten toe aan een circular string?  
-**A:** Gebruik `circularString.AddPoint(x, y)` voor elke coördinaat.
+### Kan ik meerdere geometrieën opslaan in dezelfde laag?
+Ja, construeer een nieuw object voor elke geometrie en voeg het toe met `layer.Add(feature)`.
 
-**Q:** Kan ik meerdere geometrieën opslaan in dezelfde laag?  
-**A:** Ja, construeer een nieuw object voor elke geometrie en voeg het toe met `layer.Add(feature)`.
+### Wat moet ik doen als het Shapefile niet wordt aangemaakt?
+Controleer of de uitvoermap bestaat, je schrijfrechten hebt, en de driver (`Drivers.Shapefile`) correct is gerefereerd.
 
-**Q:** Wat moet ik doen als het Shapefile niet wordt aangemaakt?  
-**A:** Controleer of de uitvoermap bestaat, je schrijfrechten hebt, en de driver (`Drivers.Shapefile`) correct is gerefereerd.
-
-**Q:** Is een licentie vereist voor de evaluatie‑build?  
-**A:** Een tijdelijke licentie is voldoende voor ontwikkeling en testen; een volledige licentie is nodig voor productie‑implementaties.
+### Is een licentie vereist voor de evaluatie‑build?
+Een tijdelijke licentie is voldoende voor ontwikkeling en testen; een volledige licentie is nodig voor productie‑implementaties.
 
 ## Conclusie
 Door deze stappen te volgen weet je nu **hoe je shapefile**‑objecten maakt en verrijkt met een **circular string**‑geometrie met behulp van Aspose.GIS voor .NET. Deze basis stelt je in staat om rijkere GIS‑oplossingen te bouwen—of je nu transportnetwerken in kaart brengt, milieugegevens visualiseert, of aangepaste ruimtelijke analyse‑tools ontwikkelt.

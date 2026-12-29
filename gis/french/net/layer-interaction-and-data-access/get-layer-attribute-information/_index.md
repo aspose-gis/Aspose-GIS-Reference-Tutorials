@@ -188,16 +188,14 @@ Pour lire les valeurs réelles des attributs pour chaque entité, parcourez la c
 **Q :** Puis‑je essayer Aspose.GIS avant d’acheter une licence ?  
 **A :** Bien sûr ! Obtenez votre [essai gratuit ici](https://releases.aspose.com/) et explorez toutes les capacités d’Aspose.GIS.
 
-## FAQ supplémentaires
+**Q: Ce code fonctionne‑t‑il avec .NET Core ou .NET 5+ ?**  
+**A:** Oui, la même API fonctionne sur .NET Framework, .NET Core et .NET 5/6.
 
-**Q :** Ce code fonctionne‑t‑il avec .NET Core ou .NET 5+ ?  
-**A :** Oui, la même API fonctionne sur .NET Framework, .NET Core et .NET 5/6.
+**Q: Comment lister les valeurs d’attributs pour chaque entité, pas seulement le schéma ?**  
+**A:** Parcourez la collection `Features` de la couche et accédez à `feature[attribute.Name]` pour chaque attribut afin de récupérer les valeurs par entité.
 
-**Q :** Comment lister les valeurs d’attributs pour chaque entité, pas seulement le schéma ?  
-**A :** Parcourez la collection `Features` de la couche et accédez à `feature[attribute.Name]` pour chaque attribut afin de récupérer les valeurs par entité.
-
-**Q :** Que faire si mon shapefile utilise un système de coordonnées différent ?  
-**A :** `layer.SpatialReference` renvoie le système de référence de coordonnées de la couche, et vous pouvez le reprojeter avec `layer.TransformTo(targetSpatialReference)`.
+**Q: Que faire si mon shapefile utilise un système de coordonnées différent ?**  
+**A:** `layer.SpatialReference` renvoie le système de référence de coordonnées de la couche, et vous pouvez le reprojeter avec `layer.TransformTo(targetSpatialReference)`.
 
 ## Conclusion
 Vous venez d’apprendre **comment obtenir les attributs** avec Aspose.GIS pour .NET. Cette compétence fondamentale ouvre la porte à des applications GIS plus riches — que vous construisiez des cartes basées sur les données, réalisiez des analyses spatiales ou exportiez des informations vers d’autres systèmes. Continuez à expérimenter les capacités supplémentaires d’Aspose.GIS telles que les opérations géométriques, les requêtes spatiales et les conversions de formats pour enrichir davantage votre boîte à outils GIS.

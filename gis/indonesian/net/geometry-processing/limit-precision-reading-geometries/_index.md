@@ -185,24 +185,27 @@ Menangani presisi saat membaca geometri adalah aspek penting dalam manipulasi da
 ## Pertanyaan yang Sering Diajukan
 ### Apakah saya dapat menggunakan Aspose.GIS untuk .NET dengan kerangka .NET lain seperti .NET Core atau .NET Standard?
 Ya, Aspose.GIS untuk .NET kompatibel dengan berbagai kerangka .NET, termasuk .NET Core dan .NET Standard.  
+
 ### Apakah ada versi percobaan tersedia untuk Aspose.GIS untuk .NET?
 Ya, Anda dapat memperoleh versi percobaan gratis dari [halaman rilis](https://releases.aspose.com/).  
+
 ### Di mana saya dapat menemukan dokumentasi lengkap untuk Aspose.GIS untuk .NET?
 Anda dapat merujuk ke [dokumentasi](https://reference.aspose.com/gis/net/) untuk informasi detail dan contoh.  
+
 ### Bagaimana saya dapat memperoleh lisensi sementara untuk Aspose.GIS untuk .NET?
 Lisensi sementara dapat diperoleh dari [halaman pembelian](https://purchase.aspose.com/temporary-license/) untuk Aspose.GIS.  
+
 ### Di mana saya dapat mencari bantuan atau dukungan untuk Aspose.GIS untuk .NET?
 Anda dapat mengunjungi [forum](https://forum.aspose.com/c/gis/33) Aspose.GIS untuk pertanyaan, diskusi, atau kebutuhan dukungan.
 
-## Pertanyaan yang Sering Diajukan
-**Q: Apakah membatasi presisi memengaruhi shapefile asli?**  
-A: Tidak. Presisi hanya diterapkan saat membaca geometri; file sumber tetap tidak berubah.  
+### Apakah membatasi presisi memengaruhi shapefile asli?
+Tidak. Presisi hanya diterapkan saat membaca geometri; file sumber tetap tidak berubah.  
 
-**Q: Dapatkah saya menggunakan model presisi yang berbeda untuk koordinat X dan Y?**  
-A: Aspose.GIS saat ini menerapkan `XYPrecisionModel` yang sama untuk kedua sumbu.  
+### Dapatkah saya menggunakan model presisi yang berbeda untuk koordinat X dan Y?
+Aspose.GIS saat ini menerapkan `XYPrecisionModel` yang sama untuk kedua sumbu.  
 
-**Q: Apakah memungkinkan untuk mengatur fungsi pembulatan khusus?**  
-A: API hanya mendukung metode bawaan `PrecisionModel.Rounding(int)`. Untuk logika khusus, Anda harus memproses koordinat setelah pembacaan.
+### Apakah memungkinkan untuk mengatur fungsi pembulatan khusus?
+API hanya mendukung metode bawaan `PrecisionModel.Rounding(int)`. Untuk logika khusus, Anda harus memproses koordinat setelah pembacaan.
 
 ---
 

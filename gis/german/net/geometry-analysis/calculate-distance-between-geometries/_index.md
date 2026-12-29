@@ -193,22 +193,20 @@ Aspose.GIS für .NET bietet Interoperabilität mit anderen GIS‑Bibliotheken, s
 ### Ist technischer Support für Aspose.GIS‑Benutzer verfügbar?
 Ja, Benutzer von Aspose.GIS für .NET können über die Aspose‑[Foren](https://forum.aspose.com/c/gis/33) technischen Support erhalten.
 
-## Häufig gestellte Fragen
+### Wie genau ist der von `GetDistanceTo` zurückgegebene Abstand?
+Die Methode verwendet Double‑Precision‑Arithmetik und folgt der OGC Simple Features Specification, wodurch sie für typische planare Koordinaten eine Unter‑Meter‑Genauigkeit liefert.
 
-**Q: Wie genau ist der von `GetDistanceTo` zurückgegebene Abstand?**  
-**A:** Die Methode verwendet Double‑Precision‑Arithmetik und folgt der OGC Simple Features Specification, wodurch sie für typische planare Koordinaten eine Unter‑Meter‑Genauigkeit liefert.
+### Kann ich den Abstand zwischen einem `Point` und einem `Polygon` berechnen?
+Ja – rufen Sie einfach `point.GetDistanceTo(polygon)` (oder umgekehrt) auf, und Aspose.GIS gibt den kürzesten Abstand vom Punkt zur Kante des Polygons zurück.
 
-**Q: Kann ich den Abstand zwischen einem `Point` und einem `Polygon` berechnen?**  
-**A:** Ja – rufen Sie einfach `point.GetDistanceTo(polygon)` (oder umgekehrt) auf, und Aspose.GIS gibt den kürzesten Abstand vom Punkt zur Kante des Polygons zurück.
+### Unterstützt die API Batch‑Abstandsberechnungen?
+Obwohl es keine einzelne Batch‑Methode gibt, können Sie über Sammlungen von Geometrien iterieren und denselben `GetDistanceTo`‑Aufruf effizient wiederverwenden.
 
-**Q: Unterstützt die API Batch‑Abstandsberechnungen?**  
-**A:** Obwohl es keine einzelne Batch‑Methode gibt, können Sie über Sammlungen von Geometrien iterieren und denselben `GetDistanceTo`‑Aufruf effizient wiederverwenden.
+### Was passiert, wenn die Geometrien sich schneiden?
+Die Methode gibt `0.0` zurück, weil der kürzeste Abstand zwischen sich schneidenden Geometrien null ist.
 
-**Q: Was passiert, wenn die Geometrien sich schneiden?**  
-**A:** Die Methode gibt `0.0` zurück, weil der kürzeste Abstand zwischen sich schneidenden Geometrien null ist.
-
-**Q: Gibt es eine Möglichkeit, die nächstgelegenen Punkte jeder Geometrie zu erhalten?**  
-**A:** Ja – verwenden Sie `Geometry.GetNearestPoints(Geometry other)`, das ein Tupel mit den nächstgelegenen Punkten beider Geometrien zurückgibt.
+### Gibt es eine Möglichkeit, die nächstgelegenen Punkte jeder Geometrie zu erhalten?
+Ja – verwenden Sie `Geometry.GetNearestPoints(Geometry other)`, das ein Tupel mit den nächstgelegenen Punkten beider Geometrien zurückgibt.
 
 ## Fazit
 Die Berechnung des Abstands zwischen Geometrien ist eine grundlegende Operation in jeder GIS‑fähigen .NET‑Anwendung. Durch die oben beschriebenen Schritte wissen Sie jetzt, **wie man den Abstand berechnet** mit Aspose.GIS, **wie man Aspose** verwendet, um Geometrien zu erstellen und zu manipulieren, und **wie man den Abstand zur Geometrie** mit einem einzigen Methodenaufruf abruft. Experimentieren Sie mit verschiedenen Formen, Koordinatensystemen und größeren Datensätzen, um zu sehen, wie diese Fähigkeit Ihr nächstes räumliches Analyseprojekt unterstützen kann.

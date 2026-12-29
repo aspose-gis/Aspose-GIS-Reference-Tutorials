@@ -140,21 +140,20 @@ Aspose.GIS for .NET 提供簡潔且高效能的 API，用於建構與操作複�
 ### Aspose.GIS for .NET 是否適用於桌面與 Web 應用程式？
 是的，Aspose.GIS for .NET 可用於多種應用程式，包括桌面、Web 以及伺服器端情境，提供跨開發環境的多樣性。
 
-## 常見問題
-**Q: 我可以將 MultiLineString 匯出為 GeoJSON 嗎？**  
-A: 可以，加入必要的 using 指令後，呼叫 `multiLineString.Save("output.geojson", new GeoJsonOptions());` 即可。
+### 我可以將 MultiLineString 匯出為 GeoJSON 嗎？
+可以，加入必要的 using 指令後，呼叫 `multiLineString.Save("output.geojson", new GeoJsonOptions());` 即可。
 
-**Q: 如何為 MultiLineString 設定空間參考 (SRID)？**  
-A: 使用 `multiLineString.SpatialReference = new SpatialReference(4326);` 以指派 WGS 84 (EPSG:4326)。
+### 如何為 MultiLineString 設定空間參考 (SRID)？
+使用 `multiLineString.SpatialReference = new SpatialReference(4326);` 以指派 WGS 84 (EPSG:4326)。
 
-**Q: 能否從 Shapefile 讀取 MultiLineString？**  
-A: 完全可以。使用 `FeatureReader` 逐一讀取特徵，並將幾何轉型為 `MultiLineString`。
+### 能否從 Shapefile 讀取 MultiLineString？
+完全可以。使用 `FeatureReader` 逐一讀取特徵，並將幾何轉型為 `MultiLineString`。
 
-**Q: 若在 LineString 中加入重複點會發生什麼？**  
-A: 允許重複點，但可能影響長度計算與渲染；若重複點非預期，建議清理資料。
+### 若在 LineString 中加入重複點會發生什麼？
+允許重複點，但可能影響長度計算與渲染；若重複點非預期，建議清理資料。
 
-**Q: Aspose.GIS 是否支援 MultiLineString 的 3D 座標？**  
-A: 支援，您可使用 `AddPoint(x, y, z);` 加入 Z 值，幾何將以三維方式儲存。
+### Aspose.GIS 是否支援 MultiLineString 的 3D 座標？
+支援，您可使用 `AddPoint(x, y, z);` 加入 Z 值，幾何將以三維方式儲存。
 
 **最後更新：** 2026-09-25  
 **測試環境：** Aspose.GIS for .NET 24.11（撰寫時的最新版本）  

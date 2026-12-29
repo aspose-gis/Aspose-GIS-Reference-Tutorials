@@ -170,22 +170,20 @@ Sí, puedes explorar las funciones de Aspose.GIS obteniendo una prueba gratuita 
 ### ¿Cómo puedo comprar una licencia para Aspose.GIS?
 Para comprar una licencia, visita la **[página de compra](https://purchase.aspose.com/buy)**.
 
-## Preguntas frecuentes (adicionales)
+### ¿Qué ocurre si intento agregar una geometría con un SRS diferente?
+Aspose.GIS lanza una `GisException`. Debes reproyectar la geometría o asegurarte de que comparta el SRS de la capa.
 
-**P: ¿Qué ocurre si intento agregar una geometría con un SRS diferente?**  
-R: Aspose.GIS lanza una `GisException`. Debes reproyectar la geometría o asegurarte de que comparta el SRS de la capa.
+### ¿Puedo cambiar el SRS de una capa existente?
+Sí, puedes crear una nueva capa con el SRS deseado y copiar las características, reproyectándolas según sea necesario.
 
-**P: ¿Puedo cambiar el SRS de una capa existente?**  
-R: Sí, puedes crear una nueva capa con el SRS deseado y copiar las características, reproyectándolas según sea necesario.
+### ¿Es posible trabajar con coordenadas 3D?
+Aspose.GIS admite coordenadas Z; solo usa constructores de geometría que acepten un valor Z.
 
-**P: ¿Es posible trabajar con coordenadas 3D?**  
-R: Aspose.GIS admite coordenadas Z; solo usa constructores de geometría que acepten un valor Z.
+### ¿La biblioteca maneja automáticamente las transformaciones de datum?
+Cuando reproyectas geometrías usando `Geometry.Transform`, Aspose.GIS realiza el desplazamiento de datum necesario.
 
-**P: ¿La biblioteca maneja automáticamente las transformaciones de datum?**  
-R: Cuando reproyectas geometrías usando `Geometry.Transform`, Aspose.GIS realiza el desplazamiento de datum necesario.
-
-**P: ¿Qué versiones de .NET se prueban oficialmente?**  
-R: La biblioteca se prueba con .NET Framework 4.5+, .NET Core 3.1+, y .NET 5/6/7.
+### ¿Qué versiones de .NET se prueban oficialmente?
+La biblioteca se prueba con .NET Framework 4.5+, .NET Core 3.1+, y .NET 5/6/7.
 
 ## Conclusión
 Ahora has aprendido **cómo crear una capa vectorial** con un sistema de referencia espacial personalizado usando Aspose.GIS para .NET. Al establecer el SRS correcto, manejar la geometría de forma consistente y verificar los metadatos de la capa, puedes crear aplicaciones GIS robustas que interoperan con cualquier software GIS estándar.

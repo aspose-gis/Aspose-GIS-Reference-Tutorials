@@ -175,22 +175,20 @@ Có, bạn có thể nhận giấy phép tạm thời từ website Aspose để 
 ### Tôi có thể tìm tài liệu chi tiết cho Aspose.GIS cho .NET ở đâu?
 Bạn có thể tham khảo [tài liệu](https://reference.aspose.com/gis/net/) để biết thông tin chi tiết về việc sử dụng API và các tính năng của Aspose.GIS.
 
-## Câu hỏi thường gặp
+### Nếu lớp của tôi dùng tên trường khác cho định danh duy nhất thì sao?
+Thay `"OBJECTID"` trong `GetValue<int>("OBJECTID")` bằng tên trường thực tế (ví dụ `"FID"` hoặc `"ID"`).
 
-**H: Nếu lớp của tôi dùng tên trường khác cho định danh duy nhất thì sao?**  
-Đ: Thay `"OBJECTID"` trong `GetValue<int>("OBJECTID")` bằng tên trường thực tế (ví dụ `"FID"` hoặc `"ID"`).
+### Có thể ghi lại các giá trị ObjectID vào một tệp khác không?
+Có, bạn có thể tạo một bộ sưu tập `Feature` mới hoặc xuất ra CSV bằng I/O chuẩn của .NET sau khi lấy các ID.
 
-**H: Có thể ghi lại các giá trị ObjectID vào một tệp khác không?**  
-Đ: Có, bạn có thể tạo một bộ sưu tập `Feature` mới hoặc xuất ra CSV bằng I/O chuẩn của .NET sau khi lấy các ID.
+### Aspose.GIS có hỗ trợ đọc ObjectID từ shapefile không?
+Chắc chắn. Sử dụng `Drivers.Shapefile` thay vì `Drivers.FileGdb` và mẫu `GetValue<int>("OBJECTID")` vẫn hoạt động.
 
-**H: Aspose.GIS có hỗ trợ đọc ObjectID từ shapefile không?**  
-Đ: Chắc chắn. Sử dụng `Drivers.Shapefile` thay vì `Drivers.FileGdb` và mẫu `GetValue<int>("OBJECTID")` vẫn hoạt động.
+### Làm sao xử lý File GDB được bảo vệ bằng mật khẩu?
+Cung cấp mật khẩu khi mở dataset: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
 
-**H: Làm sao xử lý File GDB được bảo vệ bằng mật khẩu?**  
-Đ: Cung cấp mật khẩu khi mở dataset: `Dataset.Open(path, Drivers.FileGdb, new OpenOptions { Password = "yourPwd" })`.
-
-**H: Tôi có thể chạy đoạn mã này trên Linux không?**  
-Đ: Có, Aspose.GIS cho .NET là đa nền tảng và hoạt động trên Linux với .NET Core/5+.
+### Tôi có thể chạy đoạn mã này trên Linux không?
+Có, Aspose.GIS cho .NET là đa nền tảng và hoạt động trên Linux với .NET Core/5+.
 
 **Cập nhật lần cuối:** 2026-10-05  
 **Kiểm tra với:** Aspose.GIS cho .NET 24.11 (phiên bản mới nhất tại thời điểm viết)  

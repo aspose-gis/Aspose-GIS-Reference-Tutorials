@@ -144,21 +144,20 @@ Mặc dù phiên bản dùng thử có sẵn để thử nghiệm, nếu bạn c
 ### Aspose.GIS cho .NET có phù hợp cho cả ứng dụng desktop và web không?
 Có, Aspose.GIS cho .NET có thể được sử dụng trong nhiều loại ứng dụng, bao gồm desktop, web và các kịch bản phía máy chủ, cung cấp tính linh hoạt trên các môi trường phát triển khác nhau.
 
-## Các câu hỏi thường gặp
-**Q: Tôi có thể xuất MultiLineString ra GeoJSON không?**  
-A: Có, bạn có thể gọi `multiLineString.Save("output.geojson", new GeoJsonOptions());` sau khi thêm các chỉ thị using cần thiết.
+### Tôi có thể xuất MultiLineString ra GeoJSON không?
+Có, bạn có thể gọi `multiLineString.Save("output.geojson", new GeoJsonOptions());` sau khi thêm các chỉ thị using cần thiết.
 
-**Q: Làm thế nào để đặt tham chiếu không gian (SRID) cho MultiLineString?**  
-A: Sử dụng `multiLineString.SpatialReference = new SpatialReference(4326);` để gán WGS 84 (EPSG:4326).
+### Làm thế nào để đặt tham chiếu không gian (SRID) cho MultiLineString?
+Sử dụng `multiLineString.SpatialReference = new SpatialReference(4326);` để gán WGS 84 (EPSG:4326).
 
-**Q: Có thể đọc MultiLineString từ Shapefile không?**  
-A: Chắc chắn. Sử dụng `FeatureReader` để duyệt qua các feature và ép kiểu hình học thành `MultiLineString`.
+### Có thể đọc MultiLineString từ Shapefile không?
+Chắc chắn. Sử dụng `FeatureReader` để duyệt qua các feature và ép kiểu hình học thành `MultiLineString`.
 
-**Q: Điều gì xảy ra nếu tôi thêm các điểm trùng lặp vào LineString?**  
-A: Các điểm trùng lặp được cho phép nhưng có thể ảnh hưởng đến tính toán độ dài và việc hiển thị; hãy cân nhắc làm sạch dữ liệu nếu các trùng lặp không mong muốn.
+### Điều gì xảy ra nếu tôi thêm các điểm trùng lặp vào LineString?
+Các điểm trùng lặp được cho phép nhưng có thể ảnh hưởng đến tính toán độ dài và việc hiển thị; hãy cân nhắc làm sạch dữ liệu nếu các trùng lặp không mong muốn.
 
-**Q: Aspose.GIS có hỗ trợ tọa độ 3D cho MultiLineString không?**  
-A: Có, bạn có thể thêm giá trị Z bằng `AddPoint(x, y, z);` và hình học sẽ được lưu dưới dạng 3‑chiều.
+### Aspose.GIS có hỗ trợ tọa độ 3D cho MultiLineString không?
+Có, bạn có thể thêm giá trị Z bằng `AddPoint(x, y, z);` và hình học sẽ được lưu dưới dạng 3‑chiều.
 
 ---
 

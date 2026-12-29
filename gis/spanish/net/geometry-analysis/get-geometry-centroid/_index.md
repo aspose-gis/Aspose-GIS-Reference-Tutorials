@@ -185,21 +185,19 @@ A: Sí, la documentación completa de Aspose.GIS para .NET está disponible en l
 ### Q: ¿Cómo puedo buscar asistencia o participar en la comunidad respecto a Aspose.GIS para .NET?
 A: Para cualquier consulta, soporte o interacción con la comunidad, puedes visitar el [foro dedicado a Aspose.GIS](https://forum.aspose.com/c/gis/33).
 
-## Preguntas frecuentes
-
-**Q: ¿Puedo calcular el centroide de un MultiPolygon?**  
+### Q: ¿Puedo calcular el centroide de un MultiPolygon?
 A: Sí. Llama a `GetCentroid()` en cada polígono individual o en el objeto `MultiPolygon`; la API devolverá el centroide de la forma combinada.
 
-**Q: ¿El cálculo del centroide considera la curvatura de la Tierra?**  
+### Q: ¿El cálculo del centroide considera la curvatura de la Tierra?
 A: El `GetCentroid()` incorporado funciona en el espacio de coordenadas de la geometría (plano). Para datos geodésicos, reproyecta a un CRS planar adecuado antes de calcular el centroide.
 
-**Q: ¿Existe una forma de obtener el centroide de una colección de geometrías en una sola llamada?**  
+### Q: ¿Existe una forma de obtener el centroide de una colección de geometrías en una sola llamada?
 A: Puedes iterar sobre la colección y calcular centroides individualmente, o usar `GeometryFactory` para fusionar geometrías y luego llamar a `GetCentroid()` sobre el resultado fusionado.
 
-**Q: ¿Qué precisión tiene el centroide para polígonos muy grandes?**  
+### Q: ¿Qué precisión tiene el centroide para polígonos muy grandes?
 A: La precisión depende de la precisión de las coordenadas y la proyección. Para polígonos extremadamente grandes o complejos, considera simplificar la geometría primero para mejorar el rendimiento manteniendo una precisión aceptable.
 
-**Q: ¿Puedo formatear la salida del centroide como GeoJSON?**  
+### Q: ¿Puedo formatear la salida del centroide como GeoJSON?
 A: Sí. Después de obtener el `IPoint`, puedes serializarlo usando `GeoJsonWriter` de Aspose.GIS o cualquier serializador JSON de tu elección.
 
 ---

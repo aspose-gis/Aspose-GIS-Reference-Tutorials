@@ -185,8 +185,8 @@ A: Ja, en tillfällig licens kan begäras via [Aspose.GIS purchase page](https:/
 
 **Q: Kan jag köpa Aspose.GIS direkt?**  
 A: Absolut! Använd [purchase page](https://purchase.aspose.com/buy) för att skaffa en licens som passar dina behov.
-
 ### Ytterligare snabba FAQ
+
 **Q: Vad händer om jag försöker lägga till en punkt till en skrivskyddad geometri utan att anropa `ToEditable()`?**  
 A: Ett `InvalidOperationException` kastas eftersom geometrin är oföränderlig.
 

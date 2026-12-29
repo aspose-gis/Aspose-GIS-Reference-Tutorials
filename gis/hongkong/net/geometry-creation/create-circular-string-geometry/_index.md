@@ -178,22 +178,20 @@ using (VectorLayer layer = VectorLayer.Create(path, Drivers.Shapefile))
 ### 如何在同一圖層中加入更複雜的幾何（例如 MultiLineString）？
 建立相應的幾何物件（例如 `MultiLineString`），將個別的 `LineString` 加入其中，指派給 `feature.Geometry`，然後如同圓形線般將要素加入圖層。
 
-## FAQ（快速參考）
+### 如何以程式方式 create vector layer？
+在 `using` 區塊內呼叫 `VectorLayer.Create(path, Drivers.Shapefile)`（或其他驅動程式）。
 
-**問：** 如何以程式方式 **create vector layer**？  
-**答：** 在 `using` 區塊內呼叫 `VectorLayer.Create(path, Drivers.Shapefile)`（或其他驅動程式）。
+### 哪個方法可為圓形線加入點？
+使用 `circularString.AddPoint(x, y)` 為每個座標加入點。
 
-**問：** 哪個方法可為圓形線加入點？  
-**答：** 使用 `circularString.AddPoint(x, y)` 為每個座標加入點。
+### 我可以在同一圖層中儲存多個幾何嗎？
+可以，為每個幾何建立新要素，並使用 `layer.Add(feature)` 加入圖層。
 
-**問：** 我可以在同一圖層中儲存多個幾何嗎？  
-**答：** 可以，為每個幾何建立新要素，並使用 `layer.Add(feature)` 加入圖層。
+### 若 Shapefile 未建立，我該怎麼辦？
+確認輸出目錄存在、具寫入權限，且驅動程式 (`Drivers.Shapefile`) 已正確引用。
 
-**問：** 若 Shapefile 未建立，我該怎麼辦？  
-**答：** 確認輸出目錄存在、具寫入權限，且驅動程式 (`Drivers.Shapefile`) 已正確引用。
-
-**問：** 評估版是否需要授權？  
-**答：** 臨時授權足以支援開發與測試；正式部署則需完整授權。
+### 評估版是否需要授權？
+臨時授權足以支援開發與測試；正式部署則需完整授權。
 
 ## 結論
 依照上述步驟，您現在已掌握 **如何建立 Shapefile** 並使用 Aspose.GIS for .NET 為其加入 **圓形線** 幾何。此基礎讓您能構建更豐富的 GIS 解決方案——無論是繪製交通網路、視覺化環境資料，或開發自訂空間分析工具。

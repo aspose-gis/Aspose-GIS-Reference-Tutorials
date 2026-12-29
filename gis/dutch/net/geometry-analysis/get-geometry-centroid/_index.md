@@ -184,21 +184,19 @@ A: Ja, uitgebreide documentatie voor Aspose.GIS for .NET is beschikbaar op de [d
 ### Q: Hoe kan ik hulp zoeken of contact opnemen met de community over Aspose.GIS for .NET?
 A: Voor vragen, ondersteuning of community‑interactie kun je het speciale Aspose.GIS [forum](https://forum.aspose.com/c/gis/33) bezoeken.
 
-## Veelgestelde vragen
-
-**Q: Kan ik het zwaartepunt van een MultiPolygon berekenen?**  
+### Q: Kan ik het zwaartepunt van een MultiPolygon berekenen?
 A: Ja. Roep `GetCentroid()` aan op elke individuele polygon of op het `MultiPolygon`‑object; de API zal het zwaartepunt van de gecombineerde vorm retourneren.
 
-**Q: Houdt de zwaartepuntberekening rekening met de kromming van de aarde?**  
+### Q: Houdt de zwaartepuntberekening rekening met de kromming van de aarde?
 A: De ingebouwde `GetCentroid()` werkt in de coördinatenruimte van de geometrie (planair). Voor geodetische data moet je eerst reprojeteren naar een geschikt planair CRS voordat je het zwaartepunt berekent.
 
-**Q: Is er een manier om het zwaartepunt van een geometrieverzameling in één oproep te krijgen?**  
+### Q: Is er een manier om het zwaartepunt van een geometrieverzameling in één oproep te krijgen?
 A: Je kunt over de verzameling itereren en zwaartepunten individueel berekenen, of de `GeometryFactory` gebruiken om geometrieën te combineren en vervolgens `GetCentroid()` aan te roepen op het samengevoegde resultaat.
 
-**Q: Hoe nauwkeurig is het zwaartepunt voor zeer grote polygonen?**  
+### Q: Hoe nauwkeurig is het zwaartepunt voor zeer grote polygonen?
 A: De nauwkeurigheid hangt af van de coördinatenprecisie en projectie. Voor extreem grote of complexe polygonen kun je overwegen de geometrie eerst te vereenvoudigen om de prestaties te verbeteren terwijl een acceptabele nauwkeurigheid behouden blijft.
 
-**Q: Kan ik de uitvoer van het zwaartepunt formatteren als GeoJSON?**  
+### Q: Kan ik de uitvoer van het zwaartepunt formatteren als GeoJSON?
 A: Ja. Na het verkrijgen van de `IPoint` kun je deze serialiseren met Aspose.GIS's `GeoJsonWriter` of een willekeurige JSON‑serializer naar keuze.
 
 ---

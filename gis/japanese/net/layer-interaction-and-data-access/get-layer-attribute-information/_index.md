@@ -187,8 +187,6 @@ A: はい、質問や経験の共有、支援を求めるために [Aspose.GIS �
 **Q: ライセンスを購入する前に Aspose.GIS を試すことはできますか？**  
 A: もちろんです！[こちらから無料トライアルを取得](https://releases.aspose.com/)し、Aspose.GIS のすべての機能を体験してください。
 
-## 追加の FAQ
-
 **Q: このコードは .NET Core または .NET 5+ でも動作しますか？**  
 A: はい、同じ API は .NET Framework、.NET Core、.NET 5/6 で動作します。
 

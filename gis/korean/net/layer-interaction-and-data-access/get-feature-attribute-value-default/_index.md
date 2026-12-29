@@ -192,15 +192,14 @@ using (var layer = Drivers.GeoJson.CreateLayer(dataDir + "data2_out.json"))
 ### 테스트 용도로 임시 라이선스를 어떻게 얻나요?
 임시 라이선스는 [here](https://purchase.aspose.com/temporary-license/)에서 받을 수 있습니다.
 
-## 추가 FAQ
-**Q: 존재하지 않는 속성에 `GetValueOrDefault`를 호출하면 어떻게 되나요?**  
-A: 메서드는 `ArgumentException`을 발생시킵니다. 먼저 `feature.HasAttribute("name")`으로 속성 이름을 확인하십시오.
+### 존재하지 않는 속성에 `GetValueOrDefault`를 호출하면 어떻게 되나요?
+메서드는 `ArgumentException`을 발생시킵니다. 먼저 `feature.HasAttribute("name")`으로 속성 이름을 확인하십시오.
 
-**Q: 레이어가 생성된 후 기본값을 변경할 수 있나요?**  
-A: 예 – `attribute.DefaultValue`를 수정하고 `layer.UpdateAttribute(attribute)`를 호출하여 변경을 영구화하십시오.
+### 레이어가 생성된 후 기본값을 변경할 수 있나요?
+예 – `attribute.DefaultValue`를 수정하고 `layer.UpdateAttribute(attribute)`를 호출하여 변경을 영구화하십시오.
 
-**Q: Aspose.GIS가 속성 값의 대량 업데이트를 지원하나요?**  
-A: 피처 컬렉션을 반복하면서 각 피처에 `SetValue`를 호출할 수 있습니다; 대규모 데이터셋의 경우 성능 향상을 위해 `FeatureCursor` API를 사용하십시오.
+### Aspose.GIS가 속성 값의 대량 업데이트를 지원하나요?
+피처 컬렉션을 반복하면서 각 피처에 `SetValue`를 호출할 수 있습니다; 대규모 데이터셋의 경우 성능 향상을 위해 `FeatureCursor` API를 사용하십시오.
 
 ## 결론
 이 가이드에서는 **속성 값을 가져오는 방법**, 기본값을 정의하고 재정의하는 방법, 그리고 **GeoJSON 레이어** 스키마를 생성하는 방법을 다루었습니다. 이러한 기술을 활용하면 누락되거나 선택적인 데이터를 우아하게 처리하고 방어 코드를 줄이며 전체 성능을 향상시키는 견고한 GIS 솔루션을 구축할 수 있습니다.

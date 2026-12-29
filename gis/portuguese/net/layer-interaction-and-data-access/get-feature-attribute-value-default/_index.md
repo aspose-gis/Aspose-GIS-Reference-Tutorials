@@ -193,15 +193,14 @@ Sim, você pode explorar o Aspose.GIS com uma versão de teste gratuita. Faça o
 ### Como obtenho uma licença temporária para fins de teste?
 Para licenças temporárias, visite [aqui](https://purchase.aspose.com/temporary-license/).
 
-## FAQ Adicional
-**Q: O que acontece se eu chamar `GetValueOrDefault` em um atributo que não existe?**  
-A: O método lança um `ArgumentException`. Sempre verifique o nome do atributo com `feature.HasAttribute("name")` primeiro.
+### O que acontece se eu chamar `GetValueOrDefault` em um atributo que não existe?
+O método lança um `ArgumentException`. Sempre verifique o nome do atributo com `feature.HasAttribute("name")` primeiro.
 
-**Q: Posso alterar o valor padrão após a camada ser criada?**  
-A: Sim – modifique `attribute.DefaultValue` e chame `layer.UpdateAttribute(attribute)` para persistir a alteração.
+### Posso alterar o valor padrão após a camada ser criada?
+Sim – modifique `attribute.DefaultValue` e chame `layer.UpdateAttribute(attribute)` para persistir a alteração.
 
-**Q: O Aspose.GIS suporta atualizações em massa de valores de atributos?**  
-A: Você pode iterar sobre uma coleção de recursos e chamar `SetValue` em cada recurso; para grandes conjuntos de dados, use a API `FeatureCursor` para melhorar o desempenho.
+### O Aspose.GIS suporta atualizações em massa de valores de atributos?
+Você pode iterar sobre uma coleção de recursos e chamar `SetValue` em cada recurso; para grandes conjuntos de dados, use a API `FeatureCursor` para melhorar o desempenho.
 
 ## Conclusão
 Neste guia, cobrimos **como obter o atributo** valores, como definir e substituir padrões, e como **criar camadas GeoJSON** esquemas que atendem às necessidades da sua aplicação. Com essas técnicas, você pode construir soluções GIS robustas que lidam graciosamente com dados ausentes ou opcionais, reduzem a codificação defensiva e melhoram o desempenho geral.

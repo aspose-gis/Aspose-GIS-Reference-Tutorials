@@ -189,8 +189,6 @@ C: Evet, soruları tartışmak, deneyim paylaşmak ve yardım almak için [Aspos
 **S: Lisans satın almadan Aspose.GIS'i deneyebilir miyim?**  
 C: Elbette! [Ücretsiz deneme sürümünü buradan](https://releases.aspose.com/) alabilir ve Aspose.GIS'in tam yeteneklerini keşfedebilirsiniz.
 
-## Ek Sıkça Sorulan Sorular
-
 **S: Bu kod .NET Core veya .NET 5+ ile çalışıyor mu?**  
 C: Evet, aynı API .NET Framework, .NET Core ve .NET 5/6 üzerinde çalışır.
 

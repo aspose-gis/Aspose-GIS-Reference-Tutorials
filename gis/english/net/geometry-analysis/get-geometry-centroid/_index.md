@@ -186,21 +186,19 @@ A: Yes, comprehensive documentation for Aspose.GIS for .NET is available on the 
 ### Q: How can I seek assistance or engage with the community regarding Aspose.GIS for .NET?
 A: For any inquiries, support, or community engagement, you can visit the Aspose.GIS dedicated [forum](https://forum.aspose.com/c/gis/33).
 
-## Frequently asked questions
-
-**Q: Can I calculate the centroid of a MultiPolygon?**  
+### Q: Can I calculate the centroid of a MultiPolygon?
 A: Yes. Call `GetCentroid()` on each individual polygon or on the `MultiPolygon` object; the API will return the centroid of the combined shape.
 
-**Q: Does the centroid calculation consider the Earth's curvature?**  
+### Q: Does the centroid calculation consider the Earth's curvature?
 A: The built‑in `GetCentroid()` works in the coordinate space of the geometry (planar). For geodetic data, re‑project to a suitable planar CRS before calculating the centroid.
 
-**Q: Is there a way to get the centroid of a geometry collection in one call?**  
+### Q: Is there a way to get the centroid of a geometry collection in one call?
 A: You can iterate over the collection and compute centroids individually, or use the `GeometryFactory` to merge geometries and then call `GetCentroid()` on the merged result.
 
-**Q: How accurate is the centroid for very large polygons?**  
+### Q: How accurate is the centroid for very large polygons?
 A: Accuracy depends on coordinate precision and projection. For extremely large or complex polygons, consider simplifying the geometry first to improve performance while retaining acceptable accuracy.
 
-**Q: Can I format the centroid output as GeoJSON?**  
+### Q: Can I format the centroid output as GeoJSON?
 A: Yes. After obtaining the `IPoint`, you can serialize it using Aspose.GIS's `GeoJsonWriter` or any JSON serializer of your choice.
 
 ---

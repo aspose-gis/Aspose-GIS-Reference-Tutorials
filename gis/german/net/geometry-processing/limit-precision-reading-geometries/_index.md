@@ -199,15 +199,14 @@ Temporäre Lizenzen können von der [purchase page](https://purchase.aspose.com/
 ### Wo kann ich Unterstützung oder Support für Aspose.GIS für .NET erhalten?
 Sie können das Aspose.GIS‑[forum](https://forum.aspose.com/c/gis/33) für Fragen, Diskussionen oder Support‑Bedürfnisse besuchen.
 
-## Häufig gestellte Fragen
-**Q: Beeinflusst das Begrenzen der Präzision das ursprüngliche Shapefile?**  
-A: Nein. Die Präzision wird nur beim Lesen der Geometrie angewendet; die Quelldatei bleibt unverändert.
+### Beeinflusst das Begrenzen der Präzision das ursprüngliche Shapefile?
+Nein. Die Präzision wird nur beim Lesen der Geometrie angewendet; die Quelldatei bleibt unverändert.
 
-**Q: Kann ich ein anderes Präzisionsmodell für X‑ und Y‑Koordinaten verwenden?**  
-A: Aspose.GIS wendet derzeit dasselbe `XYPrecisionModel` für beide Achsen an.
+### Kann ich ein anderes Präzisionsmodell für X‑ und Y‑Koordinaten verwenden?
+Aspose.GIS wendet derzeit dasselbe `XYPrecisionModel` für beide Achsen an.
 
-**Q: Ist es möglich, eine benutzerdefinierte Rundungsfunktion festzulegen?**  
-A: Die API unterstützt nur die integrierte Methode `PrecisionModel.Rounding(int)`. Für benutzerdefinierte Logik müssen Sie die Koordinaten nach dem Lesen nachbearbeiten.
+### Ist es möglich, eine benutzerdefinierte Rundungsfunktion festzulegen?
+Die API unterstützt nur die integrierte Methode `PrecisionModel.Rounding(int)`. Für benutzerdefinierte Logik müssen Sie die Koordinaten nach dem Lesen nachbearbeiten.
 
 ---
 

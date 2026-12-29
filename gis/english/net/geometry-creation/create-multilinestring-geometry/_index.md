@@ -145,21 +145,20 @@ While the trial version is available for testing, if you require additional feat
 ### Is Aspose.GIS for .NET suitable for both desktop and web applications?
 Yes, Aspose.GIS for .NET can be used in a variety of applications, including desktop, web, and server‑side scenarios, providing versatility across different development environments.
 
-## Frequently asked questions
-**Q: Can I export the MultiLineString to GeoJSON?**  
-A: Yes, you can call `multiLineString.Save("output.geojson", new GeoJsonOptions());` after adding the necessary using directives.
+### Can I export the MultiLineString to GeoJSON?
+Yes, you can call `multiLineString.Save("output.geojson", new GeoJsonOptions());` after adding the necessary using directives.
 
-**Q: How do I set a spatial reference (SRID) for the MultiLineString?**  
-A: Use `multiLineString.SpatialReference = new SpatialReference(4326);` to assign WGS 84 (EPSG:4326).
+### How do I set a spatial reference (SRID) for the MultiLineString?
+Use `multiLineString.SpatialReference = new SpatialReference(4326);` to assign WGS 84 (EPSG:4326).
 
-**Q: Is it possible to read a MultiLineString from a Shapefile?**  
-A: Absolutely. Use `FeatureReader` to iterate over features and cast the geometry to `MultiLineString`.
+### Is it possible to read a MultiLineString from a Shapefile?
+Absolutely. Use `FeatureReader` to iterate over features and cast the geometry to `MultiLineString`.
 
-**Q: What happens if I add duplicate points to a LineString?**  
-A: Duplicate points are allowed but may affect length calculations and rendering; consider cleaning the data if duplicates are unintended.
+### What happens if I add duplicate points to a LineString?
+Duplicate points are allowed but may affect length calculations and rendering; consider cleaning the data if duplicates are unintended.
 
-**Q: Does Aspose.GIS support 3D coordinates for MultiLineString?**  
-A: Yes, you can add a Z value with `AddPoint(x, y, z);` and the geometry will be stored as 3‑dimensional.
+### Does Aspose.GIS support 3D coordinates for MultiLineString?
+Yes, you can add a Z value with `AddPoint(x, y, z);` and the geometry will be stored as 3‑dimensional.
 
 ---
 

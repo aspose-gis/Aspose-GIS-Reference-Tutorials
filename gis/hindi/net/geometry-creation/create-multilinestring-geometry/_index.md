@@ -144,21 +144,20 @@ Aspose.GIS for .NET जटिल रेखा जियोमेट्री क
 ### क्या Aspose.GIS for .NET डेस्कटॉप और वेब दोनों एप्लिकेशन के लिए उपयुक्त है?
 हाँ, Aspose.GIS for .NET को विभिन्न प्रकार के एप्लिकेशन में उपयोग किया जा सकता है, जिसमें डेस्कटॉप, वेब, और सर्वर‑साइड परिदृश्य शामिल हैं, जिससे विभिन्न विकास वातावरणों में बहुमुखी प्रतिभा मिलती है।
 
-## अक्सर पूछे जाने वाले प्रश्न
-**Q: क्या मैं MultiLineString को GeoJSON में एक्सपोर्ट कर सकता हूँ?**  
-A: हाँ, आवश्यक `using` निर्देश जोड़ने के बाद आप `multiLineString.Save("output.geojson", new GeoJsonOptions());` कॉल कर सकते हैं।
+### क्या मैं MultiLineString को GeoJSON में एक्सपोर्ट कर सकता हूँ?
+हाँ, आवश्यक `using` निर्देश जोड़ने के बाद आप `multiLineString.Save("output.geojson", new GeoJsonOptions());` कॉल कर सकते हैं।
 
-**Q: MultiLineString के लिए स्पैशियल रेफ़रेंस (SRID) कैसे सेट करें?**  
-A: `multiLineString.SpatialReference = new SpatialReference(4326);` का उपयोग करके WGS 84 (EPSG:4326) असाइन करें।
+### MultiLineString के लिए स्पैशियल रेफ़रेंस (SRID) कैसे सेट करें?
+`multiLineString.SpatialReference = new SpatialReference(4326);` का उपयोग करके WGS 84 (EPSG:4326) असाइन करें।
 
-**Q: क्या Shapefile से MultiLineString पढ़ना संभव है?**  
-A: बिल्कुल। `FeatureReader` का उपयोग करके फीचर्स को इटररेट करें और जियोमेट्री को `MultiLineString` में कास्ट करें।
+### क्या Shapefile से MultiLineString पढ़ना संभव है?
+बिल्कुल। `FeatureReader` का उपयोग करके फीचर्स को इटररेट करें और जियोमेट्री को `MultiLineString` में कास्ट करें।
 
-**Q: यदि मैं LineString में डुप्लिकेट पॉइंट्स जोड़ूँ तो क्या होगा?**  
-A: डुप्लिकेट पॉइंट्स की अनुमति है लेकिन यह लंबाई गणना और रेंडरिंग को प्रभावित कर सकता है; यदि डुप्लिकेट अनजाने हैं तो डेटा को साफ़ करने पर विचार करें।
+### यदि मैं LineString में डुप्लिकेट पॉइंट्स जोड़ूँ तो क्या होगा?
+डुप्लिकेट पॉइंट्स की अनुमति है लेकिन यह लंबाई गणना और रेंडरिंग को प्रभावित कर सकता है; यदि डुप्लिकेट अनजाने हैं तो डेटा को साफ़ करने पर विचार करें।
 
-**Q: क्या Aspose.GIS MultiLineString के लिए 3D कोऑर्डिनेट्स सपोर्ट करता है?**  
-A: हाँ, आप `AddPoint(x, y, z);` के साथ Z मान जोड़ सकते हैं और जियोमेट्री 3‑डायमेंशनल रूप में संग्रहीत होगी।
+### क्या Aspose.GIS MultiLineString के लिए 3D कोऑर्डिनेट्स सपोर्ट करता है?
+हाँ, आप `AddPoint(x, y, z);` के साथ Z मान जोड़ सकते हैं और जियोमेट्री 3‑डायमेंशनल रूप में संग्रहीत होगी।
 
 **Last Updated:** 2026-09-25  
 **Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  

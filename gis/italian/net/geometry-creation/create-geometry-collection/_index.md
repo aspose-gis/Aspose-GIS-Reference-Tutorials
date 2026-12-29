@@ -193,8 +193,6 @@ A: Sì. Dopo l'esportazione in GeoJSON o Shapefile, puoi caricare il file in vis
 **Q: Dove posso chiedere aiuto o discutere le migliori pratiche?**  
 A: Unisciti alla community sul [Aspose.GIS forum](https://forum.aspose.com/c/gis/33) per condividere idee, fare domande e apprendere da altri sviluppatori.
 
-## Altre domande frequenti
-
 **Q: Come esportare una geometry collection in GeoJSON?**  
 A: Chiama `collection.Export("output.geojson", ExportFormat.GeoJson)`. Questo produce un file che può essere renderizzato direttamente nei browser con librerie di mappatura JavaScript.
 

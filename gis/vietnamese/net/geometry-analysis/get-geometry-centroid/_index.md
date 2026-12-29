@@ -183,21 +183,19 @@ A: Có, tài liệu đầy đủ cho Aspose.GIS cho .NET có trên [trang tài l
 ### Q: Làm sao tôi có thể nhận hỗ trợ hoặc tham gia cộng đồng về Aspose.GIS cho .NET?
 A: Đối với bất kỳ câu hỏi, hỗ trợ hoặc tham gia cộng đồng, bạn có thể truy cập [diễn đàn Aspose.GIS](https://forum.aspose.com/c/gis/33).
 
-## Các câu hỏi thường gặp
-
-**Q: Tôi có thể tính centroid của một MultiPolygon không?**  
+### Q: Tôi có thể tính centroid của một MultiPolygon không?
 A: Có. Gọi `GetCentroid()` trên mỗi polygon riêng lẻ hoặc trên đối tượng `MultiPolygon`; API sẽ trả về centroid của hình dạng kết hợp.
 
-**Q: Việc tính centroid có xét đến độ cong của Trái Đất không?**  
+### Q: Việc tính centroid có xét đến độ cong của Trái Đất không?
 A: `GetCentroid()` tích hợp hoạt động trong không gian tọa độ của geometry (phẳng). Đối với dữ liệu địa lý, hãy chuyển đổi sang CRS phẳng phù hợp trước khi tính centroid.
 
-**Q: Có cách nào để lấy centroid của một collection geometry trong một lần gọi không?**  
+### Q: Có cách nào để lấy centroid của một collection geometry trong một lần gọi không?
 A: Bạn có thể lặp qua collection và tính centroid riêng lẻ, hoặc dùng `GeometryFactory` để hợp nhất các geometry và sau đó gọi `GetCentroid()` trên kết quả đã hợp nhất.
 
-**Q: Độ chính xác của centroid đối với các polygon rất lớn như thế nào?**  
+### Q: Độ chính xác của centroid đối với các polygon rất lớn như thế nào?
 A: Độ chính xác phụ thuộc vào độ chính xác của tọa độ và phép chiếu. Đối với các polygon cực lớn hoặc phức tạp, hãy cân nhắc đơn giản hoá geometry trước để cải thiện hiệu năng mà vẫn giữ độ chính xác chấp nhận được.
 
-**Q: Tôi có thể định dạng đầu ra của centroid dưới dạng GeoJSON không?**  
+### Q: Tôi có thể định dạng đầu ra của centroid dưới dạng GeoJSON không?
 A: Có. Sau khi có được `IPoint`, bạn có thể serialize nó bằng `GeoJsonWriter` của Aspose.GIS hoặc bất kỳ bộ serializer JSON nào bạn chọn.
 
 ---

@@ -195,8 +195,6 @@ A: Yes. After exporting to GeoJSON or Shapefile, you can load the file into popu
 **Q: Where can I ask for help or discuss best practices?**  
 A: Join the community at the [Aspose.GIS forum](https://forum.aspose.com/c/gis/33) to share ideas, ask questions, and learn from other developers.
 
-## Additional frequently asked questions
-
 **Q: How do I export a geometry collection to GeoJSON?**  
 A: Call `collection.Export("output.geojson", ExportFormat.GeoJson)`. This produces a file that can be rendered directly in browsers with JavaScript mapping libraries.
 

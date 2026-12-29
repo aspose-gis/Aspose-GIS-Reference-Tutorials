@@ -187,8 +187,8 @@ A: Igen, ideiglenes licenc kérhető a [Aspose.GIS purchase page](https://purcha
 
 **Q: Vásárolhatom közvetlenül az Aspose.GIS-t?**  
 A: Természetesen! Használd a [purchase page](https://purchase.aspose.com/buy) oldalt, hogy a szükségleteidnek megfelelő licencet szerezz.
-
 ### További gyors GYIK
+
 **Q: Mi történik, ha megpróbálok pontot hozzáadni egy csak‑olvasású geometriához a `ToEditable()` meghívása nélkül?**  
 A: `InvalidOperationException` kivétel keletkezik, mivel a geometria változtathatatlan.
 
