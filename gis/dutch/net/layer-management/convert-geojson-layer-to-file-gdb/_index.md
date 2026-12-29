@@ -134,8 +134,6 @@ using (var geoJsonLayer = VectorLayer.Open(geoJsonPath, Drivers.GeoJson))
 ## Stap 3: GeoJSON omzetten naar GDB
 `FileGdb` vertegenwoordigt een File Geodatabase‑container en biedt methoden om lagen te beheren. Open de GeoJSON‑laag, maak een nieuwe laag aan binnen de gekopieerde File GDB, kopieer attributen en verplaats elk object. Dit is de kern van het **Aspose.GIS conversion**‑proces.
 
-CODE_BLOCK_PLACEHOLDER_4_END
-
 ## Hoe GeoJSON omzetten naar GDB?
 Laad de GeoJSON met `GeoJsonReader`, instantiateer een `FileGdb`‑object dat naar je bestemmingsmap wijst, maak een nieuwe feature‑laag aan, en iterate vervolgens over elk object om het in te voegen. In de praktijk is het een drie‑stappen‑flow—lezen, aanmaken, kopiëren—die in minder dan een minuut voltooid is voor typische datasets.
 

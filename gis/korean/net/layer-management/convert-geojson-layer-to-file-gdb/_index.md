@@ -133,8 +133,6 @@ using (var geoJsonLayer = VectorLayer.Open(geoJsonPath, Drivers.GeoJson))
 ## 3단계: GeoJSON을 GDB로 변환
 `FileGdb`는 파일 지오데이터베이스 컨테이너를 나타내며 레이어 관리 메서드를 제공합니다. GeoJSON 레이어를 열고, 복사된 File GDB 안에 새 레이어를 만든 뒤, 속성을 복사하고 각 피처를 전송합니다. 이것이 **Aspose.GIS 변환** 프로세스의 핵심입니다.
 
-CODE_BLOCK_PLACEHOLDER_4_END
-
 ## GeoJSON을 GDB로 변환하는 방법
 `GeoJsonReader`로 GeoJSON을 로드하고, 대상 폴더를 가리키는 `FileGdb` 객체를 인스턴스화한 뒤, 새 피처 레이어를 만들고 각 피처를 반복 삽입합니다. 실제로는 읽기 → 생성 → 복사라는 세 단계 흐름이며, 일반적인 데이터셋은 1분 이내에 완료됩니다.
 
