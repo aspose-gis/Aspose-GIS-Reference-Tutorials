@@ -209,7 +209,7 @@ Domine la configuración del Sistema de Referencia Espacial de capa con Aspose.G
 Aprenda a definir una cuadrícula de precisión para una capa File GDB usando Aspose.GIS para .NET. Siga nuestro tutorial paso a paso.
 ### [Establecer tolerancias para capa File GDB](./set-tolerances-for-file-gdb-layer/)
 Explore Aspose.GIS para .NET y domine la manipulación de datos geoespaciales. Establezca tolerancias sin esfuerzo con guía paso a paso. Mejore sus aplicaciones .NET.
-### [Deformar formatos raster](./warp-raster-forms/)
+### [Deformar formatos raster](./warp-raster-formats/)
 Explore el mundo de la programación geoespacial con Aspose.GIS para .NET. Aprenda a deformar formatos raster paso a paso para una visualización de datos espaciales mejorada.
 ### [Escribir características a TopoJSON](./write-features-to-topojson/)
 Domine la escritura de características TopoJSON con Aspose.GIS para .NET. Siga nuestro tutorial paso a paso. Eleve sus aplicaciones GIS.
