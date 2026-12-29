@@ -40,10 +40,6 @@ url: /pt/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Geodatabase de Arquivo – Especificar Nomes dos Campos Object ID e Geometry
 
 ## Introdução
@@ -155,11 +151,3 @@ A: Visite o fórum Aspose.GIS [here](https://forum.aspose.com/c/gis/33) para sup
 - [Criar Camada Vetorial em File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Como Definir Grade para Camada File GDB no Aspose.GIS](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Ler Object ID da Camada File GDB no Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

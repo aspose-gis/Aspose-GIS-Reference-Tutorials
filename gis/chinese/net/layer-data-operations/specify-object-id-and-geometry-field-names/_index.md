@@ -38,10 +38,6 @@ url: /zh/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建文件地理数据库 – 指定对象 ID 和几何字段名称
 
 ## 介绍
@@ -153,11 +149,3 @@ A: 请访问 Aspose.GIS 论坛 [here](https://forum.aspose.com/c/gis/33) 获取�
 - [在文件 GDB 中创建矢量图层 – Aspose.GIS .NET 教程](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [如何在 Aspose.GIS 中为文件 GDB 图层设置网格](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [在 Aspose.GIS 中读取文件 GDB 图层的对象 ID](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

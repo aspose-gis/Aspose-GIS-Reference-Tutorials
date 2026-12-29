@@ -83,10 +83,6 @@ url: /de/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man gekrümmte Liniengeometrie mit Aspose.GIS erstellt
 
 ## Einführung
@@ -230,11 +226,3 @@ A: Besuchen Sie das [Aspose.GIS‑Forum](https://forum.aspose.com/c/gis/33), um 
 - [Vektorlayer & Circular String in Aspose.GIS für .NET erstellen](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Vektorlayer und Kurvenpolygon mit Aspose.GIS erstellen](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [WKT in Geometrie konvertieren: MultiCurve mit Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

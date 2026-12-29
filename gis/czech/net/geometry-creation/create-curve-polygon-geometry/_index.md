@@ -94,10 +94,6 @@ url: /cs/net/geometry-creation/create-curve-polygon-geometry/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření vektorové vrstvy a křivkového polygonu pomocí Aspose.GIS
 
 ## Úvod
@@ -273,11 +269,3 @@ Nyní jste se naučili, jak **vytvořit vektorovou vrstvu** a **vytvořit křivk
 - [Create Vector Layer & Circular String in Aspose.GIS for .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [How to Create Vector Layer with SRS using Aspose.GIS for .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Create Polygon with Hole Geometry using Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

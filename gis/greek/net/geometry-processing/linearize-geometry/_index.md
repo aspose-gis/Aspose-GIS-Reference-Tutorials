@@ -75,10 +75,6 @@ url: /el/net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή καμπυλών σε γραμμές (γραμμικοποίηση γεωμετρίας) με Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -223,10 +219,3 @@ layer.Add(feature);
 - [Πώς να δημιουργήσετε GeoJSON με ανοχή Aspose.GIS για .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Μετατροπή πολύγωνου σε γραμμή με Aspose.GIS για .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [Μάθετε πώς να δημιουργήσετε γεωμετρία LineString με Aspose.GIS για .NET](/gis/net/geometry-creation/create-linestring-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

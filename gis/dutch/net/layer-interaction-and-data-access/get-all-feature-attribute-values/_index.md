@@ -36,10 +36,6 @@ url: /nl/net/layer-interaction-and-data-access/get-all-feature-attribute-values/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle Feature‑attribuutwaarden ophalen
 
 ## Inleiding
@@ -170,9 +166,3 @@ A: Bezoek het Aspose GIS [supportforum](https://forum.aspose.com/c/gis/33) voor 
 - [Laag‑attributen ophalen – Laag‑attribuutinformatie ophalen met Aspose.GIS voor .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Hoe attribuutwaarde (standaard) ophalen met Aspose.GIS voor .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Shapefile lezen C# – Features filteren op attribuut met Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

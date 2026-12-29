@@ -63,10 +63,6 @@ url: /ko/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 다각형 내부 점 확인 및 표면상의 점 얻기
 
 ## 소개
@@ -186,15 +182,8 @@ Console.WriteLine(polygon.SpatiallyContains(pointOnSurface)); // True
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.GIS for .NET으로 다각형 지오메트리 만들기](/gis/net/geometry-creation/create-polygon-geometry/)
 - [C#에서 다각형 내부 점 – 지오메트리 포함 여부 확인](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [Aspose.GIS for .NET으로 지오메트리 중심점 계산하기](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

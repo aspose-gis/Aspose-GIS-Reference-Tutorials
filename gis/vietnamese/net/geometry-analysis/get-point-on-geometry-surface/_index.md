@@ -65,10 +65,6 @@ url: /vi/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra điểm nằm trong đa giác và lấy điểm trên bề mặt
 
 ## Giới thiệu
@@ -187,15 +183,8 @@ Trong tutorial này, chúng ta đã học cách **kiểm tra điểm nằm trong
 **Kiểm tra với:** Aspose.GIS 24.11 cho .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách tạo hình đa giác với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [điểm nằm trong đa giác c# – Kiểm tra Geometry Contains Another](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [Cách tính trung tâm (Centroid) của một Geometry với Aspose.GIS cho .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

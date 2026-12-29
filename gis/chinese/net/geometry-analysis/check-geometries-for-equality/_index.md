@@ -32,10 +32,6 @@ url: /zh/net/geometry-analysis/check-geometries-for-equality/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS for .NET 比较几何体相等性的方法
 
 ## 介绍
@@ -151,14 +147,8 @@ A: 可以，临时许可证可在 [purchase page](https://purchase.aspose.com/te
 **测试环境:** Aspose.GIS for .NET 24.11  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.GIS for .NET 创建多边形几何体并检查相交](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [使用 Aspose.GIS for .NET 执行几何体空间重叠分析](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [网络路由检查：使用 Aspose.GIS 检测相接几何体](/gis/net/geometry-analysis/check-geometries-touching/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

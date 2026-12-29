@@ -35,10 +35,6 @@ url: /hu/net/geometry-analysis/check-geometries-for-equality/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hasonlítsuk össze a geometriai egyenlőséget az Aspose.GIS for .NET használatával
 
 ## Bevezetés
@@ -154,15 +150,8 @@ Most már tudja, **hogyan hasonlítsa össze a geometriákat** az Aspose.GIS for
 **Tesztelve a következővel:** Aspose.GIS for .NET 24.11  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Polygon geometria létrehozása C#‑ban és metszet ellenőrzése az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Hogyan végezzünk térbeli átfedés elemzést geometriákon az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Hálózati útvonal ellenőrzés: érintkező geometriák az Aspose.GIS‑szel](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

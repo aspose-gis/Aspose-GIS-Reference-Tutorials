@@ -40,10 +40,6 @@ url: /el/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αρχείου Geodatabase – Καθορισμός Ονομάτων Πεδίου Object ID και Geometry
 
 ## Εισαγωγή
@@ -155,11 +151,3 @@ A: Επισκεφθείτε το φόρουμ Aspose.GIS [εδώ](https://forum.
 - [Δημιουργία Διανυσματικού Στρώματος σε File GDB – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Πώς να ορίσετε Πλέγμα για Στρώμα File GDB στο Aspose.GIS](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Ανάγνωση Object ID από Στρώμα File GDB στο Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

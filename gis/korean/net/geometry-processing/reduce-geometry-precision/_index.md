@@ -52,10 +52,6 @@ url: /ko/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Z를 반올림하여 .NET에서 기하 파일 크기 줄이기
 
 ## 소개
@@ -184,11 +180,3 @@ A: [Aspose.GIS 포럼](https://forum.aspose.com/c/gis/33)에서 지원을 받을
 - [Aspose.GIS로 기하학 쓰기 정밀도 제한 방법](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Aspose.GIS for .NET으로 벡터 레이어 생성 및 정밀도 제한](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Aspose.GIS for .NET으로 기하를 WKT로 변환하는 방법](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

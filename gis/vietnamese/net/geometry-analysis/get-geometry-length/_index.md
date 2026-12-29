@@ -70,10 +70,6 @@ url: /vi/net/geometry-analysis/get-geometry-length/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tính độ dài hình học .NET với Aspose.GIS
 
 ## Giới thiệu
@@ -200,11 +196,3 @@ Trong hướng dẫn này, chúng ta đã đề cập **cách tính độ dài h
 - [Tìm hiểu cách tạo hình học LineString với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Cách tính diện tích với Aspose.GIS cho .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Cách tạo hình học Point và lấy loại hình học với Aspose.GIS cho .NET](/gis/net/geometry-analysis/get-geometry-type/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

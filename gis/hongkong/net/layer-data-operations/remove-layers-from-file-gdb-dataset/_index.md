@@ -35,10 +35,6 @@ url: /zh-hant/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從檔案 GDB 資料集刪除圖層
 
 ## 介紹
@@ -157,15 +153,8 @@ A: 請參閱 Aspose.GIS 文件說明，以取得範例資料集與其他資源�
 **測試環境：** Aspose.GIS for .NET 24.11（撰寫時的最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.GIS 建立檔案地理資料庫 .NET 資料集](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – 使用 Aspose.GIS 向 GDB 新增圖層](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [如何修改圖層 – Aspose.GIS .NET 圖層互動](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

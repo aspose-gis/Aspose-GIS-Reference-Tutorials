@@ -73,10 +73,6 @@ url: /cs/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypočítat těžiště geometrie pomocí Aspose.GIS pro .NET
 
 ## Úvod
@@ -212,11 +208,3 @@ A: Ano. Po získání `IPoint` jej můžete serializovat pomocí `GeoJsonWriter`
 - [Jak vytvořit bodovou geometrii a získat typ geometrie s Aspose.GIS pro .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [Jak vypočítat délku geometrie v .NET s Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Jak vytvořit polygonovou geometrii s Aspose.GIS pro .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

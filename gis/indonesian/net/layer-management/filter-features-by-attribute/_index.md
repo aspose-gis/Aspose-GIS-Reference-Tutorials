@@ -43,10 +43,6 @@ url: /id/net/layer-management/filter-features-by-attribute/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca shapefile c# – filter atribut dengan Aspose.GIS
 
 ## Pendahuluan
@@ -148,10 +144,3 @@ Ya, Anda dapat menemukan lebih banyak tutorial dan dokumentasi di [Aspose.GIS re
 - [Pelajari Cara Mengambil dan Memperbarui Atribut Layer dengan Aspose.GIS untuk .NET](/gis/net/layer-interaction-and-data-access/)
 - [Dapatkan Semua Nilai Atribut Fitur dari Shapefile di C# menggunakan Aspose.GIS untuk .NET](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [Buat Shapefile Baru dan Modifikasi Fitur Layer – Aspose.GIS](/gis/net/layer-interaction-and-data-access/modify-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

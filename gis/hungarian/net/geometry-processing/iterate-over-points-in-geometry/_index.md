@@ -50,10 +50,6 @@ url: /hu/net/geometry-processing/iterate-over-points-in-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá pontokat és iteráljunk a geometrián .NET-ben
 
 ## Bevezetés
@@ -160,16 +156,8 @@ A: Külön technikai támogatás áll rendelkezésre az Aspose fórumokon és a 
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan számoljunk pontokat a geometriában az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Hogyan adjunk hozzá pontot a LineString-hez és konvertáljuk a geometriát szerkeszthető formátumba az Aspose.GIS használatával](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [MultiPoint geometria létrehozása az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

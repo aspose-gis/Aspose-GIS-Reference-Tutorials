@@ -65,10 +65,6 @@ url: /id/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat line string ASP.NET – Pemeriksaan Geometri yang Menyentuh dengan Aspose.GIS
 
 ## Pendahuluan
@@ -183,10 +179,3 @@ A: Dengan memastikan bahwa segmen jalan hanya bertemu pada titik akhir bersama (
 - [Penanganan Data Geospasial dengan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Buat Geometri Poligon C# dan Periksa Interseksi dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Cara Menghitung Panjang Geometri di .NET dengan Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

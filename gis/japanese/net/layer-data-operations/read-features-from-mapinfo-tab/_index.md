@@ -36,10 +36,6 @@ url: /ja/net/layer-data-operations/read-features-from-mapinfo-tab/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MapInfo Tab ファイルで機能をカウントする方法（Aspose.GIS 使用）
 
 ## はじめに
@@ -169,11 +165,3 @@ A: コミュニティと Aspose エンジニアが参加する [Aspose.GIS forum
 - [Read Features from File Geodatabase In Aspose.GIS](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [Read Features from GML In Aspose.GIS](/gis/net/layer-data-operations/read-features-from-gml/)
 - [Get Layer Attributes – Retrieve Layer Attribute Information with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

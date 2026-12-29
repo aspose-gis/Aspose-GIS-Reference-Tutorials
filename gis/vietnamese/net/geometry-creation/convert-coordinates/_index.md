@@ -66,10 +66,6 @@ url: /vi/net/geometry-creation/convert-coordinates/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi độ thập phân sang dms với Aspose.GIS
 
 ## Giới thiệu
@@ -182,10 +178,3 @@ Console.WriteLine(geoRef);
 - [Cách tạo hình học điểm và lấy loại hình học với Aspose.GIS cho .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [Cách chuyển đổi GeoJSON – Aspose.GIS cho .NET](/gis/net/geo-data-conversion/)
 - [Tạo hình học MultiPoint .NET với Aspose.GIS](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ url: /hi/net/layer-data-operations/read-features-from-openstreetmap-xml/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OSM को Shapefile में परिवर्तित करें – Aspose.GIS में OpenStreetMap XML से फीचर्स पढ़ें
 
 ## त्वरित उत्तर
@@ -111,8 +107,6 @@ OSM लेयर में कुल फीचर्स की संख्य�
 **Tested With:** Aspose.GIS 24.5 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.Gis;
 using Aspose.GIS.Examples.CSharp;
@@ -153,8 +147,3 @@ foreach (Feature feature in layer)
 - [How to Convert Shapefile to GeoJSON with Aspose.GIS for .NET – Comprehensive Tutorials](/gis/net/)
 - [How to Convert GeoJSON to TopoJSON with Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Read Shapefile C# – Filter Features by Attribute with Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -55,10 +55,6 @@ url: /ko/net/layer-interaction-and-data-access/get-feature-attribute-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 동적 타입 캐스팅을 사용하여 피처 속성 값 가져오기
 
 ## 소개
@@ -191,14 +187,8 @@ A: 예, Aspose.GIS for .NET은 .NET Core, .NET 5 및 이후 버전을 완전�
 **테스트 대상:** Aspose.GIS for .NET (latest)  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.GIS for .NET으로 속성 값(기본) 가져오기](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [레이어 속성 가져오기 – Aspose.GIS for .NET으로 레이어 속성 정보 검색](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Shapefile C# 읽기 – 모든 피처 속성 값 가져오기](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -38,10 +38,6 @@ url: /ru/net/layer-management/crop-layer-features/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обрезать объекты слоя
 
 ## Введение
@@ -157,15 +153,8 @@ By following this guide you now know **how to crop layer** features efficiently 
 **Тестировано с:** Aspose.GIS 24.10 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как создать полигональную геометрию с Aspose.GIS для .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Получить атрибуты слоя – Информация об атрибутах слоя с Aspose.GIS для .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Создать полигональную геометрию C# и проверить пересечение с Aspose.GIS для .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

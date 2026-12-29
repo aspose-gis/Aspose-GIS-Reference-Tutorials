@@ -75,10 +75,6 @@ url: /el/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να υπολογίσετε το κυρτό περίβλημα με το Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -212,8 +208,3 @@ A: Yes, you can write the `convexHull` geometry to any supported format using th
 - [Πώς να υπολογίσετε την περιοχή με το Aspose.GIS για .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Πώς να υπολογίσετε το κέντρο μάζας μιας γεωμετρίας με το Aspose.GIS για .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Πώς να δημιουργήσετε buffer γεωμετρίας χρησιμοποιώντας το Aspose.GIS για .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -38,10 +38,6 @@ url: /de/net/layer-management/crop-layer-features/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Layer-Features zuschneidet
 
 ## Einführung
@@ -153,15 +149,8 @@ Durch die Befolgung dieser Anleitung wissen Sie jetzt, wie man **how to crop lay
 **Getestet mit:** Aspose.GIS 24.10 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Polygon-Geometrie mit Aspose.GIS für .NET erstellt](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Layer-Attribute abrufen – Layer-Attributinformationen mit Aspose.GIS für .NET erhalten](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Polygon-Geometrie in C# erstellen und Schnittpunkt prüfen mit Aspose.GIS für .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -66,10 +66,6 @@ url: /ja/net/layer-data-operations/read-object-id-from-file-gdb-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS を使用して File GDB レイヤーから ObjectID を読み取る方法
 
 ## はじめに
@@ -203,11 +199,3 @@ A: はい、Aspose.GIS for .NET はクロスプラットフォームで、.NET C
 - [File GDB でベクトルレイヤーを作成 – Aspose.GIS .NET チュートリアル](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Aspose.GIS for .NET でレイヤー属性の取得と更新を学ぶ](/gis/net/layer-interaction-and-data-access/)
 - [属性取得方法 – Aspose.GIS for .NET でレイヤー属性情報を取得する](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

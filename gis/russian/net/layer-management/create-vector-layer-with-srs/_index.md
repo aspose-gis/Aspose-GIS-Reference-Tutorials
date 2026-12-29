@@ -38,10 +38,6 @@ url: /ru/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать векторный слой с SRS с помощью Aspose.GIS для .NET
 
 ## Введение
@@ -204,11 +200,3 @@ A: Библиотека протестирована с .NET Framework 4.5+, .NE
 - [Создать векторный слой и установить систему пространственной привязки слоя](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Создать векторный слой в File GDB – руководство Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Как изменить слой – взаимодействие со слоями Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

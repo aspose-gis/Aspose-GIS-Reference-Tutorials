@@ -73,10 +73,6 @@ url: /hu/net/geometry-creation/create-multipoint-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MultiPoint geometria létrehozása .NET-ben az Aspose.GIS segítségével
 
 ## Bevezetés
@@ -195,11 +191,3 @@ Most már megtanultad, hogyan **create multipoint geometry .net** használatáva
 - [Tanulja meg, hogyan hozhat létre LineString geometriát az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-linestring-geometry/)
 - [MultiLineString geometria létrehozása az Aspose.GIS for .NET segítségével](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Tanulja meg, hogyan hozhat létre MultiPolygon geometriát az Aspose.GIS segítségével](/gis/net/geometry-creation/create-multipolygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

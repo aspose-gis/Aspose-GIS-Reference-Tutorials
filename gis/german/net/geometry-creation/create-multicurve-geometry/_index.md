@@ -77,10 +77,6 @@ url: /de/net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WKT in zusammengesetzte Kurvengeometrie konvertieren mit Aspose.GIS für .NET
 
 ## Einleitung
@@ -208,11 +204,3 @@ A: Wenden Sie sich über die Aspose.GIS‑Community‑Foren oder konsultieren Si
 - [Compound Curve Geometry erstellen](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [Wie man Punkte aus WKT mit Aspose.GIS für .NET zählt](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [MultiLineString‑Geometrie erstellen mit Aspose.GIS für .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ url: /zh-hant/net/layer-interaction-and-data-access/get-all-feature-attribute-va
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得所有要素屬性值
 
 ## 介紹
@@ -168,9 +164,3 @@ A: 請前往 Aspose GIS [支援論壇](https://forum.aspose.com/c/gis/33) 取得
 - [取得圖層屬性 – 使用 Aspose.GIS for .NET 取得圖層屬性資訊](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [如何取得屬性值（預設）使用 Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [讀取 Shapefile C# – 使用 Aspose.GIS 依屬性篩選要素](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

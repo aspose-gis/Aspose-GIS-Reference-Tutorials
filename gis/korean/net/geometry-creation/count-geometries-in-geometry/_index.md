@@ -62,10 +62,6 @@ url: /ko/net/geometry-creation/count-geometries-in-geometry/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS를 사용한 지오메트리에서 지오메트리 개수 세기
 
 ## 소개
@@ -175,12 +171,6 @@ A: 예, Aspose.GIS for .NET은 데스크톱, 웹, 클라우드 기반 프로젝�
 **테스트 환경:** Aspose.GIS 24.11 for .NET  
 **작성자:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.Gis.Geometries;
 using System;
@@ -219,11 +209,3 @@ Console.WriteLine(geometriesCount); // 2
 - [Aspose.GIS for .NET을 사용한 지오메트리에서 정점 개수 세기](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Aspose.GIS for .NET을 사용한 지오메트리 컬렉션 만들기](/gis/net/geometry-creation/create-geometry-collection/)
 - [Aspose.GIS for .NET을 사용한 폴리곤 지오메트리 만들기](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

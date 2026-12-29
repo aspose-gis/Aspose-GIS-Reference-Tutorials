@@ -61,10 +61,6 @@ url: /hi/net/geometry-processing/limit-precision-writing-geometries/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS के साथ जियोमेट्रीज़ लिखते समय सटीकता को सीमित करना
 
 यदि आप .NET GIS एप्लिकेशन में जियोमेट्रीज़ लिखते समय **सटीकता को कैसे सीमित करें** के बारे में सोच रहे हैं, तो Aspose.GIS for .NET एक सरल, उच्च‑प्रदर्शन तरीका प्रदान करता है जिससे आप निर्देशांक राउंडिंग को नियंत्रित कर सकते हैं। इस ट्यूटोरियल में हम पूरी प्रक्रिया को चरण‑दर‑चरण देखेंगे—पर्यावरण सेटअप से लेकर यह सत्यापित करने तक कि आउटपुट आपके द्वारा निर्धारित सटीकता नियमों का पालन करता है।
@@ -196,13 +192,6 @@ A: हाँ, Aspose.GIS को तेज़ प्रोटोटाइप स�
 - [GeoJSON कैसे कनवर्ट करें – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [Aspose.GIS for .NET के साथ जियोमेट्री कैसे जांचें](/gis/net/geometry-analysis/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
 {
@@ -212,5 +201,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
     Console.WriteLine("{0}, {1}, {2}", point.X, point.Y, point.Z);
 }
 ```
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -64,10 +64,6 @@ url: /cs/net/geometry-processing/limit-precision-reading-geometries/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit vektorovou vrstvu pomocí Aspose.GIS pro .NET
 
 ## Úvod
@@ -224,11 +220,3 @@ A: API podporuje pouze vestavěnou metodu `PrecisionModel.Rounding(int)`. Pro vl
 - [Jak omezit přesnost při zápisu geometrií pomocí Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Jak vytvořit vektorovou vrstvu s SRS pomocí Aspose.GIS pro .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Vytvořit vektorovou vrstvu v souboru GDB – Aspose.GIS .NET tutoriál](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

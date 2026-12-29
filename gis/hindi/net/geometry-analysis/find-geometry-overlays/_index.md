@@ -73,10 +73,6 @@ url: /hi/net/geometry-analysis/find-geometry-overlays/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सममित अंतर GIS: Aspose.GIS for .NET के साथ ओवरले ऑपरेशन्स करें
 
 ओवरले विश्लेषण किसी भी **स्पैशियल ओवरले ट्यूटोरियल** में एक मुख्य तकनीक है—यह आपको कई भौगोलिक लेयरों को संयोजित, तुलना और अंतर्दृष्टि निकालने की अनुमति देता है। इस गाइड में आप **ओवरले कैसे करें** सीखेंगे, जिसमें Intersection, Union, Difference, और Symmetric Difference जैसे ऑपरेशन्स शामिल हैं, और यह सब शक्तिशाली Aspose.GIS for .NET लाइब्रेरी का उपयोग करके। ट्यूटोरियल के अंत तक आप इन विधियों को वास्तविक GIS समस्याओं जैसे भूमि‑उपयोग योजना, पर्यावरणीय प्रभाव अध्ययन, और मार्ग अनुकूलन में लागू कर सकेंगे।
@@ -243,12 +239,3 @@ PrintRing(((IPolygon)multiPolygon[1]).ExteriorRing);
 - [C# में Polygon ज्यामिति बनाएं और Aspose.GIS for .NET के साथ इंटरसेक्शन जांचें](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET के साथ ज्यामितियों का स्पैशियल ओवरलैप विश्लेषण कैसे करें](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Aspose.GIS for .NET का उपयोग करके ज्यामिति बफ़र बनाएं](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -78,10 +78,6 @@ url: /hi/net/geometry-analysis/get-geometry-type/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET के साथ जियोमेट्री टाइप कैसे प्राप्त करें
 
 ## परिचय
@@ -195,15 +191,8 @@ using System.Text;
 using System.Threading.Tasks;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.GIS for .NET के साथ LineString जियोमेट्री बनाना सीखें](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS for .NET के साथ Polygon जियोमेट्री C# में बनाएं और इंटरसेक्शन जांचें](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET के साथ जियोमेट्री का सेंटरॉइड कैसे गणना करें](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -64,10 +64,6 @@ url: /nl/net/geometry-creation/count-geometries-in-geometry/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe geometrieën te tellen in geometrie met Aspose.GIS
 
 ## Introductie
@@ -177,12 +173,6 @@ In deze gids hebben we **hoe geometrieën te tellen** binnen een `GeometryCollec
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.Gis.Geometries;
 using System;
@@ -221,11 +211,3 @@ Console.WriteLine(geometriesCount); // 2
 - [Hoe vertices te tellen in geometrie met Aspose.GIS voor .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Geometriecollectie maken met Aspose.GIS voor .NET](/gis/net/geometry-creation/create-geometry-collection/)
 - [Hoe een polygongeometrie te maken met Aspose.GIS voor .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /sv/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar vektorlager med SRS med Aspose.GIS för .NET
 
 ## Introduktion
@@ -203,11 +199,3 @@ Du har nu lärt dig **how to create vector layer** med ett anpassat spatialt ref
 - [Skapa vektorlager och ange lagerns spatiala referenssystem](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Skapa vektorlager i File GDB – Aspose.GIS .NET‑handledning](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Hur man modifierar lager – Aspose.GIS .NET‑lagerinteraktion](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

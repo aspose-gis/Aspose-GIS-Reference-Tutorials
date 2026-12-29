@@ -64,10 +64,6 @@ url: /hi/net/geometry-creation/convert-coordinates/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS के साथ दशमलव डिग्री को DMS में कैसे बदलें
 
 ## परिचय
@@ -182,10 +178,3 @@ Console.WriteLine(geoRef);
 - [Aspose.GIS for .NET के साथ पॉइंट जियोमेट्री बनाना और जियोमेट्री टाइप प्राप्त करना](/gis/net/geometry-analysis/get-geometry-type/)
 - [GeoJSON कैसे कनवर्ट करें – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [Aspose.GIS के साथ .NET में मल्टीपॉइंट जियोमेट्री बनाएं](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

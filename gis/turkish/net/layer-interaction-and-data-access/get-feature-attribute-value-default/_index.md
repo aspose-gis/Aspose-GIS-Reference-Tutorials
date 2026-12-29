@@ -58,10 +58,6 @@ url: /tr/net/layer-interaction-and-data-access/get-feature-attribute-value-defau
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET ile Öznitelik Değerini (Varsayılan) Alma
 
 ## Giriş
@@ -216,15 +212,8 @@ Bu rehberde **öz nitelik değerlerini nasıl alacağınızı**, varsayılanlar�
 **Test Edilen:** Aspose.GIS 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Katman Özniteliklerini Al – Aspose.GIS for .NET ile Katman Öznitelik Bilgilerini Getirme](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Dinamik Tip Dönüştürme Kullanarak Özellik Öznitelik Değerini Al](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value/)
 - [Shapefile Okuma C# – Tüm Özellik Öznitelik Değerlerini Al](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

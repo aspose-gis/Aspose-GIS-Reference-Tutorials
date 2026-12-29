@@ -76,10 +76,6 @@ url: /cs/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit mřížku pro vrstvu File GDB v Aspose.GIS
 
 ## Úvod
@@ -237,11 +233,3 @@ A: Ano, zdarma si můžete stáhnout zkušební verzi na [webu](https://releases
 - [Jak vytvořit GDB datovou sadu s Aspose.GIS pro .NET](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Jak přidat vrstvu do File GDB datové sady s prostorovou referencí WGS84 pomocí Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Jak vytvořit GDB datovou sadu a nastavit tolerance pro vrstvu](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

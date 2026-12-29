@@ -78,10 +78,6 @@ url: /id/net/geometry-analysis/calculate-distance-between-geometries/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghitung Jarak Antara Geometri dengan Aspose.GIS
 
 ## Pendahuluan
@@ -229,11 +225,3 @@ Menghitung jarak antara geometri adalah operasi fundamental dalam aplikasi .NET 
 - [Cara Menghitung Panjang Geometri .NET dengan Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Cara Menghitung Area dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Cara Melakukan Analisis Tumpang Tindih Spasial Geometri dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

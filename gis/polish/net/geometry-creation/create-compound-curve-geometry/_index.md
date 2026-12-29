@@ -82,10 +82,6 @@ url: /pl/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć geometrię linii zakrzywionej przy użyciu Aspose.GIS
 
 ## Wprowadzenie
@@ -229,11 +225,3 @@ A: Odwiedź [forum Aspose.GIS](https://forum.aspose.com/c/gis/33), aby zadawać 
 - [Utwórz warstwę wektorową i Circular String w Aspose.GIS dla .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Utwórz warstwę wektorową i krzywą wielokątową z Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Konwertuj WKT na Geometrię: MultiCurve z Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

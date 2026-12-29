@@ -61,10 +61,6 @@ url: /vi/net/geometry-processing/limit-precision-writing-geometries/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giới hạn độ chính xác khi ghi hình học với Aspose.GIS
 
 Nếu bạn đang tự hỏi **cách giới hạn độ chính xác** khi ghi hình học trong một ứng dụng .NET GIS, Aspose.GIS cho .NET cung cấp một cách đơn giản, hiệu suất cao để kiểm soát việc làm tròn tọa độ. Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quy trình — từ thiết lập môi trường đến xác minh rằng đầu ra tuân theo các quy tắc độ chính xác mà bạn định nghĩa.
@@ -196,13 +192,6 @@ A: Có, Aspose.GIS được thiết kế để xử lý mọi thứ từ prototy
 - [Cách chuyển đổi GeoJSON – Aspose.GIS cho .NET](/gis/net/geo-data-conversion/)
 - [Cách kiểm tra hình học với Aspose.GIS cho .NET](/gis/net/geometry-analysis/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
 {
@@ -212,5 +201,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
     Console.WriteLine("{0}, {1}, {2}", point.X, point.Y, point.Z);
 }
 ```
-
-{{< /blocks/products/pf/main-wrap-class >}}

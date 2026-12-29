@@ -38,10 +38,6 @@ url: /el/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διαγράψετε Στρώμα από File GDB Dataset
 
 ## Εισαγωγή
@@ -158,15 +154,8 @@ A: Εξερευνήστε την τεκμηρίωση του Aspose.GIS για �
 **Δοκιμή Με:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Δημιουργία File Geodatabase .NET Dataset με Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – Προσθήκη Στρώματος σε GDB χρησιμοποιώντας Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Πώς να Τροποποιήσετε Στρώμα – Aspose.GIS .NET Layer Interaction](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

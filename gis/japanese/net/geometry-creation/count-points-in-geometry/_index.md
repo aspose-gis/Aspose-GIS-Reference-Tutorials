@@ -63,10 +63,6 @@ url: /ja/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ジオメトリでの頂点数のカウント方法（Aspose.GIS for .NET）
 
 空間データを扱う際、頂点のカウントは日常的な操作です。このチュートリアルでは、ジオメトリオブジェクト内の**頂点数のカウント方法**を学び、**ラインにポイントを追加する実用的な方法**を確認し、Aspose.GIS .NET API がどのようにこのプロセスを簡素化するかをご紹介します。データ品質の検証や、さらなる分析のためにジオメトリを準備する際に、このパターンを習得すれば GIS 開発のスピードが向上します。
@@ -182,10 +178,3 @@ A: はい、[Aspose.GIS releases page](https://releases.aspose.com/) から機�
 - [Aspose.GIS for .NET で LineString ジオメトリを作成する方法](/gis/net/geometry-creation/create-linestring-geometry/)
 - [LineString にポイントを追加し、ジオメトリを編集可能形式に変換する方法](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Aspose.GIS でジオメトリ内のジオメトリ数をカウントする方法](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

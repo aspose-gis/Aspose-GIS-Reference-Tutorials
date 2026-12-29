@@ -72,10 +72,6 @@ url: /sv/net/layer-data-operations/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs MapInfo TAB-funktioner – lagerdataoperationer
 
 ## Introduktion
@@ -238,10 +234,3 @@ A: Efter att ha laddat ett `Layer` kan du anropa `layer.Save("output.geojson", F
 **Senast uppdaterad:** 2026-09-20  
 **Testat med:** Aspose.GIS för .NET 24.11 (senaste vid skrivande stund)  
 **Författare:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

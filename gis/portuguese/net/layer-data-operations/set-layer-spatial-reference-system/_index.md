@@ -65,10 +65,6 @@ url: /pt/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Camada Vetorial e Definir o Sistema de Referência Espacial da Camada
 
 ## Introdução
@@ -192,15 +188,8 @@ R: O Aspose.GIS funciona com .NET Framework 4.6+, .NET Core 3.1+, .NET 5/6/7.
 **Testado com:** Aspose.GIS 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Criar Camada Vetorial e Definir Tolerância de Linearização usando Aspose.GIS para .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Criar Camada Vetorial em File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [referência espacial wgs84 – Adicionar Camada ao GDB usando Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

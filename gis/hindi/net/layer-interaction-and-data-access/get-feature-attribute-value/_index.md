@@ -56,10 +56,6 @@ url: /hi/net/layer-interaction-and-data-access/get-feature-attribute-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डायनामिक टाइप कास्टिंग का उपयोग करके फीचर एट्रिब्यूट वैल्यू प्राप्त करें
 
 ## परिचय
@@ -192,14 +188,8 @@ for (int i = 0; i < layer.Count; i++)
 **परीक्षित संस्करण:** Aspose.GIS for .NET (latest)  
 **लेखक:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.GIS for .NET के साथ एट्रिब्यूट वैल्यू (डिफ़ॉल्ट) कैसे प्राप्त करें](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [लेयर एट्रिब्यूट्स प्राप्त करें – Aspose.GIS for .NET के साथ लेयर एट्रिब्यूट जानकारी प्राप्त करें](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Shapefile C# पढ़ें – सभी फीचर एट्रिब्यूट वैल्यूज़ प्राप्त करें](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

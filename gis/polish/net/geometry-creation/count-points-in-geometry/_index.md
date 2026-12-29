@@ -66,10 +66,6 @@ url: /pl/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak liczyć wierzchołki w geometrii przy użyciu Aspose.GIS dla .NET
 
 Liczenie wierzchołków to rutynowa operacja przy pracy z danymi przestrzennymi. W tym samouczku odkryjesz **jak liczyć wierzchołki** w obiekcie geometrii, zobaczysz praktyczny sposób na **dodawanie punktów do linii** oraz dowiesz się, jak API Aspose.GIS .NET upraszcza cały proces. Niezależnie od tego, czy weryfikujesz jakość danych, czy przygotowujesz geometrię do dalszej analizy, opanowanie tego wzorca przyspieszy rozwój Twoich aplikacji GIS.
@@ -179,11 +175,3 @@ A: Tak, możesz skorzystać z darmowej wersji próbnej na [Aspose.GIS releases p
 - [Jak utworzyć geometrię LineString przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Jak dodać punkt do LineString i przekonwertować geometrię na format edytowalny przy użyciu Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Jak liczyć geometrie w geometrii przy użyciu Aspose.GIS](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ url: /ru/net/layer-management/add-layer-to-file-gdb-dataset/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как добавить слой – spatial reference wgs84 с Aspose.GIS
 
 ## Введение
@@ -155,8 +151,6 @@ using (var layer = dataset.CreateLayer("data", SpatialReferenceSystem.Wgs84))
 **Тестировано с:** Aspose.GIS for .NET (latest stable version)  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (var layer = dataset.OpenLayer("data"))
 {
@@ -170,8 +164,3 @@ using (var layer = dataset.OpenLayer("data"))
 - [Создать набор данных File Geodatabase .NET с Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Создать векторный слой в File GDB – руководство Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Создать набор данных File GDB и установить допуски для слоя](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

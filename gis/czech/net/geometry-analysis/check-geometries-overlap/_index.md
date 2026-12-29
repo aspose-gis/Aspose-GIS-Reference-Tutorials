@@ -37,10 +37,6 @@ url: /cs/net/geometry-analysis/check-geometries-overlap/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analýza prostorového překrytí geometrie pomocí Aspose.GIS
 
 ## Úvod
@@ -141,18 +137,11 @@ A4: Dočasné licence pro Aspose.GIS pro .NET můžete získat [zde](https://pur
 **Q5: Kde mohu získat podporu pro Aspose.GIS pro .NET?**  
 A5: Pro jakoukoli pomoc nebo dotazy navštivte fórum Aspose.GIS [zde](https://forum.aspose.com/c/gis/33).
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [GIS překryvná analýza – Jak provádět operace překryvu s Aspose.GIS pro .NET](/gis/net/geometry-analysis/find-geometry-overlays/)
 - [Vytvoření polygonové geometrie C# a kontrola průniku s Aspose.GIS pro .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Kontrola síťového směrování: Dotýkající se geometrie s Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

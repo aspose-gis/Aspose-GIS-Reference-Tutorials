@@ -67,10 +67,6 @@ url: /el/net/map-rendering/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ετικετοποιήσετε χάρτη και να εισάγετε SLD με Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -192,10 +188,3 @@ Styled Layer Descriptor (SLD) είναι ένα αρχείο XML τυπικό τ
 - [Πώς να δημιουργήσετε χάρτη SVG και να προσθέσετε πόλεις με Aspose.GIS για .NET](/gis/net/map-rendering/render-a-map/)
 - [Πώς να δημιουργήσετε μορφοποιημένο χάρτη asp.net χρησιμοποιώντας Aspose.GIS](/gis/net/map-rendering/import-styled-layer-descriptor/)
 - [Πώς να εισάγετε SLD και να αποδώσετε χάρτες με Aspose.GIS για .NET](/gis/net/map-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

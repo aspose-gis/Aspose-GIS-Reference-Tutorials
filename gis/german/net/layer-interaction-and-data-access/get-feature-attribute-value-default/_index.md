@@ -58,10 +58,6 @@ url: /de/net/layer-interaction-and-data-access/get-feature-attribute-value-defau
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Attributwert (Standard) mit Aspose.GIS für .NET abruft
 
 ## Einleitung
@@ -216,15 +212,8 @@ In diesem Leitfaden haben wir **wie man Attributwerte** abruft, wie man Standard
 **Getestet mit:** Aspose.GIS 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Layer-Attribute abrufen – Layer-Attributinformationen mit Aspose.GIS für .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Feature-Attributwert mit dynamischem Typ‑Casting abrufen](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value/)
 - [Shapefile in C# lesen – Alle Feature‑Attributwerte abrufen](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

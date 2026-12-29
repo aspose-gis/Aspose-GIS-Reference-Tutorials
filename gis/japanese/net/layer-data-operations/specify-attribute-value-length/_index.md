@@ -72,10 +72,6 @@ url: /ja/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用したシェープファイル属性幅の作成
 
 このベクターレイヤーの例では、Aspose.GIS for .NET を使用してシェープファイルを生成する際に **シェープファイル属性幅を作成** する方法を学びます。属性の長さを制御することはデータの完全性に不可欠であり、特に固定サイズの DBF カラムを期待する他の GIS ツールとファイルを共有する場合に重要です。
@@ -188,10 +184,3 @@ A: シェープファイルは文字列フィールドを固定長で保存す�
 - [レイヤー属性の取得 – Aspose.GIS for .NET でレイヤー属性情報を取得](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [属性値（デフォルト）の取得方法 – Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [File GDB にベクターレイヤーを作成 – Aspose.GIS .NET チュートリアル](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

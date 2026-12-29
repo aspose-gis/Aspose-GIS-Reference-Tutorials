@@ -61,10 +61,6 @@ schemas:
       overlaps.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create line string ASP.NET – Touching Geometries Check with Aspose.GIS
 
 ## Introduction
@@ -181,11 +177,3 @@ A: By confirming that road segments only meet at shared endpoints (touch), you c
 - [Geospatial Data Handling with Aspose.GIS for .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Create Polygon Geometry C# and Check Intersection with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [How to Calculate Length of Geometry in .NET with Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,10 +80,6 @@ url: /cs/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zkontrolujte, zda geometrie pokrývá jinou
 
 ## Úvod
@@ -207,15 +203,8 @@ Po absolvování výše uvedených kroků nyní umíte **vytvořit linestring v 
 **Testováno s:** Aspose.GIS pro .NET (nejnovější verze)  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Naučte se vytvořit geometrie LineString s Aspose.GIS pro .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Jak přidat bod do LineString a převést geometrie do editovatelného formátu s Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [point inside polygon c# – Zkontrolujte, zda geometrie obsahuje jinou](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

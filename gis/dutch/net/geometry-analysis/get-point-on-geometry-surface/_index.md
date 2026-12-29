@@ -67,10 +67,6 @@ url: /nl/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controleer punt binnen veelhoek en verkrijg punt op oppervlak
 
 ## Inleiding
@@ -189,15 +185,8 @@ In deze tutorial hebben we geleerd hoe we **punt binnen veelhoek kunnen controle
 **Getest met:** Aspose.GIS 24.11 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe maak je een veelhoekgeometrie met Aspose.GIS voor .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [punt binnen veelhoek c# – Controleer of geometrie een andere bevat](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [Hoe bereken je het zwaartepunt van een geometrie met Aspose.GIS voor .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

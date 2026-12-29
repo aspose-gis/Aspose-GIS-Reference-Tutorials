@@ -74,10 +74,6 @@ url: /fr/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un anneau intérieur de polygone avec un trou à l'aide d'Aspose.GIS
 
 ## Introduction
@@ -202,11 +198,3 @@ Vous pouvez obtenir une licence temporaire pour Aspose.GIS depuis la **page de l
 - [Comment créer une géométrie de polygone avec Aspose.GIS pour .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Apprenez à créer une géométrie MultiPolygon avec Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Convertir un polygone en ligne avec Aspose.GIS pour .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

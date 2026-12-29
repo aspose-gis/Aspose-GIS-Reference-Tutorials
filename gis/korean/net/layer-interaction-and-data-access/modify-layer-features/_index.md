@@ -57,10 +57,6 @@ url: /ko/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 레이어 피처 수정 마스터하기
 
 ## 소개
@@ -197,9 +193,3 @@ A: Aspose.GIS 문서는 [여기](https://reference.aspose.com/gis/net/)에서 �
 - [Aspose.GIS for .NET를 사용한 레이어 피처 자르기](/gis/net/layer-management/crop-layer-features/)
 - [Shapefile 읽기 C# – Aspose.GIS로 속성별 피처 필터링](/gis/net/layer-management/filter-features-by-attribute/)
 - [File GDB에 벡터 레이어 만들기 – Aspose.GIS .NET 튜토리얼](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

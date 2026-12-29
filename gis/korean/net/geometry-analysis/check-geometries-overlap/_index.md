@@ -36,10 +36,6 @@ url: /ko/net/geometry-analysis/check-geometries-overlap/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS를 사용한 기하학의 공간 겹침 분석
 
 ## 소개
@@ -140,18 +136,11 @@ A4: 임시 라이선스는 [here](https://purchase.aspose.com/temporary-license/
 **Q5: Aspose.GIS for .NET에 대한 지원은 어디에서 받을 수 있습니까?**  
 A5: 지원이나 문의가 필요하면 Aspose.GIS 포럼을 [here](https://forum.aspose.com/c/gis/33)에서 방문하십시오.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [GIS 오버레이 분석 - Aspose.GIS for .NET으로 오버레이 작업 수행 방법](/gis/net/geometry-analysis/find-geometry-overlays/)
 - [C#으로 다각형 기하학 만들기 및 Aspose.GIS for .NET으로 교차 확인](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [네트워크 라우팅 검사: Aspose.GIS와 접촉하는 기하학](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

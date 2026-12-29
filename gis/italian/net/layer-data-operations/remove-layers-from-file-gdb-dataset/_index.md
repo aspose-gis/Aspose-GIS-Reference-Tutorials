@@ -37,10 +37,6 @@ url: /it/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eliminare un layer da un dataset File GDB
 
 ## Introduzione
@@ -159,15 +155,8 @@ Ora sai **how to delete layer** oggetti da un dataset File GDB usando Aspose.GIS
 **Testato con:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Creare un dataset File Geodatabase .NET con Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [riferimento spaziale wgs84 – Aggiungere layer a GDB usando Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Come modificare un layer – Interazione layer Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

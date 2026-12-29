@@ -55,10 +55,6 @@ url: /ar/net/layer-interaction-and-data-access/get-feature-attribute-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على قيمة سمة الميزة باستخدام التحويل الديناميكي للنوع
 
 ## مقدمة
@@ -191,15 +187,8 @@ for (int i = 0; i < layer.Count; i++)
 **Tested With:** Aspose.GIS for .NET (latest)  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية الحصول على قيمة السمة (الافتراضية) باستخدام Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [الحصول على سمات الطبقة – استرجاع معلومات سمات الطبقة باستخدام Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [قراءة Shapefile C# – الحصول على جميع قيم سمات الميزة](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

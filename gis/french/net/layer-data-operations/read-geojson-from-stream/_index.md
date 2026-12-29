@@ -66,10 +66,6 @@ url: /fr/net/layer-data-operations/read-geojson-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lire du geojson depuis un flux avec Aspose.GIS pour .NET
 
 ## Introduction
@@ -170,11 +166,3 @@ Dans ce guide, nous avons couvert **how to read geojson** depuis un flux mémoir
 - [Comment écrire du GeoJSON dans un flux avec Aspose.GIS pour .NET](/gis/net/layer-data-operations/write-geojson-to-stream/)
 - [Comment convertir du GeoJSON en GDB avec Aspose.GIS pour .NET](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [Convertir un Shapefile en GeoJSON avec Aspose.GIS pour .NET](/gis/net/layer-management/extract-features-to-geojson/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

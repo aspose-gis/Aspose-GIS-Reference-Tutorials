@@ -37,10 +37,6 @@ url: /hi/net/layer-management/create-new-shapefile/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नया शैपफ़ाइल बनाएं
 
 ## परिचय
@@ -168,10 +164,3 @@ A: आप लाइब्रेरी [here](https://purchase.aspose.com/buy) �
 - [लेयर एट्रिब्यूट प्राप्त करें – Aspose.GIS for .NET के साथ लेयर एट्रिब्यूट जानकारी प्राप्त करें](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [वेक्टर लेयर बनाएं और लेयर स्पैटियल रेफ़रेंस सिस्टम सेट करें](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [File GDB में वेक्टर लेयर बनाएं – Aspose.GIS .NET ट्यूटोरियल](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

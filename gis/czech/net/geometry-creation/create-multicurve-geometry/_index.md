@@ -77,10 +77,6 @@ url: /cs/net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod WKT na složenou křivku geometrie pomocí Aspose.GIS pro .NET
 
 ## Úvod
@@ -208,11 +204,3 @@ A: Obrátit se můžete na komunitní fóra Aspose.GIS nebo konzultovat oficiál
 - [Vytvořit složenou křivku geometrie](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [Jak spočítat body z WKT pomocí Aspose.GIS pro .NET](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [Vytvořit MultiLineString geometrii pomocí Aspose.GIS pro .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

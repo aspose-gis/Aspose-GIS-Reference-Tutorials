@@ -40,10 +40,6 @@ url: /ar/net/layer-management/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء قاعدة بيانات ملف GDB وإدارة الطبقات باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -181,11 +177,3 @@ Aspose.GIS لـ .NET هو مفتاحك لتكامل GIS سلس. أنشئ طبق�
 - [إنشاء مجموعة بيانات File Geodatabase .NET باستخدام Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [المرجع المكاني wgs84 – إضافة طبقة إلى GDB باستخدام Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [كيفية حذف طبقة من مجموعة بيانات File GDB باستخدام Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

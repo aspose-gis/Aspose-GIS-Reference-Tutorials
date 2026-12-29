@@ -76,10 +76,6 @@ url: /net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert curves to lines (linearize geometry) with Aspose.GIS for .NET
 
 ## Introduction
@@ -224,11 +220,3 @@ In this tutorial we covered **how to convert curves to lines** (linearize geomet
 - [How to Create GeoJSON with Tolerance Aspose.GIS for .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Convert Polygon to Line with Aspose.GIS for .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [Learn How to Create LineString Geometry with Aspose.GIS for .NET](/gis/net/geometry-creation/create-linestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

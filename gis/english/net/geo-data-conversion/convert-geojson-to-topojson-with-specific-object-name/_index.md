@@ -53,10 +53,6 @@ url: /net/geo-data-conversion/convert-geojson-to-topojson-with-specific-object-n
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to convert GeoJSON to TopoJSON with specific object name
 
 ## Introduction
@@ -171,17 +167,8 @@ A: Yes—by streaming the source or increasing the application’s memory alloca
 **Tested with:** Aspose.GIS for .NET (latest release)  
 **Author:** Aspose  
 
-
-
 ## Related tutorials
 
 - [How to Convert GeoJSON to TopoJSON with Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [How to Convert GeoJSON to TopoJSON with Grouping using Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
 - [Convert TopoJSON to GeoJSON](/gis/net/geo-data-conversion/convert-topojson-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

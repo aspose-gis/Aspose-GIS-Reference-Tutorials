@@ -37,10 +37,6 @@ url: /hi/net/layer-data-operations/read-features-from-mapinfo-tab/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS के साथ MapInfo Tab फ़ाइलों में फीचर गिनने का तरीका
 
 ## परिचय
@@ -172,10 +168,3 @@ A: आप समुदाय और Aspose इंजीनियर्स से
 - [Aspose.GIS में फ़ाइल जियोडेटाबेस से फीचर्स पढ़ें](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [Aspose.GIS में GML से फीचर्स पढ़ें](/gis/net/layer-data-operations/read-features-from-gml/)
 - [लेयर एट्रिब्यूट प्राप्त करें – Aspose.GIS for .NET के साथ लेयर एट्रिब्यूट जानकारी प्राप्त करें](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /it/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare la griglia per il layer File GDB in Aspose.GIS
 
 ## Introduzione
@@ -233,11 +229,3 @@ R: Sì, è possibile scaricare una prova gratuita dal [sito web](https://release
 - [Come creare un dataset GDB con Aspose.GIS per .NET](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Come aggiungere un layer a un dataset File GDB con riferimento spaziale WGS84 usando Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Come creare un dataset GDB e impostare le tolleranze per un layer](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /zh-hant/net/geometry-creation/count-geometries-in-geometry/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS 計算幾何圖形中的幾何數量
 
 ## 介紹
@@ -173,12 +169,6 @@ A: 可以，Aspose.GIS for .NET 可在桌面、Web 以及雲端專案中無縫�
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.Gis.Geometries;
 using System;
@@ -217,11 +207,3 @@ Console.WriteLine(geometriesCount); // 2
 - [如何在幾何圖形中計算頂點數量（Aspose.GIS for .NET）](/gis/net/geometry-creation/count-points-in-geometry/)
 - [使用 Aspose.GIS for .NET 建立幾何集合](/gis/net/geometry-creation/create-geometry-collection/)
 - [如何使用 Aspose.GIS for .NET 建立多邊形幾何](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

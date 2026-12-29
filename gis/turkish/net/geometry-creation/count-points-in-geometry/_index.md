@@ -66,10 +66,6 @@ url: /tr/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometri'de köşe sayısını Aspose.GIS for .NET ile nasıl sayılır
 
 Köşe saymak, mekânsal verilerle çalışırken rutin bir işlemdir. Bu öğreticide bir geometri nesnesinde **köşe saymanın** nasıl yapılacağını keşfedecek, **bir çizgiye nokta eklemenin** pratik bir yolunu görecek ve Aspose.GIS .NET API'sinin tüm süreci nasıl sorunsuz hale getirdiğini öğreneceksiniz. Veri kalitesini doğruluyor ya da geometriyi daha ileri analiz için hazırlıyor olun, bu deseni ustalaşmak GIS geliştirme sürecinizi hızlandıracaktır.
@@ -179,10 +175,3 @@ C: Evet, satın almadan önce özelliklerini değerlendirmek için [Aspose.GIS r
 - [Aspose.GIS for .NET ile LineString Geometrisi Oluşturmayı Öğrenin](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS ile LineString'e Nokta Ekleme ve Geometriyi Düzenlenebilir Formata Dönüştürme](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Aspose.GIS ile Geometride Geometrileri Sayma](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

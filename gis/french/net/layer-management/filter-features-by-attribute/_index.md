@@ -43,10 +43,6 @@ url: /fr/net/layer-management/filter-features-by-attribute/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lire un shapefile c# – filtrer les attributs avec Aspose.GIS
 
 ## Introduction
@@ -148,11 +144,3 @@ Oui, vous pouvez trouver d'autres didacticiels et de la documentation sur la [r�
 - [Apprendre à récupérer et mettre à jour les attributs de couche avec Aspose.GIS pour .NET](/gis/net/layer-interaction-and-data-access/)
 - [Obtenir toutes les valeurs d'attributs d'entité d'un Shapefile en C# avec Aspose.GIS pour .NET](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [Créer un nouveau Shapefile et modifier les entités de couche – Aspose.GIS](/gis/net/layer-interaction-and-data-access/modify-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /de/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Polygon aus Punkten in C# erstellen und Schnittpunkte erkennen
 
 ## Einführung
@@ -199,11 +195,3 @@ Sie haben nun ein vollständiges, produktionsreifes Beispiel, das zeigt, wie man
 - [Wie man Polygon‑Geometrie mit Aspose.GIS für .NET erstellt](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Wie man räumliche Überlappungsanalyse von Geometrien mit Aspose.GIS für .NET durchführt](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Polygon mit Loch‑Geometrie mit Aspose.GIS erstellen](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

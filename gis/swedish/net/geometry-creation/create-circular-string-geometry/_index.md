@@ -68,10 +68,6 @@ url: /sv/net/geometry-creation/create-circular-string-geometry/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar shapefile med cirkulär sträng Aspose.GIS
 
 ## Introduktion
@@ -223,11 +219,3 @@ Genom att följa dessa steg vet du nu **hur man skapar shapefile**‑objekt och 
 - [How to Create Shapefile with Aspose.GIS for .NET](/gis/net/layer-management/create-new-shapefile/)
 - [Create vector layer and curve polygon with Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [How to Create Vector Layer with SRS using Aspose.GIS for .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

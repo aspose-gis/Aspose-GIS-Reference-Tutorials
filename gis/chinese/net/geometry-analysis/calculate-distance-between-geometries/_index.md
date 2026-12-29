@@ -73,10 +73,6 @@ url: /zh/net/geometry-analysis/calculate-distance-between-geometries/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS 计算几何体之间的距离
 
 ## 介绍
@@ -224,11 +220,3 @@ A: 有——使用 `Geometry.GetNearestPoints(Geometry other)`，它返回一个
 - [如何使用 Aspose.GIS 计算几何长度（.NET）](/gis/net/geometry-analysis/get-geometry-length/)
 - [如何使用 Aspose.GIS 计算面积（.NET）](/gis/net/geometry-analysis/get-geometry-area/)
 - [如何使用 Aspose.GIS for .NET 执行几何体空间重叠分析](/gis/net/geometry-analysis/check-geometries-overlap/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

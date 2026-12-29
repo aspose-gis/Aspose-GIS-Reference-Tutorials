@@ -52,10 +52,6 @@ url: /hi/net/geometry-creation/create-multipolygon-geometry/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS के साथ मल्टीपॉलीगॉन ज्यामिति कैसे बनाएं
 
 ## परिचय
@@ -163,11 +159,3 @@ multiPolygon.Add(secondPolygon);
 - [Aspose.GIS for .NET के साथ Polygon ज्यामिति कैसे बनाएं](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS for .NET का उपयोग करके Geometry को Buffer करें](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [Aspose.GIS for .NET के साथ Shapefile कैसे बनाएं](/gis/net/layer-management/create-new-shapefile/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

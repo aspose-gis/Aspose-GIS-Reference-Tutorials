@@ -79,10 +79,6 @@ url: /zh-hant/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 檢查幾何圖形是否覆蓋另一個
 
 ## 簡介
@@ -206,15 +202,8 @@ A: Aspose.GIS for .NET 會定期發布更新，加入新功能、改進與錯誤
 **測試環境：** Aspose.GIS for .NET（最新版本）  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [學習如何使用 Aspose.GIS for .NET 建立 LineString 幾何圖形](/gis/net/geometry-creation/create-linestring-geometry/)
 - [如何向 LineString 添加點並將幾何圖形轉換為可編輯格式（使用 Aspose.GIS）](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [point inside polygon c# – 檢查幾何圖形是否包含另一個](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

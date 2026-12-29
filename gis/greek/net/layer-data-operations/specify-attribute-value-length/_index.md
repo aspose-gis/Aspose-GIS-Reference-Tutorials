@@ -76,10 +76,6 @@ url: /el/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία πλάτους χαρακτηριστικού shapefile χρησιμοποιώντας το Aspose.GIS για .NET
 
 Σε αυτό το παράδειγμα διανυσματικού στρώματος θα μάθετε πώς να **δημιουργήσετε πλάτος χαρακτηριστικού shapefile** κατά τη δημιουργία ενός Shapefile με το Aspose.GIS για .NET. Ο έλεγχος του μήκους του χαρακτηριστικού είναι ουσιώδης για την ακεραιότητα των δεδομένων, ειδικά όταν μοιράζεστε αρχεία με άλλα εργαλεία GIS που αναμένουν μια στήλη DBF σταθερού μεγέθους.
@@ -192,10 +188,3 @@ layer.Add(feature);
 - [Λήψη χαρακτηριστικών στρώματος – Ανάκτηση πληροφοριών χαρακτηριστικού στρώματος με Aspose.GIS για .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Πώς να λάβετε τιμή χαρακτηριστικού (προεπιλογή) με Aspose.GIS για .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Δημιουργία διανυσματικού στρώματος σε File GDB – Μαθήματα Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

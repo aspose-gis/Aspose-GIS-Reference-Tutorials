@@ -65,10 +65,6 @@ url: /vi/net/layer-data-operations/read-geojson-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc geojson từ luồng với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -169,11 +165,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập **cách đọc geojson**
 - [Cách ghi GeoJSON vào luồng với Aspose.GIS cho .NET](/gis/net/layer-data-operations/write-geojson-to-stream/)
 - [Cách chuyển đổi GeoJSON sang GDB bằng Aspose.GIS cho .NET](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [Chuyển đổi Shapefile sang GeoJSON với Aspose.GIS cho .NET](/gis/net/layer-management/extract-features-to-geojson/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

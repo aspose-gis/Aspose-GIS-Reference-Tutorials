@@ -103,10 +103,6 @@ url: /vi/net/geo-data-conversion/convert-geojson-to-topojson-with-specific-objec
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi GeoJSON sang TopoJSON với tên đối tượng cụ thể
 
 ## Giới thiệu
@@ -226,10 +222,3 @@ A: Có — bằng cách stream nguồn hoặc tăng cấp phát bộ nhớ cho �
 - [Cách chuyển đổi GeoJSON sang TopoJSON với Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Cách chuyển đổi GeoJSON sang TopoJSON với Nhóm sử dụng Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
 - [Chuyển đổi TopoJSON sang GeoJSON](/gis/net/geo-data-conversion/convert-topojson-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

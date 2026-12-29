@@ -47,10 +47,6 @@ url: /vi/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Bản Đồ Gắn Nhãn trong C# với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -173,8 +169,6 @@ var labeling = new SimpleLabeling(labelAttribute: "name")
 **H: Tôi có thể tự động tạo nhãn trong quy trình batch không?**  
 Đ: Chắc chắn. Đặt mã render bản đồ trong một vòng lặp hoặc dịch vụ nền để xử lý nhiều lớp hoặc tệp mà không cần can thiệp thủ công.
 
-{{< blocks/products/products-backtop-button >}}
-
 **Cập nhật lần cuối:** 2026-07-14  
 **Kiểm tra với:** Aspose.GIS 24.11 cho .NET  
 **Tác giả:** Aspose
@@ -184,11 +178,6 @@ var labeling = new SimpleLabeling(labelAttribute: "name")
 - [Cách Thêm Thành Phố vào Bản Đồ với Aspose.GIS cho .NET](/gis/net/map-rendering/render-a-map/)
 - [Tạo Lớp Vector trong File GDB – Hướng Dẫn Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Cách Cắt Các Đối Tượng Lớp với Aspose.GIS cho .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

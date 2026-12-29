@@ -82,10 +82,6 @@ url: /hu/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ellenőrizze, hogy a geometria lefedi-e a másikat
 
 ## Bevezetés
@@ -209,15 +205,8 @@ Az előző lépések követésével most már tudja, hogyan **hozzon létre line
 **Tesztelve:** Aspose.GIS for .NET (legújabb kiadás)  
 **Szerző:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Ismerje meg, hogyan hozhat létre LineString geometriát az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Hogyan adjon pontot a LineStringhez és konvertálja a geometriát szerkeszthető formátumba az Aspose.GIS-szel](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [pont a polygonon belül C# – Geometria tartalmazásának ellenőrzése](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -38,10 +38,6 @@ url: /zh-hant/net/geometry-creation/create-linestring-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 建立線串幾何
 
 ## 介紹
@@ -141,11 +137,3 @@ A: 呼叫 `double length = line.Length;` — API 會以你的座標系統單位�
 - [如何在 .NET 中加入點並遍歷幾何](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [使用 Aspose.GIS for .NET 產生緩衝幾何](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [使用 Aspose.GIS for .NET 建立 MultiLineString 幾何](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

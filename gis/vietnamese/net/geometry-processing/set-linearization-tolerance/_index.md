@@ -63,10 +63,6 @@ url: /vi/net/geometry-processing/set-linearization-tolerance/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo GeoJSON với Độ Dung Sai Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -188,15 +184,8 @@ Bằng cách thực hiện các bước này, bạn đã biết **cách tạo Ge
 **Kiểm tra với:** Aspose.GIS 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng Dẫn Liên Quan
 
 - [Cách Chuyển Đổi GeoJSON – Aspose.GIS cho .NET](/gis/net/geo-data-conversion/)
 - [Tạo Vector Layer, Giới Hạn Độ Chính Xác với Aspose.GIS cho .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Tạo Vector Layer trong File GDB – Hướng Dẫn Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

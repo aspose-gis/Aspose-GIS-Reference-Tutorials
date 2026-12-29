@@ -38,10 +38,6 @@ url: /ja/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ファイルジオデータベースの作成 – オブジェクトIDとジオメトリフィールド名の指定
 
 ## はじめに
@@ -153,11 +149,3 @@ A: サポートやコミュニティディスカッションは Aspose.GIS フ�
 - [ファイル GDB でベクターレイヤーを作成 – Aspose.GIS .NET チュートリアル](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Aspose.GIS でファイル GDB レイヤーのグリッドを設定する方法](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Aspose.GIS でファイル GDB レイヤーから Object ID を読み取る方法](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

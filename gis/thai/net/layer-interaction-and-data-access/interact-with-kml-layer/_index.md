@@ -35,10 +35,6 @@ url: /th/net/layer-interaction-and-data-access/interact-with-kml-layer/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างชั้น KML ใน C# ด้วย Aspose.GIS
 
 ## บทนำ
@@ -164,11 +160,3 @@ layer.Add(feature2);
 - [วิธีแก้ไขชั้น – การโต้ตอบชั้น Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
 - [รับแอตทริบิวต์ของชั้น – ดึงข้อมูลแอตทริบิวต์ของชั้นด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [วิธีตัดฟีเจอร์ของชั้นด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

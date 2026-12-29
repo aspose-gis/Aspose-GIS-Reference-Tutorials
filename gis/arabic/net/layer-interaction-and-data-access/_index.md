@@ -38,10 +38,6 @@ url: /ar/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل الطبقة – تفاعل طبقة Aspose.GIS .NET
 
 ## مقدمة
@@ -148,10 +144,3 @@ A: لا – ترخيص واحد لـ Aspose.GIS يغطي جميع التنسيق
 - [كيفية الحصول على قيمة السمة (الافتراضي) باستخدام Aspose.GIS لـ .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [قراءة Shapefile C# – تصفية الميزات حسب السمة باستخدام Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [كيفية تعديل الطبقة – تفاعل طبقة Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

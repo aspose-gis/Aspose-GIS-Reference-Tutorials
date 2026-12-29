@@ -41,10 +41,6 @@ url: /el/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να τροποποιήσετε το στρώμα – Aspose.GIS .NET αλληλεπίδραση στρώματος
 
 ## Εισαγωγή
@@ -155,10 +151,3 @@ A: Όχι – μια ενιαία άδεια Aspose.GIS καλύπτει όλε�
 - [Πώς να Λάβετε Τιμή Χαρακτηριστικού (Προεπιλογή) με Aspose.GIS για .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Ανάγνωση Shapefile C# – Φιλτράρισμα Χαρακτηριστικών κατά Χαρακτηριστικό με Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Πώς να Τροποποιήσετε το Στρώμα – Aspose.GIS .NET Αλληλεπίδραση Στρώματος](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

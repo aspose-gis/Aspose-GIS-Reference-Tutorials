@@ -91,10 +91,6 @@ url: /zh-hant/net/geometry-creation/create-curve-polygon-geometry/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS 建立向量圖層與曲線多邊形
 
 ## 簡介
@@ -270,11 +266,3 @@ A: 當然！您可從 [Aspose.GIS free trial downloads](https://releases.aspose.
 - [在 Aspose.GIS for .NET 中建立向量圖層與圓弧串](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [如何使用 Aspose.GIS for .NET 以 SRS 建立向量圖層](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [使用 Aspose.GIS 建立帶孔的多邊形幾何](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

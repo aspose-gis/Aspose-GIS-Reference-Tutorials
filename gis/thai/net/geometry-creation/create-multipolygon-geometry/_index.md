@@ -52,10 +52,6 @@ url: /th/net/geometry-creation/create-multipolygon-geometry/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง MultiPolygon ด้วย Aspose.GIS
 
 ## บทนำ
@@ -165,11 +161,3 @@ A: คุณสามารถซื้อ Aspose.GIS จากเว็บไ�
 - [วิธีสร้างรูปทรง Polygon ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [ใช้ Aspose.GIS สำหรับ .NET เพื่อบัฟเฟอร์รูปทรง](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [วิธีสร้าง Shapefile ด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-management/create-new-shapefile/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /sv/net/geometry-processing/specify-wkt-variant-on-translation/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tilldela koordinatsystem, ange WKT-variant med Aspose.GIS
 
 ## Introduktion
@@ -168,11 +164,3 @@ Du vet nu hur du **tilldelar koordinatsystem**, väljer rätt WKT-variant och **
 - [Skapa ett vektorlager och ange dess spatiala referenssystem](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Hur man översätter geometri till WKT med Aspose.GIS för .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [Hur man begränsar precision vid skrivning av geometrier med Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

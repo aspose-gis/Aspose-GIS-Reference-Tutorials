@@ -55,10 +55,6 @@ url: /hi/net/geometry-processing/specify-wkb-variant-on-translation/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET में Linestring ज्योमेट्री और WKB वैरिएंट बनाएं
 
 ## परिचय
@@ -160,15 +156,8 @@ File.WriteAllBytes(Path.Combine("Your Document Directory", "EWkbFile.ewkb"), wkb
 **परीक्षित संस्करण:** Aspose.GIS for .NET 23.9 (लेखन समय उपलब्ध नवीनतम)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.GIS for .NET के साथ Geometry को WKB फ़ॉर्मेट में ट्रांसलेट करना](/gis/net/geometry-processing/translate-geometry-to-wkb/)
 - [Aspose.GIS का उपयोग करके ट्रांसलेशन पर WKT वैरिएंट निर्दिष्ट करना](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
 - [Aspose.GIS for .NET के साथ MultiLineString ज्योमेट्री बनाना](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

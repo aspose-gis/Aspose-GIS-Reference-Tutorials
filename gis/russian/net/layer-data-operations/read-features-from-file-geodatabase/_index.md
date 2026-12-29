@@ -72,10 +72,6 @@ url: /ru/net/layer-data-operations/read-features-from-file-geodatabase/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение объектов геобазы данных в .NET с помощью Aspose.GIS
 
 ## Введение
@@ -201,11 +197,3 @@ A: Конечно, вы можете воспользоваться беспла
 - [Создать файловую геобазу данных и задать сетку для слоя GDB (Aspose.GIS)](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Как прочитать ObjectID из слоя File GDB с помощью Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
 - [Изучить получение и обновление атрибутов слоя с Aspose.GIS для .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ url: /cs/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit zakřivenou linii geometrie pomocí Aspose.GIS
 
 ## Úvod
@@ -229,11 +225,3 @@ A: Navštivte [forum Aspose.GIS](https://forum.aspose.com/c/gis/33), kde můžet
 - [Vytvořit vektorovou vrstvu a kruhový řetězec v Aspose.GIS pro .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Vytvořit vektorovou vrstvu a křivkový polygon s Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Převést WKT na geometrii: MultiCurve s Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

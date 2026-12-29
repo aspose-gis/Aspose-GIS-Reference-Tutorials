@@ -62,10 +62,6 @@ url: /ja/net/geometry-processing/set-linearization-tolerance/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET でトレランスを設定して GeoJSON を作成する方法
 
 ## はじめに
@@ -188,15 +184,8 @@ A: Aspose フォーラム、専用サポートポータル、または製品ダ�
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [GeoJSON の変換方法 – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [ベクターレイヤーの作成、精度制限 – Aspose.GIS for .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [File GDB でベクターレイヤーを作成 – Aspose.GIS .NET チュートリアル](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

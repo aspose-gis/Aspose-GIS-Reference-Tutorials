@@ -67,10 +67,6 @@ url: /ko/net/map-rendering/import-styled-layer-descriptor/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS를 사용하여 ASP.NET에서 스타일이 적용된 지도 만들기
 
 ASP.NET에서 GIS 기능이 포함된 웹 애플리케이션을 구축하고 있다면, **create styled map asp.net**은 원시 지리 데이터를 시각적으로 매력적인 지도으로 변환할 수 있게 해주는 일반적인 요구사항입니다. Aspose.GIS for .NET은 이 과정을 손쉽게 만들어 줍니다: Styled Layer Descriptor (SLD) 파일을 가져와 스타일 규칙을 적용하고, 몇 초 만에 결과를 렌더링할 수 있습니다. 다음 몇 분 동안 프로젝트 설정부터 PNG 지도 렌더링까지 필요한 모든 과정을 단계별로 안내하므로, **create styled map asp.net**을 자신 있게 수행할 수 있습니다.
@@ -196,9 +192,3 @@ A: 공식 [forum](https://forum.aspose.com/c/gis/33)에서 Aspose.GIS 커뮤니�
 - [Aspose.GIS for .NET을 사용하여 지도에 도시 추가하기](/gis/net/map-rendering/render-a-map/)
 - [Aspose.GIS for .NET을 사용하여 지도 피처에 라벨 붙이기](/gis/net/map-rendering/label-features-on-map/)
 - [File GDB에 벡터 레이어 만들기 – Aspose.GIS .NET 튜토리얼](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

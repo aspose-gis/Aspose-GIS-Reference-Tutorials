@@ -51,10 +51,6 @@ url: /zh-hant/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 檢查幾何
 
 ## 介紹
@@ -219,14 +215,8 @@ A: 當然支援。完成幾何檢查後，可透過 `ToGeoJson()` 輔助方法�
 **測試環境：** Aspose.GIS for .NET（最新穩定版）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 C# 建立多邊形幾何並檢查交集（Aspose.GIS for .NET）](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [如何使用 Aspose.GIS for .NET 執行幾何空間重疊分析](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [如何使用 Aspose.GIS for .NET 計算面積](/gis/net/geometry-analysis/get-geometry-area/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -58,10 +58,6 @@ url: /it/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare la Modifica delle Feature del Layer
 
 ## Introduzione
@@ -199,8 +195,3 @@ A: La documentazione di Aspose.GIS è disponibile [qui](https://reference.aspose
 - [Come Ritagliare le Feature del Layer con Aspose.GIS per .NET](/gis/net/layer-management/crop-layer-features/)
 - [Leggere Shapefile C# – Filtrare le Feature per Attributo con Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Creare un Layer Vettoriale in File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

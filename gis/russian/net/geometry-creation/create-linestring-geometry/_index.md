@@ -40,10 +40,6 @@ url: /ru/net/geometry-creation/create-linestring-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать геометрию LineString с помощью Aspose.GIS для .NET
 
 ## Введение
@@ -143,11 +139,3 @@ Aspose.GIS регулярно выпускает обновления для п�
 - [Как добавить точки и перебрать геометрию в .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [Использовать Aspose.GIS для .NET для создания буфера геометрии](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [Создать геометрию MultiLineString с помощью Aspose.GIS для .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

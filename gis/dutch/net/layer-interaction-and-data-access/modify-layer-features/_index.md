@@ -58,10 +58,6 @@ url: /nl/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheersen van laagkenmerkmodificatie
 
 ## Introductie
@@ -200,9 +196,3 @@ A: De Aspose.GIS‑documentatie is beschikbaar [hier](https://reference.aspose.c
 - [Hoe laagkenmerken bijsnijden met Aspose.GIS voor .NET](/gis/net/layer-management/crop-layer-features/)
 - [Shapefile lezen C# – Kenmerken filteren op attribuut met Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Vectorlaag maken in File GDB – Aspose.GIS .NET‑tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

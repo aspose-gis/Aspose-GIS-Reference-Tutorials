@@ -66,10 +66,6 @@ url: /it/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come contare i vertici in una geometria con Aspose.GIS per .NET
 
 Contare i vertici è un'operazione di routine quando si lavora con dati spaziali. In questo tutorial scoprirai **come contare i vertici** in un oggetto geometria, vedrai un modo pratico per **aggiungere punti a una linea** e imparerai come l'API Aspose.GIS .NET rende l'intero processo indolore. Che tu stia convalidando la qualità dei dati o preparando la geometria per ulteriori analisi, padroneggiare questo modello accelererà lo sviluppo GIS.
@@ -177,11 +173,3 @@ A: Sì, puoi usufruire della prova gratuita dalla [Aspose.GIS releases page](htt
 - [Impara a creare geometria LineString con Aspose.GIS per .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Come aggiungere un punto a LineString e convertire la geometria in formato modificabile con Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Come contare le geometrie in Geometry con Aspose.GIS](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

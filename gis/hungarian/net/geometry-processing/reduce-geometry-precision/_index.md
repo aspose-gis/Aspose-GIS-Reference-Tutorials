@@ -54,10 +54,6 @@ url: /hu/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csökkentsük a geometria fájlméretet a Z kerekítésével .NET-ben
 
 ## Bevezetés
@@ -183,11 +179,3 @@ A: Támogatást kaphatsz a [Aspose.GIS fórumon](https://forum.aspose.com/c/gis/
 - [Hogyan korlátozzuk a pontosságot geometria írásakor az Aspose.GIS-szel](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Vektor réteg létrehozása, pontosság korlátozása az Aspose.GIS for .NET használatával](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Hogyan konvertáljuk a geometriát WKT formátumba az Aspose.GIS for .NET használatával](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

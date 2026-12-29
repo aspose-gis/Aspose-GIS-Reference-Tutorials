@@ -50,10 +50,6 @@ url: /hi/net/geometry-processing/iterate-over-points-in-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में बिंदु जोड़ना और ज्यामिति पर इटररेट करना
 
 ## परिचय
@@ -146,14 +142,7 @@ A: Aspose फोरम और टिकटिंग सिस्टम के �
 **परीक्षित संस्करण:** Aspose.GIS for .NET 24.5 (latest at time of writing)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 - [Aspose.GIS for .NET के साथ ज्यामिति में बिंदुओं की गिनती कैसे करें](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Aspose.GIS के साथ LineString में बिंदु कैसे जोड़ें और ज्यामिति को संपादन योग्य फ़ॉर्मेट में कैसे बदलें](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Aspose.GIS for .NET के साथ MultiPoint ज्यामिति बनाएं](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -62,10 +62,6 @@ url: /ja/net/layer-interaction-and-data-access/get-layer-attribute-information/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 属性の取得方法
 
 ## はじめに
@@ -216,8 +212,3 @@ A: `layer.SpatialReference` はレイヤーの座標参照系を返し、`layer.
 - [Aspose.GIS for .NET を使用した属性値の取得（デフォルト）](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [レイヤーの変更方法 – Aspose.GIS .NET レイヤーインタラクション](/gis/net/layer-interaction-and-data-access/)
 - [Aspose.GIS で File GDB レイヤーからオブジェクト ID を読み取る](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

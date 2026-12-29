@@ -54,10 +54,6 @@ url: /cs/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit vektorovou vrstvu v souborové GDB
 
 ## Úvod
@@ -178,9 +174,3 @@ Ano, můžete získat [temporary license](https://purchase.aspose.com/temporary-
 - [Vytvořit .NET dataset souborové geodatabáze s Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Vytvořit vektorovou vrstvu a nastavit prostorový referenční systém vrstvy](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Jak odstranit vrstvu z datasetu File GDB pomocí Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -50,10 +50,6 @@ url: /hi/net/layer-data-operations/warp-raster-formats/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रास्टर सेल आकार प्राप्त करें – रास्टर फ़ॉर्मेट को वॉर्प करें
 
 ## परिचय
@@ -188,11 +184,3 @@ A: हाँ, यदि आपको अस्थायी लाइसेंस
 - [लेयर डेटा ऑपरेशन्स](/gis/net/layer-data-operations/)
 - [Aspose.GIS का उपयोग करके स्पैशियल रेफ़रेंस WGS84 के साथ फ़ाइल GDB डेटासेट में लेयर कैसे जोड़ें](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Aspose.GIS for .NET का उपयोग करके SRS के साथ वेक्टर लेयर कैसे बनाएं](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

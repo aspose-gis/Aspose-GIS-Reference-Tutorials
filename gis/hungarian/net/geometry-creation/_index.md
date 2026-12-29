@@ -78,10 +78,6 @@ url: /hu/net/geometry-creation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometria átalakítása WKT formátumba: MultiLineString az Aspose.GIS segítségével
 
 ## Bevezetés
@@ -272,8 +268,3 @@ V: Tekintse meg a „Performance Tuning” szekciót az Aspose.GIS dokumentáci�
 **Utoljára frissítve:** 2026-08-13  
 **Tesztelve:** Aspose.GIS 24.12 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -71,10 +71,6 @@ url: /ko/net/layer-data-operations/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MapInfo TAB 피처 읽기 – 레이어 데이터 작업
 
 ## 소개
@@ -254,10 +250,3 @@ A: `Layer`를 로드한 후 `layer.Save("output.geojson", FileFormat.GeoJson);`�
 **최종 업데이트:** 2026-09-20  
 **테스트 대상:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

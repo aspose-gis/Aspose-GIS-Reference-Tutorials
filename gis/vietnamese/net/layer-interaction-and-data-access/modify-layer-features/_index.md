@@ -58,10 +58,6 @@ url: /vi/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm Chủ Việc Sửa Đổi Đặc Trưng Lớp
 
 ## Giới thiệu
@@ -200,9 +196,3 @@ Chúc mừng! Bạn đã học cách **create new shapefile** và chỉnh sửa 
 - [Cách Cắt Đặc Trưng Lớp với Aspose.GIS cho .NET](/gis/net/layer-management/crop-layer-features/)
 - [Đọc Shapefile C# – Lọc Đặc Trưng theo Thuộc Tính với Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Tạo Lớp Vector trong File GDB – Hướng dẫn Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /ru/net/layer-data-operations/set-tolerances-for-file-gdb-layer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать набор данных файлового GDB и установить допуски слоя
 
 ## Введение
@@ -217,11 +213,3 @@ Aspose.GIS поддерживает **более 50 пространственн
 - [Как создать набор данных GDB с Aspose.GIS for .NET](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Как добавить слой в набор данных File GDB с пространственной привязкой WGS84, используя Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Определение сетки точности для слоя File Gdb](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

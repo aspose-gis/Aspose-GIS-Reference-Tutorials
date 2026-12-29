@@ -77,10 +77,6 @@ url: /ar/net/geometry-creation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الهندسة إلى WKT: MultiLineString باستخدام Aspose.GIS
 
 ## مقدمة
@@ -268,8 +264,3 @@ A: راجع قسم “Performance Tuning” في وثائق Aspose.GIS ودرو�
 **آخر تحديث:** 2026-08-13  
 **تم الاختبار مع:** Aspose.GIS 24.12 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

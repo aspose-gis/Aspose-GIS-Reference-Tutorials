@@ -73,10 +73,6 @@ url: /th/net/geometry-analysis/create-geometry-buffer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ Buffer รูปทรงเรขาคณิตด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -239,15 +235,8 @@ A: เยี่ยมชมฟอรั่มชุมชน Aspose.GIS ที�
 **ทดสอบด้วย:** Aspose.GIS for .NET (latest release)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีสร้างรูปทรง Polygon ด้วย Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [วิธีทำการวิเคราะห์การทับซ้อนเชิงพื้นที่ของรูปทรงเรขาคณิตด้วย Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [วิธีรับจุดศูนย์กลางของรูปทรงเรขาคณิตด้วย Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

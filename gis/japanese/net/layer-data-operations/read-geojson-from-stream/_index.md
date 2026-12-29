@@ -64,10 +64,6 @@ url: /ja/net/layer-data-operations/read-geojson-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NETでストリームからGeoJSONを読み取る方法
 
 ## はじめに
@@ -168,11 +164,3 @@ Aspose.GIS の一時ライセンスは [temporary license request page](https://
 - [Aspose.GIS for .NETでGeoJSONをストリームに書き込む方法](/gis/net/layer-data-operations/write-geojson-to-stream/)
 - [Aspose.GIS for .NETを使用してGeoJSONをGDBに変換する方法](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [Aspose.GIS for .NETでShapefileをGeoJSONに変換する方法](/gis/net/layer-management/extract-features-to-geojson/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

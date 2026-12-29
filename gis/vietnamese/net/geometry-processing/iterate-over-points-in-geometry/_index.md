@@ -50,10 +50,6 @@ url: /vi/net/geometry-processing/iterate-over-points-in-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Điểm và Duyệt Qua Hình Học trong .NET
 
 ## Giới thiệu
@@ -160,16 +156,8 @@ A: Hỗ trợ kỹ thuật chuyên dụng được cung cấp qua diễn đàn A
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Đếm Điểm trong Hình Học với Aspose.GIS cho .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Cách Thêm Điểm vào LineString và Chuyển Đổi Hình Học sang Định Dạng Có Thể Chỉnh Sửa với Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Tạo Hình Học MultiPoint với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

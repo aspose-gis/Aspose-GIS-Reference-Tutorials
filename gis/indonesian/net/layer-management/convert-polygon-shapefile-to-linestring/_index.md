@@ -59,10 +59,6 @@ url: /id/net/layer-management/convert-polygon-shapefile-to-linestring/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca Shapefile C# – Konversi Shapefile Polygon ke Linestring
 
 ## Pendahuluan
@@ -180,15 +176,8 @@ A: Kunjungi [forum Aspose.GIS](https://forum.aspose.com/c/gis/33) untuk bantuan 
 **Diuji Dengan:** Aspose.GIS untuk .NET (rilis terbaru)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Mengonversi Shapefile ke GeoJSON menggunakan Aspose.GIS untuk .NET](/gis/net/layer-management/extract-features-to-geojson/)
 - [Cara Membaca GeoJSON dari Stream dengan Aspose.GIS untuk .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Cara Membuat Geometri Polygon dengan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

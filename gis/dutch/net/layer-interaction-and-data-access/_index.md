@@ -38,10 +38,6 @@ url: /nl/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een laag te wijzigen – Aspose.GIS .NET Laaginteractie
 
 ## Introductie
@@ -150,10 +146,3 @@ A: Nee – één Aspose.GIS‑licentie dekt alle ondersteunde formaten.
 - [Hoe attribuutwaarde ophalen (Standaard) met Aspose.GIS voor .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Shapefile lezen C# – Features filteren op attribuut met Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Hoe een laag te wijzigen – Aspose.GIS .NET Laaginteractie](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

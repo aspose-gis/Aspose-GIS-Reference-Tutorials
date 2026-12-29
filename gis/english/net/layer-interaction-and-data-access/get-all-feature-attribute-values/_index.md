@@ -34,10 +34,6 @@ schemas:
       of “Name”, or simply call `feature["Name"]` for direct access.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get All Feature Attribute Values
 
 ## Introduction
@@ -165,13 +161,6 @@ A: Visit the Aspose GIS [support forum](https://forum.aspose.com/c/gis/33) for c
 
 ## Related Tutorials
 
-- [Get Layer Attributes – Retrieve Layer Attribute Information with Aspose.GIS for .NET]({{< relref "/net/layer-interaction-and-data-access/get-layer-attribute-information/_index.md" >}})
-- [How to Get Attribute Value (Default) with Aspose.GIS for .NET]({{< relref "/net/layer-interaction-and-data-access/get-feature-attribute-value-default/_index.md" >}})
-- [Read Shapefile C# – Filter Features by Attribute with Aspose.GIS]({{< relref "/net/layer-management/filter-features-by-attribute/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Get Layer Attributes – Retrieve Layer Attribute Information with Aspose.GIS for .NET](../get-layer-attribute-information/)
+- [How to Get Attribute Value (Default) with Aspose.GIS for .NET](../get-feature-attribute-value-default/)
+- [Read Shapefile C# – Filter Features by Attribute with Aspose.GIS](../../layer-management/filter-features-by-attribute/)

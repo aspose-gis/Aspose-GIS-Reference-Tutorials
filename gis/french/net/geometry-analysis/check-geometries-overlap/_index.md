@@ -38,10 +38,6 @@ url: /fr/net/geometry-analysis/check-geometries-overlap/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analyse de chevauchement spatial des géométries avec Aspose.GIS
 
 ## Introduction
@@ -142,18 +138,11 @@ R4 : Vous pouvez obtenir des licences temporaires pour Aspose.GIS pour .NET de
 **Q5 : Où puis‑je obtenir du support pour Aspose.GIS pour .NET ?**  
 R5 : Pour toute assistance ou question, visitez le forum Aspose.GIS [ici](https://forum.aspose.com/c/gis/33).
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Analyse de superposition GIS - Comment effectuer des opérations de superposition avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/find-geometry-overlays/)
 - [Créer une géométrie de polygone C# et vérifier l'intersection avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Vérification du routage réseau : Géométries qui se touchent avec Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

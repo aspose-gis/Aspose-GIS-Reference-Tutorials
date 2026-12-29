@@ -62,10 +62,6 @@ url: /zh/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从点创建多边形并检测交叉
 
 ## 介绍
@@ -197,10 +193,3 @@ Console.WriteLine(geometry1.Disjoint(geometry2)); // False
 - [如何使用 Aspose.GIS for .NET 创建多边形几何](/gis/net/geometry-creation/create-polygon-geometry/)
 - [如何使用 Aspose.GIS for .NET 执行几何体空间重叠分析](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [使用 Aspose.GIS 创建带孔多边形](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

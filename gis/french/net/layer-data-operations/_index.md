@@ -74,10 +74,6 @@ url: /fr/net/layer-data-operations/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lire les fonctionnalités du fichier MapInfo TAB – opérations de données de couche
 
 ## Introduction
@@ -248,10 +244,3 @@ A: Après avoir chargé un `Layer`, vous pouvez appeler `layer.Save("output.geoj
 **Dernière mise à jour :** 2026-09-20  
 **Testé avec :** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

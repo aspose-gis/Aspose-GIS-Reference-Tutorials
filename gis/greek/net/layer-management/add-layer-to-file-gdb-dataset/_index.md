@@ -36,10 +36,6 @@ url: /el/net/layer-management/add-layer-to-file-gdb-dataset/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να προσθέσετε στρώση – αναφορά χώρου wgs84 με Aspose.GIS
 
 ## Εισαγωγή
@@ -157,8 +153,6 @@ A: Explore the comprehensive documentation [here](https://reference.aspose.com/g
 **Δοκιμή με:** Aspose.GIS for .NET (latest stable version)  
 **Συγγραφέας:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (var layer = dataset.OpenLayer("data"))
 {
@@ -172,8 +166,3 @@ using (var layer = dataset.OpenLayer("data"))
 - [Δημιουργία File Geodatabase .NET Dataset με Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Δημιουργία διανυσματικής στρώσης σε File GDB – Aspose.GIS .NET Οδηγός](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Δημιουργία File GDB Dataset και ορισμός ανοχών για μια στρώση](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -67,10 +67,6 @@ url: /de/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Scheitelpunkte in Geometrien mit Aspose.GIS für .NET zählt
 
 Das Zählen von Scheitelpunkten ist ein Routinevorgang, wenn Sie mit räumlichen Daten arbeiten. In diesem Tutorial entdecken Sie **wie man Scheitelpunkte** in einem Geometrieobjekt zählt, sehen eine praktische Methode, **Punkte zu einer Linie hinzuzufügen**, und erfahren, wie die Aspose.GIS .NET API den gesamten Prozess mühelos gestaltet. Egal, ob Sie die Datenqualität prüfen oder Geometrien für weitere Analysen vorbereiten, das Beherrschen dieses Musters beschleunigt Ihre GIS-Entwicklung.
@@ -180,11 +176,3 @@ A: Ja, Sie können die kostenlose Testversion von der [Aspose.GIS releases page]
 - [Erfahren Sie, wie Sie LineString-Geometrie mit Aspose.GIS für .NET erstellen](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Wie man einen Punkt zu einem LineString hinzufügt und Geometrie in ein editierbares Format konvertiert mit Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Wie man Geometrien in einer Geometrie mit Aspose.GIS zählt](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

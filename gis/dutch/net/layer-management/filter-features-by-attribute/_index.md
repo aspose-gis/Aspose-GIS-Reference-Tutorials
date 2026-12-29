@@ -43,10 +43,6 @@ url: /nl/net/layer-management/filter-features-by-attribute/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shapefile lezen c# – attributen filteren met Aspose.GIS
 
 ## Introductie
@@ -146,11 +142,3 @@ Ja, je kunt meer tutorials en documentatie vinden op de [Aspose.GIS‑referentie
 - [Leer laagattributen ophalen en bijwerken met Aspose.GIS voor .NET](/gis/net/layer-interaction-and-data-access/)
 - [Alle feature‑attribuutwaarden ophalen uit een Shapefile in C# met Aspose.GIS voor .NET](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [Nieuwe Shapefile maken en laagfeatures wijzigen – Aspose.GIS](/gis/net/layer-interaction-and-data-access/modify-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

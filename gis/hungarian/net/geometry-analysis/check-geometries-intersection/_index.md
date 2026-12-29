@@ -65,10 +65,6 @@ url: /hu/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Poligon létrehozása pontokból C#-ban és metszet észlelése
 
 ## Bevezetés
@@ -201,10 +197,3 @@ Most már egy teljes, termelésre kész példát kapsz, amely megmutatja, hogyan
 - [Hogyan hozzunk létre poligon geometriát az Aspose.GIS for .NET segítségével](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Hogyan végezzünk térbeli átfedés elemzést geometriai objektumokon az Aspose.GIS for .NET segítségével](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Poligon létrehozása lyukas geometriával az Aspose.GIS használatával](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

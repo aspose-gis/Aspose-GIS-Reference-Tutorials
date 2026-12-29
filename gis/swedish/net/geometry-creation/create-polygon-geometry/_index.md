@@ -60,10 +60,6 @@ url: /sv/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar polygongeometri med Aspose.GIS för .NET
 
 ## Introduktion  
@@ -170,15 +166,8 @@ A: Biblioteket fokuserar för närvarande på 2‑D‑geometrier; för 3‑D må
 **Testat med:** Aspose.GIS 24.11 för .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Skapa polygon med hålgeometri med Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [Skapa polygongeometri C# och kontrollera skärning med Aspose.GIS för .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Hur man skapar buffert med Aspose.GIS för .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

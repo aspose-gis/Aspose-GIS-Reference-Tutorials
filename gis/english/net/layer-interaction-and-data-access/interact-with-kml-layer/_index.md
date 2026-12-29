@@ -34,10 +34,6 @@ schemas:
       memory.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create KML Layer in C# with Aspose.GIS
 
 ## Introduction
@@ -165,11 +161,3 @@ Yes, you can obtain a temporary license [here](https://purchase.aspose.com/tempo
 - [How to Modify Layer – Aspose.GIS .NET Layer Interaction](/gis/net/layer-interaction-and-data-access/)
 - [Get Layer Attributes – Retrieve Layer Attribute Information with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [How to Crop Layer Features with Aspose.GIS for .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

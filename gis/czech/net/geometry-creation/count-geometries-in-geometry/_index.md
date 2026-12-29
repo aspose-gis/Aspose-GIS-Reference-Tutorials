@@ -63,10 +63,6 @@ url: /cs/net/geometry-creation/count-geometries-in-geometry/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak počítat geometrie v geometrii pomocí Aspose.GIS
 
 ## Úvod
@@ -176,12 +172,6 @@ V tomto průvodci jsme pokryli **jak počítat geometrie** uvnitř `GeometryColl
 **Testováno s:** Aspose.GIS 24.11 for .NET  
 **Autor:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.Gis.Geometries;
 using System;
@@ -220,11 +210,3 @@ Console.WriteLine(geometriesCount); // 2
 - [Jak počítat vrcholy v geometrii pomocí Aspose.GIS pro .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Vytvořit kolekci geometrie pomocí Aspose.GIS pro .NET](/gis/net/geometry-creation/create-geometry-collection/)
 - [Jak vytvořit polygonovou geometrii pomocí Aspose.GIS pro .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

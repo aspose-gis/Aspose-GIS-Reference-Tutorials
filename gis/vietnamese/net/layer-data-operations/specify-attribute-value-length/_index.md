@@ -74,10 +74,6 @@ url: /vi/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo độ rộng thuộc tính shapefile bằng Aspose.GIS cho .NET
 
 Trong ví dụ lớp vector này, bạn sẽ học cách **tạo độ rộng thuộc tính shapefile** khi tạo Shapefile bằng Aspose.GIS cho .NET. Kiểm soát độ dài thuộc tính là cần thiết cho tính toàn vẹn dữ liệu, đặc biệt khi chia sẻ tệp với các công cụ GIS khác yêu cầu cột DBF có kích thước cố định.
@@ -190,10 +186,3 @@ Download the latest Aspose.GIS for .NET from the [download link](https://release
 - [Get Layer Attributes – Retrieve Layer Attribute Information with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [How to Get Attribute Value (Default) with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Create Vector Layer in File GDB – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

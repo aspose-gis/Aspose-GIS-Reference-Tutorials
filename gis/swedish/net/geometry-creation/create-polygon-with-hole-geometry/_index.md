@@ -74,10 +74,6 @@ url: /sv/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en polygoninteriörring med ett hål med hjälp av Aspose.GIS
 
 ## Introduktion
@@ -202,11 +198,3 @@ Du kan få en tillfällig licens för Aspose.GIS från **Aspose.GIS‑tillfälli
 - [Hur man skapar polygongeometri med Aspose.GIS för .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Lär dig hur man skapar MultiPolygon‑geometri med Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Konvertera polygon till linje med Aspose.GIS för .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

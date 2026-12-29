@@ -73,10 +73,6 @@ url: /ru/net/geometry-analysis/find-geometry-overlays/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Симметричная разность GIS: выполнение операций наложения с Aspose.GIS для .NET
 
 Overlay analysis — это базовая техника в любом **spatial overlay tutorial** — она позволяет комбинировать, сравнивать и извлекать инсайты из нескольких географических слоёв. В этом руководстве вы узнаете **как выполнять операции наложения** такие как Intersection, Union, Difference и Symmetric Difference с помощью мощной библиотеки Aspose.GIS для .NET. К концу урока вы сможете применять эти методы к реальным GIS‑задачам, таким как планирование землепользования, экологические исследования и оптимизация маршрутов.
@@ -248,12 +244,3 @@ PrintRing(((IPolygon)multiPolygon[1]).ExteriorRing);
 - [Create Polygon Geometry C# and Check Intersection with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [How to Perform Spatial Overlap Analysis of Geometries with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Create Geometry Buffer Using Aspose.GIS for .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

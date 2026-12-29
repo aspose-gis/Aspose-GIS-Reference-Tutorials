@@ -52,10 +52,6 @@ url: /ar/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تقليل حجم ملف الهندسة عن طريق تقريب Z في .NET
 
 ## مقدمة
@@ -183,11 +179,3 @@ Console.WriteLine("{0}, {1}", line[1].X, line[1].Y);
 - [كيفية تحديد الدقة عند كتابة الهندسات باستخدام Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [إنشاء طبقة متجهة، تحديد الدقة باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [كيفية تحويل الهندسة إلى WKT باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

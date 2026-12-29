@@ -47,10 +47,6 @@ url: /sv/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en märkt karta i C# med Aspose.GIS för .NET
 
 ## Introduktion
@@ -173,8 +169,6 @@ A: Ja. `PointLabelPlacement` låter dig kontrollera förankringspunkter, förskj
 **Q: Kan jag automatisera etikettgenerering i en batch‑process?**  
 A: Självklart. Packa in kartrenderingskoden i en loop eller bakgrundstjänst för att bearbeta flera lager eller filer utan manuell inblandning.
 
-{{< blocks/products/products-backtop-button >}}
-
 **Senast uppdaterad:** 2026-07-14  
 **Testat med:** Aspose.GIS 24.11 för .NET  
 **Författare:** Aspose
@@ -184,11 +178,6 @@ A: Självklart. Packa in kartrenderingskoden i en loop eller bakgrundstjänst f�
 - [Hur man lägger till städer på karta med Aspose.GIS för .NET](/gis/net/map-rendering/render-a-map/)
 - [Skapa vektorlager i File GDB – Aspose.GIS .NET handledning](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Hur man beskär lagerfunktioner med Aspose.GIS för .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

@@ -37,10 +37,6 @@ url: /hu/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töröljünk réteget egy File GDB adathalmazból
 
 ## Bevezetés
@@ -156,15 +152,8 @@ A: Fedezze fel az Aspose.GIS dokumentációt a mintakészletek és további forr
 **Tesztelve ezzel:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [File Geodatabase .NET adathalmaz létrehozása Aspose.GIS segítségével](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – Réteg hozzáadása GDB-hez Aspose.GIS használatával](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Réteg módosítása – Aspose.GIS .NET réteginterakció](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -65,10 +65,6 @@ url: /hu/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonallánc létrehozása ASP.NET – Érintő geometriai ellenőrzés az Aspose.GIS-szel
 
 ## Bevezetés
@@ -183,11 +179,3 @@ A: Azáltal, hogy megerősíti, hogy az útszakaszok csak a közös végpontokon
 - [Geospatial adatok kezelése az Aspose.GIS for .NET segítségével](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Polygon geometria létrehozása C#‑ban és metszés ellenőrzése az Aspose.GIS for .NET‑vel](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Hogyan számítsuk ki a geometria hosszát .NET‑ben az Aspose.GIS‑szel](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

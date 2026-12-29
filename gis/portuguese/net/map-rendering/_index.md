@@ -66,10 +66,6 @@ url: /pt/net/map-rendering/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como rotular mapa e importar SLD com Aspose.GIS para .NET
 
 ## Introdução
@@ -187,10 +183,3 @@ Explore o mundo da visualização de dados raster com Aspose.GIS para .NET. Apre
 - [Como gerar mapa SVG e adicionar cidades com Aspose.GIS para .NET](/gis/net/map-rendering/render-a-map/)
 - [Como criar mapa estilizado asp.net usando Aspose.GIS](/gis/net/map-rendering/import-styled-layer-descriptor/)
 - [Como importar SLD e renderizar mapas com Aspose.GIS para .NET](/gis/net/map-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

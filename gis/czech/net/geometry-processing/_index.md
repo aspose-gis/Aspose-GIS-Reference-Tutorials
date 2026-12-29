@@ -53,10 +53,6 @@ url: /cs/net/geometry-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování geometrie
 
 ## Úvod
@@ -200,10 +196,3 @@ A: Rozhodně – API vám umožňuje specifikovat požadovaný počet desetinný
 - [Převést WKT na geometrii: MultiCurve s Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
 - [Převést WKB geometrii s Aspose.GIS pro .NET](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Jak snížit přesnost geometrie a zaokrouhlit Z v .NET](/gis/net/geometry-processing/reduce-geometry-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

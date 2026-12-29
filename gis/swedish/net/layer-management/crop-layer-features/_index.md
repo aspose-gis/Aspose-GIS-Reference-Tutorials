@@ -38,10 +38,6 @@ url: /sv/net/layer-management/crop-layer-features/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man beskär lagerfunktioner
 
 ## Introduktion
@@ -157,15 +153,8 @@ Genom att följa den här guiden vet du nu hur du effektivt **how to crop layer*
 **Testad med:** Aspose.GIS 24.10 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man skapar polygongeometri med Aspose.GIS för .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Hämta lagerattribut – Hämta lagerattributinformation med Aspose.GIS för .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Skapa polygongeometri C# och kontrollera skärning med Aspose.GIS för .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

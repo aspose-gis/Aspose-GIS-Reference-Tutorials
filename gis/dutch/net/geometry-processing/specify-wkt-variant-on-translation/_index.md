@@ -60,10 +60,6 @@ url: /nl/net/geometry-processing/specify-wkt-variant-on-translation/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Coördinaatsysteem toewijzen, WKT-variant instellen met Aspose.GIS
 
 ## Introductie
@@ -170,11 +166,3 @@ Je weet nu hoe je een **coördinaatsysteem toewijst**, de juiste WKT‑variant k
 - [Create a Vector Layer and Set Its Spatial Reference System](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [How to Translate Geometry to WKT with Aspose.GIS for .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [How to Limit Precision Writing Geometries with Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

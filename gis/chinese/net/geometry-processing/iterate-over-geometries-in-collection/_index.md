@@ -65,10 +65,6 @@ url: /zh/net/geometry-processing/iterate-over-geometries-in-collection/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建几何集合并遍历几何体
 
 在本实践指南中，您将学习如何使用 Aspose.GIS for .NET **创建几何集合** 对象并遍历其成员。无论您是在构建地图服务、执行空间分析，还是需要为位置感知的应用程序 **处理地理空间数据**，此处展示的模式都能让您干净高效地处理异构形状。
@@ -203,10 +199,3 @@ A: 当然，您可以通过集成自定义模块并利用提供的可扩展性�
 - [使用 Aspose.GIS for .NET 创建 MultiLineString 几何体](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [学习如何使用 Aspose.GIS 创建 MultiPolygon 几何体](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [如何在 .NET 中添加点并遍历几何体](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

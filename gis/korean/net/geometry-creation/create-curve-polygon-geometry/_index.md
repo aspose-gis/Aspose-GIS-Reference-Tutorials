@@ -93,10 +93,6 @@ url: /ko/net/geometry-creation/create-curve-polygon-geometry/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS로 벡터 레이어 및 곡선 폴리곤 만들기
 
 ## 소개
@@ -272,11 +268,3 @@ layer.Add(feature);
 - [Aspose.GIS for .NET에서 벡터 레이어 및 원형 문자열 만들기](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Aspose.GIS for .NET에서 SRS와 함께 벡터 레이어 만들기](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Aspose.GIS를 사용한 구멍이 있는 폴리곤 지오메트리 만들기](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

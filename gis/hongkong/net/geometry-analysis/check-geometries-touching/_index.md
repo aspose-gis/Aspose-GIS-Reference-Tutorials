@@ -63,10 +63,6 @@ url: /zh-hant/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立線串 ASP.NET – 使用 Aspose.GIS 檢查相觸幾何
 
 ## 介紹
@@ -182,10 +178,3 @@ A: 透過確認道路段僅在共享端點（相觸）相接，您可驗證路�
 - [使用 Aspose.GIS for .NET 處理地理空間資料](/gis/net/geometry-creation/create-linestring-geometry/)
 - [使用 Aspose.GIS for .NET 建立多邊形幾何 C# 並檢查交集](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [使用 Aspose.GIS 計算 .NET 中幾何長度](/gis/net/geometry-analysis/get-geometry-length/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

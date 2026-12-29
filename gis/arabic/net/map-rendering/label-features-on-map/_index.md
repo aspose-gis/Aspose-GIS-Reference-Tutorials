@@ -47,10 +47,6 @@ url: /ar/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء خريطة معنونة في C# باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -173,8 +169,6 @@ var labeling = new SimpleLabeling(labelAttribute: "name")
 **س: هل يمكنني أتمتة إنشاء التسميات في عملية دفعة؟**  
 ج: بالتأكيد. غلف كود تصوير الخريطة داخل حلقة أو خدمة خلفية لمعالجة طبقات أو ملفات متعددة دون تدخل يدوي.
 
-{{< blocks/products/products-backtop-button >}}
-
 **آخر تحديث:** 2026-07-14  
 **تم الاختبار مع:** Aspose.GIS 24.11 لـ .NET  
 **المؤلف:** Aspose
@@ -184,11 +178,6 @@ var labeling = new SimpleLabeling(labelAttribute: "name")
 - [كيفية إضافة مدن إلى الخريطة باستخدام Aspose.GIS لـ .NET](/gis/net/map-rendering/render-a-map/)
 - [إنشاء طبقة متجهة في File GDB – درس Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [كيفية قص ميزات الطبقة باستخدام Aspose.GIS لـ .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

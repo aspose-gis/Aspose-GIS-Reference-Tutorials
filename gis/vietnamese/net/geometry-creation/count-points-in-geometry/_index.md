@@ -66,10 +66,6 @@ url: /vi/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đếm các đỉnh trong hình học với Aspose.GIS cho .NET
 
 Đếm các đỉnh là một thao tác thường xuyên khi bạn làm việc với dữ liệu không gian. Trong hướng dẫn này, bạn sẽ khám phá **cách đếm các đỉnh** trong một đối tượng hình học, xem cách thực tế để **thêm điểm vào một đường**, và tìm hiểu cách API Aspose.GIS .NET làm cho toàn bộ quá trình trở nên dễ dàng. Cho dù bạn đang kiểm tra chất lượng dữ liệu hay chuẩn bị hình học cho phân tích sâu hơn, việc nắm vững mẫu này sẽ giúp tăng tốc phát triển GIS của bạn.
@@ -179,11 +175,3 @@ A: Có, bạn có thể sử dụng bản dùng thử miễn phí từ [trang ph
 - [Tìm hiểu cách tạo hình học LineString với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Cách thêm điểm vào LineString và chuyển đổi hình học sang định dạng có thể chỉnh sửa với Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Cách đếm các hình học trong Geometry với Aspose.GIS](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

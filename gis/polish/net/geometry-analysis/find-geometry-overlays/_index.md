@@ -73,10 +73,6 @@ url: /pl/net/geometry-analysis/find-geometry-overlays/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Symetryczna różnica GIS: wykonaj operacje nakładania przy użyciu Aspose.GIS dla .NET
 
 Analiza nakładania jest podstawową techniką w każdym **samouczku nakładania przestrzennego** — pozwala łączyć, porównywać i wyciągać wnioski z wielu warstw geograficznych. W tym przewodniku nauczysz się **jak wykonywać operacje nakładania** takie jak Przecięcie, Suma, Różnica i Symetryczna różnica, korzystając z potężnej biblioteki Aspose.GIS dla .NET. Po zakończeniu samouczka będziesz mógł zastosować te metody do rzeczywistych problemów GIS, takich jak planowanie zagospodarowania przestrzennego, analizy wpływu środowiskowego i optymalizacja tras.
@@ -248,12 +244,3 @@ PrintRing(((IPolygon)multiPolygon[1]).ExteriorRing);
 - [Create Polygon Geometry C# and Check Intersection with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [How to Perform Spatial Overlap Analysis of Geometries with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Create Geometry Buffer Using Aspose.GIS for .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -61,10 +61,6 @@ url: /el/net/geometry-processing/specify-wkt-variant-on-translation/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάθεση συστήματος συντεταγμένων, ορισμός παραλλαγής WKT χρησιμοποιώντας το Aspose.GIS
 
 ## Εισαγωγή
@@ -171,11 +167,3 @@ Console.WriteLine("Flat3: " + point.AsText(WktVariant.Iso, NumericFormat.Flat(3)
 - [Δημιουργία διανυσματικού στρώματος και ορισμός του συστήματος χωρικής αναφοράς](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Πώς να μετατρέψετε γεωμετρία σε WKT με το Aspose.GIS για .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [Πώς να περιορίσετε την ακρίβεια κατά τη γραφή γεωμετριών με το Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

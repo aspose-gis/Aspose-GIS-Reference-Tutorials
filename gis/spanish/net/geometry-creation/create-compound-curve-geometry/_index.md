@@ -82,10 +82,6 @@ url: /es/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear geometría de línea curva con Aspose.GIS
 
 ## Introducción
@@ -229,11 +225,3 @@ A: Visita el [foro de Aspose.GIS](https://forum.aspose.com/c/gis/33) para hacer 
 - [Crear capa vectorial y cadena circular en Aspose.GIS para .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Crear capa vectorial y polígono curvo con Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Convertir WKT a geometría: MultiCurve con Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

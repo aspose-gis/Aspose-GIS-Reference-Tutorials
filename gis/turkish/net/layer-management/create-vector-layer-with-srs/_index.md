@@ -37,10 +37,6 @@ url: /tr/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET kullanarak SRS ile Vektör Katman Oluşturma
 
 ## Giriş
@@ -203,11 +199,3 @@ Artık Aspose.GIS for .NET kullanarak özel bir mekansal referans sistemiyle **v
 - [Vektör Katman Oluştur ve Katman Mekansal Referans Sistemini Ayarla](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [File GDB'de Vektör Katman Oluştur – Aspose.GIS .NET Öğreticisi](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Katmanı Nasıl Değiştirilir – Aspose.GIS .NET Katman Etkileşimi](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

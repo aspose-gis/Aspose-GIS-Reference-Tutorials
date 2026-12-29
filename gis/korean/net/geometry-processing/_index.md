@@ -52,10 +52,6 @@ url: /ko/net/geometry-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 기하학 처리
 
 ## 소개
@@ -193,10 +189,3 @@ A: 물론입니다 – API를 통해 원하는 소수점 자리수 또는 허용
 - [Aspose.GIS .NET로 WKT를 기하학으로 변환: MultiCurve](/gis/net/geometry-creation/create-multicurve-geometry/)
 - [Aspose.GIS for .NET로 WKB 기하학 변환](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [.NET에서 기하학 정밀도 감소 및 Z값 반올림 방법](/gis/net/geometry-processing/reduce-geometry-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

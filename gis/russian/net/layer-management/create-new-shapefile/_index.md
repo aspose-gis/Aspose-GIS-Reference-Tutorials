@@ -37,10 +37,6 @@ url: /ru/net/layer-management/create-new-shapefile/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание нового Shapefile
 
 ## Введение
@@ -166,11 +162,3 @@ A: Вы можете купить библиотеку [здесь](https://purc
 - [Получить атрибуты слоя – Получить информацию об атрибутах слоя с помощью Aspose.GIS для .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Создать векторный слой и задать систему пространственной привязки слоя](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Создать векторный слой в File GDB – учебник Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

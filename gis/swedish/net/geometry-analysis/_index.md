@@ -54,10 +54,6 @@ url: /sv/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kontrollerar geometri med Aspose.GIS för .NET
 
 ## Introduktion
@@ -193,15 +189,8 @@ A: Absolut. Efter att ha utfört geometrikontroller kan du exportera resultat ti
 **Testat med:** Aspose.GIS för .NET (senaste stabila utgåvan)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Create Polygon Geometry C# and Check Intersection with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [How to Perform Spatial Overlap Analysis of Geometries with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [How to Calculate Area with Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-area/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

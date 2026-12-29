@@ -66,10 +66,6 @@ url: /ko/net/geometry-processing/iterate-over-geometries-in-collection/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 지오메트리 컬렉션 생성 및 지오메트리 반복
 
 이 실습 가이드에서는 Aspose.GIS for .NET을 사용하여 **지오메트리 컬렉션** 객체를 생성하고 해당 멤버를 반복하는 방법을 배웁니다. 매핑 서비스를 구축하거나 공간 분석을 수행하거나 위치 인식 애플리케이션을 위한 **지리공간 데이터 처리**가 필요할 때, 여기서 보여주는 패턴을 통해 이질적인 형태를 깔끔하고 효율적으로 다룰 수 있습니다.
@@ -204,11 +200,3 @@ A: 물론입니다. 커스텀 모듈을 통합하고 제공되는 확장성을 �
 - [Aspose.GIS for .NET을 사용하여 MultiLineString 지오메트리 생성](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Aspose.GIS를 사용하여 MultiPolygon 지오메트리 생성 방법 배우기](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [.NET에서 포인트 추가 및 지오메트리 반복 방법](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

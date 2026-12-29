@@ -47,10 +47,6 @@ url: /th/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนที่ที่มีป้ายกำกับใน C# ด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -173,8 +169,6 @@ A: มี `PointLabelPlacement` ให้คุณควบคุมจุดย
 **Q: ฉันสามารถทำให้การสร้างป้ายกำกับเป็นอัตโนมัติในกระบวนการแบตช์ได้หรือไม่?**  
 A: ได้แน่นอน ห่อหุ้มโค้ดการเรนเดอร์แผนที่ในลูปหรือบริการพื้นหลังเพื่อประมวลผลหลายเลเยอร์หรือไฟล์โดยไม่ต้องทำด้วยตนเอง  
 
-{{< blocks/products/products-backtop-button >}}
-
 **อัปเดตล่าสุด:** 2026-07-14  
 **ทดสอบด้วย:** Aspose.GIS 24.11 for .NET  
 **ผู้เขียน:** Aspose
@@ -184,11 +178,6 @@ A: ได้แน่นอน ห่อหุ้มโค้ดการเร�
 - [วิธีเพิ่มเมืองลงในแผนที่ด้วย Aspose.GIS สำหรับ .NET](/gis/net/map-rendering/render-a-map/)
 - [สร้างเลเยอร์เวกเตอร์ใน File GDB – บทแนะนำ Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [วิธีตัดฟีเจอร์เลเยอร์ด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

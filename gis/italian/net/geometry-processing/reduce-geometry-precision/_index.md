@@ -54,10 +54,6 @@ url: /it/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ridurre le dimensioni del file geometrico arrotondando Z in .NET
 
 ## Introduzione
@@ -183,11 +179,3 @@ A: Puoi ottenere supporto visitando il [forum Aspose.GIS](https://forum.aspose.c
 - [Come limitare la precisione scrivendo geometrie con Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Crea un layer vettoriale, limita la precisione con Aspose.GIS per .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Come tradurre una geometria in WKT con Aspose.GIS per .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

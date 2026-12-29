@@ -59,10 +59,6 @@ url: /ru/net/geometry-analysis/get-geometry-area/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вычислить площадь геометрии .net с помощью Aspose.GIS
 
 ## Введение
@@ -175,8 +171,6 @@ var multiPolygon = new MultiPolygon { triangle, square };
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 Console.WriteLine("{0:F}", triangle.GetArea());     // 4.50
 Console.WriteLine("{0:F}", square.GetArea());       // 4.00
@@ -188,10 +182,3 @@ Console.WriteLine("{0:F}", multiPolygon.GetArea()); // 8.50
 - [Как вычислить длину геометрии .NET с Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Как вычислить центр тяжести геометрии с Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Как создать полигональную геометрию с Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

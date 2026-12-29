@@ -71,10 +71,6 @@ url: /hu/net/geometry-analysis/get-geometry-length/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számítsuk ki a geometria hosszát .NET-ben az Aspose.GIS segítségével
 
 ## Bevezetés
@@ -200,11 +196,3 @@ Ebben az oktatóanyagban bemutattuk, hogyan **számítsuk ki a geometria hosszá
 - [Tanulja meg, hogyan hozhat létre LineString geometriát az Aspose.GIS for .NET segítségével](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Hogyan számítsa ki a területet az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/get-geometry-area/)
 - [Hogyan hozhat létre pontgeometriát és szerezze meg a geometria típusát az Aspose.GIS for .NET segítségével](/gis/net/geometry-analysis/get-geometry-type/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

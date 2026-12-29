@@ -38,10 +38,6 @@ url: /fr/net/layer-management/crop-layer-features/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment recadrer les fonctionnalités de couche
 
 ## Introduction
@@ -157,15 +153,8 @@ En suivant ce guide, vous savez maintenant **comment recadrer une couche** effic
 **Tested With:** Aspose.GIS 24.10 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment créer une géométrie de polygone avec Aspose.GIS pour .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Obtenir les attributs de couche – Récupérer les informations d'attribut de couche avec Aspose.GIS pour .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Créer une géométrie de polygone C# et vérifier l'intersection avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

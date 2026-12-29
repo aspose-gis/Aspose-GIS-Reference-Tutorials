@@ -65,10 +65,6 @@ url: /fr/net/geometry-creation/count-geometries-in-geometry/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment compter les géométries dans une géométrie avec Aspose.GIS
 
 ## Introduction
@@ -178,12 +174,6 @@ Dans ce guide, nous avons couvert **comment compter les géométries** à l'int�
 **Testé avec :** Aspose.GIS 24.11 for .NET  
 **Auteur :** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.Gis.Geometries;
 using System;
@@ -222,11 +212,3 @@ Console.WriteLine(geometriesCount); // 2
 - [Comment compter les sommets dans une géométrie avec Aspose.GIS pour .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Créer une collection de géométrie avec Aspose.GIS pour .NET](/gis/net/geometry-creation/create-geometry-collection/)
 - [Comment créer une géométrie polygonale avec Aspose.GIS pour .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

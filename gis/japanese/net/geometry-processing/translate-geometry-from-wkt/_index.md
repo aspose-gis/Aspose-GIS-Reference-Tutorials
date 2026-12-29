@@ -63,10 +63,6 @@ url: /ja/net/geometry-processing/translate-geometry-from-wkt/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用して WKT を解析し、ポイント数をカウントする方法
 
 ## はじめに
@@ -164,11 +160,3 @@ A: Aspose.GIS フォーラムからサポートを受けられます: [Aspose.GI
 - [ジオメトリを WKT に変換する](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [.NET でポイントを追加しジオメトリを反復処理する方法](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [ジオメトリ内のポイント数をカウントする](/gis/net/geometry-creation/count-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

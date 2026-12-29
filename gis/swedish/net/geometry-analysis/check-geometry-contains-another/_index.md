@@ -69,10 +69,6 @@ url: /sv/net/geometry-analysis/check-geometry-contains-another/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kontrollera punkt i polygon c# – kontrollera geometri innehåller en annan
 
 ## Introduktion
@@ -217,15 +213,8 @@ I den här guiden demonstrerade vi en praktisk **check point inside polygon**‑
 **Testad med:** Aspose.GIS 24.11 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man skapar polygongeometri med Aspose.GIS för .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Skapa polygongeometri C# och kontrollera skärning med Aspose.GIS för .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Hur man beräknar centroid för en geometri med Aspose.GIS för .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

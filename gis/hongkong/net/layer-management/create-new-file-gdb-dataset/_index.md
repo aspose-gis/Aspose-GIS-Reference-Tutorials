@@ -58,10 +58,6 @@ url: /zh-hant/net/layer-management/create-new-file-gdb-dataset/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 建立 GDB 資料集
 
 ## 介紹
@@ -204,8 +200,3 @@ A: 您可於官方 [購買頁面](https://purchase.aspose.com/buy) 購買授權�
 - [在 File GDB 中建立向量圖層 – Aspose.GIS .NET 教學](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [建立 File GDB 資料集並為圖層設定容差](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
 - [如何使用 Aspose.GIS 從 File GDB 資料集刪除圖層](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

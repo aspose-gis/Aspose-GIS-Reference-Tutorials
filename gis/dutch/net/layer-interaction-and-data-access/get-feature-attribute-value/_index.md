@@ -56,10 +56,6 @@ url: /nl/net/layer-interaction-and-data-access/get-feature-attribute-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feature Attribute Waarde ophalen met Dynamisch Type Casting
 
 ## Introductie
@@ -191,15 +187,8 @@ Gefeliciteerd! Je hebt met succes geleerd hoe je **feature attribute** waarden k
 **Tested With:** Aspose.GIS for .NET (latest)  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe attribuutwaarde (standaard) op te halen met Aspose.GIS voor .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Laag‑attributen ophalen – Laag‑attribuutinformatie ophalen met Aspose.GIS voor .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Shapefile lezen C# – Alle feature‑attribuutwaarden ophalen](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

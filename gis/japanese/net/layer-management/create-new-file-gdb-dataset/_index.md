@@ -59,10 +59,6 @@ url: /ja/net/layer-management/create-new-file-gdb-dataset/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用した GDB データセットの作成方法
 
 ## はじめに
@@ -205,9 +201,3 @@ A: 公式の [purchase page](https://purchase.aspose.com/buy) からライセン
 - [File GDB でベクターレイヤーを作成 – Aspose.GIS .NET チュートリアル](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [File GDB データセットの作成とレイヤーの許容誤差設定](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
 - [Aspose.GIS を使用した File GDB データセットからのレイヤー削除方法](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

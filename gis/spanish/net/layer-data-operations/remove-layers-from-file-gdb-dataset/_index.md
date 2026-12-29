@@ -37,10 +37,6 @@ url: /es/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo eliminar capa de un conjunto de datos File GDB
 
 ## Introducción
@@ -159,15 +155,8 @@ R: Explora la documentación de Aspose.GIS para conjuntos de datos de ejemplo y 
 **Probado con:** Aspose.GIS for .NET 24.11 (última versión al momento de escribir)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Create File Geodatabase .NET Dataset with Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – Add Layer to GDB using Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [How to Modify Layer – Aspose.GIS .NET Layer Interaction](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

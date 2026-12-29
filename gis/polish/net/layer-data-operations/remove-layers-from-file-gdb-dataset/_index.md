@@ -37,10 +37,6 @@ url: /pl/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak usunąć warstwę z zestawu danych File GDB
 
 ## Wprowadzenie
@@ -159,15 +155,8 @@ A: Przeglądaj dokumentację Aspose.GIS, aby znaleźć przykładowe zestawy dany
 **Testowano z:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Utwórz zestaw danych File Geodatabase .NET przy użyciu Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – Dodaj warstwę do GDB przy użyciu Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Jak zmodyfikować warstwę – Interakcja warstw Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

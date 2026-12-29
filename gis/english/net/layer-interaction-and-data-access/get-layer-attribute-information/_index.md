@@ -61,10 +61,6 @@ schemas:
       explore the full capabilities of Aspose.GIS.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Get Attributes
 
 ## Introduction
@@ -215,9 +211,3 @@ You’ve just learned **how to get attributes** using Aspose.GIS for .NET. This 
 - [How to Get Attribute Value (Default) with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [How to Modify Layer – Aspose.GIS .NET Layer Interaction](/gis/net/layer-interaction-and-data-access/)
 - [Read Object ID from File GDB Layer In Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

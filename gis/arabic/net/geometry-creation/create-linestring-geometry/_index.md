@@ -38,10 +38,6 @@ url: /ar/net/geometry-creation/create-linestring-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء هندسة linestring باستخدام Aspose.GIS لـ .NET
 
 ## المقدمة
@@ -143,11 +139,3 @@ line.AddPoint(-98.65, 12.65);
 - [كيفية إضافة نقاط وتكرار عبر الهندسة في .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [استخدام Aspose.GIS لـ .NET لإنشاء مخزن هندسي](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [إنشاء هندسة MultiLineString باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /es/net/layer-management/create-new-shapefile/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un nuevo Shapefile
 
 ## Introducción
@@ -166,11 +162,3 @@ A: Puede adquirir la biblioteca [aquí](https://purchase.aspose.com/buy).
 - [Obtener atributos de capa – Recuperar información de atributos de capa con Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Crear capa vectorial y establecer el sistema de referencia espacial de la capa](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Crear capa vectorial en File GDB – Tutorial de Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

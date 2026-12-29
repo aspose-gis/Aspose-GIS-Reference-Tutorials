@@ -35,10 +35,6 @@ url: /zh-hant/net/layer-interaction-and-data-access/interact-with-gpx-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 與 Aspose.GIS for .NET 讀取 GPX 圖層
 
 ## 介紹
@@ -167,11 +163,3 @@ A: 您可於 [此處](https://purchase.aspose.com/buy) 購買 Aspose.GIS。
 - [取得圖層屬性 – 使用 Aspose.GIS for .NET 取得圖層屬性資訊](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [如何以串流方式讀取 GeoJSON（使用 Aspose.GIS for .NET）](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [如何使用 Aspose.GIS 讀取 MIF 檔案](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

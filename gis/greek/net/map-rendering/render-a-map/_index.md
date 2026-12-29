@@ -38,10 +38,6 @@ url: /el/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε χάρτη SVG και να προσθέσετε πόλεις με Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -152,15 +148,8 @@ map.Render(dataDir + "cities_out.svg", Renderers.Svg);
 **Δοκιμάστηκε με:** Aspose.GIS 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Create Vector Layer and Set Linearization Tolerance using Aspose.GIS for .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [How to Read GeoJSON from Stream with Aspose.GIS for .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Create Vector Layer and Set Layer Spatial Reference System](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

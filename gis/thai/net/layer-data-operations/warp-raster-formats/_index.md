@@ -49,10 +49,6 @@ url: /th/net/layer-data-operations/warp-raster-formats/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับขนาดเซลล์ของเรสเตอร์ – การบิดรูปแบบเรสเตอร์
 
 ## บทนำ
@@ -189,11 +185,3 @@ A: ใช่, หากคุณต้องการใบอนุญาตช
 - [การดำเนินการข้อมูลเลเยอร์](/gis/net/layer-data-operations/)
 - [วิธีเพิ่มเลเยอร์ไปยังชุดข้อมูล File GDB ด้วยระบบอ้างอิงเชิงพื้นที่ WGS84 โดยใช้ Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [วิธีสร้างเลเยอร์เวกเตอร์ด้วย SRS โดยใช้ Aspose.GIS for .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

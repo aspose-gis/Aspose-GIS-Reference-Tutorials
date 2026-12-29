@@ -40,10 +40,6 @@ url: /it/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea File Geodatabase – Specifica i Nomi dei Campi Object ID e Geometry
 
 ## Introduzione
@@ -157,11 +153,3 @@ R: Visita il forum Aspose.GIS [qui](https://forum.aspose.com/c/gis/33) per suppo
 - [Crea Layer Vettoriale in File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Come impostare la griglia per il layer File GDB in Aspose.GIS](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Leggi Object ID dal layer File GDB in Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

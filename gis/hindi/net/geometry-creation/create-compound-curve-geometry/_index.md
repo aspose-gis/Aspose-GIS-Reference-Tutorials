@@ -82,10 +82,6 @@ url: /hi/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS के साथ वक्र रेखा ज्यामिति कैसे बनाएं
 
 ## परिचय
@@ -229,11 +225,3 @@ A: अन्य डेवलपर्स के साथ प्रश्न प
 - [Aspose.GIS for .NET में वेक्टर लेयर और सर्कुलर स्ट्रिंग बनाएं](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Aspose.GIS के साथ वेक्टर लेयर और वक्र बहुभुज बनाएं](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [WKT को ज्यामिति में बदलें: Aspose.GIS .NET के साथ मल्टीकर्व](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

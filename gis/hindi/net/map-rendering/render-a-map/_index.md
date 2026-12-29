@@ -37,10 +37,6 @@ url: /hi/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET के साथ SVG मानचित्र कैसे जनरेट करें और शहर जोड़ें
 
 ## परिचय
@@ -150,15 +146,8 @@ A: हाँ, व्यापक गाइड और सैंपल प्र�
 **परीक्षण किया गया:** Aspose.GIS 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.GIS for .NET का उपयोग करके वेक्टर लेयर बनाएं और लीनियराइज़ेशन टॉलरेंस सेट करें](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Aspose.GIS for .NET के साथ स्ट्रीम से GeoJSON पढ़ने का तरीका](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [वेक्टर लेयर बनाएं और लेयर स्पेशियल रेफ़रेंस सिस्टम सेट करें](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

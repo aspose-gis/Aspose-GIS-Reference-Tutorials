@@ -37,10 +37,6 @@ url: /tr/net/geometry-analysis/check-geometries-overlap/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS ile Geometrilerin Uzamsal Çakışma Analizi
 
 ## Giriş
@@ -141,18 +137,11 @@ A4: Aspose.GIS for .NET için geçici lisansları [buradan](https://purchase.asp
 **Q5: Aspose.GIS for .NET için desteği nereden alabilirim?**  
 A5: Herhangi bir yardım veya sorunuz için Aspose.GIS forumunu [buradan](https://forum.aspose.com/c/gis/33) ziyaret edin.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [GIS Örtüşme Analizi - Aspose.GIS for .NET ile Örtüşme İşlemlerini Nasıl Gerçekleştiririz](/gis/net/geometry-analysis/find-geometry-overlays/)
 - [C# ile Çokgen Geometri Oluşturma ve Aspose.GIS for .NET ile Kesişimi Kontrol Etme](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Ağ Yönlendirme Kontrolü: Aspose.GIS ile Dokunan Geometriler](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

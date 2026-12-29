@@ -74,10 +74,6 @@ url: /tr/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET ile geometrinin centroid'ini nasıl hesaplayabilirsiniz
 
 ## Giriş
@@ -216,10 +212,3 @@ A: Evet. `IPoint` elde edildikten sonra, Aspose.GIS'in `GeoJsonWriter`'ını vey
 - [Aspose.GIS for .NET ile Nokta Geometrisi Oluşturma ve Geometri Tipini Alma](/gis/net/geometry-analysis/get-geometry-type/)
 - [Aspose.GIS ile .NET'te Geometri Uzunluğunu Hesaplama](/gis/net/geometry-analysis/get-geometry-length/)
 - [Aspose.GIS for .NET ile Poligon Geometrisi Oluşturma](/gis/net/geometry-creation/create-polygon-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

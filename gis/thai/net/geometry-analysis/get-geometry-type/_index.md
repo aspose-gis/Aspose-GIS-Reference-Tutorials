@@ -76,10 +76,6 @@ url: /th/net/geometry-analysis/get-geometry-type/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรับประเภทเรขาคณิตด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ  
@@ -193,15 +189,8 @@ using System.Text;
 using System.Threading.Tasks;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [เรียนรู้วิธีสร้างเรขาคณิต LineString ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [สร้างเรขาคณิต Polygon ด้วย C# และตรวจสอบการตัดกันด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [วิธีคำนวณจุดศูนย์กลางของเรขาคณิตด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

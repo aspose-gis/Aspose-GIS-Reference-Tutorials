@@ -70,10 +70,6 @@ url: /zh/net/layer-data-operations/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取 MapInfo TAB 特性 – 图层数据操作
 
 ## 简介
@@ -260,10 +256,3 @@ A: 加载 `Layer` 后，您可以调用 `layer.Save("output.geojson", FileFormat
 **最后更新:** 2026-09-20  
 **测试环境:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

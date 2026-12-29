@@ -65,10 +65,6 @@ url: /id/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Lapisan Vektor dan Atur Sistem Referensi Spasial Lapisan
 
 ## Pendahuluan
@@ -190,15 +186,8 @@ A: Aspose.GIS bekerja dengan .NET Framework 4.6+, .NET Core 3.1+, .NET 5/6/7.
 **Diuji Dengan:** Aspose.GIS 24.11 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Lapisan Vektor dan Atur Toleransi Linearization menggunakan Aspose.GIS untuk .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Buat Lapisan Vektor di File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [referensi spasial wgs84 – Tambahkan Lapisan ke GDB menggunakan Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

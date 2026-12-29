@@ -36,10 +36,6 @@ url: /zh-hant/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 產生 SVG 地圖並新增城市
 
 ## 介紹
@@ -149,15 +145,8 @@ A: 有，請參考[文件](https://reference.aspose.com/gis/net/)以取得完整
 **測試環境：** Aspose.GIS 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.GIS for .NET 建立向量圖層並設定線性化容差](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [如何使用 Aspose.GIS for .NET 從串流讀取 GeoJSON](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [建立向量圖層並設定圖層空間參考系統](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -74,10 +74,6 @@ url: /ko/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET을 사용하여 shapefile 속성 너비 만들기
 
 이 벡터 레이어 예제에서는 Aspose.GIS for .NET을 사용하여 Shapefile을 생성할 때 **shapefile 속성 너비를 만들**는 방법을 배웁니다. 속성 길이를 제어하는 ​​것은 데이터 무결성에 필수적이며, 특히 고정 크기 DBF 열을 기대하는 다른 GIS 도구와 파일을 공유할 때 중요합니다.
@@ -190,10 +186,3 @@ A: Shapefile은 문자열 필드를 고정 길이로 저장하므로, 너비를 
 - [레이어 속성 가져오기 – Aspose.GIS for .NET으로 레이어 속성 정보 검색](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Aspose.GIS for .NET으로 속성 값(기본) 가져오기](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [File GDB에 벡터 레이어 만들기 – Aspose.GIS .NET 튜토리얼](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

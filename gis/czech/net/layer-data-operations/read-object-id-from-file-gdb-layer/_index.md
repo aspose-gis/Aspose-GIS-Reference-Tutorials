@@ -68,10 +68,6 @@ url: /cs/net/layer-data-operations/read-object-id-from-file-gdb-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst ObjectID z vrstvy File GDB pomocí Aspose.GIS
 
 ## Úvod
@@ -204,11 +200,3 @@ A: Ano, Aspose.GIS for .NET je multiplatformní a funguje na Linuxu s .NET Core/
 - [Vytvořit vektorovou vrstvu v File GDB – Aspose.GIS .NET tutoriál](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Naučte se získávat a aktualizovat atributy vrstvy s Aspose.GIS pro .NET](/gis/net/layer-interaction-and-data-access/)
 - [Jak získat atributy – Získání informací o atributech vrstvy s Aspose.GIS pro .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

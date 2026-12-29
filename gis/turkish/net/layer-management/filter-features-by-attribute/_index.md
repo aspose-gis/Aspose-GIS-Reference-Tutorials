@@ -43,10 +43,6 @@ url: /tr/net/layer-management/filter-features-by-attribute/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shapefile c# okuma – Aspose.GIS ile öznitelik filtreleme
 
 ## Giriş
@@ -150,11 +146,3 @@ Evet, daha fazla öğretici ve dokümantasyonu [Aspose.GIS reference](https://re
 - [Learn to Retrieve and Update Layer Attributes with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/)
 - [Get All Feature Attribute Values from a Shapefile in C# using Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [Create New Shapefile and Modify Layer Features – Aspose.GIS](/gis/net/layer-interaction-and-data-access/modify-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

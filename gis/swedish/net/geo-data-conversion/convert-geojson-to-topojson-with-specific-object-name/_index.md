@@ -103,10 +103,6 @@ url: /sv/net/geo-data-conversion/convert-geojson-to-topojson-with-specific-objec
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konverterar GeoJSON till TopoJSON med specifikt objektnamn
 
 ## Introduktion
@@ -226,10 +222,3 @@ A: Ja—genom att streama källan eller öka applikationens minnesallokering kan
 - [Hur man konverterar GeoJSON till TopoJSON med Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Hur man konverterar GeoJSON till TopoJSON med gruppering med Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
 - [Konvertera TopoJSON till GeoJSON](/gis/net/geo-data-conversion/convert-topojson-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

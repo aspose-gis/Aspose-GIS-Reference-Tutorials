@@ -53,10 +53,6 @@ url: /zh-hant/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 File GDB 中建立向量圖層
 
 ## 介紹
@@ -177,9 +173,3 @@ using (var layer = dataset.OpenLayer("layer"))
 - [使用 Aspose.GIS 建立 File Geodatabase .NET 資料集](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [建立向量圖層並設定圖層空間參考系統](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [如何使用 Aspose.GIS 從 File GDB 資料集刪除圖層](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

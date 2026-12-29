@@ -78,10 +78,6 @@ url: /ru/net/geometry-analysis/get-geometry-type/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить тип геометрии с Aspose.GIS для .NET
 
 ## Введение  
@@ -195,15 +191,8 @@ using System.Text;
 using System.Threading.Tasks;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Узнайте, как создать геометрию LineString с Aspose.GIS для .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Создайте полигональную геометрию C# и проверьте пересечение с Aspose.GIS для .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Как вычислить центр масс геометрии с Aspose.GIS для .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

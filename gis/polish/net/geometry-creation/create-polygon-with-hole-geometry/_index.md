@@ -74,10 +74,6 @@ url: /pl/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wewnętrzny pierścień wielokąta z otworem przy użyciu Aspose.GIS
 
 ## Wprowadzenie
@@ -200,11 +196,3 @@ Tymczasową licencję dla Aspose.GIS możesz uzyskać na **stronie tymczasowej l
 - [Jak utworzyć geometrię wielokąta przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Jak utworzyć geometrię MultiPolygon przy użyciu Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Konwertuj wielokąt na linię przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

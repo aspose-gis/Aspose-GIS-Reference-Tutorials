@@ -68,10 +68,6 @@ url: /id/net/map-rendering/import-styled-layer-descriptor/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat peta bergaya asp.net menggunakan Aspose.GIS
 
 Jika Anda membangun aplikasi web yang mendukung GIS pada ASP.NET, **create styled map asp.net** adalah kebutuhan umum yang memungkinkan Anda mengubah data geografis mentah menjadi peta yang menarik secara visual. Aspose.GIS untuk .NET membuat proses ini mudah: Anda dapat mengimpor file Styled Layer Descriptor (SLD), menerapkan aturan styling-nya, dan merender hasilnya dalam hitungan detik. Dalam beberapa menit ke depan kami akan membahas semua yang Anda perlukan—dari menyiapkan proyek hingga merender peta PNG—sehingga Anda dapat **create styled map asp.net** dengan percaya diri.
@@ -197,9 +193,3 @@ A: Bergabunglah dengan komunitas Aspose.GIS di [forum](https://forum.aspose.com/
 - [Cara Menambahkan Kota ke Peta dengan Aspose.GIS untuk .NET](/gis/net/map-rendering/render-a-map/)
 - [Label Fitur Peta dengan Aspose.GIS untuk .NET](/gis/net/map-rendering/label-features-on-map/)
 - [Buat Lapisan Vektor di File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

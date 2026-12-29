@@ -59,10 +59,6 @@ url: /hu/net/layer-management/create-new-file-gdb-dataset/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre GDB adathalmazt az Aspose.GIS for .NET segítségével
 
 ## Bevezetés
@@ -205,9 +201,3 @@ Most már elsajátítottad a **how to create gdb** adathalmazok létrehozását,
 - [Vektor réteg létrehozása File GDB‑ben – Aspose.GIS .NET oktatóanyag](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [File GDB adathalmaz létrehozása és toleranciák beállítása egy réteghez](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
 - [Hogyan töröljünk réteget a File GDB adathalmazból az Aspose.GIS használatával](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

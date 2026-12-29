@@ -73,10 +73,6 @@ url: /vi/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tính convex hull với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -210,9 +206,3 @@ Trong tutorial này, bạn đã học **cách tính convex hull** cho một hìn
 - [Cách tính diện tích với Aspose.GIS cho .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Cách tính trung tâm của một hình học với Aspose.GIS cho .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Cách tạo buffer cho hình học bằng Aspose.GIS cho .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -73,10 +73,6 @@ url: /ar/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل geojson إلى topojson مع التجميع باستخدام Aspose.GIS
 
 ## مقدمة
@@ -214,10 +210,3 @@ VectorLayer.Convert(sampleGeoJsonPath, Drivers.GeoJson, outputFilePath, Drivers.
 - [كيفية تحويل GeoJSON إلى TopoJSON باستخدام Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [كيفية تحويل GeoJSON إلى TopoJSON مع اسم كائن محدد](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-specific-object-name/)
 - [فتح ميزات TopoJSON باستخدام Aspose.GIS لـ .NET](/gis/net/layer-management/access-features-in-topojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

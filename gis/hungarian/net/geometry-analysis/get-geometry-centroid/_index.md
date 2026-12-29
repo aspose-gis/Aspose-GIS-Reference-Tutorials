@@ -75,10 +75,6 @@ url: /hu/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számítsuk ki a geometria súlypontját az Aspose.GIS for .NET segítségével
 
 ## Bevezetés
@@ -216,11 +212,3 @@ A: Igen. A `IPoint` megszerzése után sorosíthatja azt az Aspose.GIS `GeoJsonW
 - [Hogyan hozzunk létre pont geometriát és kapjunk geometria típust az Aspose.GIS for .NET segítségével](/gis/net/geometry-analysis/get-geometry-type/)
 - [Hogyan számítsuk ki a geometria hosszát .NET-ben az Aspose.GIS-szel](/gis/net/geometry-analysis/get-geometry-length/)
 - [Hogyan hozzunk létre poligon geometriát az Aspose.GIS for .NET segítségével](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

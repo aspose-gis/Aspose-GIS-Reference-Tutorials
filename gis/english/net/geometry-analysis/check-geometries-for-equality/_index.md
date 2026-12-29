@@ -32,10 +32,6 @@ schemas:
     answer: Yes, temporary licenses are available on the [purchase page](https://purchase.aspose.com/temporary-license/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Compare Geometries for Equality using Aspose.GIS for .NET
 
 ## Introduction
@@ -153,17 +149,8 @@ You now know **how to compare geometries** using Aspose.GIS for .NET, from creat
 **Tested With:** Aspose.GIS for .NET 24.11  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Create Polygon Geometry C# and Check Intersection with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [How to Perform Spatial Overlap Analysis of Geometries with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Network Routing Check: Touching Geometries with Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

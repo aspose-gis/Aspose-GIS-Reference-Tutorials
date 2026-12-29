@@ -72,10 +72,6 @@ url: /zh/net/layer-data-operations/read-features-from-file-geodatabase/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中读取地理数据库要素（使用 Aspose.GIS）
 
 ## 介绍
@@ -201,10 +197,3 @@ Console.WriteLine(feature.Geometry.AsText());
 - [创建文件地理数据库并为 GDB 图层设置网格（Aspose.GIS）](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [如何使用 Aspose.GIS 从文件 GDB 图层读取 ObjectID](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
 - [学习使用 Aspose.GIS for .NET 检索和更新图层属性](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

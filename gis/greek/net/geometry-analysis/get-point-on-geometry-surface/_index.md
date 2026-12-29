@@ -65,10 +65,6 @@ url: /el/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος σημείου μέσα σε πολύγωνο και λήψη σημείου στην επιφάνεια
 
 ## Εισαγωγή
@@ -187,15 +183,8 @@ Console.WriteLine(polygon.SpatiallyContains(pointOnSurface)); // True
 **Δοκιμάστηκε με:** Aspose.GIS 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Πώς να δημιουργήσετε γεωμετρία πολυγώνου με Aspose.GIS για .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [σημείο μέσα σε πολύγωνο c# – Έλεγχος αν η γεωμετρία περιέχει άλλη](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [Πώς να υπολογίσετε το κέντρο μάζας μιας γεωμετρίας με Aspose.GIS για .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

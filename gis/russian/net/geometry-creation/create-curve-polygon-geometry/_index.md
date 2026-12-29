@@ -95,10 +95,6 @@ url: /ru/net/geometry-creation/create-curve-polygon-geometry/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать векторный слой и изогнутый полигон с Aspose.GIS
 
 ## Введение
@@ -274,11 +270,3 @@ layer.Add(feature);
 - [Создать векторный слой и Circular String в Aspose.GIS for .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Как создать векторный слой с SRS с помощью Aspose.GIS for .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Создать полигон с отверстием (hole) используя Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /vi/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo đa giác từ các điểm trong C# và phát hiện giao cắt
 
 ## Giới thiệu
@@ -197,11 +193,3 @@ Bạn đã có một ví dụ hoàn chỉnh, sẵn sàng cho sản xuất, cho t
 - [Cách tạo hình đa giác với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Cách thực hiện phân tích chồng lấn không gian của các hình học với Aspose.GIS cho .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Tạo đa giác có lỗ bằng Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

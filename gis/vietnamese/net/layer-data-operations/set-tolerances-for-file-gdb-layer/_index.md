@@ -74,10 +74,6 @@ url: /vi/net/layer-data-operations/set-tolerances-for-file-gdb-layer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo bộ dữ liệu GDB tệp và đặt dung sai lớp
 
 ## Giới thiệu
@@ -215,11 +211,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày **how to create gdb** fi
 - [Cách tạo bộ dữ liệu GDB với Aspose.GIS cho .NET](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Cách thêm lớp vào bộ dữ liệu File GDB với hệ tham chiếu không gian WGS84 bằng Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Xác định lưới độ chính xác cho lớp File Gdb](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

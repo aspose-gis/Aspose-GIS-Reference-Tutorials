@@ -33,10 +33,6 @@ url: /vi/net/geometry-analysis/check-geometries-for-equality/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách so sánh hình học để kiểm tra tính bằng nhau bằng Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -152,15 +148,8 @@ Bây giờ bạn đã biết **cách so sánh các hình học** bằng Aspose.G
 **Tested With:** Aspose.GIS for .NET 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Tạo hình đa giác C# và kiểm tra giao nhau với Aspose.GIS cho .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Cách thực hiện phân tích chồng lấn không gian của các hình học với Aspose.GIS cho .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Kiểm tra định tuyến mạng: Các hình học tiếp xúc với Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

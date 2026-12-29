@@ -59,10 +59,6 @@ url: /ar/net/layer-management/create-new-file-gdb-dataset/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مجموعة بيانات GDB باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -205,9 +201,3 @@ Console.WriteLine(dataset.LayersCount); // Output: 2
 - [إنشاء طبقة متجهة في File GDB – درس Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [إنشاء مجموعة بيانات File GDB وتعيين التحملات للطبقة](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
 - [كيفية حذف طبقة من مجموعة بيانات File GDB باستخدام Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -32,10 +32,6 @@ url: /vi/net/layer-management/access-features-in-topojson/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở khóa các tính năng TopoJSON với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -136,15 +132,8 @@ Chúc mừng! Bạn đã truy cập thành công các tính năng TopoJSON .NET 
 **Đã kiểm tra với:** Aspose.GIS 23.10 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách chuyển đổi GeoJSON sang TopoJSON với Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Lấy thuộc tính lớp – Truy xuất thông tin thuộc tính lớp với Aspose.GIS cho .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Cách cắt các tính năng lớp với Aspose.GIS cho .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

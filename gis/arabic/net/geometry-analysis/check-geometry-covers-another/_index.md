@@ -79,10 +79,6 @@ url: /ar/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحقق من أن الشكل الهندسي يغطي آخر
 
 ## مقدمة
@@ -206,14 +202,8 @@ Console.WriteLine(point.CoveredBy(line)); // True
 **تم الاختبار مع:** Aspose.GIS for .NET (latest release)  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تعلم كيفية إنشاء شكل LineString باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [كيفية إضافة نقطة إلى LineString وتحويل الشكل إلى صيغة قابلة للتحرير باستخدام Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [نقطة داخل مضلع c# – التحقق من أن الشكل يحتوي على آخر](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

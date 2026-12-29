@@ -43,10 +43,6 @@ url: /hu/net/layer-management/filter-features-by-attribute/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shapefile c# olvasása – attribútumok szűrése az Aspose.GIS segítségével
 
 ## Bevezetés
@@ -150,11 +146,3 @@ Igen, további útmutatókat és dokumentációt találsz a [Aspose.GIS referenc
 - [Tanulja meg a réteg attribútumok lekérdezését és frissítését az Aspose.GIS for .NET segítségével](/gis/net/layer-interaction-and-data-access/)
 - [Az összes funkció attribútumérték lekérése egy Shapefile-ból C#-ban az Aspose.GIS for .NET használatával](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [Új Shapefile létrehozása és réteg funkciók módosítása – Aspose.GIS](/gis/net/layer-interaction-and-data-access/modify-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

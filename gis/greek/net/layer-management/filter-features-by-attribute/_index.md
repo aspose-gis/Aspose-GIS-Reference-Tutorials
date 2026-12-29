@@ -43,10 +43,6 @@ url: /el/net/layer-management/filter-features-by-attribute/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση shapefile c# – φιλτράρισμα χαρακτηριστικών με Aspose.GIS
 
 ## Εισαγωγή
@@ -150,11 +146,3 @@ foreach (Feature feature in layer.WhereGreater("dob", new DateTime(1982, 1, 1, 0
 - [Learn to Retrieve and Update Layer Attributes with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/)
 - [Get All Feature Attribute Values from a Shapefile in C# using Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [Create New Shapefile and Modify Layer Features – Aspose.GIS](/gis/net/layer-interaction-and-data-access/modify-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

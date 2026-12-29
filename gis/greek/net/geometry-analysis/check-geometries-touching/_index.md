@@ -65,10 +65,6 @@ url: /el/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία γραμμής ASP.NET – Έλεγχος Αγγίγματος Γεωμετριών με το Aspose.GIS
 
 ## Εισαγωγή
@@ -183,11 +179,3 @@ Console.WriteLine(geometry1.Touches(geometry4)); // False
 - [Διαχείριση Γεωχωρικών Δεδομένων με Aspose.GIS για .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Δημιουργία Πολυγωνικής Γεωμετρίας C# και Έλεγχος Διασταύρωσης με Aspose.GIS για .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Πώς να Υπολογίσετε το Μήκος Γεωμετρίας σε .NET με Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

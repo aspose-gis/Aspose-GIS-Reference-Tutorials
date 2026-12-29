@@ -61,10 +61,6 @@ url: /th/net/geometry-processing/limit-precision-writing-geometries/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจำกัดความแม่นยำในการเขียนเรขาคณิตด้วย Aspose.GIS
 
 หากคุณกำลังสงสัย **วิธีจำกัดความแม่นยำ** เมื่อเขียนเรขาคณิตในแอปพลิเคชัน GIS บน .NET, Aspose.GIS for .NET มีวิธีที่ตรงไปตรงมาและประสิทธิภาพสูงในการควบคุมการปัดเศษพิกัด ในบทแนะนำนี้เราจะพาคุณผ่านกระบวนการทั้งหมด—ตั้งแต่การเตรียมสภาพแวดล้อมจนถึงการตรวจสอบว่าผลลัพธ์ปฏิบัติตามกฎความแม่นยำที่คุณกำหนด
@@ -194,12 +190,6 @@ A: ใช่, Aspose.GIS ถูกออกแบบให้จัดการ�
 - [วิธีแปลง GeoJSON – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [วิธีตรวจสอบเรขาคณิตด้วย Aspose.GIS for .NET](/gis/net/geometry-analysis/)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
 {
@@ -209,5 +199,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
     Console.WriteLine("{0}, {1}, {2}", point.X, point.Y, point.Z);
 }
 ```
-
-{{< /blocks/products/pf/main-wrap-class >}}

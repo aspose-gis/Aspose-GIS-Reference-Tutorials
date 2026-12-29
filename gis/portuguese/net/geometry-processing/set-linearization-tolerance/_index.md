@@ -63,10 +63,6 @@ url: /pt/net/geometry-processing/set-linearization-tolerance/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar GeoJSON com Tolerância Aspose.GIS para .NET
 
 ## Introdução
@@ -189,14 +185,8 @@ Seguindo estas etapas, você agora sabe **how to create GeoJSON**, configurar a 
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como Converter GeoJSON – Aspose.GIS para .NET](/gis/net/geo-data-conversion/)
 - [Criar Camada Vetorial, Limitar Precisão com Aspose.GIS para .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Criar Camada Vetorial em File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

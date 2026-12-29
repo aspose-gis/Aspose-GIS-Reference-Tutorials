@@ -42,10 +42,6 @@ url: /ar/net/layer-management/filter-features-by-attribute/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة shapefile c# – تصفية السمات باستخدام Aspose.GIS
 
 ## مقدمة
@@ -147,10 +143,3 @@ Aspose.GIS يدعم أكثر من 30 صيغة GIS—بما في ذلك Shapefile
 - [تعلم استرجاع وتحديث سمات الطبقة باستخدام Aspose.GIS لـ .NET](/gis/net/layer-interaction-and-data-access/)
 - [احصل على جميع قيم سمات الميزة من Shapefile في C# باستخدام Aspose.GIS لـ .NET](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [إنشاء Shapefile جديد وتعديل ميزات الطبقة – Aspose.GIS](/gis/net/layer-interaction-and-data-access/modify-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

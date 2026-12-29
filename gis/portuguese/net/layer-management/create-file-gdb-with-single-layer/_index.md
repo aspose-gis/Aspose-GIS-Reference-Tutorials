@@ -54,10 +54,6 @@ url: /pt/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Camada Vetorial em File GDB
 
 ## Introdução
@@ -178,9 +174,3 @@ Sim, você pode obter uma [licença temporária](https://purchase.aspose.com/tem
 - [Criar Conjunto de Dados File Geodatabase .NET com Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Criar Camada Vetorial e Definir Sistema de Referência Espacial da Camada](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Como Excluir Camada de Conjunto de Dados File GDB com Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

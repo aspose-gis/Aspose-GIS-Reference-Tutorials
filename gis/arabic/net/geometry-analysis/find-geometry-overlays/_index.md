@@ -72,10 +72,6 @@ url: /ar/net/geometry-analysis/find-geometry-overlays/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الفرق المتماثل GIS: تنفيذ عمليات التراكب باستخدام Aspose.GIS لـ .NET
 
 تحليل التراكب هو تقنية أساسية في أي **دروس التراكب المكاني** — يتيح لك الجمع، المقارنة، واستخلاص الأفكار من طبقات جغرافية متعددة. في هذا الدليل ستتعلم **كيفية تنفيذ التراكب** مثل عمليات Intersection و Union و Difference و Symmetric Difference باستخدام مكتبة Aspose.GIS لـ .NET القوية. بحلول نهاية الدرس ستكون قادرًا على تطبيق هذه الأساليب على مشكلات GIS الواقعية مثل تخطيط استخدام الأراضي، دراسات الأثر البيئي، وتحسين المسارات.
@@ -247,12 +243,3 @@ PrintRing(((IPolygon)multiPolygon[1]).ExteriorRing);
 - [إنشاء هندسة Polygon بلغة C# والتحقق من التقاطع باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [كيفية تنفيذ تحليل التداخل المكاني للهندسات باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [إنشاء مخزن هندسي باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

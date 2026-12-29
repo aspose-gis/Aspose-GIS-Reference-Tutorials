@@ -54,10 +54,6 @@ url: /net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to reduce geometry file size by rounding Z in .NET
 
 ## Introduction
@@ -185,11 +181,3 @@ A: You can get support by visiting the [Aspose.GIS forum](https://forum.aspose.c
 - [How to Limit Precision Writing Geometries with Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Create Vector Layer, Limit Precision with Aspose.GIS for .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [How to Translate Geometry to WKT with Aspose.GIS for .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

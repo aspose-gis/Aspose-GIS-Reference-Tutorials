@@ -37,10 +37,6 @@ url: /ar/net/layer-management/create-new-shapefile/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف Shapefile جديد
 
 ## مقدمة
@@ -164,11 +160,3 @@ layer.Add(thirdFeature);
 - [الحصول على سمات الطبقة – استرجاع معلومات سمات الطبقة باستخدام Aspose.GIS لـ .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [إنشاء طبقة متجهة وتعيين نظام الإسناد المكاني للطبقة](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [إنشاء طبقة متجهة في File GDB – درس Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

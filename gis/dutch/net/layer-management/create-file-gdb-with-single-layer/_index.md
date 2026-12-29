@@ -54,10 +54,6 @@ url: /nl/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vectorlaag maken in File GDB
 
 ## Inleiding
@@ -178,9 +174,3 @@ Ja, je kunt een [temporary license](https://purchase.aspose.com/temporary-licens
 - [Maak File Geodatabase .NET Dataset met Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Maak Vectorlaag en stel Laag Ruimtelijk Referentiesysteem in](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Hoe een laag te verwijderen uit File GDB Dataset met Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -46,10 +46,6 @@ url: /zh-hant/net/geometry-creation/create-multilinestring-geometry/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS for .NET 建立 MultiLineString 幾何
 
 ## 介紹
@@ -169,11 +165,3 @@ A: 支援，您可使用 `AddPoint(x, y, z);` 加入 Z 值，幾何將以三維�
 - [學習如何使用 Aspose.GIS 建立 MultiPolygon 幾何](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [如何使用 Aspose.GIS for .NET 建立 Polygon 幾何](/gis/net/geometry-creation/create-polygon-geometry/)
 - [將 WKT 轉換為幾何：使用 Aspose.GIS .NET 建立 MultiCurve](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

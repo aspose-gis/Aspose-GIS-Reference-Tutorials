@@ -54,10 +54,6 @@ url: /fr/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une couche vectorielle dans un fichier GDB
 
 ## Introduction
@@ -178,9 +174,3 @@ Oui, vous pouvez obtenir une [licence temporaire](https://purchase.aspose.com/te
 - [Créer un jeu de données .NET de géodatabase fichier avec Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Créer une couche vectorielle et définir le système de référence spatiale de la couche](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Comment supprimer une couche d’un jeu de données File GDB avec Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

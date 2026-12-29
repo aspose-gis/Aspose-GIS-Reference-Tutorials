@@ -51,10 +51,6 @@ url: /fr/net/layer-data-operations/warp-raster-formats/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir la taille des cellules raster – transformer les formats raster
 
 ## Introduction
@@ -189,11 +185,3 @@ R : Oui, si vous avez besoin d’une licence temporaire, vous pouvez en obteni
 - [Opérations de données de couche](/gis/net/layer-data-operations/)
 - [Comment ajouter une couche à un jeu de données File GDB avec la référence spatiale WGS84 en utilisant Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Comment créer une couche vectorielle avec SRS en utilisant Aspose.GIS pour .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

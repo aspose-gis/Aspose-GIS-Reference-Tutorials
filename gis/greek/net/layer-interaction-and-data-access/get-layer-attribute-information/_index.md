@@ -64,10 +64,6 @@ url: /el/net/layer-interaction-and-data-access/get-layer-attribute-information/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Λάβετε Χαρακτηριστικά
 
 ## Εισαγωγή
@@ -215,9 +211,3 @@ foreach (FeatureAttribute attribute in layer.Attributes)
 - [Πώς να Λάβετε Τιμή Χαρακτηριστικού (Προεπιλογή) με Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Πώς να Τροποποιήσετε Layer – Aspose.GIS .NET Layer Interaction](/gis/net/layer-interaction-and-data-access/)
 - [Ανάγνωση Object ID από File GDB Layer στο Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

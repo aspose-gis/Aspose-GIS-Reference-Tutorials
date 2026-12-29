@@ -102,10 +102,6 @@ url: /zh-hant/net/geo-data-conversion/convert-geojson-to-topojson-with-specific-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 GeoJSON 轉換為具有特定物件名稱的 TopoJSON
 
 ## 簡介
@@ -220,17 +216,8 @@ A: 可以——透過串流來源或提升應用程式的記憶體配置，即�
 **測試環境：** Aspose.GIS for .NET (latest release)  
 **作者：** Aspose  
 
-
-
 ## 相關教學
 
 - [如何使用 Aspose.GIS 將 GeoJSON 轉換為 TopoJSON](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [如何使用 Aspose.GIS 透過分組將 GeoJSON 轉換為 TopoJSON](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
 - [將 TopoJSON 轉換為 GeoJSON](/gis/net/geo-data-conversion/convert-topojson-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /ko/net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET을 사용하여 곡선을 선으로 변환(기하학 선형화)
 
 ## 소개
@@ -221,11 +217,3 @@ In this tutorial we covered **how to convert curves to lines** (linearize geomet
 - [Aspose.GIS for .NET에서 허용오차를 사용하여 GeoJSON 생성 방법](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Aspose.GIS for .NET을 사용하여 폴리곤을 선으로 변환](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [Aspose.GIS for .NET에서 LineString 기하학 생성 방법 배우기](/gis/net/geometry-creation/create-linestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

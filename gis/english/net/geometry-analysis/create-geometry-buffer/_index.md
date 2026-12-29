@@ -71,10 +71,6 @@ schemas:
       for assistance.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Buffer Geometry Using Aspose.GIS for .NET
 
 ## Introduction
@@ -238,17 +234,8 @@ A: Visit the Aspose.GIS community forum at [https://forum.aspose.com/c/gis/33](h
 **Tested With:** Aspose.GIS for .NET (latest release)  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [How to Create Polygon Geometry with Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [How to Perform Spatial Overlap Analysis of Geometries with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [How to Get Centroid of a Geometry with Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

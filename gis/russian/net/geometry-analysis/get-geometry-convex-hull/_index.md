@@ -74,10 +74,6 @@ url: /ru/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вычислить выпуклую оболочку с помощью Aspose.GIS для .NET
 
 ## Введение
@@ -211,9 +207,3 @@ A: Да, вы можете записать геометрию `convexHull` в �
 - [Как вычислить площадь с помощью Aspose.GIS для .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Как вычислить центр тяжести геометрии с помощью Aspose.GIS для .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Как создать буфер геометрии с помощью Aspose.GIS для .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -66,10 +66,6 @@ url: /ru/net/layer-data-operations/read-features-from-gml/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать gml .net с помощью Aspose.GIS
 
 ## Введение
@@ -207,10 +203,3 @@ A: Да — вы можете изменять атрибуты объектов
 - [Read MapInfo MIF Files with Aspose.GIS for .NET](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
 - [Get All Feature Attribute Values from a Shapefile in C# using Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [How to Create Vector Layer with SRS using Aspose.GIS for .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

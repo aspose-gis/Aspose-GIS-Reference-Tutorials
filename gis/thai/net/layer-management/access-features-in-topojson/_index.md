@@ -32,10 +32,6 @@ url: /th/net/layer-management/access-features-in-topojson/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดใช้งานคุณลักษณะ TopoJSON ด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -137,15 +133,8 @@ Console.WriteLine(builder.ToString());
 **ทดสอบกับ:** Aspose.GIS 23.10 สำหรับ .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีแปลง GeoJSON เป็น TopoJSON ด้วย Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [รับแอตทริบิวต์ของเลเยอร์ – ดึงข้อมูลแอตทริบิวต์ของเลเยอร์ด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [วิธีตัดคุณลักษณะของเลเยอร์ด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -37,10 +37,6 @@ url: /tr/net/layer-data-operations/read-features-from-mapinfo-tab/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MapInfo Tab Dosyalarında Özellikleri Sayma Aspose.GIS ile
 
 ## Giriş
@@ -170,10 +166,3 @@ C: Sorular sorabilir ve topluluk ile Aspose mühendislerinden yardım alabilirsi
 - [Aspose.GIS'te Dosya Coğrafi Veritabanından Özellikleri Okuma](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [Aspose.GIS'te GML'den Özellikleri Okuma](/gis/net/layer-data-operations/read-features-from-gml/)
 - [Katman Özniteliklerini Al – Aspose.GIS for .NET ile Katman Öznitelik Bilgilerini Getirme](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

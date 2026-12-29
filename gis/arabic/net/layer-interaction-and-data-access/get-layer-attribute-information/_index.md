@@ -64,10 +64,6 @@ url: /ar/net/layer-interaction-and-data-access/get-layer-attribute-information/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على السمات
 
 ## مقدمة
@@ -218,9 +214,3 @@ foreach (FeatureAttribute attribute in layer.Attributes)
 - [كيفية الحصول على قيمة السمة (الافتراضية) باستخدام Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [كيفية تعديل الطبقة – تفاعل طبقة Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
 - [قراءة معرف الكائن من طبقة File GDB في Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

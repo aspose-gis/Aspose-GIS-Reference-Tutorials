@@ -36,10 +36,6 @@ url: /el/net/layer-interaction-and-data-access/interact-with-kml-layer/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε στρώση KML σε C# με το Aspose.GIS
 
 ## Εισαγωγή
@@ -167,11 +163,3 @@ layer.Add(feature2);
 - [Πώς να τροποποιήσετε τη στρώση – Aspose.GIS .NET Layer Interaction](/gis/net/layer-interaction-and-data-access/)
 - [Λήψη Χαρακτηριστικών Στρώσης – Ανάκτηση Πληροφοριών Χαρακτηριστικών Στρώσης με Aspose.GIS για .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Πώς να περικόψετε τα Features της Στρώσης με Aspose.GIS για .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

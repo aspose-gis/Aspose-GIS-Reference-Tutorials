@@ -73,10 +73,6 @@ url: /id/net/geometry-analysis/create-geometry-buffer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Buffer Geometri Menggunakan Aspose.GIS untuk .NET
 
 ## Pendahuluan
@@ -239,15 +235,8 @@ A: Kunjungi forum komunitas Aspose.GIS di [https://forum.aspose.com/c/gis/33](ht
 **Diuji Dengan:** Aspose.GIS for .NET (latest release)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Membuat Geometri Poligon dengan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Cara Melakukan Analisis Tumpang Tindih Spasial Geometri dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Cara Mendapatkan Centroid Geometri dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

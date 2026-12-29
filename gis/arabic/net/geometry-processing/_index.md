@@ -52,10 +52,6 @@ url: /ar/net/geometry-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الهندسة
 
 ## مقدمة
@@ -192,10 +188,3 @@ weight: 23
 - [تحويل WKT إلى هندسة: MultiCurve باستخدام Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
 - [تحويل هندسة WKB باستخدام Aspose.GIS for .NET](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [كيفية تقليل دقة الهندسة وتقريب Z في .NET](/gis/net/geometry-processing/reduce-geometry-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

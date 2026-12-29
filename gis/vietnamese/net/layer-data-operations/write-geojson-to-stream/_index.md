@@ -46,10 +46,6 @@ url: /vi/net/layer-data-operations/write-geojson-to-stream/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo geojson từ tọa độ và ghi vào luồng
 
 ## Giới thiệu
@@ -192,10 +188,3 @@ A: Thư viện có thể truyền luồng các tệp vượt quá 2 GB; mức 
 - [Cách đọc GeoJSON từ luồng với Aspose.GIS cho .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Cách chuyển đổi GeoJSON sang TopoJSON với Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Cách chuyển đổi Shapefile sang GeoJSON bằng Aspose.GIS cho .NET](/gis/net/layer-management/extract-features-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

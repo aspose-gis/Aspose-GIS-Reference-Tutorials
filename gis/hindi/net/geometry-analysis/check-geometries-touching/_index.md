@@ -65,10 +65,6 @@ url: /hi/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लाइन स्ट्रिंग ASP.NET – Aspose.GIS के साथ टचिंग जियोमेट्रीज़ चेक
 
 ## परिचय
@@ -182,11 +178,3 @@ A: यह पुष्टि करके कि रोड सेगमेंट
 - [Aspose.GIS for .NET के साथ जियोस्पेशियल डेटा हैंडलिंग](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS for .NET के साथ पॉलीगॉन जियोमेट्री C# बनाएं और इंटरसेक्शन चेक करें](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS के साथ .NET में जियोमेट्री की लंबाई कैसे निकालें](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

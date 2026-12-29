@@ -74,10 +74,6 @@ url: /ja/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS の File GDB レイヤーのグリッド設定方法
 
 ## はじめに
@@ -233,11 +229,3 @@ A: はい、[website](https://releases.aspose.com/gis/net/) から無料のト�
 - [Aspose.GIS for .NET を使用した GDB データセットの作成](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Aspose.GIS を使用して WGS84 空間参照で File GDB データセットにレイヤーを追加](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [GDB データセットを作成し、レイヤーの許容誤差を設定](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

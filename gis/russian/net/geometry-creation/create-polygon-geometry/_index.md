@@ -61,10 +61,6 @@ url: /ru/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать полигональную геометрию с помощью Aspose.GIS для .NET
 
 ## Введение  
@@ -176,15 +172,8 @@ A: Библиотека в настоящее время ориентирова�
 **Тестировано с:** Aspose.GIS 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные уроки
 
 - [Создать полигон с отверстием с помощью Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [Создать полигональную геометрию C# и проверить пересечение с Aspose.GIS для .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Как создать буфер с помощью Aspose.GIS для .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -40,10 +40,6 @@ url: /ru/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить слой – Aspose.GIS .NET Layer Interaction
 
 ## Введение
@@ -162,10 +158,3 @@ A: Нет — одна лицензия Aspose.GIS покрывает все п�
 - [Как получить значение атрибута (по умолчанию) с Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Чтение Shapefile C# — фильтрация объектов по атрибуту с Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Как изменить слой — Aspose.GIS .NET взаимодействие со слоем](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

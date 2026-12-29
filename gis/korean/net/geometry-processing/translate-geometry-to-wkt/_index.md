@@ -69,10 +69,6 @@ url: /ko/net/geometry-processing/translate-geometry-to-wkt/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET을 사용하여 기하학을 WKT로 변환하는 방법
 
 ## 소개
@@ -177,11 +173,3 @@ A: 버전 22.10부터 라이브러리는 Z 및 M 값을 지원하며, `POINT Z
 - [Aspose.GIS for .NET을 사용하여 WKT에서 포인트 개수 세는 방법](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [Aspose.GIS for .NET을 사용하여 WKB 기하학 변환](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Aspose.GIS를 사용하여 공간 참조 지정 및 WKT 변형 설정](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

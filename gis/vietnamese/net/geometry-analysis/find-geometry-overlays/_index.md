@@ -73,10 +73,6 @@ url: /vi/net/geometry-analysis/find-geometry-overlays/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GIS hiệu khác đối xứng: thực hiện các phép chồng lớp với Aspose.GIS cho .NET
 
 Phân tích chồng lớp là một kỹ thuật cốt lõi trong bất kỳ **hướng dẫn chồng lớp không gian**—nó cho phép bạn kết hợp, so sánh và trích xuất thông tin từ nhiều lớp địa lý. Trong hướng dẫn này, bạn sẽ học **cách thực hiện chồng lớp** các phép như Intersection, Union, Difference và Symmetric Difference bằng cách sử dụng thư viện mạnh mẽ Aspose.GIS cho .NET. Khi kết thúc hướng dẫn, bạn sẽ có thể áp dụng các phương pháp này vào các vấn đề GIS thực tế như quy hoạch sử dụng đất, nghiên cứu tác động môi trường và tối ưu hoá lộ trình.
@@ -248,12 +244,3 @@ A: Bạn có thể mua giấy phép trực tiếp từ trang web [trang mua củ
 - [Tạo hình đa giác C# và Kiểm tra giao nhau với Aspose.GIS cho .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Cách thực hiện phân tích chồng lớp không gian của các hình học với Aspose.GIS cho .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Tạo bộ đệm hình học bằng Aspose.GIS cho .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -70,10 +70,6 @@ url: /el/net/geometry-analysis/get-geometry-length/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να υπολογίσετε το μήκος γεωμετρίας .NET με το Aspose.GIS
 
 ## Εισαγωγή
@@ -201,11 +197,3 @@ A: Ναι, το Aspose.GIS για .NET παρέχει διάφορες επιλ�
 - [Μάθετε πώς να δημιουργήσετε γεωμετρία LineString με το Aspose.GIS για .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Πώς να υπολογίσετε το εμβαδόν με το Aspose.GIS για .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Πώς να δημιουργήσετε γεωμετρία Point και να λάβετε τον τύπο γεωμετρίας με το Aspose.GIS για .NET](/gis/net/geometry-analysis/get-geometry-type/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

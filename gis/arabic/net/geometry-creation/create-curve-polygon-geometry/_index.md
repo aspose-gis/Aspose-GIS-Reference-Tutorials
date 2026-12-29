@@ -93,10 +93,6 @@ url: /ar/net/geometry-creation/create-curve-polygon-geometry/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء طبقة متجهة ومضلع منحني باستخدام Aspose.GIS
 
 ## مقدمة
@@ -272,11 +268,3 @@ layer.Add(feature);
 - [إنشاء طبقة متجهة وسلسلة دائرية في Aspose.GIS for .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [كيفية إنشاء طبقة متجهة مع نظام إحداثيات مرجعي (SRS) باستخدام Aspose.GIS for .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [إنشاء مضلع مع تجويف هندسي باستخدام Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /de/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines Polygon‑Innenrings mit einem Loch mithilfe von Aspose.GIS
 
 ## Einführung
@@ -202,11 +198,3 @@ Eine temporäre Lizenz für Aspose.GIS erhalten Sie auf der **Aspose.GIS tempor�
 - [Wie man Polygon‑Geometrie mit Aspose.GIS für .NET erstellt](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Erfahren Sie, wie Sie MultiPolygon‑Geometrie mit Aspose.GIS erstellen](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Polygon in Linie konvertieren mit Aspose.GIS für .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

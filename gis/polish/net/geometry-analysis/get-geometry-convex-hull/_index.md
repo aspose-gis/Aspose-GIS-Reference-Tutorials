@@ -73,10 +73,6 @@ url: /pl/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obliczyć otoczkę wypukłą przy użyciu Aspose.GIS dla .NET
 
 ## Wprowadzenie
@@ -210,9 +206,3 @@ W tym samouczku nauczyłeś się **obliczać otoczkę wypukłą** dla geometrii 
 - [Jak obliczyć pole przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Jak obliczyć środek ciężkości geometrii przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Jak utworzyć bufor geometrii przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

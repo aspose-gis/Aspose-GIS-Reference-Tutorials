@@ -36,10 +36,6 @@ url: /nl/net/layer-interaction-and-data-access/interact-with-kml-layer/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een KML-laag maken in C# met Aspose.GIS
 
 ## Inleiding
@@ -167,11 +163,3 @@ Ja, je kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.co
 - [Hoe een laag wijzigen – Aspose.GIS .NET laaginteractie](/gis/net/layer-interaction-and-data-access/)
 - [Laag‑attributen ophalen – Laag‑attribuutinformatie ophalen met Aspose.GIS voor .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Hoe laag‑features bijsnijden met Aspose.GIS voor .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

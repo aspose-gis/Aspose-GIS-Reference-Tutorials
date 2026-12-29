@@ -74,10 +74,6 @@ url: /ru/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание ширины атрибута shapefile с использованием Aspose.GIS для .NET
 
 В этом примере с векторным слоем вы узнаете, как **создать ширину атрибута shapefile** при генерации Shapefile с помощью Aspose.GIS для .NET. Управление длиной атрибута важно для целостности данных, особенно при обмене файлами с другими GIS‑инструментами, которые ожидают столбец DBF фиксированного размера.
@@ -190,10 +186,3 @@ A: Shapefile хранит строковые поля фиксированной
 - [Получить атрибуты слоя – Получить информацию об атрибутах слоя с помощью Aspose.GIS для .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Как получить значение атрибута (по умолчанию) с Aspose.GIS для .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Создание векторного слоя в File GDB – Руководство Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /ko/net/geometry-creation/create-circular-string-geometry/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS를 사용한 원형 문자열이 포함된 shapefile 만들기
 
 ## 소개
@@ -222,11 +218,3 @@ using (VectorLayer layer = VectorLayer.Create(path, Drivers.Shapefile))
 - [Aspose.GIS for .NET을 사용하여 Shapefile 만들기](/gis/net/layer-management/create-new-shapefile/)
 - [Aspose.GIS로 벡터 레이어 및 곡선 폴리곤 만들기](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Aspose.GIS for .NET을 사용하여 SRS와 함께 벡터 레이어 만들기](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

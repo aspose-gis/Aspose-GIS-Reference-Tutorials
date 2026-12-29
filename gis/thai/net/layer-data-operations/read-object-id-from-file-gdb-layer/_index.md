@@ -68,10 +68,6 @@ url: /th/net/layer-data-operations/read-object-id-from-file-gdb-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่าน ObjectID จากชั้น File GDB ด้วย Aspose.GIS
 
 ## บทนำ
@@ -221,10 +217,3 @@ A: ได้, Aspose.GIS for .NET เป็นแบบข้ามแพลต�
 - [สร้างชั้นเวกเตอร์ใน File GDB – บทแนะนำ Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [เรียนรู้การดึงและอัปเดตแอตทริบิวต์ของชั้นด้วย Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/)
 - [วิธีดึงแอตทริบิวต์ – ดึงข้อมูลแอตทริบิวต์ของชั้นด้วย Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

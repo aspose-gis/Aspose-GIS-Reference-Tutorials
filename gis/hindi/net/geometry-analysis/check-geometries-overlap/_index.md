@@ -36,10 +36,6 @@ url: /hi/net/geometry-analysis/check-geometries-overlap/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS के साथ ज्यामितियों का स्थानिक ओवरलैप विश्लेषण
 
 ## परिचय
@@ -143,18 +139,11 @@ A4: आप Aspose.GIS for .NET के अस्थायी लाइसें�
 **Q5: Aspose.GIS for .NET के लिए समर्थन कहाँ प्राप्त कर सकता हूँ?**  
 A5: किसी भी सहायता या प्रश्नों के लिए, Aspose.GIS फ़ोरम [here](https://forum.aspose.com/c/gis/33) पर जाएँ।
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [GIS Overlay Analysis - How to Perform Overlay Operations with Aspose.GIS for .NET](/gis/net/geometry-analysis/find-geometry-overlays/)
 - [Create Polygon Geometry C# and Check Intersection with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Network Routing Check: Touching Geometries with Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

@@ -65,10 +65,6 @@ url: /vi/net/layer-data-operations/read-features-from-gml/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc gml .net bằng Aspose.GIS
 
 ## Giới thiệu
@@ -206,11 +202,3 @@ Bạn đã có một công thức hoàn chỉnh, sẵn sàng cho môi trường 
 - [Đọc tệp MapInfo MIF với Aspose.GIS cho .NET](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
 - [Lấy tất cả giá trị thuộc tính của Feature từ Shapefile trong C# bằng Aspose.GIS cho .NET](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [Cách tạo Vector Layer với SRS bằng Aspose.GIS cho .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /zh/net/geometry-processing/limit-precision-reading-geometries/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 创建矢量图层
 
 ## 简介
@@ -219,11 +215,3 @@ A: API 仅支持内置的 `PrecisionModel.Rounding(int)` 方法。若需自定�
 - [如何使用 Aspose.GIS 限制几何写入精度](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [如何使用 Aspose.GIS for .NET 创建带 SRS 的 Vector Layer](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [在 File GDB 中创建 Vector Layer – Aspose.GIS .NET 教程](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

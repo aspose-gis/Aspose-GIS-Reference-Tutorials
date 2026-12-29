@@ -102,10 +102,6 @@ url: /th/net/geo-data-conversion/convert-geojson-to-topojson-with-specific-objec
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง GeoJSON เป็น TopoJSON พร้อมกำหนดชื่ออ็อบเจ็กต์เฉพาะ
 
 ## บทนำ
@@ -225,10 +221,3 @@ A: Yes—by streaming the source or increasing the application’s memory alloca
 - [วิธีแปลง GeoJSON เป็น TopoJSON ด้วย Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [วิธีแปลง GeoJSON เป็น TopoJSON พร้อมการจัดกลุ่มโดยใช้ Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
 - [แปลง TopoJSON เป็น GeoJSON](/gis/net/geo-data-conversion/convert-topojson-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

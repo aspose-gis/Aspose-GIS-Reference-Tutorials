@@ -53,10 +53,6 @@ url: /sv/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa vektorlager i File GDB
 
 ## Introduktion
@@ -175,9 +171,3 @@ Ja, du kan skaffa en [temporary license](https://purchase.aspose.com/temporary-l
 - [Skapa File Geodatabase .NET-dataset med Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Skapa vektorlager och ange lagerets rumsliga referenssystem](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Hur man tar bort lager från File GDB-dataset med Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

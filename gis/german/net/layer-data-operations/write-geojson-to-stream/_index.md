@@ -47,10 +47,6 @@ url: /de/net/layer-data-operations/write-geojson-to-stream/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle GeoJSON aus Koordinaten und schreibe es in einen Stream
 
 ## Einführung
@@ -195,10 +191,3 @@ A: Die Bibliothek kann Dateien größer als 2 GB streamen; der Speicherverbrau
 - [Wie man GeoJSON aus einem Stream mit Aspose.GIS für .NET liest](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Wie man GeoJSON mit Aspose.GIS in TopoJSON konvertiert](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Wie man Shapefile mit Aspose.GIS für .NET in GeoJSON konvertiert](/gis/net/layer-management/extract-features-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

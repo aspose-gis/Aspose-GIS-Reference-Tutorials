@@ -75,10 +75,6 @@ url: /net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to calculate convex hull with Aspose.GIS for .NET
 
 ## Introduction
@@ -212,9 +208,3 @@ In this tutorial you’ve learned **how to calculate convex hull** for a geometr
 - [How to Calculate Area with Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [How to Compute Centroid of a Geometry with Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [How to Buffer Geometry Using Aspose.GIS for .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -72,10 +72,6 @@ url: /zh-hant/net/geometry-analysis/create-geometry-buffer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS for .NET 緩衝幾何圖形
 
 ## 介紹
@@ -239,15 +235,8 @@ A: 前往 Aspose.GIS 社群論壇 [https://forum.aspose.com/c/gis/33](https://fo
 **測試環境：** Aspose.GIS for .NET（最新發行版）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.GIS for .NET 建立多邊形幾何圖形](/gis/net/geometry-creation/create-polygon-geometry/)
 - [如何使用 Aspose.GIS for .NET 執行幾何圖形的空間重疊分析](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [如何使用 Aspose.GIS for .NET 取得幾何圖形的中心點](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

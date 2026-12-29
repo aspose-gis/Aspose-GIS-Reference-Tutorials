@@ -38,10 +38,6 @@ url: /cs/net/layer-management/crop-layer-features/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak oříznout funkce vrstvy
 
 ## Úvod
@@ -157,14 +153,8 @@ Podle tohoto průvodce nyní víte **jak oříznout vrstvy** efektivně pomocí 
 **Testováno s:** Aspose.GIS 24.10 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak vytvořit polygonovou geometrii s Aspose.GIS pro .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Získat atributy vrstvy – Retrieve Layer Attribute Information with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Vytvořit polygonovou geometrii v C# a zkontrolovat průnik s Aspose.GIS pro .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -49,10 +49,6 @@ url: /cs/net/geometry-processing/iterate-over-points-in-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat body a iterovat přes geometrii v .NET
 
 ## Úvod
@@ -155,16 +151,8 @@ A: Vyhrazená technická podpora je poskytována prostřednictvím fór Aspose a
 **Testováno s:** Aspose.GIS pro .NET 24.5 (nejnovější v době psaní)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak spočítat body v geometrii pomocí Aspose.GIS pro .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Jak přidat bod do LineString a převést geometrii do editovatelného formátu pomocí Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Vytvořit MultiPoint geometrii pomocí Aspose.GIS pro .NET](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

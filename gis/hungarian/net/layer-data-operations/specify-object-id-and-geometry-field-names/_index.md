@@ -40,10 +40,6 @@ url: /hu/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájl Geodatabase létrehozása – Objektumazonosító és Geometria mezőnevek megadása
 
 ## Bevezetés
@@ -155,11 +151,3 @@ A: Látogassa meg az Aspose.GIS fórumot [itt](https://forum.aspose.com/c/gis/33
 - [Vektor réteg létrehozása File GDB-ben – Aspose.GIS .NET oktatóanyag](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Hogyan állítsuk be a rácsot a File GDB réteghez az Aspose.GIS-ben](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Objektum‑ID olvasása File GDB rétegből az Aspose.GIS-ben](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

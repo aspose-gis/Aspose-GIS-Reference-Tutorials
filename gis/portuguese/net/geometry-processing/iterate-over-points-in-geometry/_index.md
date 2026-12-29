@@ -50,10 +50,6 @@ url: /pt/net/geometry-processing/iterate-over-points-in-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Pontos e Iterar Sobre Geometria em .NET
 
 ## Introdução
@@ -160,16 +156,8 @@ A: Suporte técnico dedicado é fornecido através dos fóruns da Aspose e do si
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como Contar Pontos em Geometria com Aspose.GIS para .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Como Adicionar Ponto a LineString e Converter Geometria para Formato Editável com Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Criar Geometria MultiPoint com Aspose.GIS para .NET](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

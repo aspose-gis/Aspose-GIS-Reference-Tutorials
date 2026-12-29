@@ -44,10 +44,6 @@ url: /zh/net/layer-data-operations/write-geojson-to-stream/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从坐标创建 geojson 并写入流
 
 ## 介绍
@@ -192,10 +188,3 @@ Console.WriteLine(Encoding.UTF8.GetString(memoryStream.ToArray()));
 - [如何使用 Aspose.GIS for .NET 从流读取 GeoJSON](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [如何使用 Aspose.GIS 将 GeoJSON 转换为 TopoJSON](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [如何使用 Aspose.GIS for .NET 将 Shapefile 转换为 GeoJSON](/gis/net/layer-management/extract-features-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

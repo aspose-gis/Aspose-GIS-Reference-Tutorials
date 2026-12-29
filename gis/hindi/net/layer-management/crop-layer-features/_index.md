@@ -38,10 +38,6 @@ url: /hi/net/layer-management/crop-layer-features/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लेयर फीचर्स को कैसे क्रॉप करें
 
 ## परिचय
@@ -157,15 +153,8 @@ A: Aspose.GIS सभी फ़ॉर्मेट्स को सपोर्ट
 **परीक्षण किया गया:** Aspose.GIS 24.10 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.GIS for .NET के साथ बहुभुज ज्योमेट्री कैसे बनाएं](/gis/net/geometry-creation/create-polygon-geometry/)
 - [लेयर एट्रिब्यूट प्राप्त करें – Aspose.GIS for .NET के साथ लेयर एट्रिब्यूट जानकारी प्राप्त करें](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [C# में बहुभुज ज्योमेट्री बनाएं और Aspose.GIS for .NET के साथ इंटरसेक्शन जांचें](/gis/net/geometry-analysis/check-geometries-intersection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

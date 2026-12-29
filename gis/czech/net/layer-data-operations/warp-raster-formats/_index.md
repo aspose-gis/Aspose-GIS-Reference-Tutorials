@@ -50,10 +50,6 @@ url: /cs/net/layer-data-operations/warp-raster-formats/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání velikosti buňky rastru – warp formátů rastru
 
 ## Úvod
@@ -191,11 +187,3 @@ A: Ano, pokud potřebujete dočasnou licenci, můžete ji získat [zde](https://
 - [Operace s daty vrstvy](/gis/net/layer-data-operations/)
 - [Jak přidat vrstvu do datasetu File GDB s prostorovým referencí WGS84 pomocí Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Jak vytvořit vektorovou vrstvu s SRS pomocí Aspose.GIS pro .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

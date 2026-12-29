@@ -35,10 +35,6 @@ url: /cs/net/layer-management/add-layer-to-file-gdb-dataset/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak přidat vrstvu – prostorová reference wgs84 s Aspose.GIS
 
 ## Úvod
@@ -154,8 +150,6 @@ A: Explore the comprehensive documentation [here](https://reference.aspose.com/g
 **Testováno s:** Aspose.GIS for .NET (latest stable version)  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (var layer = dataset.OpenLayer("data"))
 {
@@ -169,8 +163,3 @@ using (var layer = dataset.OpenLayer("data"))
 - [Vytvořit File Geodatabase .NET Dataset pomocí Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Vytvořit vektorovou vrstvu v File GDB – Aspose.GIS .NET tutoriál](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Vytvořit File GDB Dataset a nastavit tolerance pro vrstvu](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

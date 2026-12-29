@@ -66,10 +66,6 @@ url: /el/net/layer-data-operations/read-features-from-gml/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε gml .net χρησιμοποιώντας το Aspose.GIS
 
 ## Εισαγωγή
@@ -207,11 +203,3 @@ A: Yes – you can modify feature attributes and call `layer.Save("output.gml", 
 - [Διαβάστε αρχεία MapInfo MIF με το Aspose.GIS για .NET](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
 - [Λάβετε όλες τις τιμές χαρακτηριστικών από ένα Shapefile σε C# χρησιμοποιώντας το Aspose.GIS για .NET](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [Πώς να δημιουργήσετε Vector Layer με SRS χρησιμοποιώντας το Aspose.GIS για .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

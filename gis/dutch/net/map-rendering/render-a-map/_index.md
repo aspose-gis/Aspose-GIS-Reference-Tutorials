@@ -38,10 +38,6 @@ url: /nl/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe SVG-kaart te genereren en steden toe te voegen met Aspose.GIS voor .NET
 
 ## Introductie
@@ -152,15 +148,8 @@ A: Ja, bekijk de [documentatie](https://reference.aspose.com/gis/net/) voor uitg
 **Getest met:** Aspose.GIS 24.11 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Vectorlaag maken en linearisatietolerantie instellen met Aspose.GIS voor .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [GeoJSON lezen vanuit stream met Aspose.GIS voor .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Vectorlaag maken en ruimtelijk referentiesysteem van laag instellen](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

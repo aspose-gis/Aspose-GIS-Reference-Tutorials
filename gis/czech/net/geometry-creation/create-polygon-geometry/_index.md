@@ -61,10 +61,6 @@ url: /cs/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit polygonovou geometrii pomocí Aspose.GIS pro .NET
 
 ## Úvod  
@@ -173,15 +169,8 @@ A: Knihovna se v současnosti zaměřuje na 2‑D geometrie; pro 3‑D budete mu
 **Testováno s:** Aspose.GIS 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořit polygon s dírou pomocí Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [Vytvořit polygonovou geometrii C# a zkontrolovat průnik s Aspose.GIS pro .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Jak vytvořit buffer pomocí Aspose.GIS pro .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

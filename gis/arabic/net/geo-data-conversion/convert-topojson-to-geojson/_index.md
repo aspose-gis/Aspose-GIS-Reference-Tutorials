@@ -46,10 +46,6 @@ url: /ar/net/geo-data-conversion/convert-topojson-to-geojson/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل TopoJSON إلى GeoJSON
 
 ## مقدمة
@@ -169,11 +165,3 @@ VectorLayer.Convert(sampleTopoJsonPath, Drivers.TopoJson, outputFilePath, Driver
 
 - [كيفية تحويل GeoJSON إلى TopoJSON باستخدام Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [فتح ميزات TopoJSON باستخدام Aspose.GIS لـ .NET](/gis/net/layer-management/access-features-in-topojson/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -36,10 +36,6 @@ url: /de/net/layer-management/add-layer-to-file-gdb-dataset/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Ebene hinzufügt – räumliche Referenz WGS84 mit Aspose.GIS
 
 ## Einleitung
@@ -155,8 +151,6 @@ A: Erkunden Sie die umfassende Dokumentation [hier](https://reference.aspose.com
 **Getestet mit:** Aspose.GIS for .NET (latest stable version)  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (var layer = dataset.OpenLayer("data"))
 {
@@ -170,8 +164,3 @@ using (var layer = dataset.OpenLayer("data"))
 - [File‑Geodatenbank‑Datensatz .NET mit Aspose.GIS erstellen](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Vektor‑Ebene in File GDB erstellen – Aspose.GIS .NET‑Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [File GDB‑Datensatz erstellen und Toleranzen für eine Ebene festlegen](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -59,10 +59,6 @@ url: /it/net/geometry-analysis/get-geometry-area/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come calcolare l'area della geometria .net con Aspose.GIS
 
 ## Introduzione
@@ -175,8 +171,6 @@ Carica la geometria, invoca `GetArea()` e leggi il valore double restituito – 
 **Testato con:** Aspose.GIS 24.11 per .NET  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 Console.WriteLine("{0:F}", triangle.GetArea());     // 4.50
 Console.WriteLine("{0:F}", square.GetArea());       // 4.00
@@ -188,10 +182,3 @@ Console.WriteLine("{0:F}", multiPolygon.GetArea()); // 8.50
 - [Come calcolare la lunghezza della geometria .NET con Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Come calcolare il centroide di una geometria con Aspose.GIS per .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Come creare una geometria poligonale con Aspose.GIS per .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

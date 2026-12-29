@@ -72,10 +72,6 @@ url: /it/net/layer-data-operations/read-features-from-file-geodatabase/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leggere le feature di geodatabase in .NET con Aspose.GIS
 
 ## Introduzione
@@ -201,10 +197,3 @@ Seguendo i passaggi sopra, ora sai **come leggere le feature di geodatabase in .
 - [Creare File Geodatabase e impostare la griglia per il layer GDB (Aspose.GIS)](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Come leggere ObjectID da un layer File GDB usando Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
 - [Imparare a recuperare e aggiornare gli attributi del layer con Aspose.GIS per .NET](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

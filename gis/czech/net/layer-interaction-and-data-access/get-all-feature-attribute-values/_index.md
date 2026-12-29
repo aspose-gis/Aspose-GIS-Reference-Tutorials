@@ -35,10 +35,6 @@ url: /cs/net/layer-interaction-and-data-access/get-all-feature-attribute-values/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat všechny hodnoty atributů prvku
 
 ## Úvod
@@ -169,8 +165,3 @@ A: Navštivte Aspose GIS [fórum podpory](https://forum.aspose.com/c/gis/33) pro
 - [Získat atributy vrstvy – Získat informace o atributech vrstvy s Aspose.GIS pro .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Jak získat výchozí hodnotu atributu s Aspose.GIS pro .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Číst shapefile v C# – Filtrovat prvky podle atributu s Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

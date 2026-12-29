@@ -58,10 +58,6 @@ url: /ar/net/geometry-processing/specify-wkt-variant-on-translation/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين نظام الإحداثيات، وضبط نوع WKT باستخدام Aspose.GIS
 
 ## مقدمة
@@ -166,11 +162,3 @@ Console.WriteLine("Flat3: " + point.AsText(WktVariant.Iso, NumericFormat.Flat(3)
 - [إنشاء طبقة متجهة وتعيين نظام إسنادها المكاني](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [كيفية تحويل الهندسة إلى WKT باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [كيفية تحديد الدقة عند كتابة الهندسات باستخدام Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

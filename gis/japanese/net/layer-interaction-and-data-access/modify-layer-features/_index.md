@@ -57,10 +57,6 @@ url: /ja/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # レイヤー機能の修正をマスターする
 
 ## はじめに
@@ -199,8 +195,3 @@ A: Aspose.GIS のドキュメントは[here](https://reference.aspose.com/gis/ne
 - [Aspose.GIS for .NET を使用したレイヤー機能のクロップ方法](/gis/net/layer-management/crop-layer-features/)
 - [Shapefile を C# で読む – Aspose.GIS で属性で機能をフィルタ](/gis/net/layer-management/filter-features-by-attribute/)
 - [File GDB でベクターレイヤーを作成 – Aspose.GIS .NET チュートリアル](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /th/net/geometry-creation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงรูปทรงเรขาคณิตเป็น WKT: MultiLineString ด้วย Aspose.GIS
 
 ## บทนำ
@@ -305,8 +301,3 @@ Link: [แปลง Coordinates](./convert-coordinates/)
 **อัปเดตล่าสุด:** 2026-08-13  
 **ทดสอบด้วย:** Aspose.GIS 24.12 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

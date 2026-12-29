@@ -70,10 +70,6 @@ url: /id/net/geometry-analysis/get-geometry-length/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghitung panjang geometri .NET dengan Aspose.GIS
 
 ## Pendahuluan
@@ -199,11 +195,3 @@ Dalam tutorial ini kami membahas **how to calculate geometry length .NET** untuk
 - [Pelajari Cara Membuat Geometri LineString dengan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Cara Menghitung Area dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Cara Membuat Geometri Titik dan Mendapatkan Tipe Geometri dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/get-geometry-type/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /tr/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET ile geometriyi nasıl kontrol edersiniz
 
 ## Giriş
@@ -194,14 +190,8 @@ Aspose.GIS for .NET kullanarak coğrafi verilerle verimli bir şekilde çalışm
 **Test Edilen:** Aspose.GIS for .NET (latest stable release)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.GIS for .NET ile Çokgen Geometri Oluştur ve Kesişimini Kontrol Et](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET ile Geometrilerin Mekansal Örtüşme Analizini Nasıl Yapılır](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Aspose.GIS for .NET ile Alanı Nasıl Hesaplanır](/gis/net/geometry-analysis/get-geometry-area/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

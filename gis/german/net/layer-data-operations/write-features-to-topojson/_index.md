@@ -13,10 +13,6 @@ url: /de/net/layer-data-operations/write-features-to-topojson/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So erstellen Sie TopoJSON mit Aspose.GIS für .NET
 
 ## Einführung
@@ -128,10 +124,3 @@ A: Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/tempora
 **Zuletzt aktualisiert:** 2026-05-05  
 **Getestet mit:** Aspose.GIS für .NET (neueste Version vom Mai 2026)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

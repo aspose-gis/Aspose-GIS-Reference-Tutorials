@@ -66,10 +66,6 @@ url: /el/net/layer-data-operations/read-geojson-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε geojson από ροή με Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -172,11 +168,3 @@ using (var layer = VectorLayer.Open(AbstractPath.FromStream(memoryStream), Drive
 - [Πώς να γράψετε GeoJSON σε ροή με Aspose.GIS για .NET](/gis/net/layer-data-operations/write-geojson-to-stream/)
 - [Πώς να μετατρέψετε GeoJSON σε GDB χρησιμοποιώντας Aspose.GIS για .NET](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [Μετατροπή Shapefile σε GeoJSON με Aspose.GIS για .NET](/gis/net/layer-management/extract-features-to-geojson/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

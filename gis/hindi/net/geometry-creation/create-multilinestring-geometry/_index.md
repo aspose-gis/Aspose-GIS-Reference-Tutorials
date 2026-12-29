@@ -50,10 +50,6 @@ url: /hi/net/geometry-creation/create-multilinestring-geometry/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET का उपयोग करके मल्टीलाइनस्ट्रिंग जियोमेट्री बनाएं
 
 ## परिचय
@@ -173,11 +169,3 @@ A: हाँ, आप `AddPoint(x, y, z);` के साथ Z मान जोड
 - [Learn How to Create MultiPolygon Geometry with Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [How to Create Polygon Geometry with Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Convert WKT to Geometry: MultiCurve with Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

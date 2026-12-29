@@ -72,10 +72,6 @@ url: /ja/net/layer-data-operations/set-tolerances-for-file-gdb-layer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ファイル GDB データセットの作成とレイヤー許容値の設定方法
 
 ## はじめに
@@ -213,11 +209,3 @@ Aspose.GIS は **50 以上の空間ファイル形式**（Shapefile、GeoJSON、
 - [Aspose.GIS for .NET を使用した GDB データセットの作成方法](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Aspose.GIS を使用して空間参照 WGS84 のファイル GDB データセットにレイヤーを追加する方法](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [ファイル GDB レイヤーの精度グリッドを定義する方法](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

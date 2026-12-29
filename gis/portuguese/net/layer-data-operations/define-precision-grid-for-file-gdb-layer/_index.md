@@ -76,10 +76,6 @@ url: /pt/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como definir grade para camada File GDB no Aspose.GIS
 
 ## Introdução
@@ -237,11 +233,3 @@ A: Sim, você pode baixar uma avaliação gratuita a partir do [website](https:/
 - [Como criar um conjunto de dados GDB com Aspose.GIS para .NET](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Como adicionar camada ao conjunto de dados GDB com referência espacial WGS84 usando Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Como criar conjunto de dados GDB e definir tolerâncias para uma camada](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

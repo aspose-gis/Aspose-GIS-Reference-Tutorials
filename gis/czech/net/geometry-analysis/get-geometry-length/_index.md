@@ -70,10 +70,6 @@ url: /cs/net/geometry-analysis/get-geometry-length/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypočítat délku geometrie .NET s Aspose.GIS
 
 ## Úvod
@@ -201,11 +197,3 @@ V tomto tutoriálu jsme pokryli **how to calculate geometry length .NET** pro ja
 - [Naučte se vytvořit LineString geometrii s Aspose.GIS pro .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Jak vypočítat plochu s Aspose.GIS pro .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Jak vytvořit bodovou geometrii a získat typ geometrie s Aspose.GIS pro .NET](/gis/net/geometry-analysis/get-geometry-type/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

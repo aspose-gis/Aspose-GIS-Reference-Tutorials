@@ -50,10 +50,6 @@ url: /el/net/geometry-processing/iterate-over-points-in-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Σημεία και να Επανάληψη σε Γεωμετρία στο .NET
 
 ## Εισαγωγή
@@ -160,16 +156,8 @@ A: Αφοσιωμένη τεχνική υποστήριξη παρέχεται �
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Μετρήσετε Σημεία σε Γεωμετρία με το Aspose.GIS for .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Πώς να Προσθέσετε Σημείο σε LineString και να Μετατρέψετε τη Γεωμετρία σε Επεξεργάσιμη Μορφή με το Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Δημιουργία Γεωμετρίας MultiPoint με το Aspose.GIS for .NET](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

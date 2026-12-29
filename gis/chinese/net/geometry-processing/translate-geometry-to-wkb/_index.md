@@ -61,10 +61,6 @@ url: /zh/net/geometry-processing/translate-geometry-to-wkb/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 从线串创建 wkb
 
 ## 简介
@@ -179,10 +175,3 @@ Well‑Known Binary (WKB) 是一种用于几何对象的标准化二进制编码
 - [学习如何使用 Aspose.GIS for .NET 创建 LineString 几何体](/gis/net/geometry-creation/create-linestring-geometry/)
 - [在 Aspose.GIS for .NET 中创建 Linestring 几何体及 WKB 变体](/gis/net/geometry-processing/specify-wkb-variant-on-translation/)
 - [使用 Aspose.GIS for .NET 创建 MultiLineString 几何体](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

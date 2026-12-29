@@ -65,10 +65,6 @@ url: /ja/net/geometry-processing/iterate-over-geometries-in-collection/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ジオメトリ コレクションを作成し、ジオメトリを反復処理する
 
 このハンズオン ガイドでは、Aspose.GIS for .NET を使用して **create geometry collection** オブジェクトを作成し、そのメンバーを反復処理する方法を学びます。マッピングサービスの構築、空間分析の実行、または位置情報アプリケーション向けに **process geospatial data** が必要な場合でも、ここで示すパターンにより、異種の形状をクリーンかつ効率的に扱うことができます。
@@ -203,11 +199,3 @@ A: もちろん、カスタムモジュールを統合し、提供される拡�
 - [Aspose.GIS for .NET を使用した MultiLineString ジオメトリの作成](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Aspose.GIS を使用した MultiPolygon ジオメトリの作成方法を学ぶ](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [.NET でポイントを追加しジオメトリを反復処理する方法](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

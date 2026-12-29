@@ -47,10 +47,6 @@ url: /es/net/layer-data-operations/write-geojson-to-stream/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear geojson a partir de coordenadas y escribir en un flujo
 
 ## Introducción
@@ -197,10 +193,3 @@ R: La biblioteca puede transmitir archivos que superen los 2 GB; el uso de mem
 - [Cómo leer GeoJSON desde un flujo con Aspose.GIS para .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Cómo convertir GeoJSON a TopoJSON con Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Cómo convertir Shapefile a GeoJSON usando Aspose.GIS para .NET](/gis/net/layer-management/extract-features-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

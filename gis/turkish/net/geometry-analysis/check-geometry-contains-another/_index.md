@@ -69,10 +69,6 @@ url: /tr/net/geometry-analysis/check-geometry-contains-another/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# içinde nokta poligon içinde mi – geometri içinde başka bir şey var
 
 ## Giriş
@@ -219,15 +215,8 @@ Bu rehberde Aspose.GIS for .NET kullanarak pratik bir **check point inside polyg
 **Test Edilen Versiyon:** Aspose.GIS 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.GIS for .NET ile Poligon Geometrisi Oluşturma](/gis/net/geometry-creation/create-polygon-geometry/)
 - [C# ile Poligon Geometrisi Oluşturma ve Aspose.GIS for .NET ile Kesişimi Kontrol Etme](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET ile Geometri Merkezini Hesaplama](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

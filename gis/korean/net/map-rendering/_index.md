@@ -65,10 +65,6 @@ url: /ko/net/map-rendering/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET을 사용하여 지도에 레이블을 지정하고 SLD 가져오기
 
 ## 소개
@@ -187,11 +183,3 @@ Aspose.GIS for .NET으로 래스터 데이터 시각화의 세계를 탐험하�
 - [Aspose.GIS for .NET을 사용하여 SVG 지도 생성 및 도시 추가 방법](/gis/net/map-rendering/render-a-map/)
 - [Aspose.GIS를 사용하여 asp.net에서 스타일이 적용된 지도 만들기](/gis/net/map-rendering/import-styled-layer-descriptor/)
 - [Aspose.GIS for .NET으로 SLD 가져오기 및 지도 렌더링](/gis/net/map-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

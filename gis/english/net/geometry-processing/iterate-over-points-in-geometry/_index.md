@@ -48,10 +48,6 @@ schemas:
       analysis
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Points and Iterate Over Geometry in .NET
 
 ## Introduction
@@ -158,16 +154,8 @@ A: Dedicated technical support is provided through the Aspose forums and ticketi
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Count Points in Geometry with Aspose.GIS for .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [How to Add Point to LineString and Convert Geometry to Editable Format with Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Create MultiPoint Geometry with Aspose.GIS for .NET](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

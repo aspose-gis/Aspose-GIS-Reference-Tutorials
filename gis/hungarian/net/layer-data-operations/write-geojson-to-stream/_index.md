@@ -47,10 +47,6 @@ url: /hu/net/layer-data-operations/write-geojson-to-stream/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GeoJSON létrehozása koordinátákból és írása egy adatfolyamba
 
 ## Bevezetés
@@ -197,10 +193,3 @@ A: A könyvtár képes 2 GB-nál nagyobb fájlok streamelésére; a memóriaha
 - [Hogyan olvassunk GeoJSON-t streamből az Aspose.GIS for .NET használatával](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Hogyan konvertáljunk GeoJSON-t TopoJSON-re az Aspose.GIS-szel](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Hogyan konvertáljunk Shapefile-t GeoJSON-ra az Aspose.GIS for .NET használatával](/gis/net/layer-management/extract-features-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

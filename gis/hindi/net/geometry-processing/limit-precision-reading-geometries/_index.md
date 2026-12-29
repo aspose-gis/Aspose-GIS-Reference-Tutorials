@@ -63,10 +63,6 @@ url: /hi/net/geometry-processing/limit-precision-reading-geometries/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET के साथ वेक्टर लेयर कैसे बनाएं
 
 ## परिचय
@@ -219,10 +215,3 @@ A: API केवल बिल्ट‑इन `PrecisionModel.Rounding(int)` म�
 - [Aspose.GIS के साथ जियोमेट्रीज़ लिखते समय प्रिसीजन सीमित कैसे करें](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Aspose.GIS for .NET का उपयोग करके SRS के साथ वेक्टर लेयर कैसे बनाएं](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [File GDB में वेक्टर लेयर बनाएं – Aspose.GIS .NET ट्यूटोरियल](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

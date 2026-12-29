@@ -54,10 +54,6 @@ url: /nl/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe shapefile naar GeoJSON converteren met Aspose.GIS voor .NET
 
 ## Introductie
@@ -206,10 +202,3 @@ A: Voorbeeldprojecten zijn opgenomen in de **GeoData-conversie** tutorial‑sect
 - [Hoe Shapefile naar GeoJSON converteren met Aspose.GIS voor .NET](/gis/net/layer-management/extract-features-to-geojson/)
 - [Hoe GeoJSON naar File GDB converteren met Aspose.GIS voor .NET](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [Hoe GeoJSON naar TopoJSON converteren met Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /fr/net/geometry-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de la géométrie
 
 ## Introduction
@@ -196,10 +192,3 @@ R : Absolument – l’API vous permet de spécifier le nombre souhaité de d�
 - [Convertir WKT en Géométrie : MultiCurve avec Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
 - [Convertir la Géométrie WKB avec Aspose.GIS pour .NET](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Comment réduire la précision de la géométrie et arrondir Z en .NET](/gis/net/geometry-processing/reduce-geometry-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

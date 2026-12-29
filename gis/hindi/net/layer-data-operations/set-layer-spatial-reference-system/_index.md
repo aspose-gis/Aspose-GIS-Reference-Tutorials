@@ -65,10 +65,6 @@ url: /hi/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वेक्टर लेयर बनाएं और लेयर स्पैटियल रेफ़रेंस सिस्टम सेट करें
 
 ## परिचय
@@ -192,15 +188,8 @@ A: Aspose.GIS .NET Framework 4.6+, .NET Core 3.1+, .NET 5/6/7 के साथ �
 **परीक्षित संस्करण:** Aspose.GIS 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.GIS for .NET का उपयोग करके वेक्टर लेयर बनाएं और लीनियराइज़ेशन टॉलरेंस सेट करें](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [फ़ाइल GDB में वेक्टर लेयर बनाएं – Aspose.GIS .NET ट्यूटोरियल](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [स्पैटियल रेफ़रेंस wgs84 – Aspose.GIS का उपयोग करके GDB में लेयर जोड़ें](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

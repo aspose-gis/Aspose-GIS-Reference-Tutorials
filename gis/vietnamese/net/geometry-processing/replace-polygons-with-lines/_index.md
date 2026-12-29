@@ -70,10 +70,6 @@ url: /vi/net/geometry-processing/replace-polygons-with-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi đa giác thành đường với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -171,11 +167,3 @@ Bằng cách thực hiện các bước trên, bạn đã học cách **chuyển
 - [Tìm hiểu cách tạo hình học LineString với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Cách tạo GeoJSON với dung sai Aspose.GIS cho .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Cách chuyển đổi Geometry sang WKT với Aspose.GIS cho .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /zh/net/geometry-analysis/find-geometry-overlays/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 对称差 GIS：使用 Aspose.GIS for .NET 执行叠加操作
 
 Overlay analysis is a core technique in any **spatial overlay tutorial**—it lets you combine, compare, and extract insights from multiple geographic layers. In this guide you’ll learn **how to perform overlay** operations such as Intersection, Union, Difference, and Symmetric Difference using the powerful Aspose.GIS for .NET library. By the end of the tutorial you’ll be able to apply these methods to real‑world GIS problems like land‑use planning, environmental impact studies, and route optimization.
@@ -246,12 +242,3 @@ PrintRing(((IPolygon)multiPolygon[1]).ExteriorRing);
 - [创建多边形几何 C# 并使用 Aspose.GIS for .NET 检查交叉](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [如何使用 Aspose.GIS for .NET 执行几何空间重叠分析](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [使用 Aspose.GIS for .NET 创建几何缓冲区](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

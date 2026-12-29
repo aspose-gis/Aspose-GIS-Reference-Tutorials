@@ -70,10 +70,6 @@ url: /hi/net/geometry-analysis/get-geometry-length/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS के साथ .NET में ज्यामिति लंबाई कैसे गणना करें
 
 ## परिचय
@@ -199,11 +195,3 @@ A: हाँ, Aspose.GIS for .NET विभिन्न फ़ॉर्मेट
 - [Aspose.GIS for .NET के साथ LineString ज्यामिति बनाना सीखें](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS for .NET के साथ क्षेत्रफल कैसे गणना करें](/gis/net/geometry-analysis/get-geometry-area/)
 - [Aspose.GIS for .NET के साथ पॉइंट ज्यामिति बनाना और ज्यामिति प्रकार प्राप्त करना](/gis/net/geometry-analysis/get-geometry-type/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

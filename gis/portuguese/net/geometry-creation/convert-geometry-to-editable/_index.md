@@ -77,10 +77,6 @@ url: /pt/net/geometry-creation/convert-geometry-to-editable/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar ponto a uma linestring e converter geometria para formato editável com Aspose.GIS
 
 ## Introdução
@@ -218,11 +214,3 @@ Agora você sabe como **add point to linestring** e converter uma geometria some
 - [Aprenda a criar geometria LineString com Aspose.GIS para .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Como contar vértices em geometria com Aspose.GIS para .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Criar coleção de geometria com Aspose.GIS para .NET](/gis/net/geometry-creation/create-geometry-collection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /zh/net/geometry-creation/convert-geometry-to-editable/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何向 LineString 添加点并将几何体转换为可编辑格式（使用 Aspose.GIS）
 
 ## 介绍
@@ -208,10 +204,3 @@ A: 它创建一个共享相同坐标数据的可变副本；对可编辑副本�
 - [学习如何使用 Aspose.GIS for .NET 创建 LineString 几何体](/gis/net/geometry-creation/create-linestring-geometry/)
 - [学习如何使用 Aspose.GIS for .NET 统计几何体中的顶点数](/gis/net/geometry-creation/count-points-in-geometry/)
 - [使用 Aspose.GIS for .NET 创建几何体集合](/gis/net/geometry-creation/create-geometry-collection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

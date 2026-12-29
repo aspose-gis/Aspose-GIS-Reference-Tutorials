@@ -57,10 +57,6 @@ url: /zh-hant/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通圖層特徵修改
 
 ## 簡介
@@ -199,9 +195,3 @@ A: Aspose.GIS 的文件可在 [here](https://reference.aspose.com/gis/net/) 取�
 - [如何使用 Aspose.GIS for .NET 裁剪圖層特徵](/gis/net/layer-management/crop-layer-features/)
 - [讀取 Shapefile C# – 以屬性篩選特徵（使用 Aspose.GIS）](/gis/net/layer-management/filter-features-by-attribute/)
 - [在 File GDB 中建立向量圖層 – Aspose.GIS .NET 教學](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

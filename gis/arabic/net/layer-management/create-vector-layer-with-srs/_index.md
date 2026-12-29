@@ -39,10 +39,6 @@ url: /ar/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء طبقة متجهة مع نظام الإحداثيات المرجعي (SRS) باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -203,11 +199,3 @@ using (var layer = Drivers.Shapefile.OpenLayer(dataDir + "filepath_out.shp"))
 - [إنشاء طبقة متجهة وتعيين نظام الإحداثيات المرجعي للطبقة](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [إنشاء طبقة متجهة في File GDB – درس Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [كيفية تعديل الطبقة – تفاعل طبقة Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

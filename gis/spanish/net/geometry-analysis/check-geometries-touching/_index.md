@@ -66,10 +66,6 @@ url: /es/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear cadena de línea ASP.NET – Verificación de geometrías que se tocan con Aspose.GIS
 
 ## Introducción
@@ -186,11 +182,3 @@ R: Al confirmar que los segmentos de carretera solo se encuentran en puntos fina
 - [Geospatial Data Handling with Aspose.GIS for .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Create Polygon Geometry C# and Check Intersection with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [How to Calculate Length of Geometry in .NET with Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

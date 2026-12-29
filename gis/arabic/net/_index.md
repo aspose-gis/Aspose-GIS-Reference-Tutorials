@@ -53,10 +53,6 @@ url: /ar/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل Shapefile إلى GeoJSON باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -203,10 +199,3 @@ GeoJSON هو تنسيق معيار مفتوح يعتمد على JSON يشفّر 
 - [كيفية تحويل Shapefile إلى GeoJSON باستخدام Aspose.GIS لـ .NET](/gis/net/layer-management/extract-features-to-geojson/)
 - [كيفية تحويل GeoJSON إلى File GDB باستخدام Aspose.GIS لـ .NET](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [كيفية تحويل GeoJSON إلى TopoJSON مع Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

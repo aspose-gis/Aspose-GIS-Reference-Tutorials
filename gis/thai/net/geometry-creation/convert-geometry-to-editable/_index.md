@@ -73,10 +73,6 @@ url: /th/net/geometry-creation/convert-geometry-to-editable/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มจุดลงใน LineString และแปลงเรขาคณิตเป็นรูปแบบที่แก้ไขได้ด้วย Aspose.GIS
 
 ## บทนำ
@@ -211,11 +207,3 @@ A: มันสร้างสำเนาที่สามารถแก้�
 - [เรียนรู้วิธีสร้างเรขาคณิต LineString ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [วิธีนับเวอร์เท็กซ์ในเรขาคณิตด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [สร้าง Geometry Collection ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-geometry-collection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

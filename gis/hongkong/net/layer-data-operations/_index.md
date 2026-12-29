@@ -70,10 +70,6 @@ url: /zh-hant/net/layer-data-operations/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取 MapInfo TAB 特徵 – 圖層資料操作
 
 ## 介紹
@@ -238,10 +234,3 @@ A: 載入 `Layer` 後，可呼叫 `layer.Save("output.geojson", FileFormat.GeoJs
 **最後更新：** 2026-09-20  
 **測試環境：** Aspose.GIS for .NET 24.11（撰寫時的最新版本）  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

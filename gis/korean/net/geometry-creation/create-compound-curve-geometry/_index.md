@@ -81,10 +81,6 @@ url: /ko/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS를 사용하여 곡선 라인 기하학 만들기
 
 ## 소개
@@ -228,11 +224,3 @@ A: 다른 개발자와 질문을 주고받고 아이디어를 공유하려면 [A
 - [Aspose.GIS for .NET에서 벡터 레이어 및 원형 문자열 만들기](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Aspose.GIS로 벡터 레이어 및 곡선 폴리곤 만들기](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [WKT를 기하학으로 변환: Aspose.GIS .NET으로 MultiCurve](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

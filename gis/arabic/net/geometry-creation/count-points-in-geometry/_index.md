@@ -65,10 +65,6 @@ url: /ar/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية عد الرؤوس في الهندسة باستخدام Aspose.GIS لـ .NET
 
 عد الرؤوس هو عملية روتينية عندما تعمل مع البيانات المكانية. في هذا البرنامج التعليمي ستكتشف **كيفية عد الرؤوس** في كائن هندسي، وترى طريقة عملية **لإضافة نقاط إلى خط**، وتتعلم كيف تجعل واجهة برمجة تطبيقات Aspose.GIS .NET العملية بأكملها سهلة. سواءً كنت تتحقق من جودة البيانات أو تُعد الهندسة للتحليل الإضافي، فإن إتقان هذا النمط سيسرّع تطوير GIS الخاص بك.
@@ -178,10 +174,3 @@ Console.WriteLine(pointsCount);  // 2
 - [تعلم كيفية إنشاء هندسة LineString باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [كيفية إضافة نقطة إلى LineString وتحويل الهندسة إلى صيغة قابلة للتحرير باستخدام Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [كيفية عد الأشكال الهندسية في Geometry باستخدام Aspose.GIS](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

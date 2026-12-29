@@ -70,10 +70,6 @@ url: /ja/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS を使用して、穴のあるポリゴン内部リングを作成する
 
 ## はじめに
@@ -196,11 +192,3 @@ Aspose.GIS のサポートは [Aspose.GIS フォーラム](https://forum.aspose.
 - [Aspose.GIS for .NET を使用したポリゴンジオメトリの作成方法](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS を使用したマルチポリゴンジオメトリの作成方法](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Aspose.GIS for .NET でポリゴンをラインに変換する](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

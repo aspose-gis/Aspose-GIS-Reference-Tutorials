@@ -49,10 +49,6 @@ url: /ar/net/geometry-processing/iterate-over-points-in-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة نقاط والتكرار على الهندسة في .NET
 
 ## مقدمة
@@ -157,15 +153,8 @@ foreach (IPoint point in line)
 **تم الاختبار مع:** Aspose.GIS for .NET 24.5 (latest at time of writing)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية عد النقاط في الهندسة باستخدام Aspose.GIS for .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [كيفية إضافة نقطة إلى LineString وتحويل الهندسة إلى صيغة قابلة للتحرير باستخدام Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [إنشاء هندسة MultiPoint باستخدام Aspose.GIS for .NET](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

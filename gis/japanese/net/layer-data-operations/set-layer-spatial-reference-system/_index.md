@@ -64,10 +64,6 @@ url: /ja/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ベクトルレイヤーの作成とレイヤー空間参照系の設定
 
 ## はじめに
@@ -191,15 +187,8 @@ A: Aspose.GIS は .NET Framework 4.6 以上、.NET Core 3.1 以上、.NET 5/6/7 
 **テスト環境:** Aspose.GIS 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.GIS for .NET を使用してベクトルレイヤーを作成し、線形化許容誤差を設定](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [File GDB にベクトルレイヤーを作成 – Aspose.GIS .NET チュートリアル](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [spatial reference wgs84 – Aspose.GIS を使用して GDB にレイヤーを追加](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

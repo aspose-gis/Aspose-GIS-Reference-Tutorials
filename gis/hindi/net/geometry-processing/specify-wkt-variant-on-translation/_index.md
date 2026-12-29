@@ -59,10 +59,6 @@ url: /hi/net/geometry-processing/specify-wkt-variant-on-translation/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कोऑर्डिनेट सिस्टम असाइन करें, Aspose.GIS का उपयोग करके WKT वैरिएंट सेट करें
 
 ## परिचय
@@ -169,10 +165,3 @@ Console.WriteLine("Flat3: " + point.AsText(WktVariant.Iso, NumericFormat.Flat(3)
 - [एक वेक्टर लेयर बनाएं और उसका स्पैशियल रेफ़रेंस सिस्टम सेट करें](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Aspose.GIS for .NET के साथ जियोमेट्री को WKT में कैसे ट्रांसलेट करें](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [Aspose.GIS के साथ जियोमेट्री लिखते समय प्रिसीजन को कैसे लिमिट करें](/gis/net/geometry-processing/limit-precision-writing-geometries/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

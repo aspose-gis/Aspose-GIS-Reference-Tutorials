@@ -49,10 +49,6 @@ url: /ja/net/geometry-processing/iterate-over-points-in-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でジオメトリにポイントを追加し、反復処理する方法
 
 ## はじめに
@@ -155,16 +151,8 @@ A: Aspose フォーラムとチケットシステムを通じて専用のテク�
 **テスト環境:** Aspose.GIS for .NET 24.5（執筆時点での最新）  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.GIS for .NET でジオメトリのポイント数をカウントする方法](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Aspose.GIS を使用して LineString にポイントを追加し、ジオメトリを編集可能形式に変換する方法](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Aspose.GIS for .NET で MultiPoint ジオメトリを作成する](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

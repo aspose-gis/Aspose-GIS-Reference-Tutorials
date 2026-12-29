@@ -36,10 +36,6 @@ url: /ja/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用して SVG マップを生成し、都市を追加する方法
 
 ## はじめに
@@ -150,15 +146,8 @@ A: はい、包括的なガイドとサンプルプロジェクトは [ドキュ
 **テスト環境:** Aspose.GIS 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.GIS for .NET を使用してベクトルレイヤーを作成し、リニアリゼーション許容誤差を設定する方法](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Aspose.GIS for .NET でストリームから GeoJSON を読み取る方法](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [ベクトルレイヤーを作成し、レイヤーの空間参照系を設定する方法](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

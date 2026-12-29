@@ -41,10 +41,6 @@ url: /fr/net/layer-management/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un fichier GDB et gérer les couches avec Aspose.GIS pour .NET
 
 ## Introduction
@@ -184,11 +180,3 @@ R : Appelez `dataset.GetLayers()` et inspectez la collection retournée ; vo
 - [Create File Geodatabase .NET Dataset with Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – Add Layer to GDB using Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [How to Delete Layer from File GDB Dataset with Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

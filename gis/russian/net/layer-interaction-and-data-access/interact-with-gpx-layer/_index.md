@@ -36,10 +36,6 @@ url: /ru/net/layer-interaction-and-data-access/interact-with-gpx-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать слои GPX с помощью C# и Aspose.GIS для .NET
 
 ## Введение
@@ -162,11 +158,3 @@ using (var layer = Drivers.Gpx.OpenLayer(dataDir + "schiehallion.gpx"))
 - [Получить атрибуты слоя – Получить информацию об атрибутах слоя с помощью Aspose.GIS для .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Как читать GeoJSON из потока с Aspose.GIS для .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Как читать файлы MIF с Aspose.GIS](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

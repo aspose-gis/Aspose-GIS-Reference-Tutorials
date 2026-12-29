@@ -74,10 +74,6 @@ url: /ja/net/geometry-analysis/calculate-distance-between-geometries/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS を使用したジオメトリ間の距離計算方法
 
 ## はじめに
@@ -226,10 +222,3 @@ Aspose.GIS for .NET は他の GIS ライブラリとの相互運用性を提供�
 - [Aspose.GIS を使用した .NET でのジオメトリ長さの計算](/gis/net/geometry-analysis/get-geometry-length/)
 - [Aspose.GIS for .NET での面積計算](/gis/net/geometry-analysis/get-geometry-area/)
 - [Aspose.GIS for .NET を使用したジオメトリの空間重複分析](/gis/net/geometry-analysis/check-geometries-overlap/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

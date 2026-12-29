@@ -78,10 +78,6 @@ url: /el/net/geometry-analysis/calculate-distance-between-geometries/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Υπολογίσετε την Απόσταση μεταξύ Γεωμετριών με το Aspose.GIS
 
 ## Εισαγωγή
@@ -227,11 +223,3 @@ A: Ναι—χρησιμοποιήστε `Geometry.GetNearestPoints(Geometry oth
 - [Πώς να Υπολογίσετε το Μήκος Γεωμετρίας .NET με το Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Πώς να Υπολογίσετε την Εμβαδόν με το Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Πώς να Εκτελέσετε Ανάλυση Χωρικής Επικάλυψης Γεωμετριών με το Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

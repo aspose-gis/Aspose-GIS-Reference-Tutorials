@@ -67,10 +67,6 @@ url: /ko/net/layer-data-operations/read-features-from-mapinfo-interchange/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 Aspose.GIS를 사용하여 MapInfo MIF 파일 읽는 방법
 
 ## 소개
@@ -160,18 +156,11 @@ MIF 파일을 로드하고 몇 줄의 코드만으로 피처 작업을 시작할
 **테스트 환경:** Aspose.GIS 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.GIS를 사용하여 MapInfo Tab 파일에서 피처 수 세는 방법](/gis/net/layer-data-operations/read-features-from-mapinfo-tab/)
 - [Aspose.GIS에서 GML 피처 읽기](/gis/net/layer-data-operations/read-features-from-gml/)
 - [Aspose.GIS for .NET에서 스트림으로부터 GeoJSON 읽는 방법](/gis/net/layer-data-operations/read-geojson-from-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 using Aspose.Gis;

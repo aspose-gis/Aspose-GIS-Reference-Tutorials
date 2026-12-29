@@ -33,10 +33,6 @@ schemas:
     answer: .NET Framework 4.5+, .NET Core 3.1+, .NET 5/6.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to add layer – spatial reference wgs84 with Aspose.GIS
 
 ## Introduction
@@ -154,8 +150,6 @@ A: Explore the comprehensive documentation [here](https://reference.aspose.com/g
 **Tested With:** Aspose.GIS for .NET (latest stable version)  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (var layer = dataset.OpenLayer("data"))
 {
@@ -169,8 +163,3 @@ using (var layer = dataset.OpenLayer("data"))
 - [Create File Geodatabase .NET Dataset with Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Create Vector Layer in File GDB – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Create File GDB Dataset and Set Tolerances for a Layer](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

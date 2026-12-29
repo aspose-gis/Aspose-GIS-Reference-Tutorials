@@ -65,10 +65,6 @@ url: /ru/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание линейного объекта ASP.NET – проверка соприкасающихся геометрий с Aspose.GIS
 
 ## Введение
@@ -185,11 +181,3 @@ A: By confirming that road segments only meet at shared endpoints (touch), you c
 - [Работа с геопространственными данными с Aspose.GIS для .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Создание полигональной геометрии C# и проверка пересечения с Aspose.GIS для .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Как вычислить длину геометрии в .NET с Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

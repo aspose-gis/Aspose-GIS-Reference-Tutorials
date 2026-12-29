@@ -72,10 +72,6 @@ url: /ar/net/layer-data-operations/read-features-from-file-geodatabase/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة ميزات قاعدة البيانات الجغرافية في .NET باستخدام Aspose.GIS
 
 ## مقدمة
@@ -202,10 +198,3 @@ A: بالتأكيد، يمكنك الاستفادة من التجربة المج
 - [إنشاء قاعدة بيانات جغرافية ملفية وتعيين شبكة لطبقة GDB (Aspose.GIS)](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [كيفية قراءة ObjectID من طبقة File GDB باستخدام Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
 - [تعلم استرجاع وتحديث سمات الطبقة باستخدام Aspose.GIS لـ .NET](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

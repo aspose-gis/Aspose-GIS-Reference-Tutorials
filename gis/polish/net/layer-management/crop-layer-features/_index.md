@@ -38,10 +38,6 @@ url: /pl/net/layer-management/crop-layer-features/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przyciąć cechy warstwy
 
 ## Wprowadzenie
@@ -157,15 +153,8 @@ Korzystając z tego przewodnika, teraz wiesz **jak przyciąć warstwę** efektyw
 **Tested With:** Aspose.GIS 24.10 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak utworzyć geometrię wielokąta przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Pobierz atrybuty warstwy – Uzyskaj informacje o atrybutach warstwy przy użyciu Aspose.GIS dla .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Utwórz geometrię wielokąta w C# i sprawdź przecięcie przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

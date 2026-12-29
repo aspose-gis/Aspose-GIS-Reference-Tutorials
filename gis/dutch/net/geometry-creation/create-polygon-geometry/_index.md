@@ -61,10 +61,6 @@ url: /nl/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je polygon geometrie met Aspose.GIS voor .NET
 
 ## Introductie  
@@ -171,15 +167,8 @@ A: De bibliotheek richt zich momenteel op 2‑D geometrieën; voor 3‑D moet je
 **Getest met:** Aspose.GIS 24.11 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Polygon maken met gatgeometrie met Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [Polygon geometrie C# maken en intersectie controleren met Aspose.GIS voor .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Hoe buffer maken met Aspose.GIS voor .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

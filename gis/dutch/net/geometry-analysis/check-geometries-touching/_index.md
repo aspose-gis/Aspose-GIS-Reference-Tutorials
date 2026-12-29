@@ -65,10 +65,6 @@ url: /nl/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak lijnstring ASP.NET – Controle van raakliggende geometrieën met Aspose.GIS
 
 ## Introductie
@@ -182,11 +178,3 @@ A: Door te bevestigen dat wegsegmenten alleen op gedeelde eindpunten (touch) elk
 - [Geospatial Data Handling with Aspose.GIS for .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Create Polygon Geometry C# and Check Intersection with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [How to Calculate Length of Geometry in .NET with Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

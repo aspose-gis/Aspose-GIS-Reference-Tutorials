@@ -93,10 +93,6 @@ url: /tr/net/geometry-creation/create-curve-polygon-geometry/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS ile vektör katmanı ve eğri çokgen oluşturma
 
 ## Giriş
@@ -272,11 +268,3 @@ Artık Aspose.GIS for .NET kullanarak **vektör katmanı oluşturma** ve **eğri
 - [Aspose.GIS for .NET'te Vektör Katmanı ve Dairesel Dizi Oluştur](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Aspose.GIS for .NET kullanarak SRS ile Vektör Katmanı Nasıl Oluşturulur](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Aspose.GIS kullanarak Delikli Çokgen Geometrisi Oluştur](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

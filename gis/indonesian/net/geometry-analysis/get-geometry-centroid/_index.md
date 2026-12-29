@@ -74,10 +74,6 @@ url: /id/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghitung centroid dari geometri dengan Aspose.GIS untuk .NET
 
 ## Pendahuluan
@@ -214,11 +210,3 @@ A: Ya. Setelah memperoleh `IPoint`, Anda dapat menyerialisasikannya menggunakan 
 - [Cara Membuat Geometri Titik dan Mendapatkan Tipe Geometri dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [Cara Menghitung Panjang Geometri .NET dengan Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Cara Membuat Geometri Poligon dengan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

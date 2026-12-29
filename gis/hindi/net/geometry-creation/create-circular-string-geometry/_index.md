@@ -68,10 +68,6 @@ url: /hi/net/geometry-creation/create-circular-string-geometry/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सर्कुलर स्ट्रिंग के साथ shapefile कैसे बनाएं Aspose.GIS
 
 ## परिचय
@@ -223,11 +219,3 @@ using (VectorLayer layer = VectorLayer.Create(path, Drivers.Shapefile))
 - [Aspose.GIS for .NET के साथ Shapefile कैसे बनाएं](/gis/net/layer-management/create-new-shapefile/)
 - [Aspose.GIS के साथ वेक्टर लेयर और कर्व पॉलीगॉन बनाएं](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Aspose.GIS for .NET का उपयोग करके SRS के साथ वेक्टर लेयर कैसे बनाएं](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

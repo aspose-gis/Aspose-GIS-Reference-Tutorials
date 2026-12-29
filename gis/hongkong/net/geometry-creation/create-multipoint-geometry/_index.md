@@ -69,10 +69,6 @@ url: /zh-hant/net/geometry-creation/create-multipoint-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS 在 .NET 中建立 MultiPoint 幾何
 
 ## 介紹
@@ -191,11 +187,3 @@ A: 可以，臨時授權可用於評估或短期使用情境。
 - [學習如何使用 Aspose.GIS for .NET 建立 LineString 幾何](/gis/net/geometry-creation/create-linestring-geometry/)
 - [使用 Aspose.GIS for .NET 建立 MultiLineString 幾何](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [學習如何使用 Aspose.GIS 建立 MultiPolygon 幾何](/gis/net/geometry-creation/create-multipolygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

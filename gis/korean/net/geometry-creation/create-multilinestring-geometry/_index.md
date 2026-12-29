@@ -48,10 +48,6 @@ url: /ko/net/geometry-creation/create-multilinestring-geometry/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET을 사용하여 멀티라인스트링 지오메트리 만들기
 
 ## 소개
@@ -173,11 +169,3 @@ A: 예, `AddPoint(x, y, z);`를 사용하여 Z 값을 추가하면 지오메트�
 - [Aspose.GIS를 사용하여 MultiPolygon 지오메트리 만드는 방법 배우기](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Aspose.GIS for .NET으로 폴리곤 지오메트리 만드는 방법](/gis/net/geometry-creation/create-polygon-geometry/)
 - [WKT를 Geometry로 변환: Aspose.GIS .NET으로 MultiCurve](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

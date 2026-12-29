@@ -36,10 +36,6 @@ url: /hu/net/layer-interaction-and-data-access/interact-with-kml-layer/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre KML réteget C#-ban az Aspose.GIS segítségével
 
 ## Bevezetés
@@ -167,11 +163,3 @@ Igen, ideiglenes licencet szerezhet [itt](https://purchase.aspose.com/temporary-
 - [Hogyan módosítsuk a réteget – Aspose.GIS .NET réteg interakció](/gis/net/layer-interaction-and-data-access/)
 - [Réteg attribútumok lekérése – Réteg attribútum információk visszanyerése az Aspose.GIS for .NET segítségével](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Hogyan vágjunk le réteg elemeket az Aspose.GIS for .NET használatával](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

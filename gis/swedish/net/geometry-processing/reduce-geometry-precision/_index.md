@@ -54,10 +54,6 @@ url: /sv/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man minskar geometrifilens storlek genom att avrunda Z i .NET
 
 ## Introduktion
@@ -185,11 +181,3 @@ Console.WriteLine("{0}, {1}", line[1].X, line[1].Y);
 - [Hur man begränsar precision vid skrivning av geometrier med Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Skapa vektorlager, begränsa precision med Aspose.GIS för .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Hur man översätter geometri till WKT med Aspose.GIS för .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ url: /ko/net/layer-management/access-features-in-topojson/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET로 TopoJSON 기능 활용하기
 
 ## 소개
@@ -137,14 +133,8 @@ A: 라이선스는 [여기](https://purchase.aspose.com/buy)에서 구매하십�
 **테스트 환경:** Aspose.GIS 23.10 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.GIS를 사용하여 GeoJSON을 TopoJSON으로 변환하는 방법](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [레이어 속성 가져오기 – Aspose.GIS for .NET으로 레이어 속성 정보 검색](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Aspose.GIS for .NET으로 레이어 피처 자르기](/gis/net/layer-management/crop-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

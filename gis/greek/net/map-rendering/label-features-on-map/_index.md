@@ -49,10 +49,6 @@ url: /el/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Ετικετοποιημένου Χάρτη σε C# με Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -175,8 +171,6 @@ var labeling = new SimpleLabeling(labelAttribute: "name")
 **Ε: Μπορώ να αυτοματοποιήσω τη δημιουργία ετικετών σε διαδικασία batch;**  
 Α: Σίγουρα. Τυλίξτε τον κώδικα απόδοσης χάρτη σε βρόχο ή υπηρεσία παρασκηνίου για να επεξεργαστείτε πολλαπλά στρώματα ή αρχεία χωρίς χειροκίνητη παρέμβαση.
 
-{{< blocks/products/products-backtop-button >}}
-
 **Τελευταία ενημέρωση:** 2026-07-14  
 **Δοκιμή με:** Aspose.GIS 24.11 for .NET  
 **Συγγραφέας:** Aspose
@@ -186,11 +180,6 @@ var labeling = new SimpleLabeling(labelAttribute: "name")
 - [Πώς να Προσθέσετε Πόλεις σε Χάρτη με Aspose.GIS για .NET](/gis/net/map-rendering/render-a-map/)
 - [Δημιουργία Διανυσματικού Στρώματος σε File GDB – Μαθήματα Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Πώς να Κόψετε Χαρακτηριστικά Στρώματος με Aspose.GIS για .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

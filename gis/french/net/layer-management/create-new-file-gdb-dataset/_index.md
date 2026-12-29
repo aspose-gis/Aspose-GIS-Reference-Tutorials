@@ -60,10 +60,6 @@ url: /fr/net/layer-management/create-new-file-gdb-dataset/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un jeu de données GDB avec Aspose.GIS pour .NET
 
 ## Introduction
@@ -205,9 +201,3 @@ Vous avez maintenant maîtrisé **comment créer des jeux de données gdb**, ajo
 - [Créer une couche vecteur dans File GDB – Tutoriel Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Créer un jeu de données File GDB et définir les tolérances pour une couche](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
 - [Comment supprimer une couche d’un jeu de données File GDB avec Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

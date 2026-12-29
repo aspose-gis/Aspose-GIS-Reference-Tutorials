@@ -70,10 +70,6 @@ url: /hu/net/layer-data-operations/read-object-id-from-file-gdb-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ObjectID olvasása File GDB rétegből Aspose.GIS használatával
 
 ## Bevezetés
@@ -207,11 +203,3 @@ A: Igen, az Aspose.GIS for .NET keresztplatformos, és Linuxon is működik .NET
 - [Vektor réteg létrehozása File GDB‑ben – Aspose.GIS .NET Bemutató](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Tanulja meg a réteg attribútumok lekérdezését és frissítését az Aspose.GIS for .NET‑tel](/gis/net/layer-interaction-and-data-access/)
 - [Attribútumok lekérése – Réteg attribútum információk lekérdezése az Aspose.GIS for .NET‑tel](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

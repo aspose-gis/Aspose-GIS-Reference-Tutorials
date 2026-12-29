@@ -50,10 +50,6 @@ url: /vi/net/geometry-creation/create-multilinestring-geometry/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình học multilinestring bằng Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -175,11 +171,3 @@ A: Có, bạn có thể thêm giá trị Z bằng `AddPoint(x, y, z);` và hình
 - [Tìm hiểu cách tạo hình học MultiPolygon với Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Cách tạo hình học Polygon với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Chuyển đổi WKT sang Geometry: MultiCurve với Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

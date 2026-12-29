@@ -37,10 +37,6 @@ url: /hi/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET का उपयोग करके SRS के साथ वेक्टर लेयर कैसे बनाएं
 
 ## परिचय
@@ -200,10 +196,3 @@ Aspose.GIS **20+** GIS फ़ॉर्मेट्स को सपोर्ट 
 - [वेक्टर लेयर बनाएं और लेयर Spatial Reference System सेट करें](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [File GDB में वेक्टर लेयर बनाएं – Aspose.GIS .NET ट्यूटोरियल](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [लेयर को संशोधित कैसे करें – Aspose.GIS .NET लेयर इंटरैक्शन](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

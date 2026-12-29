@@ -37,10 +37,6 @@ url: /hu/net/layer-interaction-and-data-access/get-all-feature-attribute-values/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes jellemző attribútumérték lekérése
 
 ## Bevezetés
@@ -171,8 +167,3 @@ A: Látogassa meg az Aspose GIS [támogatási fórumát](https://forum.aspose.co
 - [Réteg attribútumok lekérése – Réteg attribútuminformációk lekérése az Aspose.GIS for .NET segítségével](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Hogyan kérje le az attribútum értékét (alapértelmezett) az Aspose.GIS for .NET segítségével](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Shapefile olvasása C# – Jellemzők szűrése attribútum alapján az Aspose.GIS segítségével](/gis/net/layer-management/filter-features-by-attribute/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

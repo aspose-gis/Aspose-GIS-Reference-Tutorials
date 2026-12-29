@@ -38,10 +38,6 @@ url: /id/net/geometry-analysis/check-geometries-overlap/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analisis Tumpang Tindih Spasial Geometri dengan Aspose.GIS
 
 ## Pendahuluan
@@ -142,18 +138,11 @@ J4: Anda dapat memperoleh lisensi sementara untuk Aspose.GIS untuk .NET dari [di
 **T5: Di mana saya dapat mencari dukungan untuk Aspose.GIS untuk .NET?**  
 J5: Untuk bantuan atau pertanyaan, kunjungi forum Aspose.GIS [di sini](https://forum.aspose.com/c/gis/33).
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [GIS Overlay Analysis - How to Perform Overlay Operations with Aspose.GIS for .NET](/gis/net/geometry-analysis/find-geometry-overlays/)
 - [Create Polygon Geometry C# and Check Intersection with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Network Routing Check: Touching Geometries with Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

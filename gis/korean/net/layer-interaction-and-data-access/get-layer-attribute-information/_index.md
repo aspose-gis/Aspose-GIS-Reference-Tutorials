@@ -62,10 +62,6 @@ url: /ko/net/layer-interaction-and-data-access/get-layer-attribute-information/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 속성 가져오기 방법
 
 ## 소개
@@ -216,8 +212,3 @@ foreach (FeatureAttribute attribute in layer.Attributes)
 - [Aspose.GIS for .NET으로 속성 값 가져오기 (기본) 방법](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [레이어 수정 방법 – Aspose.GIS .NET 레이어 상호작용](/gis/net/layer-interaction-and-data-access/)
 - [Aspose.GIS에서 File GDB 레이어의 Object ID 읽기](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

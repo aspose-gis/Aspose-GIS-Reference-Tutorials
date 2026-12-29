@@ -36,10 +36,6 @@ url: /pt/net/layer-interaction-and-data-access/get-all-feature-attribute-values/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter Todos os Valores de Atributos de Recursos
 
 ## Introdução
@@ -170,9 +166,3 @@ A: Visite o [fórum de suporte do Aspose GIS](https://forum.aspose.com/c/gis/33)
 - [Obter Atributos de Camada – Recuperar Informações de Atributos de Camada com Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Como Obter Valor de Atributo (Padrão) com Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Ler Shapefile C# – Filtrar Recursos por Atributo com Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

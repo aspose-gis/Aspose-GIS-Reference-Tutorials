@@ -58,10 +58,6 @@ url: /hi/net/layer-interaction-and-data-access/get-feature-attribute-value-defau
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET के साथ एट्रिब्यूट वैल्यू (डिफ़ॉल्ट) कैसे प्राप्त करें
 
 ## परिचय
@@ -216,15 +212,8 @@ using (var layer = Drivers.GeoJson.CreateLayer(dataDir + "data2_out.json"))
 **परीक्षण किया गया:** Aspose.GIS 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [लेयर एट्रिब्यूट प्राप्त करें – Aspose.GIS for .NET के साथ लेयर एट्रिब्यूट जानकारी प्राप्त करें](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [डायनामिक टाइप कास्टिंग का उपयोग करके फीचर एट्रिब्यूट वैल्यू प्राप्त करें](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value/)
 - [Shapefile पढ़ें C# – सभी फीचर एट्रिब्यूट मान प्राप्त करें](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

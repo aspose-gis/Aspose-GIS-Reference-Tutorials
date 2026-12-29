@@ -37,10 +37,6 @@ url: /hu/net/layer-management/create-new-shapefile/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új Shapefile létrehozása
 
 ## Bevezetés
@@ -164,11 +160,3 @@ A: A könyvtárat [itt](https://purchase.aspose.com/buy) vásárolhatja meg.
 - [Réteg attribútumok lekérése – Réteg attribútum információk lekérése az Aspose.GIS for .NET segítségével](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Vektoros réteg létrehozása és a réteg térbeli referencia rendszerének beállítása](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Vektoros réteg létrehozása File GDB-ben – Aspose.GIS .NET tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

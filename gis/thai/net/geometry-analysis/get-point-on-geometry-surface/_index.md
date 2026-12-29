@@ -63,10 +63,6 @@ url: /th/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบจุดภายในหลายเหลี่ยมและรับจุดบนพื้นผิว
 
 ## บทนำ
@@ -183,15 +179,8 @@ Console.WriteLine(polygon.SpatiallyContains(pointOnSurface)); // True
 **ทดสอบด้วย:** Aspose.GIS 24.11 สำหรับ .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีสร้างรูปหลายเหลี่ยมด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [จุดภายในหลายเหลี่ยม c# – ตรวจสอบ Geometry Contains Another](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [วิธีคำนวณจุดศูนย์กลางของ Geometry ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

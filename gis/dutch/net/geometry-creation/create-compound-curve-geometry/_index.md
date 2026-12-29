@@ -83,10 +83,6 @@ url: /nl/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je gebogen lijngeometrie met Aspose.GIS
 
 ## Introductie
@@ -230,11 +226,3 @@ A: Bezoek het [Aspose.GIS‑forum](https://forum.aspose.com/c/gis/33) om vragen 
 - [Maak Vector Layer & Circular String in Aspose.GIS voor .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Maak vectorlaag en curve‑polygon met Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Converteer WKT naar Geometry: MultiCurve met Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

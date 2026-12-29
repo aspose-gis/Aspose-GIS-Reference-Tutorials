@@ -58,10 +58,6 @@ url: /hi/net/geometry-analysis/get-geometry-area/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS के साथ .net में ज्यामिति क्षेत्र कैसे गणना करें
 
 ## परिचय
@@ -174,8 +170,6 @@ var multiPolygon = new MultiPolygon { triangle, square };
 **परीक्षण किया गया:** Aspose.GIS 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 Console.WriteLine("{0:F}", triangle.GetArea());     // 4.50
 Console.WriteLine("{0:F}", square.GetArea());       // 4.00
@@ -187,10 +181,3 @@ Console.WriteLine("{0:F}", multiPolygon.GetArea()); // 8.50
 - [Aspose.GIS के साथ .NET में ज्यामिति लंबाई कैसे गणना करें](/gis/net/geometry-analysis/get-geometry-length/)
 - [Aspose.GIS for .NET के साथ ज्यामिति का सेंटरॉइड कैसे गणना करें](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Aspose.GIS for .NET के साथ पॉलिगन ज्यामिति कैसे बनाएं](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

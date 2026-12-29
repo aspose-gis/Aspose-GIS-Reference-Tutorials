@@ -57,10 +57,6 @@ url: /th/net/layer-interaction-and-data-access/get-feature-attribute-value-defau
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรับค่าแอตทริบิวต์ (ค่าเริ่มต้น) ด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -215,15 +211,8 @@ A: คุณสามารถวนลูปผ่านคอลเลกช�
 **ทดสอบด้วย:** Aspose.GIS 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [รับแอตทริบิวต์ของเลเยอร์ – ดึงข้อมูลแอตทริบิวต์ของเลเยอร์ด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [รับค่าแอตทริบิวต์ของฟีเจอร์โดยใช้การแคสท์ประเภทแบบไดนามิก](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value/)
 - [อ่าน Shapefile C# – รับค่าแอตทริบิวต์ของฟีเจอร์ทั้งหมด](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

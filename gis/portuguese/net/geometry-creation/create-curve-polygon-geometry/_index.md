@@ -93,10 +93,6 @@ url: /pt/net/geometry-creation/create-curve-polygon-geometry/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar camada vetorial e polígono curvo com Aspose.GIS
 
 ## Introdução
@@ -272,11 +268,3 @@ Você aprendeu agora como **criar camada vetorial** e **criar geometria de polí
 - [Criar Camada Vetorial & String Circular no Aspose.GIS for .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Como Criar Camada Vetorial com SRS usando Aspose.GIS for .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Criar Geometria de Polígono com Buraco usando Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

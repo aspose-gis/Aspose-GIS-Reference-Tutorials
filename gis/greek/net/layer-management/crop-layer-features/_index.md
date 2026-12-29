@@ -39,10 +39,6 @@ url: /el/net/layer-management/crop-layer-features/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Κόψετε Χαρακτηριστικά Στρώματος
 
 ## Εισαγωγή
@@ -158,15 +154,8 @@ Console.WriteLine($"bounds: {bounds}");
 **Tested With:** Aspose.GIS 24.10 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Δημιουργήσετε Γεωμετρία Πολυγώνου με Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Ανάκτηση Χαρακτηριστικών Στρώματος – Λήψη Πληροφοριών Χαρακτηριστικών Στρώματος με Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Δημιουργία Γεωμετρίας Πολυγώνου C# και Έλεγχος Τομής με Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

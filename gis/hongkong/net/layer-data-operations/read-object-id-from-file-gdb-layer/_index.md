@@ -66,10 +66,6 @@ url: /zh-hant/net/layer-data-operations/read-object-id-from-file-gdb-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS 從 File GDB 圖層讀取 ObjectID
 
 ## 介紹
@@ -204,11 +200,3 @@ A: 可以，Aspose.GIS for .NET 為跨平台，支援在 Linux 上使用 .NET Co
 - [在 File GDB 中建立向量圖層 – Aspose.GIS .NET 教學](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [學習使用 Aspose.GIS for .NET 取得與更新圖層屬性](/gis/net/layer-interaction-and-data-access/)
 - [如何取得屬性 – 使用 Aspose.GIS for .NET 取得圖層屬性資訊](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

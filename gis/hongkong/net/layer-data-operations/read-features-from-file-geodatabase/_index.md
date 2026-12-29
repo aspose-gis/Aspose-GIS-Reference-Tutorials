@@ -70,10 +70,6 @@ url: /zh-hant/net/layer-data-operations/read-features-from-file-geodatabase/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中使用 Aspose.GIS 讀取地理資料庫要素
 
 ## 介紹
@@ -199,11 +195,3 @@ A: 當然可以，您可從[發佈頁面](https://releases.aspose.com/)取得 As
 - [建立 File Geodatabase 並為 GDB 圖層設定格網 (Aspose.GIS)](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [如何使用 Aspose.GIS 從 File GDB 圖層讀取 ObjectID](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
 - [學習使用 Aspose.GIS for .NET 取得與更新圖層屬性](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

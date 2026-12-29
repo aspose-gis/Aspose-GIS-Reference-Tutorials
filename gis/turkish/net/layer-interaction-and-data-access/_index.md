@@ -38,10 +38,6 @@ url: /tr/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Katmanı Değiştirme – Aspose.GIS .NET Katman Etkileşimi
 
 ## Giriş
@@ -152,10 +148,3 @@ Aspose.GIS for .NET'i keşfedin ve shapefile'larda katman özelliklerini zahmets
 - [Aspose.GIS for .NET ile (Varsayılan) Öznitelik Değerini Alma](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Shapefile C# Oku – Aspose.GIS ile Özniteliklere Göre Özellikleri Filtrele](/gis/net/layer-management/filter-features-by-attribute/)
 - [Katmanı Değiştirme – Aspose.GIS .NET Katman Etkileşimi](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

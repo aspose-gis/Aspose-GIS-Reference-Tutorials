@@ -67,10 +67,6 @@ url: /hi/net/geometry-processing/iterate-over-geometries-in-collection/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ज्यामिति संग्रह बनाएं और ज्यामितियों पर पुनरावृत्ति करें
 
 इस व्यावहारिक गाइड में आप सीखेंगे कि Aspose.GIS for .NET का उपयोग करके **create geometry collection** ऑब्जेक्ट कैसे बनाएं और उनके सदस्यों पर पुनरावृत्ति कैसे करें। चाहे आप मैपिंग सेवा बना रहे हों, स्थानिक विश्लेषण कर रहे हों, या लोकेशन‑अवेयर एप्लिकेशन के लिए **process geospatial data** करने की आवश्यकता हो, यहाँ दिखाए गए पैटर्न आपको विविध आकारों को साफ़ और कुशलतापूर्वक संभालने में मदद करेंगे।
@@ -205,11 +201,3 @@ A: बिल्कुल, आप कस्टम मॉड्यूल को �
 - [Aspose.GIS for .NET का उपयोग करके मल्टीलाइनस्ट्रिंग ज्यामिति बनाएं](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Aspose.GIS के साथ मल्टीपॉलिगॉन ज्यामिति बनाना सीखें](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [.NET में पॉइंट जोड़ना और ज्यामिति पर पुनरावृत्ति कैसे करें](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

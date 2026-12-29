@@ -73,10 +73,6 @@ url: /vi/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tính centroid của hình học với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -215,11 +211,3 @@ A: Có. Sau khi có được `IPoint`, bạn có thể serialize nó bằng `Geo
 - [Cách tạo hình học điểm và lấy loại hình học với Aspose.GIS cho .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [Cách tính độ dài hình học .NET với Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Cách tạo hình học polygon với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

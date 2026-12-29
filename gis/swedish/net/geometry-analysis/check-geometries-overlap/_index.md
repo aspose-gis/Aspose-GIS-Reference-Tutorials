@@ -38,10 +38,6 @@ url: /sv/net/geometry-analysis/check-geometries-overlap/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rumslig överlappningsanalys av geometrier med Aspose.GIS
 
 ## Introduktion
@@ -142,18 +138,11 @@ A4: Du kan erhålla tillfälliga licenser för Aspose.GIS för .NET från [here]
 **Q5: Vart kan jag söka support för Aspose.GIS för .NET?**  
 A5: För hjälp eller frågor, besök Aspose.GIS‑forumet [here](https://forum.aspose.com/c/gis/33).
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [GIS‑överlappningsanalys – Hur man utför överlappningsoperationer med Aspose.GIS för .NET](/gis/net/geometry-analysis/find-geometry-overlays/)
 - [Skapa polygongeometri C# och kontrollera skärning med Aspose.GIS för .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Nätverksrutt‑kontroll: Berörande geometrier med Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

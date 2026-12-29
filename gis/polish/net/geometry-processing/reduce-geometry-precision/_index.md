@@ -54,10 +54,6 @@ url: /pl/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmniejszyć rozmiar pliku geometrycznego przez zaokrąglanie Z w .NET
 
 ## Wprowadzenie
@@ -185,11 +181,3 @@ A: Wsparcie możesz uzyskać, odwiedzając [forum Aspose.GIS](https://forum.aspo
 - [Jak ograniczyć precyzję przy zapisywaniu geometrii przy użyciu Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Utwórz warstwę wektorową, ogranicz precyzję przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Jak przetłumaczyć geometrię na WKT przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

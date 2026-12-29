@@ -58,10 +58,6 @@ url: /tr/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Katman Özelliği Değiştirmeyi Ustalıkla Öğrenme
 
 ## Giriş
@@ -200,9 +196,3 @@ Tebrikler! Aspose.GIS for .NET kullanarak **yeni shapefile oluşturma** ve katma
 - [Aspose.GIS for .NET ile Katman Özelliklerini Kırpma](/gis/net/layer-management/crop-layer-features/)
 - [Shapefile Okuma C# – Aspose.GIS ile Özniteliklere Göre Özellikleri Filtreleme](/gis/net/layer-management/filter-features-by-attribute/)
 - [File GDB'de Vektör Katman Oluşturma – Aspose.GIS .NET Öğretici](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

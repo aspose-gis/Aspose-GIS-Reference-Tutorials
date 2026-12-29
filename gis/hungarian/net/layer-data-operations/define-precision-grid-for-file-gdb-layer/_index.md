@@ -76,10 +76,6 @@ url: /hu/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a rácsot a File GDB réteghez az Aspose.GIS-ben
 
 ## Bevezetés
@@ -237,11 +233,3 @@ V: Igen, letölthet egy ingyenes próbát a [weboldalról](https://releases.aspo
 - [Hogyan hozzunk létre GDB adatkészletet az Aspose.GIS for .NET használatával](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Hogyan adjunk réteget egy File GDB adatkészlethez WGS84 térbeli hivatkozással az Aspose.GIS használatával](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Hogyan hozzunk létre GDB adatkészletet és állítsunk be toleranciákat egy réteghez](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

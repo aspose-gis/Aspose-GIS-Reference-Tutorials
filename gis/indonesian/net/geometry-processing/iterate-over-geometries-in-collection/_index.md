@@ -67,10 +67,6 @@ url: /id/net/geometry-processing/iterate-over-geometries-in-collection/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat koleksi geometri dan iterasi atas geometri
 
 Dalam panduan praktis ini Anda akan belajar cara **create geometry collection** objek dan mengiterasi anggotanya menggunakan Aspose.GIS untuk .NET. Apakah Anda sedang membangun layanan pemetaan, melakukan analisis spasial, atau perlu **process geospatial data** untuk aplikasi yang sadar lokasi, pola yang ditunjukkan di sini memungkinkan Anda menangani bentuk heterogen dengan bersih dan efisien.
@@ -205,11 +201,3 @@ Dengan menguasai cara **create geometry collection** dan mengiterasi anggotanya,
 - [Buat Geometri MultiLineString menggunakan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Pelajari Cara Membuat Geometri MultiPolygon dengan Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Cara Menambahkan Point dan Mengiterasi Geometri di .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

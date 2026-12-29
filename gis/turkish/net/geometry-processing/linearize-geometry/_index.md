@@ -75,10 +75,6 @@ url: /tr/net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kavisleri Çizgilere Dönüştürme (Geometriyi Doğrusal Hale Getirme) Aspose.GIS for .NET
 
 ## Giriş
@@ -223,11 +219,3 @@ Bu eğitimde, Aspose.GIS for .NET kullanarak **kavisleri çizgilere nasıl dön�
 - [Aspose.GIS for .NET ile Toleranslı GeoJSON Oluşturma](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Aspose.GIS for .NET ile Çokgeni Çizgiye Dönüştürme](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [Aspose.GIS for .NET ile LineString Geometrisi Oluşturmayı Öğrenin](/gis/net/geometry-creation/create-linestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

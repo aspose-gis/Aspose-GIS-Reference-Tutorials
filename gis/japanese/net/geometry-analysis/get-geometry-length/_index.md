@@ -68,10 +68,6 @@ url: /ja/net/geometry-analysis/get-geometry-length/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS を使用した .NET のジオメトリ長さの計算方法
 
 ## はじめに
@@ -199,11 +195,3 @@ A: はい、Aspose.GIS for .NET はさまざまなフォーマットオプショ
 - [Aspose.GIS for .NET を使用した LineString ジオメトリの作成方法を学ぶ](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS for .NET を使用した面積の計算方法](/gis/net/geometry-analysis/get-geometry-area/)
 - [Aspose.GIS for .NET を使用したポイントジオメトリの作成とジオメトリタイプの取得方法](/gis/net/geometry-analysis/get-geometry-type/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

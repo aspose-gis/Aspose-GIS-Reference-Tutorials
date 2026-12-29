@@ -93,10 +93,6 @@ url: /th/net/geometry-creation/create-curve-polygon-geometry/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเลเยอร์เวกเตอร์และโพลิกอนโค้งด้วย Aspose.GIS
 
 ## บทนำ
@@ -272,11 +268,3 @@ You’ve now learned how to **create vector layer** and **create curve polygon**
 - [สร้างเลเยอร์เวกเตอร์และ Circular String ใน Aspose.GIS for .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [วิธีสร้างเลเยอร์เวกเตอร์พร้อม SRS ด้วย Aspose.GIS for .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [สร้างโพลิกอนที่มีรูในเรขาคณิตด้วย Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

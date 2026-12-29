@@ -47,10 +47,6 @@ url: /pl/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz mapę z etykietami w C# przy użyciu Aspose.GIS dla .NET
 
 ## Wprowadzenie
@@ -173,8 +169,6 @@ A: Tak. `PointLabelPlacement` pozwala kontrolować punkty kotwiczenia, przesuni�
 **Q: Czy mogę zautomatyzować generowanie etykiet w procesie wsadowym?**  
 A: Oczywiście. Umieść kod renderujący mapę w pętli lub usłudze w tle, aby przetwarzać wiele warstw lub plików bez ręcznej interwencji.
 
-{{< blocks/products/products-backtop-button >}}
-
 **Ostatnia aktualizacja:** 2026-07-14  
 **Testowano z:** Aspose.GIS 24.11 dla .NET  
 **Autor:** Aspose
@@ -184,11 +178,6 @@ A: Oczywiście. Umieść kod renderujący mapę w pętli lub usłudze w tle, aby
 - [Jak dodać miasta do mapy przy użyciu Aspose.GIS dla .NET](/gis/net/map-rendering/render-a-map/)
 - [Utwórz warstwę wektorową w pliku GDB – Samouczek Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Jak przyciąć cechy warstwy przy użyciu Aspose.GIS dla .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

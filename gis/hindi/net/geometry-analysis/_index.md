@@ -54,10 +54,6 @@ url: /hi/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET के साथ ज्यामिति कैसे जांचें
 
 ## परिचय
@@ -207,14 +203,8 @@ Aspose.GIS for .NET का उपयोग करके जियोस्पे
 **परीक्षित संस्करण:** Aspose.GIS for .NET (latest stable release)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [C# में पॉलीगॉन ज्यामिति बनाएं और Aspose.GIS for .NET के साथ प्रतिच्छेदन जांचें](/gis/net/geometry-analysis/check-geometrियों-intersection/)
 - [Aspose.GIS for .NET के साथ ज्यामितियों के स्पेशियल ओवरलैप विश्लेषण कैसे करें](/gis/net/geometry-analysis/check-geometrियों-overlap/)
 - [Aspose.GIS for .NET के साथ क्षेत्रफल कैसे गणना करें](/gis/net/geometry-analysis/get-geometry-area/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

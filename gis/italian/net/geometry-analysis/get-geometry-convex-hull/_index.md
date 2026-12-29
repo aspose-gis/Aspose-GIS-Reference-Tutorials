@@ -73,10 +73,6 @@ url: /it/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come calcolare l'involucro convesso con Aspose.GIS per .NET
 
 ## Introduzione
@@ -210,9 +206,3 @@ In questo tutorial hai imparato **come calcolare l'involucro convesso** per una 
 - [Come calcolare l'area con Aspose.GIS per .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Come calcolare il centroide di una geometria con Aspose.GIS per .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Come creare un buffer di geometria usando Aspose.GIS per .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

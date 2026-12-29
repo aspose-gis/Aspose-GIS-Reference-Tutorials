@@ -72,10 +72,6 @@ url: /zh/net/layer-data-operations/set-tolerances-for-file-gdb-layer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建文件 GDB 数据集并设置图层容差
 
 ## 介绍
@@ -215,11 +211,3 @@ Aspose.GIS 支持**50 多种空间文件格式**（包括 Shapefile、GeoJSON、
 - [如何使用 Aspose.GIS for .NET 创建 GDB 数据集](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [如何使用 Aspose.GIS 将图层添加到带有 WGS84 空间参考的文件 GDB 数据集](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [为文件 Gdb 图层定义精度网格](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

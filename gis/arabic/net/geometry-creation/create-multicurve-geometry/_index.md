@@ -75,10 +75,6 @@ url: /ar/net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل WKT إلى هندسة منحنى مركب باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -171,8 +167,6 @@ feature.Geometry = multiCurve;
 layer.Add(feature);
 ```
 
-
-
 ## المشكلات الشائعة والحلول
 | المشكلة | السبب | الحل |
 |-------|--------|-----|
@@ -208,11 +202,3 @@ layer.Add(feature);
 - [إنشاء هندسة منحنى مركب](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [كيفية عد النقاط من WKT باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [إنشاء هندسة MultiLineString باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

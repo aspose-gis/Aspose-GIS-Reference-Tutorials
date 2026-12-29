@@ -34,10 +34,6 @@ url: /zh/net/layer-interaction-and-data-access/interact-with-kml-layer/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS 在 C# 中创建 KML 图层
 
 ## 介绍
@@ -165,10 +161,3 @@ layer.Add(feature2);
 - [如何修改图层 – Aspose.GIS .NET 图层交互](/gis/net/layer-interaction-and-data-access/)
 - [获取图层属性 – 使用 Aspose.GIS for .NET 检索图层属性信息](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [如何裁剪图层要素 – Aspose.GIS for .NET](/gis/net/layer-management/crop-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

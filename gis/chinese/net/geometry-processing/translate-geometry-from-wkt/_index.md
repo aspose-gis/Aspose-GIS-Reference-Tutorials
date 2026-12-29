@@ -64,10 +64,6 @@ url: /zh/net/geometry-processing/translate-geometry-from-wkt/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 解析 WKT 并统计点数
 
 ## 介绍
@@ -165,11 +161,3 @@ A: 您可以在 Aspose.GIS 论坛获取支持：[Aspose.GIS 论坛](https://foru
 - [将几何转换为 Wkt](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [如何在 .NET 中添加点并遍历几何](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [统计几何中的点数](/gis/net/geometry-creation/count-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

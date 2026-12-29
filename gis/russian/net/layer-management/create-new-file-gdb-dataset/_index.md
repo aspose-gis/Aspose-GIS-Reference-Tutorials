@@ -59,10 +59,6 @@ url: /ru/net/layer-management/create-new-file-gdb-dataset/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать набор данных GDB с помощью Aspose.GIS для .NET
 
 ## Введение
@@ -205,9 +201,3 @@ A: Вы можете купить лицензию на официальной [
 - [Создать векторный слой в File GDB – руководство Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Создать набор данных File GDB и установить допуски для слоя](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
 - [Как удалить слой из набора данных File GDB с помощью Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

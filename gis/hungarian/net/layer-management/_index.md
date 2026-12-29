@@ -42,10 +42,6 @@ url: /hu/net/layer-management/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre File GDB-t és kezeljünk rétegeket az Aspose.GIS for .NET segítségével
 
 ## Bevezetés
@@ -184,10 +180,3 @@ A: Hívja a `dataset.GetLayers()` metódust, és vizsgálja meg a visszaadott gy
 - [File Geodatabase .NET adatkészlet létrehozása Aspose.GIS-szel](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [térbeli hivatkozás wgs84 – Réteg hozzáadása GDB-hez Aspose.GIS használatával](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Hogyan törölhetünk réteget egy File GDB adatkészletből Aspose.GIS-szel](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

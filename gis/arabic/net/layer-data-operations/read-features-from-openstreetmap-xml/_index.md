@@ -32,10 +32,6 @@ url: /ar/net/layer-data-operations/read-features-from-openstreetmap-xml/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل OSM إلى Shapefile – قراءة الميزات من XML لـ OpenStreetMap في Aspose.GIS
 
 إذا كنت بحاجة إلى **تحويل OSM إلى Shapefile** أو ببساطة قراءة بيانات XML الخاصة بـ OpenStreetMap (OSM) داخل تطبيق .NET، فأنت في المكان الصحيح. تجعل Aspose.GIS for .NET عملية استيراد ملفات OSM XML سهلة، حيث تقوم باستخراج العقد (nodes) والمسارات (ways) والعلاقات (relations)، ثم تصديرها إلى Shapefile أو GeoJSON أو صيغ GIS أخرى. في هذا البرنامج التعليمي سنستعرض سير العمل بالكامل—من إعداد البيئة إلى تكرار الميزات—حتى تتمكن من بدء بناء حلول الخرائط أو التحليل المكاني فورًا.
@@ -113,8 +109,6 @@ weight: 13
 **تم الاختبار مع:** Aspose.GIS 24.5 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.Gis;
 using Aspose.GIS.Examples.CSharp;
@@ -155,8 +149,3 @@ foreach (Feature feature in layer)
 - [كيفية تحويل Shapefile إلى GeoJSON باستخدام Aspose.GIS لـ .NET – دروس شاملة](/gis/net/)
 - [كيفية تحويل GeoJSON إلى TopoJSON باستخدام Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [قراءة Shapefile C# – تصفية الميزات حسب السمة باستخدام Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

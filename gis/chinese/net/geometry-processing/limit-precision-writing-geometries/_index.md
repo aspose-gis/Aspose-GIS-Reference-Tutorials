@@ -60,10 +60,6 @@ url: /zh/net/geometry-processing/limit-precision-writing-geometries/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.GIS 中限制写入几何体的精度
 
 如果您想了解在 .NET GIS 应用程序中写入几何体时**如何限制精度**，Aspose.GIS for .NET 提供了一种直接且高性能的方式来控制坐标四舍五入。在本教程中，我们将完整演示整个过程——从环境搭建到验证输出是否遵循您定义的精度规则。
@@ -195,12 +191,6 @@ using (VectorLayer layer = VectorLayer.Create(path, Drivers.GeoJson, options))
 - [如何转换 GeoJSON – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [如何使用 Aspose.GIS for .NET 检查几何体](/gis/net/geometry-analysis/)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
 {
@@ -210,5 +200,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
     Console.WriteLine("{0}, {1}, {2}", point.X, point.Y, point.Z);
 }
 ```
-
-{{< /blocks/products/pf/main-wrap-class >}}

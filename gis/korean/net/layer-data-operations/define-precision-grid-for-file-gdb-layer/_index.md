@@ -74,10 +74,6 @@ url: /ko/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS에서 File GDB 레이어에 그리드 설정하는 방법
 
 ## 소개
@@ -235,11 +231,3 @@ A: 예, [웹사이트](https://releases.aspose.com/gis/net/)에서 무료 체험
 - [Aspose.GIS for .NET를 사용하여 GDB 데이터셋 생성 방법](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Aspose.GIS를 사용하여 공간 참조 WGS84와 함께 File GDB 데이터셋에 레이어 추가하는 방법](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [GDB 데이터셋 생성 및 레이어에 대한 허용오차 설정 방법](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /it/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un layer vettoriale in File GDB
 
 ## Introduzione
@@ -179,9 +175,3 @@ Sì, puoi ottenere una [temporary license](https://purchase.aspose.com/temporary
 - [Crea dataset File Geodatabase .NET con Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Crea layer vettoriale e imposta il sistema di riferimento spaziale del layer](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Come eliminare un layer dal dataset File GDB con Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

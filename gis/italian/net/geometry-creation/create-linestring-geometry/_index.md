@@ -40,10 +40,6 @@ url: /it/net/geometry-creation/create-linestring-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una geometria linestring con Aspose.GIS per .NET
 
 ## Introduzione
@@ -142,11 +138,3 @@ Creare e manipolare un `LineString` in .NET è semplice con Aspose.GIS. Seguendo
 - [Come aggiungere punti e iterare sulla geometria in .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [Usa Aspose.GIS per .NET per creare un buffer geometrico](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [Crea geometria MultiLineString usando Aspose.GIS per .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

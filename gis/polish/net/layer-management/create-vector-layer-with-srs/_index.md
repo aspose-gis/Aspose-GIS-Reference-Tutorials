@@ -37,10 +37,6 @@ url: /pl/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć warstwę wektorową z SRS przy użyciu Aspose.GIS dla .NET
 
 ## Wprowadzenie
@@ -205,11 +201,3 @@ Nauczyłeś się **jak utworzyć warstwę wektorową** z niestandardowym systeme
 - [Utwórz warstwę wektorową i ustaw system odniesienia warstwy](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Utwórz warstwę wektorową w File GDB – samouczek Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Jak zmodyfikować warstwę – interakcja warstw Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

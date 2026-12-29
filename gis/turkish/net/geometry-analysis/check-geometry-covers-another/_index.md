@@ -80,10 +80,6 @@ url: /tr/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometri bir diğerini kapsıyor mu
 
 ## Giriş
@@ -205,15 +201,8 @@ Yukarıdaki adımları izleyerek artık **how to create linestring c#**, **add p
 **Tested With:** Aspose.GIS for .NET (latest release)  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.GIS for .NET ile LineString Geometrisi Oluşturmayı Öğrenin](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS ile LineString'e Nokta Ekleme ve Geometriyi Düzenlenebilir Formata Dönüştürme](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [point inside polygon c# – Geometri Başkasını İçeriyor mu Kontrol Et](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

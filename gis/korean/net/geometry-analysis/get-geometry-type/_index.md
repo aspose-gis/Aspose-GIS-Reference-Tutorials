@@ -76,10 +76,6 @@ url: /ko/net/geometry-analysis/get-geometry-type/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET으로 지오메트리 유형 가져오기
 
 ## 소개  
@@ -193,15 +189,8 @@ using System.Text;
 using System.Threading.Tasks;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.GIS for .NET으로 LineString 지오메트리 생성 방법 배우기](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS for .NET으로 폴리곤 지오메트리 C# 생성 및 교차 확인](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET으로 지오메트리 중심점 계산 방법](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

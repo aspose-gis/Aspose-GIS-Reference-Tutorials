@@ -68,10 +68,6 @@ url: /cs/net/geometry-creation/create-circular-string-geometry/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit shapefile s kruhovým řetězcem Aspose.GIS
 
 ## Úvod
@@ -223,11 +219,3 @@ Po provedení těchto kroků nyní víte **jak vytvořit shapefile** objekty a o
 - [Jak vytvořit Shapefile s Aspose.GIS pro .NET](/gis/net/layer-management/create-new-shapefile/)
 - [Vytvořit vektorovou vrstvu a zakřivený polygon s Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Jak vytvořit vektorovou vrstvu s SRS pomocí Aspose.GIS pro .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /ru/net/geometry-creation/convert-coordinates/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как преобразовать десятичные градусы в dms с помощью Aspose.GIS
 
 ## Введение
@@ -181,10 +177,3 @@ Console.WriteLine(geoRef);
 - [Как создать точечную геометрию и получить тип геометрии с Aspose.GIS для .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [Как конвертировать GeoJSON – Aspose.GIS для .NET](/gis/net/geo-data-conversion/)
 - [Создание многоточечной геометрии .NET с Aspose.GIS](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

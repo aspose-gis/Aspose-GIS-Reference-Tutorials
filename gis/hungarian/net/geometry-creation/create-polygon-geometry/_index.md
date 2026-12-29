@@ -61,10 +61,6 @@ url: /hu/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre sokszög geometriát az Aspose.GIS for .NET segítségével
 
 ## Bevezetés  
@@ -173,14 +169,8 @@ A: A könyvtár jelenleg 2‑D geometriákra fókuszál; 3‑D esetén manuális
 **Tesztelve:** Aspose.GIS 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Polygon létrehozása lyukkal az Aspose.GIS használatával](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [Polygon geometria létrehozása C#-ban és metszet ellenőrzése az Aspose.GIS for .NET segítségével](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Hogyan hozzunk létre puffert az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

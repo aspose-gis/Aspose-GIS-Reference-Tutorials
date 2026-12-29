@@ -39,10 +39,6 @@ url: /ko/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파일 지오데이터베이스 만들기 – 객체 ID 및 지오메트리 필드 이름 지정
 
 ## 소개
@@ -154,11 +150,3 @@ A: 지원 및 커뮤니티 토론을 위해 Aspose.GIS 포럼을 [here](https://
 - [파일 GDB에서 벡터 레이어 만들기 – Aspose.GIS .NET 튜토리얼](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Aspose.GIS에서 파일 GDB 레이어에 그리드 설정하는 방법](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Aspose.GIS에서 파일 GDB 레이어의 객체 ID 읽기](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

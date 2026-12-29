@@ -55,10 +55,6 @@ url: /sv/net/layer-interaction-and-data-access/get-feature-attribute-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta funktionsattributvärde med dynamisk typkonvertering
 
 ## Introduktion
@@ -190,15 +186,8 @@ Grattis! Du har nu framgångsrikt lärt dig hur du **hämtar funktionsattribut**
 **Testat med:** Aspose.GIS för .NET (senaste)  
 **Författare:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man får attributvärde (standard) med Aspose.GIS för .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Hämta lagerattribut – Hämta lagerattributinformation med Aspose.GIS för .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Läs Shapefile C# – Hämta alla funktionsattributvärden](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

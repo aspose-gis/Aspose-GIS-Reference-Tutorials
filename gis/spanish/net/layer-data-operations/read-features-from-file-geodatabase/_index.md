@@ -72,10 +72,6 @@ url: /es/net/layer-data-operations/read-features-from-file-geodatabase/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer características de geobase de datos en .NET con Aspose.GIS
 
 ## Introducción
@@ -202,10 +198,3 @@ Al seguir los pasos anteriores, ahora sabe **cómo leer características de geob
 - [Crear File Geodatabase y establecer la cuadrícula para la capa GDB (Aspose.GIS)](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Cómo leer ObjectID de la capa File GDB usando Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
 - [Aprender a recuperar y actualizar atributos de capa con Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

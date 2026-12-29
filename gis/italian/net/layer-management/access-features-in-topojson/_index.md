@@ -32,10 +32,6 @@ url: /it/net/layer-management/access-features-in-topojson/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sbloccare le funzionalità TopoJSON con Aspose.GIS per .NET
 
 ## Introduzione
@@ -137,15 +133,8 @@ Congratulazioni! Hai accesso con successo alle funzionalità TopoJSON .NET usand
 **Tested With:** Aspose.GIS 23.10 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come convertire GeoJSON in TopoJSON con Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Ottenere gli attributi del layer – Recuperare le informazioni sugli attributi del layer con Aspose.GIS per .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Come ritagliare le funzionalità del layer con Aspose.GIS per .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

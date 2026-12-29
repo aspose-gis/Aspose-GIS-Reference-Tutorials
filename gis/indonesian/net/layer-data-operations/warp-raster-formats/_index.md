@@ -51,10 +51,6 @@ url: /id/net/layer-data-operations/warp-raster-formats/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan ukuran sel raster – warp format raster
 
 ## Pendahuluan
@@ -189,11 +185,3 @@ A: Ya, jika Anda memerlukan lisensi sementara, Anda dapat memperoleh satu [di si
 - [Operasi Data Lapisan](/gis/net/layer-data-operations/)
 - [Cara Menambahkan Lapisan ke Dataset File GDB dengan referensi spasial WGS84 menggunakan Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Cara Membuat Lapisan Vektor dengan SRS menggunakan Aspose.GIS untuk .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

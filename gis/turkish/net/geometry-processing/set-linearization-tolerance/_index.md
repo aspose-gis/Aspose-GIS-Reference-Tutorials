@@ -63,10 +63,6 @@ url: /tr/net/geometry-processing/set-linearization-tolerance/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GeoJSON'i Tolerans ile Oluşturma Aspose.GIS for .NET
 
 ## Giriş
@@ -193,15 +189,8 @@ Bu adımları izleyerek **GeoJSON oluşturmayı**, lineerleştirme toleransını
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [GeoJSON Nasıl Dönüştürülür – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [Vektör Katmanı Oluştur, Hassasiyeti Sınırla Aspose.GIS for .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [File GDB'de Vektör Katmanı Oluştur – Aspose.GIS .NET Öğreticisi](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

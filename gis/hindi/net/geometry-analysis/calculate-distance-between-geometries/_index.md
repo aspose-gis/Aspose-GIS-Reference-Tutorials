@@ -76,10 +76,6 @@ url: /hi/net/geometry-analysis/calculate-distance-between-geometries/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS के साथ ज्यामितियों के बीच दूरी कैसे गणना करें
 
 ## परिचय
@@ -227,11 +223,3 @@ Aspose.GIS for .NET अन्य GIS लाइब्रेरीज़ के �
 - [Aspose.GIS के साथ .NET में ज्यामिति लंबाई कैसे गणना करें](/gis/net/geometry-analysis/get-geometry-length/)
 - [Aspose.GIS for .NET के साथ क्षेत्र कैसे गणना करें](/gis/net/geometry-analysis/get-geometry-area/)
 - [Aspose.GIS for .NET के साथ ज्यामितियों के स्पेशियल ओवरलैप विश्लेषण कैसे करें](/gis/net/geometry-analysis/check-geometries-overlap/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

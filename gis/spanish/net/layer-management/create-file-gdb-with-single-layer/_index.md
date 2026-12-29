@@ -54,10 +54,6 @@ url: /es/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear capa vectorial en File GDB
 
 ## Introducción
@@ -178,9 +174,3 @@ Sí, puede obtener una [licencia temporal](https://purchase.aspose.com/temporary
 - [Crear conjunto de datos File Geodatabase .NET con Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Crear capa vectorial y establecer el sistema de referencia espacial de la capa](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Cómo eliminar una capa del conjunto de datos File GDB con Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

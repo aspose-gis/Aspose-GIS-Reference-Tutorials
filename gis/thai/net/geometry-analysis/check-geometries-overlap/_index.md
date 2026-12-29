@@ -37,10 +37,6 @@ url: /th/net/geometry-analysis/check-geometries-overlap/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การวิเคราะห์การทับซ้อนเชิงพื้นที่ของรูปทรงเรขาคณิตด้วย Aspose.GIS
 
 ## บทนำ
@@ -141,18 +137,11 @@ A4: คุณสามารถรับไลเซนส์ชั่วคร�
 **Q5: จะขอรับการสนับสนุนสำหรับ Aspose.GIS สำหรับ .NET ได้จากที่ไหน?**  
 A5: สำหรับความช่วยเหลือหรือคำถามใด ๆ, เยี่ยมชมฟอรั่ม Aspose.GIS ที่ [ที่นี่](https://forum.aspose.com/c/gis/33)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [GIS Overlay Analysis - How to Perform Overlay Operations with Aspose.GIS for .NET](/gis/net/geometry-analysis/find-geometry-overlays/)
 - [Create Polygon Geometry C# and Check Intersection with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Network Routing Check: Touching Geometries with Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 --- 
 

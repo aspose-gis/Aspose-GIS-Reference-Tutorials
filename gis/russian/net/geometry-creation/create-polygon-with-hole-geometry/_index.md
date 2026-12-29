@@ -74,10 +74,6 @@ url: /ru/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание внутреннего кольца полигона с отверстием с помощью Aspose.GIS
 
 ## Введение
@@ -202,11 +198,3 @@ Aspose.GIS — это библиотека .NET, позволяющая разр
 - [Как создать геометрию полигона с Aspose.GIS для .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Узнайте, как создать геометрию MultiPolygon с Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Преобразовать полигон в линию с Aspose.GIS для .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

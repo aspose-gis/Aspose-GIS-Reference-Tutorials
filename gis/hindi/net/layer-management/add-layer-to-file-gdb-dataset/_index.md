@@ -35,10 +35,6 @@ url: /hi/net/layer-management/add-layer-to-file-gdb-dataset/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लेयर कैसे जोड़ें – स्पैशियल रेफ़रेंस wgs84 के साथ Aspose.GIS
 
 ## परिचय
@@ -154,8 +150,6 @@ using (var layer = dataset.CreateLayer("data", SpatialReferenceSystem.Wgs84))
 **परीक्षित संस्करण:** Aspose.GIS for .NET (latest stable version)  
 **लेखक:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (var layer = dataset.OpenLayer("data"))
 {
@@ -169,8 +163,3 @@ using (var layer = dataset.OpenLayer("data"))
 - [Aspose.GIS के साथ फ़ाइल जियोडेटाबेस .NET डेटासेट बनाएं](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [फ़ाइल GDB में वेक्टर लेयर बनाएं – Aspose.GIS .NET ट्यूटोरियल](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [फ़ाइल GDB डेटासेट बनाएं और लेयर के लिए टॉलरेंस सेट करें](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

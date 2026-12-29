@@ -103,10 +103,6 @@ url: /pl/net/geo-data-conversion/convert-geojson-to-topojson-with-specific-objec
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować GeoJSON na TopoJSON z określoną nazwą obiektu
 
 ## Wprowadzenie
@@ -226,10 +222,3 @@ O: Tak — poprzez strumieniowanie źródła lub zwiększenie przydziału pamię
 - [Jak przekonwertować GeoJSON na TopoJSON przy użyciu Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Jak przekonwertować GeoJSON na TopoJSON z grupowaniem przy użyciu Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
 - [Konwertuj TopoJSON na GeoJSON](/gis/net/geo-data-conversion/convert-topojson-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

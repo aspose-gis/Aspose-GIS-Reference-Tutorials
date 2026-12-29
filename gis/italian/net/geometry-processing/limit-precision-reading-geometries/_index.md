@@ -64,10 +64,6 @@ url: /it/net/geometry-processing/limit-precision-reading-geometries/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un layer vettoriale con Aspose.GIS per .NET
 
 ## Introduzione
@@ -214,11 +210,3 @@ R: L'API supporta solo il metodo integrato `PrecisionModel.Rounding(int)`. Per l
 - [Come limitare la precisione nella scrittura di geometrie con Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Come creare un layer vettoriale con SRS usando Aspose.GIS per .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Creare un layer vettoriale in File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

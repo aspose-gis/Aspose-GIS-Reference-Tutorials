@@ -55,10 +55,6 @@ url: /it/net/geometry-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione della geometria
 
 ## Introduzione
@@ -196,10 +192,3 @@ Impara come tradurre le geometrie spaziali in formato Well‑Known Text (WKT) us
 - [Convertire WKT in Geometria: MultiCurve con Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
 - [Convertire Geometria WKB con Aspose.GIS per .NET](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Come ridurre la precisione della geometria e arrotondare Z in .NET](/gis/net/geometry-processing/reduce-geometry-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

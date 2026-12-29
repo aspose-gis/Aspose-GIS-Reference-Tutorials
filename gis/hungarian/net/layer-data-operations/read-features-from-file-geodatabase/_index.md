@@ -74,10 +74,6 @@ url: /hu/net/layer-data-operations/read-features-from-file-geodatabase/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET-ben a geoadatbázis jellemzőinek olvasása az Aspose.GIS-szel
 
 ## Bevezetés
@@ -204,10 +200,3 @@ A fenti lépések követésével most már tudja, **how to read geodatabase feat
 - [File Geodatabase létrehozása és rács beállítása GDB réteghez (Aspose.GIS)](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [ObjectID olvasása File GDB rétegből az Aspose.GIS használatával](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
 - [Réteg attribútumok lekérdezése és frissítése az Aspose.GIS for .NET segítségével](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

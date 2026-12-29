@@ -77,10 +77,6 @@ url: /vi/net/geometry-analysis/calculate-distance-between-geometries/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tính khoảng cách giữa các hình học với Aspose.GIS
 
 ## Giới thiệu
@@ -228,11 +224,3 @@ Tính khoảng cách giữa các hình học là một thao tác cơ bản trong
 - [Cách tính độ dài hình học .NET với Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Cách tính diện tích với Aspose.GIS cho .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Cách thực hiện phân tích chồng lấp không gian của các hình học với Aspose.GIS cho .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

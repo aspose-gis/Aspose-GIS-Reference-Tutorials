@@ -65,10 +65,6 @@ url: /cs/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zkontrolujte bod uvnitř polygonu a získejte bod na povrchu
 
 ## Úvod
@@ -183,15 +179,8 @@ V tomto tutoriálu jsme se naučili, jak **zkontrolovat bod uvnitř polygonu** p
 **Testováno s:** Aspose.GIS 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak vytvořit polygonovou geometrie s Aspose.GIS pro .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [bod uvnitř polygonu c# – Zkontrolovat, zda geometrie obsahuje jinou](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [Jak vypočítat těžiště geometrie s Aspose.GIS pro .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -45,10 +45,6 @@ url: /zh-hant/net/map-rendering/render-various-raster-formats/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS for .NET 將 GeoTIFF 轉換為 PNG
 
 ## 簡介
@@ -176,14 +172,8 @@ A: 對於單波段資料，您可以使用 `SingleBandColor`，或讓引擎套�
 **測試環境：** Aspose.GIS 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何匯入 SLD 並使用 Aspose.GIS for .NET 渲染地圖](/gis/net/map-rendering/)
 - [如何使用 Aspose.GIS for .NET 為地圖新增城市](/gis/net/map-rendering/render-a-map/)
 - [如何將 Shapefile 轉換為 GeoJSON（使用 Aspose.GIS for .NET）— 完整教學](/gis/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

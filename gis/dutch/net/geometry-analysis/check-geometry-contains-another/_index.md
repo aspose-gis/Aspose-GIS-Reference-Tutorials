@@ -69,10 +69,6 @@ url: /nl/net/geometry-analysis/check-geometry-contains-another/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # controleer punt binnen veelhoek c# – controleer of geometrie een andere bevat
 
 ## Inleiding
@@ -217,15 +213,8 @@ In deze gids hebben we een praktische **check point inside polygon**‑oplossing
 **Getest met:** Aspose.GIS 24.11 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe maak je een polygon‑geometrie met Aspose.GIS voor .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Polygon‑geometrie maken in C# en intersectie controleren met Aspose.GIS voor .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Hoe bereken je het zwaartepunt van een geometrie met Aspose.GIS voor .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

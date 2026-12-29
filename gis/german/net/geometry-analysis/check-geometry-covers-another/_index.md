@@ -82,10 +82,6 @@ url: /de/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometrie prüfen, ob sie eine andere abdeckt
 
 ## Einleitung
@@ -209,15 +205,8 @@ Durch die oben beschriebenen Schritte wissen Sie jetzt, wie man **create linestr
 **Getestet mit:** Aspose.GIS for .NET (latest release)  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Erfahren Sie, wie Sie LineString-Geometrie mit Aspose.GIS für .NET erstellen](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Wie man einen Punkt zu LineString hinzufügt und Geometrie in ein editierbares Format konvertiert mit Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Punkt innerhalb Polygon c# – Geometrie enthält eine andere prüfen](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

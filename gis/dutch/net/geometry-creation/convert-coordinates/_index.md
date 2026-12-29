@@ -64,10 +64,6 @@ url: /nl/net/geometry-creation/convert-coordinates/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe decimale graden om te zetten naar dms met Aspose.GIS
 
 ## Introductie
@@ -182,10 +178,3 @@ Console.WriteLine(geoRef);
 - [Hoe puntgeometrie te maken en geometrie‑type op te halen met Aspose.GIS voor .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [Hoe GeoJSON te converteren – Aspose.GIS voor .NET](/gis/net/geo-data-conversion/)
 - [MultiPoint‑geometrie maken .NET met Aspose.GIS](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

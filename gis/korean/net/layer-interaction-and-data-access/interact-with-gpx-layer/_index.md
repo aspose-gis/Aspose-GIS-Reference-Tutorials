@@ -35,10 +35,6 @@ url: /ko/net/layer-interaction-and-data-access/interact-with-gpx-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.GIS for .NET을 사용하여 GPX 레이어 읽는 방법
 
 ## 소개
@@ -166,11 +162,3 @@ A: Aspose.GIS를 [here](https://purchase.aspose.com/buy)에서 구매할 수 있
 - [레이어 속성 가져오기 – Aspose.GIS for .NET으로 레이어 속성 정보 검색](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [스트림에서 GeoJSON 읽는 방법 – Aspose.GIS for .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Aspose.GIS로 MIF 파일 읽는 방법](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

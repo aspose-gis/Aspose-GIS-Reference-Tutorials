@@ -35,10 +35,6 @@ url: /ar/net/layer-interaction-and-data-access/interact-with-gpx-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة طبقات GPX باستخدام C# مع Aspose.GIS لـ .NET
 
 ## المقدمة
@@ -167,11 +163,3 @@ using (var layer = Drivers.Gpx.OpenLayer(dataDir + "schiehallion.gpx"))
 - [الحصول على سمات الطبقة – استرجاع معلومات سمات الطبقة باستخدام Aspose.GIS لـ .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [كيفية قراءة GeoJSON من تدفق مع Aspose.GIS لـ .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [كيفية قراءة ملفات MIF باستخدام Aspose.GIS](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

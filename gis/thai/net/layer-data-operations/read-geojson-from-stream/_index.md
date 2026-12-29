@@ -64,10 +64,6 @@ url: /th/net/layer-data-operations/read-geojson-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่าน geojson จากสตรีมด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -168,11 +164,3 @@ using (var layer = VectorLayer.Open(AbstractPath.FromStream(memoryStream), Drive
 - [วิธีเขียน GeoJSON ไปยังสตรีมด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-data-operations/write-geojson-to-stream/)
 - [วิธีแปลง GeoJSON เป็น GDB ด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [แปลง Shapefile เป็น GeoJSON ด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-management/extract-features-to-geojson/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

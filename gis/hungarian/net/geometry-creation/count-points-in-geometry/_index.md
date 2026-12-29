@@ -67,10 +67,6 @@ url: /hu/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számoljuk meg a csúcsokat a geometriában az Aspose.GIS for .NET segítségével
 
 A csúcsok számlálása rutinszerű művelet, amikor térbeli adatokkal dolgozunk. Ebben az oktatóanyagban megtudja, **hogyan számoljuk meg a csúcsokat** egy geometriai objektumban, megtekint egy gyakorlati módot a **pontok hozzáadására egy vonalhoz**, és megtanulja, hogyan teszi az Aspose.GIS .NET API a teljes folyamatot egyszerűvé. Akár az adatminőség ellenőrzéséről, akár a geometria előkészítéséről van szó további elemzéshez, ennek a mintának a elsajátítása felgyorsítja a GIS fejlesztést.
@@ -178,11 +174,3 @@ A: Igen, a [Aspose.GIS releases page](https://releases.aspose.com/) oldalról le
 - [Tanulja meg, hogyan hozhat létre LineString geometriát az Aspose.GIS for .NET segítségével](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Hogyan adjon pontot egy LineString-hez és konvertálja a geometriát szerkeszthető formátumba az Aspose.GIS-szel](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Hogyan számoljon geometriai objektumokat egy geometriában az Aspose.GIS-szel](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

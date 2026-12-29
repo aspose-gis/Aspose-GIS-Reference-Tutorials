@@ -35,10 +35,6 @@ url: /zh/net/layer-management/create-new-shapefile/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建新的 Shapefile
 
 ## 介绍
@@ -164,11 +160,3 @@ A: 您可以在[此处](https://purchase.aspose.com/buy)购买该库。
 - [获取图层属性 – 使用 Aspose.GIS for .NET 检索图层属性信息](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [创建矢量图层并设置图层空间参考系统](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [在 File GDB 中创建矢量图层 – Aspose.GIS .NET 教程](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

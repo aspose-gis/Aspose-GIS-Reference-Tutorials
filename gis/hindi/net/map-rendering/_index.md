@@ -67,10 +67,6 @@ url: /hi/net/map-rendering/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET के साथ मानचित्र को लेबल करने और SLD आयात करने का तरीका
 
 ## परिचय
@@ -191,10 +187,3 @@ Aspose.GIS for .NET के साथ रास्टर डेटा विज�
 - [Aspose.GIS for .NET के साथ SVG मानचित्र बनाना और शहर जोड़ना](/gis/net/map-rendering/render-a-map/)
 - [Aspose.GIS का उपयोग करके asp.net में स्टाइल्ड मानचित्र बनाना](/gis/net/map-rendering/import-styled-layer-descriptor/)
 - [Aspose.GIS for .NET के साथ SLD आयात करना और मानचित्र रेंडर करना](/gis/net/map-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

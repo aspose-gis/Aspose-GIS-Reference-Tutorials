@@ -66,10 +66,6 @@ url: /ar/net/map-rendering/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية وضع علامات على الخريطة واستيراد SLD باستخدام Aspose.GIS لـ .NET
 
 ## المقدمة
@@ -192,10 +188,3 @@ Styled Layer Descriptor (SLD) هو ملف XML معيار OGC يخبر محرك G
 - [كيفية إنشاء خريطة SVG وإضافة مدن باستخدام Aspose.GIS لـ .NET](/gis/net/map-rendering/render-a-map/)
 - [كيفية إنشاء خريطة مُنسقة باستخدام Aspose.GIS في asp.net](/gis/net/map-rendering/import-styled-layer-descriptor/)
 - [كيفية استيراد SLD ورسم خرائط باستخدام Aspose.GIS لـ .NET](/gis/net/map-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /hi/net/layer-data-operations/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MapInfo TAB फीचर्स पढ़ें – लेयर डेटा ऑपरेशन्स
 
 ## परिचय
@@ -241,10 +237,3 @@ Aspose.GIS for .NET की शक्ति का अन्वेषण कर�
 **अंतिम अपडेट:** 2026-09-20  
 **परीक्षित संस्करण:** Aspose.GIS for .NET 24.11 (लेखन के समय नवीनतम)  
 **लेखक:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

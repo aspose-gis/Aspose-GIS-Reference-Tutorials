@@ -67,10 +67,6 @@ url: /ar/net/geometry-processing/iterate-over-geometries-in-collection/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مجموعة هندسية وتكرار عبر الهندسات
 
 في هذا الدليل العملي ستتعلم كيفية **create geometry collection** الكائنات وتكرار أعضائها باستخدام Aspose.GIS لـ .NET. سواءً كنت تبني خدمة رسم خرائط، أو تقوم بتحليل مكاني، أو تحتاج إلى **process geospatial data** لتطبيق واعٍ بالموقع، فإن الأنماط المعروضة هنا تتيح لك التعامل مع الأشكال المتنوعة بشكل نظيف وفعّال.
@@ -205,11 +201,3 @@ foreach (Geometry geometry in geometryCollection)
 - [إنشاء هندسة MultiLineString باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [تعلم كيفية إنشاء هندسة MultiPolygon باستخدام Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [كيفية إضافة نقاط والتكرار عبر الهندسة في .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

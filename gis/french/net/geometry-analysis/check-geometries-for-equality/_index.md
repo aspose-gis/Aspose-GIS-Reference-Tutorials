@@ -34,10 +34,6 @@ url: /fr/net/geometry-analysis/check-geometries-for-equality/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment comparer des géométries pour l'égalité avec Aspose.GIS pour .NET
 
 ## Introduction
@@ -153,15 +149,8 @@ Vous savez maintenant **comment comparer des géométries** avec Aspose.GIS pour
 **Testé avec :** Aspose.GIS pour .NET 24.11  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Créer une géométrie Polygone C# et vérifier l'intersection avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Comment réaliser une analyse de chevauchement spatial des géométries avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Vérification du routage réseau : géométries qui se touchent avec Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -36,10 +36,6 @@ url: /vi/net/layer-data-operations/read-features-from-mapinfo-tab/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đếm Các Đối Tượng Trong Tệp Tab MapInfo bằng Aspose.GIS
 
 ## Giới thiệu
@@ -169,11 +165,3 @@ A: Bạn có thể đặt câu hỏi và nhận trợ giúp từ cộng đồng 
 - [Đọc các đối tượng từ File Geodatabase trong Aspose.GIS](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [Đọc các đối tượng từ GML trong Aspose.GIS](/gis/net/layer-data-operations/read-features-from-gml/)
 - [Lấy Thuộc tính Lớp – Truy xuất thông tin thuộc tính lớp với Aspose.GIS cho .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

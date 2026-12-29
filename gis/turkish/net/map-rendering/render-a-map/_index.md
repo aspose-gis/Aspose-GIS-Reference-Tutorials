@@ -37,10 +37,6 @@ url: /tr/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET ile SVG Haritası Oluşturma ve Şehir Ekleme
 
 ## Giriş
@@ -150,15 +146,8 @@ C: Evet, kapsamlı rehberler ve örnek projeler için [belgelere](https://refere
 **Test Edilen Versiyon:** Aspose.GIS 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.GIS for .NET kullanarak Vektör Katmanı Oluşturma ve Lineerleştirme Toleransını Ayarlama](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Aspose.GIS for .NET ile Akıştan GeoJSON Okuma](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Vektör Katmanı Oluşturma ve Katman Uzamsal Referans Sistemini Ayarlama](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

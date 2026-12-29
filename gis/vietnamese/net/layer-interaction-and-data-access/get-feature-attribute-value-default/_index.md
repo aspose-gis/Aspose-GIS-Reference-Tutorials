@@ -58,10 +58,6 @@ url: /vi/net/layer-interaction-and-data-access/get-feature-attribute-value-defau
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy giá trị thuộc tính (Mặc định) với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -217,15 +213,8 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến **cách lấy thu
 **Kiểm tra với:** Aspose.GIS 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Lấy Thuộc tính Lớp – Truy xuất Thông tin Thuộc tính Lớp với Aspose.GIS cho .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Lấy Giá trị Thuộc tính Đối tượng bằng Ép kiểu Động](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value/)
 - [Đọc Shapefile C# – Lấy Tất cả Giá trị Thuộc tính Đối tượng](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

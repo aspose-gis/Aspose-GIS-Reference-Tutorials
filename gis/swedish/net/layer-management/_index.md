@@ -40,10 +40,6 @@ url: /sv/net/layer-management/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar File GDB och hanterar lager med Aspose.GIS för .NET
 
 ## Introduktion
@@ -203,10 +199,3 @@ A: Anropa `dataset.GetLayers()` och inspektera den returnerade samlingen; du kan
 - [Skapa File Geodatabase .NET-dataset med Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – Lägg till lager i GDB med Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Hur man tar bort lager från File GDB-dataset med Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

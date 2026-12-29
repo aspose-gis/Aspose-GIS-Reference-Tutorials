@@ -62,10 +62,6 @@ url: /hi/net/layer-management/extract-features-to-geojson/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shapefile को GeoJSON में बदलें Aspose.GIS for .NET
 
 ## परिचय
@@ -202,11 +198,3 @@ using System.Threading.Tasks;
 - [Aspose.GIS for .NET का उपयोग करके GeoJSON को File GDB में कैसे बदलें](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [Aspose.GIS for .NET के साथ स्ट्रीम से GeoJSON कैसे पढ़ें](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Aspose.GIS के साथ GeoJSON को TopoJSON में कैसे बदलें](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

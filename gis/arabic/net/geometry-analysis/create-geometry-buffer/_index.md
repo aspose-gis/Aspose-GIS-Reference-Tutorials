@@ -73,10 +73,6 @@ url: /ar/net/geometry-analysis/create-geometry-buffer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء منطقة عازلة للهندسة باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -240,15 +236,8 @@ for (int i = 0; i < ring.Count; ++i)
 **تم الاختبار مع:** Aspose.GIS لـ .NET (أحدث إصدار)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء هندسة مضلع باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [كيفية إجراء تحليل تداخل مكاني للهندسات باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [كيفية الحصول على مركز هندسة باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

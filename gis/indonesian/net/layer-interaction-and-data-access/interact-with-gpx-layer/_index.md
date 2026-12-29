@@ -36,10 +36,6 @@ url: /id/net/layer-interaction-and-data-access/interact-with-gpx-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca Lapisan GPX Menggunakan C# dengan Aspose.GIS untuk .NET
 
 ## Introduction
@@ -166,11 +162,3 @@ A: Anda dapat membeli Aspose.GIS [di sini](https://purchase.aspose.com/buy).
 - [Dapatkan Atribut Lapisan – Mengambil Informasi Atribut Lapisan dengan Aspose.GIS untuk .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Cara Membaca GeoJSON dari Stream dengan Aspose.GIS untuk .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Cara Membaca File MIF dengan Aspose.GIS](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

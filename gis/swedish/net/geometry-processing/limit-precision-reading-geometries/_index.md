@@ -64,10 +64,6 @@ url: /sv/net/geometry-processing/limit-precision-reading-geometries/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar vektorlager med Aspose.GIS för .NET
 
 ## Introduktion
@@ -216,11 +212,3 @@ A: API‑et stödjer endast den inbyggda `PrecisionModel.Rounding(int)`‑metode
 - [Hur man begränsar precision vid skrivning av geometrier med Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Hur man skapar vektorlager med SRS med Aspose.GIS för .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Skapa vektorlager i File GDB – Aspose.GIS .NET‑handledning](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

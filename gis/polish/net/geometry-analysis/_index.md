@@ -54,10 +54,6 @@ url: /pl/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak sprawdzić geometrię przy użyciu Aspose.GIS dla .NET
 
 ## Wprowadzenie
@@ -193,15 +189,8 @@ A: Zdecydowanie tak. Po wykonaniu sprawdzeń geometrii możesz wyeksportować wy
 **Testowano z:** Aspose.GIS for .NET (latest stable release)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Utwórz geometrię wielokąta C# i sprawdź przecięcie z Aspose.GIS dla .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Jak wykonać analizę nakładania się geometrii w przestrzeni z Aspose.GIS dla .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Jak obliczyć pole z Aspose.GIS dla .NET](/gis/net/geometry-analysis/get-geometry-area/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

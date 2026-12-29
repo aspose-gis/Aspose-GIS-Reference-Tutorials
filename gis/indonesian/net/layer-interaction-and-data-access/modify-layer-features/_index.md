@@ -58,10 +58,6 @@ url: /id/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Modifikasi Fitur Layer
 
 ## Pendahuluan
@@ -198,9 +194,3 @@ A: Dokumentasi Aspose.GIS tersedia [di sini](https://reference.aspose.com/gis/ne
 - [Cara Memotong Fitur Layer dengan Aspose.GIS untuk .NET](/gis/net/layer-management/crop-layer-features/)
 - [Baca Shapefile C# – Filter Fitur berdasarkan Atribut dengan Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Buat Layer Vektor di File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

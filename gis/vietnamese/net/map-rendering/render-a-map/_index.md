@@ -37,10 +37,6 @@ url: /vi/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo bản đồ SVG và thêm các thành phố với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -150,15 +146,8 @@ A: Yes, check the [documentation](https://reference.aspose.com/gis/net/) for com
 **Kiểm tra với:** Aspose.GIS 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo lớp Vector và đặt dung sai tuyến tính hóa bằng Aspose.GIS cho .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Cách đọc GeoJSON từ Stream với Aspose.GIS cho .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Tạo lớp Vector và đặt Hệ tham chiếu không gian cho lớp](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

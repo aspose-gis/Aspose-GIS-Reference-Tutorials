@@ -56,10 +56,6 @@ url: /tr/net/layer-interaction-and-data-access/get-feature-attribute-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamik Tip Dönüştürme Kullanarak Özellik Öznitelik Değerini Almak
 
 ## Giriş
@@ -192,15 +188,8 @@ Tebrikler! Aspose.GIS for .NET ile **açık tip dönüştürme** ve **dinamik ti
 **Tested With:** Aspose.GIS for .NET (latest)  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.GIS for .NET ile Öznitelik Değerini (Varsayılan) Alma](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Katman Özniteliklerini Al – Aspose.GIS for .NET ile Katman Öznitelik Bilgilerini Getirme](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Shapefile C# Okuma – Tüm Özellik Öznitelik Değerlerini Al](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

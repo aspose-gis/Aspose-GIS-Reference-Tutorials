@@ -69,10 +69,6 @@ url: /th/net/geometry-processing/translate-geometry-to-wkt/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลงเรขาคณิตเป็น WKT ด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -171,10 +167,3 @@ A: ตั้งแต่เวอร์ชัน 22.10 เป็นต้น�
 - [วิธีนับจุดจาก WKT ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [แปลงเรขาคณิต WKB ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [กำหนด Spatial Reference & ตั้งค่า WKT Variant ด้วย Aspose.GIS](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

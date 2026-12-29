@@ -75,10 +75,6 @@ url: /zh-hant/net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以 Aspose.GIS for .NET 轉換 WKT 為複合曲線幾何
 
 ## 介紹
@@ -171,8 +167,6 @@ feature.Geometry = multiCurve;
 layer.Add(feature);
 ```
 
-
-
 ## 常見問題與解決方案
 | 問題 | 原因 | 解決方式 |
 |-------|--------|-----|
@@ -208,11 +202,3 @@ A: 可透過 Aspose.GIS 社群論壇尋求協助，或參考授權附帶的官�
 - [建立複合曲線幾何](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [如何使用 Aspose.GIS for .NET 從 WKT 計算點數](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [使用 Aspose.GIS for .NET 建立 MultiLineString 幾何](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

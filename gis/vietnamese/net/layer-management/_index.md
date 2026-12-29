@@ -40,10 +40,6 @@ url: /vi/net/layer-management/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo File GDB và Quản Lý Lớp với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -183,11 +179,3 @@ A: Gọi `dataset.GetLayers()` và kiểm tra collection trả về; bạn cũng
 - [Tạo File Geodatabase .NET Dataset với Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – Thêm Lớp vào GDB bằng Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Cách Xóa Lớp khỏi File GDB Dataset với Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

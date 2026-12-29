@@ -70,10 +70,6 @@ url: /id/net/layer-data-operations/read-object-id-from-file-gdb-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca ObjectID dari Layer File GDB menggunakan Aspose.GIS
 
 ## Pendahuluan
@@ -209,11 +205,3 @@ Anda dapat merujuk ke [dokumentasi](https://reference.aspose.com/gis/net/) untuk
 - [Buat Layer Vektor di File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Pelajari Cara Mengambil dan Memperbarui Atribut Layer dengan Aspose.GIS untuk .NET](/gis/net/layer-interaction-and-data-access/)
 - [Cara Mendapatkan Atribut – Mengambil Informasi Atribut Layer dengan Aspose.GIS untuk .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /zh-hant/net/geometry-processing/specify-wkt-variant-on-translation/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 指派座標系統，使用 Aspose.GIS 設定 WKT 變體
 
 ## 簡介
@@ -168,11 +164,3 @@ Console.WriteLine("Flat3: " + point.AsText(WktVariant.Iso, NumericFormat.Flat(3)
 - [建立向量圖層並設定其空間參考系統](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [如何使用 Aspose.GIS for .NET 將幾何轉換為 WKT](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [如何限制寫入幾何的精度（使用 Aspose.GIS）](/gis/net/geometry-processing/limit-precision-writing-geometries/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

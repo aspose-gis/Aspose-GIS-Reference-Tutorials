@@ -37,10 +37,6 @@ url: /ja/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用した SRS 付きベクトルレイヤの作成方法
 
 ## はじめに
@@ -198,11 +194,3 @@ A: ライブラリは .NET Framework 4.5 以上、.NET Core 3.1 以上、.NET 5/
 - [ベクトルレイヤの作成とレイヤ空間参照系の設定](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [File GDB でベクトルレイヤを作成 – Aspose.GIS .NET チュートリアル](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [レイヤの変更方法 – Aspose.GIS .NET レイヤ相互作用](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

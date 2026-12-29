@@ -71,10 +71,6 @@ url: /vi/net/geometry-processing/translate-geometry-to-wkt/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi hình học sang WKT bằng Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -179,11 +175,3 @@ Console.WriteLine(point.AsText()); // POINT (23.5732, 25.3421)
 - [Cách đếm điểm từ WKT bằng Aspose.GIS cho .NET](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [Chuyển đổi hình học WKB bằng Aspose.GIS cho .NET](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Gán tham chiếu không gian & Đặt biến thể WKT bằng Aspose.GIS](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

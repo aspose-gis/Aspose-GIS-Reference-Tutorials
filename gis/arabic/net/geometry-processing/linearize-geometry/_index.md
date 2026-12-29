@@ -75,10 +75,6 @@ url: /ar/net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل المنحنيات إلى خطوط (تحويل الهندسة إلى خطية) باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -223,11 +219,3 @@ layer.Add(feature);
 - [How to Create GeoJSON with Tolerance Aspose.GIS for .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Convert Polygon to Line with Aspose.GIS for .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [Learn How to Create LineString Geometry with Aspose.GIS for .NET](/gis/net/geometry-creation/create-linestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

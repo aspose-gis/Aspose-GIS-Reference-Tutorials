@@ -83,10 +83,6 @@ url: /id/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat geometri garis melengkung dengan Aspose.GIS
 
 ## Pendahuluan
@@ -230,11 +226,3 @@ J: Kunjungi [forum Aspose.GIS](https://forum.aspose.com/c/gis/33) untuk mengajuk
 - [Create Vector Layer & Circular String in Aspose.GIS for .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Create vector layer and curve polygon with Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Convert WKT to Geometry: MultiCurve with Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

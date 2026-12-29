@@ -69,10 +69,6 @@ url: /cs/net/geometry-processing/replace-polygons-with-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod polygonu na čáru pomocí Aspose.GIS pro .NET
 
 ## Úvod
@@ -170,11 +166,3 @@ Po provedení těchto kroků jste se naučili, jak **convert polygon to line** a
 - [Naučte se, jak vytvořit LineString geometrii pomocí Aspose.GIS pro .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Jak vytvořit GeoJSON s tolerancí pomocí Aspose.GIS pro .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Jak převést geometrii na WKT pomocí Aspose.GIS pro .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

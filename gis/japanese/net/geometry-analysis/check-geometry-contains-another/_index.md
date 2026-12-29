@@ -65,10 +65,6 @@ url: /ja/net/geometry-analysis/check-geometry-contains-another/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ポリゴン内のポイントチェック C# – ジオメトリが別のジオメトリを含むか
 
 ## はじめに
@@ -215,15 +211,8 @@ A: Aspose.GIS は境界上のポイントを `SpatiallyContains` メソッドで
 **テスト対象:** Aspose.GIS 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.GIS for .NET でポリゴンジオメトリを作成する方法](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS for .NET でポリゴンジオメトリ C# を作成し、交差をチェックする方法](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET でジオメトリの重心を計算する方法](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

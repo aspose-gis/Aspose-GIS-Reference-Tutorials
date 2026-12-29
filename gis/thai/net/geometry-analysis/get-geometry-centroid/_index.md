@@ -72,10 +72,6 @@ url: /th/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคำนวณศูนย์กลางของเรขาคณิตด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -212,11 +208,3 @@ A: ใช่. หลังจากได้ `IPoint`, คุณสามาร�
 - [วิธีสร้างเรขาคณิตจุดและรับประเภทเรขาคณิตด้วย Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [วิธีคำนวณความยาวเรขาคณิต .NET ด้วย Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [วิธีสร้างเรขาคณิตโพลีกอนด้วย Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /zh-hant/net/map-rendering/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS for .NET 為 .NET 標註地圖與匯入 SLD
 
 ## 介紹
@@ -189,10 +185,3 @@ A: 光柵尺寸受可用記憶體限制；若影像大於 10 000 × 10 0
 - [如何使用 Aspose.GIS for .NET 產生 SVG 地圖並加入城市](/gis/net/map-rendering/render-a-map/)
 - [如何在 asp.net 使用 Aspose.GIS 建立樣式化地圖](/gis/net/map-rendering/import-styled-layer-descriptor/)
 - [如何匯入 SLD 並使用 Aspose.GIS for .NET 渲染地圖](/gis/net/map-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

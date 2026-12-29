@@ -56,10 +56,6 @@ url: /ja/net/geometry-processing/specify-wkt-variant-on-translation/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 座標系を割り当て、Aspose.GIS を使用して WKT バリアントを設定する
 
 ## はじめに
@@ -166,11 +162,3 @@ Console.WriteLine("Flat3: " + point.AsText(WktVariant.Iso, NumericFormat.Flat(3)
 - [ベクトルレイヤーを作成し、空間参照系を設定する](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Aspose.GIS for .NET を使用してジオメトリを WKT に変換する方法](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [Aspose.GIS でジオメトリの精度を書き込む制限方法](/gis/net/geometry-processing/limit-precision-writing-geometries/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

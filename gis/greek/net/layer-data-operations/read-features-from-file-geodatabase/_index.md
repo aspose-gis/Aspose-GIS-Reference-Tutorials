@@ -74,10 +74,6 @@ url: /el/net/layer-data-operations/read-features-from-file-geodatabase/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαβάστε χαρακτηριστικά γεωβάσης σε .NET με Aspose.GIS
 
 ## Εισαγωγή
@@ -203,10 +199,3 @@ A: Φυσικά, μπορείτε να εκμεταλλευτείτε το δω�
 - [Δημιουργία File Geodatabase & Ορισμός Πλέγματος για Επίπεδο GDB (Aspose.GIS)](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Πώς να διαβάσετε το ObjectID από το επίπεδο File GDB χρησιμοποιώντας Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
 - [Μάθετε να ανακτάτε και να ενημερώνετε τα χαρακτηριστικά επιπέδου με Aspose.GIS για .NET](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

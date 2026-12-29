@@ -67,10 +67,6 @@ url: /hu/net/geometry-processing/iterate-over-geometries-in-collection/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometria-gyűjtemény létrehozása és a geometrikák iterálása
 
 Ebben a gyakorlati útmutatóban megtanulja, hogyan **hozzon létre geometria-gyűjteményt** és hogyan iteráljon annak elemein az Aspose.GIS for .NET segítségével. Akár térképszolgáltatást épít, térbeli elemzést végez, vagy **geotérinformatikai adatokat** kell feldolgoznia egy helyfüggő alkalmazáshoz, az itt bemutatott minták lehetővé teszik a heterogén alakzatok tiszta és hatékony kezelését.
@@ -205,11 +201,3 @@ A **create geometry collection** és annak elemeinek iterálásának elsajátít
 - [Create MultiLineString Geometry using Aspose.GIS for .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Learn How to Create MultiPolygon Geometry with Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [How to Add Points and Iterate Over Geometry in .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /ar/net/geometry-processing/specify-wkb-variant-on-translation/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء هندسة Linestring ومتغير WKB في Aspose.GIS لـ .NET
 
 ## المقدمة
@@ -160,15 +156,8 @@ File.WriteAllBytes(Path.Combine("Your Document Directory", "EWkbFile.ewkb"), wkb
 **تم الاختبار مع:** Aspose.GIS لـ .NET 23.9 (أحدث نسخة عند كتابة المقالة)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحويل الهندسة إلى تنسيق WKB باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-processing/translate-geometry-to-wkb/)
 - [تحديد متغير WKT عند التحويل باستخدام Aspose.GIS](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
 - [إنشاء هندسة MultiLineString باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

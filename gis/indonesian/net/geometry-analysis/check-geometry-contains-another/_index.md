@@ -69,10 +69,6 @@ url: /id/net/geometry-analysis/check-geometry-contains-another/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cek titik di dalam poligon c# – periksa geometri berisi lainnya
 
 ## Pendahuluan
@@ -219,15 +215,8 @@ Dalam panduan ini kami menunjukkan solusi praktis **check point inside polygon**
 **Diuji dengan:** Aspose.GIS 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Membuat Geometri Poligon dengan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Buat Geometri Poligon C# dan Periksa Interseksi dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Cara Menghitung Centroid Geometri dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

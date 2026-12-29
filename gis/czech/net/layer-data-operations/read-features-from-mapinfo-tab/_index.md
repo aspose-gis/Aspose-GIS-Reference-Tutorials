@@ -36,10 +36,6 @@ url: /cs/net/layer-data-operations/read-features-from-mapinfo-tab/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak počítat prvky v souborech MapInfo Tab pomocí Aspose.GIS
 
 ## Úvod
@@ -171,11 +167,3 @@ A: Otázky a pomoc můžete získat od komunity a inženýrů Aspose na [fóru A
 - [Číst prvky ze souborové geodatabáze v Aspose.GIS](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [Číst prvky z GML v Aspose.GIS](/gis/net/layer-data-operations/read-features-from-gml/)
 - [Získat atributy vrstvy – načíst informace o atributech vrstvy pomocí Aspose.GIS pro .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

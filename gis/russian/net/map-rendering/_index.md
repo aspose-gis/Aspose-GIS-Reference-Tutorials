@@ -69,10 +69,6 @@ url: /ru/net/map-rendering/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как пометить карту и импортировать SLD с помощью Aspose.GIS для .NET
 
 ## Введение
@@ -191,10 +187,3 @@ A: Размер растра ограничен доступной память�
 - [Как сгенерировать SVG‑карту и добавить города с Aspose.GIS для .NET](/gis/net/map-rendering/render-a-map/)
 - [Как создать стилизованную карту asp.net с использованием Aspose.GIS](/gis/net/map-rendering/import-styled-layer-descriptor/)
 - [Как импортировать SLD и рендерить карты с Aspose.GIS для .NET](/gis/net/map-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ url: /ko/net/layer-data-operations/read-features-from-openstreetmap-xml/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OSM을 Shapefile로 변환 – Aspose.GIS에서 OpenStreetMap XML 기능 읽기
 
 **OSM을 Shapefile로 변환**하거나 .NET 애플리케이션에서 OpenStreetMap (OSM) XML 데이터를 간단히 읽어야 한다면, 여기가 바로 적합한 곳입니다. Aspose.GIS for .NET은 OSM XML 파일을 손쉽게 가져와 노드, 웨이, 릴레이션을 추출하고 이를 Shapefile, GeoJSON 또는 기타 GIS 형식으로 내보낼 수 있게 해줍니다. 이 튜토리얼에서는 환경 설정부터 피처 반복까지 전체 워크플로우를 단계별로 안내하므로, 바로 매핑이나 공간 분석 솔루션을 구축할 수 있습니다.
@@ -113,8 +109,6 @@ OSM 레이어의 전체 피처 수를 가져와 콘솔에 출력합니다. 이�
 **테스트 환경:** Aspose.GIS 24.5 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.Gis;
 using Aspose.GIS.Examples.CSharp;
@@ -155,7 +149,3 @@ foreach (Feature feature in layer)
 - [Aspose.GIS for .NET으로 Shapefile을 GeoJSON으로 변환하는 방법 – 포괄적인 튜토리얼](/gis/net/)
 - [Aspose.GIS로 GeoJSON을 TopoJSON으로 변환하는 방법](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [C#에서 Shapefile 읽기 – Aspose.GIS를 사용한 속성별 피처 필터링](/gis/net/layer-management/filter-features-by-attribute/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

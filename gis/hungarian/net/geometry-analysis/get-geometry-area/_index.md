@@ -59,10 +59,6 @@ url: /hu/net/geometry-analysis/get-geometry-area/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számítsuk ki a geometria területét .net-ben az Aspose.GIS segítségével
 
 ## Bevezetés
@@ -175,8 +171,6 @@ Töltsd be a geometriát, hívd meg a `GetArea()`‑t, és olvasd ki a visszaado
 **Tesztelve:** Aspose.GIS 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 Console.WriteLine("{0:F}", triangle.GetArea());     // 4.50
 Console.WriteLine("{0:F}", square.GetArea());       // 4.00
@@ -188,10 +182,3 @@ Console.WriteLine("{0:F}", multiPolygon.GetArea()); // 8.50
 - [Hogyan számítsuk ki a geometriai hosszúságot .NET-ben az Aspose.GIS segítségével](/gis/net/geometry-analysis/get-geometry-length/)
 - [Hogyan számítsuk ki egy geometria középpontját az Aspose.GIS for .NET segítségével](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Hogyan hozzunk létre polygon geometriát az Aspose.GIS for .NET segítségével](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

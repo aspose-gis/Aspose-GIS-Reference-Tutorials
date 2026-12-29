@@ -64,10 +64,6 @@ url: /ru/net/geo-data-conversion/convert-geojson-to-topojson/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать GeoJSON в TopoJSON с помощью Aspose.GIS
 
 ## Введение
@@ -168,15 +164,8 @@ Converting GeoJSON to TopoJSON is a fundamental step in modern **geojson to topo
 **Тестировано с:** Aspose.GIS for .NET 24.12  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Разблокировка функций TopoJSON с помощью Aspose.GIS для .NET](/gis/net/layer-management/access-features-in-topojson/)
 - [Конвертация TopoJSON в GeoJSON](/gis/net/geo-data-conversion/convert-topojson-to-geojson/)
 - [Как конвертировать GeoJSON в TopoJSON с группировкой с помощью Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

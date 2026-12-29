@@ -67,10 +67,6 @@ url: /cs/net/layer-data-operations/read-features-from-mapinfo-interchange/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst soubory MapInfo MIF v .NET s Aspose.GIS
 
 ## Úvod
@@ -160,18 +156,11 @@ A: Navštivte [Aspose.GIS fórum](https://forum.aspose.com/c/gis/33) pro komunit
 **Testováno s:** Aspose.GIS 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak spočítat prvky v souborech MapInfo Tab pomocí Aspose.GIS](/gis/net/layer-data-operations/read-features-from-mapinfo-tab/)
 - [Čtení prvků z GML v Aspose.GIS](/gis/net/layer-data-operations/read-features-from-gml/)
 - [Jak číst GeoJSON ze streamu s Aspose.GIS pro .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 using Aspose.Gis;

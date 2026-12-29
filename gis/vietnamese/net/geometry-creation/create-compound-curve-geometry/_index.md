@@ -82,10 +82,6 @@ url: /vi/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình học đường cong với Aspose.GIS
 
 ## Giới thiệu
@@ -228,11 +224,3 @@ A: Truy cập [diễn đàn Aspose.GIS](https://forum.aspose.com/c/gis/33) để
 - [Tạo Lớp Vector & Circular String trong Aspose.GIS cho .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Tạo lớp vector và polygon cong với Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Chuyển đổi WKT sang Geometry: MultiCurve với Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

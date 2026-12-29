@@ -95,10 +95,6 @@ url: /id/net/geometry-creation/create-curve-polygon-geometry/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat lapisan vektor dan poligon melengkung dengan Aspose.GIS
 
 ## Pendahuluan
@@ -274,11 +270,3 @@ Anda kini telah mempelajari cara **create vector layer** dan **create curve poly
 - [Buat Lapisan Vektor & Circular String di Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Cara Membuat Lapisan Vektor dengan SRS menggunakan Aspose.GIS untuk .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Buat Poligon dengan Geometri Lubang menggunakan Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

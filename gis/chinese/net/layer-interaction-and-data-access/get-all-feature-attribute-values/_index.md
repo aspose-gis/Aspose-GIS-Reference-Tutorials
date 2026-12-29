@@ -34,10 +34,6 @@ url: /zh/net/layer-interaction-and-data-access/get-all-feature-attribute-values/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取所有要素属性值
 
 ## 介绍
@@ -168,9 +164,3 @@ A: 请访问 Aspose GIS [支持论坛](https://forum.aspose.com/c/gis/33) 获取
 - [获取图层属性 – 使用 Aspose.GIS for .NET 检索图层属性信息](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [如何使用 Aspose.GIS for .NET 获取属性值（默认）](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [读取 Shapefile C# – 使用 Aspose.GIS 按属性过滤要素](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

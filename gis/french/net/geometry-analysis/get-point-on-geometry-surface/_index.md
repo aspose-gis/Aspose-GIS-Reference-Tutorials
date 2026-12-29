@@ -65,10 +65,6 @@ url: /fr/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vérifier un point à l'intérieur d'un polygone et obtenir un point sur la surface
 
 ## Introduction
@@ -188,15 +184,8 @@ Dans ce tutoriel, nous avons appris comment **vérifier un point à l'intérieur
 **Testé avec:** Aspose.GIS 24.11 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment créer une géométrie de polygone avec Aspose.GIS pour .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [point à l'intérieur du polygone c# – Vérifier que la géométrie en contient une autre](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [Comment calculer le centroïde d'une géométrie avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

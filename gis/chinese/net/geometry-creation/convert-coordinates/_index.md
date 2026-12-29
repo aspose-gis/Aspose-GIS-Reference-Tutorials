@@ -64,10 +64,6 @@ url: /zh/net/geometry-creation/convert-coordinates/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS 将十进制度转换为 DMS
 
 ## 介绍
@@ -182,10 +178,3 @@ Console.WriteLine(geoRef);
 - [如何使用 Aspose.GIS for .NET 创建点几何并获取几何类型](/gis/net/geometry-analysis/get-geometry-type/)
 - [如何转换 GeoJSON – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [使用 Aspose.GIS 在 .NET 中创建 MultiPoint 几何](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

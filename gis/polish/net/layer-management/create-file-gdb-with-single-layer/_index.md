@@ -54,10 +54,6 @@ url: /pl/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz warstwę wektorową w pliku GDB
 
 ## Wprowadzenie
@@ -178,9 +174,3 @@ Tak, możesz uzyskać [tymczasową licencję](https://purchase.aspose.com/tempor
 - [Utwórz zestaw danych File Geodatabase .NET przy użyciu Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Utwórz warstwę wektorową i ustaw system odniesienia przestrzennego warstwy](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Jak usunąć warstwę z zestawu danych File GDB przy użyciu Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

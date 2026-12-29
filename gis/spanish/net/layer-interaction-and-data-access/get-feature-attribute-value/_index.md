@@ -56,10 +56,6 @@ url: /es/net/layer-interaction-and-data-access/get-feature-attribute-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener el valor del atributo de la característica usando conversión de tipo dinámica
 
 ## Introducción
@@ -192,15 +188,8 @@ R: Sí, Aspose.GIS para .NET soporta completamente .NET Core, .NET 5 y version
 **Probado con:** Aspose.GIS para .NET (última versión)  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo obtener el valor del atributo (predeterminado) con Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Obtener atributos de capa – Recuperar información de atributos de capa con Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Leer shapefile C# – Obtener todos los valores de atributos de características](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

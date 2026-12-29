@@ -37,10 +37,6 @@ url: /ko/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET을 사용하여 SVG 지도 생성 및 도시 추가 방법
 
 ## 소개
@@ -151,15 +147,8 @@ A: 네, 포괄적인 가이드와 샘플 프로젝트는 [문서](https://refere
 **테스트 환경:** Aspose.GIS 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.GIS for .NET를 사용하여 벡터 레이어 생성 및 선형화 허용오차 설정](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Aspose.GIS for .NET로 스트림에서 GeoJSON 읽는 방법](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [벡터 레이어 생성 및 레이어 공간 참조 시스템 설정](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

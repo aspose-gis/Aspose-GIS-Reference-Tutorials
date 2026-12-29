@@ -32,10 +32,6 @@ url: /hu/net/layer-management/access-features-in-topojson/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TopoJSON funkciók feloldása az Aspose.GIS for .NET segítségével
 
 ## Bevezetés
@@ -136,15 +132,8 @@ Gratulálunk! Sikeresen hozzáfért a TopoJSON funkciókhoz .NET-ben az Aspose.G
 **Tested With:** Aspose.GIS 23.10 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan konvertáljunk GeoJSON-t TopoJSON-re az Aspose.GIS segítségével](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Réteg attribútumok lekérése – Réteg attribútum információk megszerzése az Aspose.GIS for .NET segítségével](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Hogyan vágjunk le réteg funkciókat az Aspose.GIS for .NET segítségével](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

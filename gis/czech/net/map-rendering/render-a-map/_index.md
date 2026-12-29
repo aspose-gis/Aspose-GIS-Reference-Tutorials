@@ -37,10 +37,6 @@ url: /cs/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vygenerovat SVG mapu a přidat města pomocí Aspose.GIS pro .NET
 
 ## Úvod
@@ -150,14 +146,8 @@ A: Ano, podívejte se do [dokumentace](https://reference.aspose.com/gis/net/) pr
 **Testováno s:** Aspose.GIS 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořit vektorovou vrstvu a nastavit toleranci linearizace pomocí Aspose.GIS pro .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Jak načíst GeoJSON ze streamu s Aspose.GIS pro .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Vytvořit vektorovou vrstvu a nastavit prostorový referenční systém vrstvy](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

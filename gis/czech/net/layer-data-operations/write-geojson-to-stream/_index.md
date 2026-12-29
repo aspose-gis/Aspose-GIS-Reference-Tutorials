@@ -46,10 +46,6 @@ url: /cs/net/layer-data-operations/write-geojson-to-stream/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte geojson ze souřadnic a zapište jej do proudu
 
 ## Úvod
@@ -196,10 +192,3 @@ A: Knihovna může streamovat soubory přesahující 2 GB; využití paměti z
 - [Jak číst GeoJSON ze streamu s Aspose.GIS pro .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Jak převést GeoJSON na TopoJSON s Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Jak převést Shapefile na GeoJSON pomocí Aspose.GIS pro .NET](/gis/net/layer-management/extract-features-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

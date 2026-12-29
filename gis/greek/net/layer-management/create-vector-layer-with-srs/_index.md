@@ -40,10 +40,6 @@ url: /el/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε διανυσματικό στρώμα με SRS χρησιμοποιώντας το Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -206,11 +202,3 @@ A: Η βιβλιοθήκη δοκιμάζεται με .NET Framework 4.5+, .NET
 - [Δημιουργία Διανυσματικού Στρώματος και Ορισμός Συστήματος Χωρικής Αναφοράς Στρώματος](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Δημιουργία Διανυσματικού Στρώματος σε File GDB – Σεμινάριο Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Πώς να Τροποποιήσετε Στρώμα – Επικοινωνία Στρωμάτων Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

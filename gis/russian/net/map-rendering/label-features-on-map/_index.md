@@ -47,10 +47,6 @@ url: /ru/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание карты с метками в C# с помощью Aspose.GIS для .NET
 
 ## Введение
@@ -173,8 +169,6 @@ A: Yes. `PointLabelPlacement` lets you control anchor points, offsets, rotation,
 **Q: Can I automate label generation in a batch process?**  
 A: Certainly. Wrap the map rendering code in a loop or background service to process multiple layers or files without manual intervention.
 
-{{< blocks/products/products-backtop-button >}}
-
 **Последнее обновление:** 2026-07-14  
 **Тестировано с:** Aspose.GIS 24.11 for .NET  
 **Автор:** Aspose
@@ -184,11 +178,6 @@ A: Certainly. Wrap the map rendering code in a loop or background service to pro
 - [Как добавить города на карту с помощью Aspose.GIS для .NET](/gis/net/map-rendering/render-a-map/)
 - [Создание векторного слоя в File GDB – руководство Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Как обрезать объекты слоя с помощью Aspose.GIS для .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

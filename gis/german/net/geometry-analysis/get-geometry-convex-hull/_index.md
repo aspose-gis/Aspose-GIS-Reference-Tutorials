@@ -73,10 +73,6 @@ url: /de/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die konvexe Hülle mit Aspose.GIS für .NET berechnet
 
 ## Einführung
@@ -210,9 +206,3 @@ In diesem Tutorial haben Sie **wie man die konvexe Hülle** für eine Geometrie 
 - [Wie man Fläche mit Aspose.GIS für .NET berechnet](/gis/net/geometry-analysis/get-geometry-area/)
 - [Wie man den Schwerpunkt einer Geometrie mit Aspose.GIS für .NET berechnet](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Wie man Geometrie mit Aspose.GIS für .NET puffert](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -76,10 +76,6 @@ url: /ar/net/geometry-analysis/calculate-distance-between-geometries/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حساب المسافة بين الأشكال الهندسية باستخدام Aspose.GIS
 
 ## مقدمة
@@ -226,11 +222,3 @@ Console.WriteLine(distance.ToString("F")); // 0.63
 - [كيفية حساب طول الشكل الهندسي .NET باستخدام Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [كيفية حساب المساحة باستخدام Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [كيفية إجراء تحليل التداخل المكاني للأشكال الهندسية باستخدام Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

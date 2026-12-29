@@ -64,10 +64,6 @@ url: /hu/net/geo-data-conversion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GeoJSON to Shapefile átalakítás Aspose.GIS for .NET
 
 ## Bevezetés
@@ -198,10 +194,3 @@ Duplikált link a teljesség kedvéért.
 - [Shapefile konvertálása Geojson-re](/gis/net/geo-data-conversion/convert-shapefile-to-geojson/)
 - [Hogyan hozzunk létre Shapefile-t az Aspose.GIS for .NET használatával](/gis/net/layer-management/create-new-shapefile/)
 - [Hogyan olvassunk GeoJSON-t streamből az Aspose.GIS for .NET használatával](/gis/net/layer-data-operations/read-geojson-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

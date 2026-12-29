@@ -72,10 +72,6 @@ url: /it/net/geometry-creation/create-multipoint-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea geometria MultiPoint .NET con Aspose.GIS
 
 ## Introduzione
@@ -195,11 +191,3 @@ Ora hai imparato come **create multipoint geometry .net** usando Aspose.GIS. Seg
 - [Impara a creare la geometria LineString con Aspose.GIS per .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Crea geometria MultiLineString usando Aspose.GIS per .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Impara a creare la geometria MultiPolygon con Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

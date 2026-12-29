@@ -36,10 +36,6 @@ url: /vi/net/layer-management/add-layer-to-file-gdb-dataset/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách thêm lớp – tham chiếu không gian wgs84 với Aspose.GIS
 
 ## Giới thiệu
@@ -155,8 +151,6 @@ A: Khám phá tài liệu toàn diện [tại đây](https://reference.aspose.co
 **Kiểm tra với:** Aspose.GIS cho .NET (phiên bản ổn định mới nhất)  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (var layer = dataset.OpenLayer("data"))
 {
@@ -170,8 +164,3 @@ using (var layer = dataset.OpenLayer("data"))
 - [Tạo Dataset File Geodatabase .NET với Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Tạo Lớp Vector trong File GDB – Hướng dẫn Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Tạo Dataset File GDB và Đặt Khoảng dung sai cho Lớp](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

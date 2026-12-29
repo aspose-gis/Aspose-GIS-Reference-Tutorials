@@ -77,10 +77,6 @@ url: /hu/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk geojson-t topojson-ra csoportosítással az Aspose.GIS használatával
 
 ## Bevezetés
@@ -218,10 +214,3 @@ Most már rendelkezik egy teljes, termelés‑kész recepttel a **geojson‑ból
 - [Hogyan konvertáljunk GeoJSON‑t TopoJSON‑ra az Aspose.GIS segítségével](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Hogyan konvertáljunk GeoJSON‑t TopoJSON‑ra konkrét objektumnévvel](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-specific-object-name/)
 - [TopoJSON funkciók feloldása az Aspose.GIS for .NET segítségével](/gis/net/layer-management/access-features-in-topojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

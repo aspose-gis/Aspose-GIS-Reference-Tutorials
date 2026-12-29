@@ -35,10 +35,6 @@ url: /zh/net/layer-data-operations/read-features-from-mapinfo-tab/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS 统计 MapInfo Tab 文件中的要素
 
 ## 介绍
@@ -168,10 +164,3 @@ A: 您可以在 [Aspose.GIS 论坛](https://forum.aspose.com/c/gis/33) 上向社
 - [在 Aspose.GIS 中读取文件地理数据库的要素](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [在 Aspose.GIS 中读取 GML 要素](/gis/net/layer-data-operations/read-features-from-gml/)
 - [获取图层属性 – 使用 Aspose.GIS for .NET 检索图层属性信息](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

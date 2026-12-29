@@ -68,10 +68,6 @@ url: /es/net/map-rendering/import-styled-layer-descriptor/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un mapa con estilo asp.net usando Aspose.GIS
 
 Si estás construyendo una aplicación web habilitada para GIS en ASP.NET, **create styled map asp.net** es un requisito común que te permite convertir datos geográficos sin procesar en un mapa visualmente atractivo. Aspose.GIS for .NET hace que este proceso sea sencillo: puedes importar un archivo Styled Layer Descriptor (SLD), aplicar sus reglas de estilo y renderizar el resultado en segundos. En los próximos minutos repasaremos todo lo que necesitas —desde configurar tu proyecto hasta renderizar un mapa PNG— para que puedas **create styled map asp.net** con confianza.
@@ -196,8 +192,3 @@ A: Únete a la comunidad Aspose.GIS en el [foro](https://forum.aspose.com/c/gis/
 - [Cómo agregar ciudades al mapa con Aspose.GIS para .NET](/gis/net/map-rendering/render-a-map/)
 - [Etiquetar características del mapa con Aspose.GIS para .NET](/gis/net/map-rendering/label-features-on-map/)
 - [Crear capa vectorial en File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

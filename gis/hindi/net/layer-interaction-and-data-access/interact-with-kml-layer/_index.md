@@ -36,10 +36,6 @@ url: /hi/net/layer-interaction-and-data-access/interact-with-kml-layer/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.GIS के साथ KML लेयर कैसे बनाएं
 
 ## परिचय
@@ -167,10 +163,3 @@ layer.Add(feature2);
 - [लेयर को संशोधित कैसे करें – Aspose.GIS .NET लेयर इंटरैक्शन](/gis/net/layer-interaction-and-data-access/)
 - [लेयर एट्रिब्यूट प्राप्त करें – Aspose.GIS for .NET के साथ लेयर एट्रिब्यूट जानकारी प्राप्त करें](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [लेयर फीचर को क्रॉप कैसे करें – Aspose.GIS for .NET](/gis/net/layer-management/crop-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

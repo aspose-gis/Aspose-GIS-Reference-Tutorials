@@ -33,10 +33,6 @@ url: /zh-hant/net/layer-management/convert-geojson-layer-to-file-gdb/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 將 GeoJSON 轉換為 GDB
 
 ## 介紹
@@ -167,11 +163,3 @@ using (var geoJsonLayer = VectorLayer.Open(geoJsonPath, Drivers.GeoJson))
 - [使用 Aspose.GIS 建立檔案地理資料庫 .NET 資料集](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [在 Aspose.GIS 中從檔案地理資料庫讀取要素](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [在 File GDB 中建立向量圖層 – Aspose.GIS .NET 教學](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

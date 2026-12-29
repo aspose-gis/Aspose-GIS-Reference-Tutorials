@@ -37,10 +37,6 @@ url: /fr/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment supprimer une couche d'un jeu de données File GDB
 
 ## Introduction
@@ -157,15 +153,8 @@ R : Explorez la documentation Aspose.GIS pour des jeux de données d'exemple e
 **Testé avec :** Aspose.GIS for .NET 24.11 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Créer un jeu de données File Geodatabase .NET avec Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [référence spatiale wgs84 – Ajouter une couche au GDB avec Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Comment modifier une couche – Interaction de couches Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

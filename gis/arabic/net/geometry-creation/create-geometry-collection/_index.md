@@ -68,10 +68,6 @@ url: /ar/net/geometry-creation/create-geometry-collection/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مجموعة هندسية .NET باستخدام Aspose.GIS
 
 ## مقدمة
@@ -233,9 +229,3 @@ geometryCollection.Add(line);
 - [تعلم كيفية إنشاء هندسة MultiPolygon باستخدام Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [إنشاء هندسة MultiLineString باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [إنشاء هندسة MultiPoint .NET باستخدام Aspose.GIS](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

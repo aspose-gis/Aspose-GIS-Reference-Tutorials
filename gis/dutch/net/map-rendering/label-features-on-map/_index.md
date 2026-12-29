@@ -48,10 +48,6 @@ url: /nl/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een gelabelde kaart in C# met Aspose.GIS voor .NET
 
 ## Inleiding
@@ -174,8 +170,6 @@ A: Ja. `PointLabelPlacement` stelt je in staat ankerpunten, offsets, rotatie en 
 **Q: Kan ik labelgeneratie automatiseren in een batch‑proces?**  
 A: Zeker. Plaats de kaart‑rendercode in een lus of achtergrondservice om meerdere lagen of bestanden te verwerken zonder handmatige tussenkomst.
 
-{{< blocks/products/products-backtop-button >}}
-
 **Laatst bijgewerkt:** 2026-07-14  
 **Getest met:** Aspose.GIS 24.11 for .NET  
 **Auteur:** Aspose
@@ -185,11 +179,6 @@ A: Zeker. Plaats de kaart‑rendercode in een lus of achtergrondservice om meerd
 - [Hoe steden toevoegen aan kaart met Aspose.GIS voor .NET](/gis/net/map-rendering/render-a-map/)
 - [Vectorlaag maken in File GDB – Aspose.GIS .NET tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Hoe laagfeatures bijsnijden met Aspose.GIS voor .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

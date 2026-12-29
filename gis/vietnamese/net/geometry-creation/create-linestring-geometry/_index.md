@@ -40,10 +40,6 @@ url: /vi/net/geometry-creation/create-linestring-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình học linestring với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -141,11 +137,3 @@ Tạo và thao tác với một `LineString` trong .NET rất đơn giản với
 - [Cách thêm điểm và lặp lại qua hình học trong .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [Sử dụng Aspose.GIS cho .NET để tạo vùng đệm cho hình học](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [Tạo hình học MultiLineString bằng Aspose.GIS cho .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

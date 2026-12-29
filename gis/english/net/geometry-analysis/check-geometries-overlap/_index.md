@@ -35,10 +35,6 @@ schemas:
     answer: Yes—Aspose.GIS integrates smoothly with most .NET GIS stacks.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spatial Overlap Analysis of Geometries with Aspose.GIS
 
 ## Introduction
@@ -150,10 +146,3 @@ A5: For any assistance or queries, visit the Aspose.GIS forum [Aspose.GIS forum]
 **Last Updated:** 2026-06-05  
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

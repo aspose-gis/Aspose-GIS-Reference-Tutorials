@@ -39,10 +39,6 @@ url: /ru/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать файловую геобазу – указать имена полей Object ID и Geometry
 
 ## Введение
@@ -154,11 +150,3 @@ A: Посетите форум Aspose.GIS [здесь](https://forum.aspose.com/
 - [Создать векторный слой в File GDB – руководство Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Как задать сетку для слоя File GDB в Aspose.GIS](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Чтение Object ID из слоя File GDB в Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /de/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vektorlayer erstellen und räumliches Referenzsystem des Layers festlegen
 
 ## Einführung
@@ -192,15 +188,8 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.Shapefile))
 **Getestet mit:** Aspose.GIS 24.11 für .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Vektorlayer erstellen und Linearisationstoleranz festlegen mit Aspose.GIS für .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Vektorlayer in File GDB erstellen – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Räumliche Referenz wgs84 – Layer zu GDB hinzufügen mit Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

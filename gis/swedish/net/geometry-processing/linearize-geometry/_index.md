@@ -75,10 +75,6 @@ url: /sv/net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera kurvor till linjer (lineariser geometri) med Aspose.GIS för .NET
 
 ## Introduktion
@@ -223,11 +219,3 @@ I den här handledningen har vi gått igenom **hur man konverterar kurvor till l
 - [Hur man skapar GeoJSON med tolerans Aspose.GIS för .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Konvertera polygon till linje med Aspose.GIS för .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [Lär dig hur man skapar LineString-geometri med Aspose.GIS för .NET](/gis/net/geometry-creation/create-linestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

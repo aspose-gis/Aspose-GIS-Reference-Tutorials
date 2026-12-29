@@ -55,10 +55,6 @@ url: /cs/net/geometry-processing/specify-wkb-variant-on-translation/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření geometrie Linestring a varianty WKB v Aspose.GIS pro .NET
 
 ## Úvod
@@ -160,15 +156,8 @@ A: Ano, stejné API funguje napříč .NET Framework, .NET Core a .NET 5/6 bez
 **Testováno s:** Aspose.GIS for .NET 23.9 (latest at time of writing)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Převod geometrie do formátu WKB pomocí Aspose.GIS pro .NET](/gis/net/geometry-processing/translate-geometry-to-wkb/)
 - [Určení varianty WKT při převodu pomocí Aspose.GIS](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
 - [Vytvoření geometrie MultiLineString pomocí Aspose.GIS pro .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

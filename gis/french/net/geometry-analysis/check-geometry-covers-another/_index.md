@@ -82,10 +82,6 @@ url: /fr/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vérifier que la géométrie couvre une autre
 
 ## Introduction
@@ -209,15 +205,8 @@ En suivant les étapes ci‑dessus, vous savez maintenant comment **créer lines
 **Tested With:** Aspose.GIS for .NET (latest release)  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Apprendre à créer une géométrie LineString avec Aspose.GIS pour .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Comment ajouter un point à LineString et convertir la géométrie en format éditable avec Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [point inside polygon c# – Vérifier que la géométrie contient une autre](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

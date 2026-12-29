@@ -64,10 +64,6 @@ url: /pl/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wielokąt z punktów w C# i wykryj przecięcie
 
 ## Wprowadzenie
@@ -199,11 +195,3 @@ Masz teraz kompletny, gotowy do produkcji przykład, który pokazuje, jak **utwo
 - [Jak utworzyć geometrię wielokąta przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Jak wykonać analizę nakładania się geometrii przestrzennych przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Utwórz wielokąt z otworem przy użyciu Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

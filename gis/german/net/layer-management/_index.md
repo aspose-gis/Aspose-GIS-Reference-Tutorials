@@ -41,10 +41,6 @@ url: /de/net/layer-management/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man File GDB erstellt und Ebenen mit Aspose.GIS für .NET verwaltet
 
 ## Einleitung
@@ -206,10 +202,3 @@ A: Rufen Sie `dataset.GetLayers()` auf und inspizieren Sie die zurückgegebene S
 - [File Geodatabase .NET‑Datensatz mit Aspose.GIS erstellen](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – Ebene zu GDB hinzufügen mit Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Wie lösche ich eine Ebene aus einem File GDB‑Datensatz mit Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

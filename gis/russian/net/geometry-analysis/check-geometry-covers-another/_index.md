@@ -81,10 +81,6 @@ url: /ru/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверьте, покрывает ли геометрия другую
 
 ## Введение
@@ -208,15 +204,8 @@ Console.WriteLine(point.CoveredBy(line)); // True
 **Тестировано с:** Aspose.GIS for .NET (latest release)  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Узнайте, как создать геометрию LineString с помощью Aspose.GIS для .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Как добавить точку в LineString и преобразовать геометрию в редактируемый формат с Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [point inside polygon c# – Проверка, содержит ли геометрия другую](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

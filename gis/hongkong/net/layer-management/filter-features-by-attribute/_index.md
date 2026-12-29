@@ -41,10 +41,6 @@ url: /zh-hant/net/layer-management/filter-features-by-attribute/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取 shapefile c# – 使用 Aspose.GIS 篩選屬性
 
 ## 簡介
@@ -148,11 +144,3 @@ Aspose.GIS 支援超過 30 種 GIS 格式——包括 Shapefile、GeoJSON、KML 
 - [學習使用 Aspose.GIS for .NET 取得與更新圖層屬性](/gis/net/layer-interaction-and-data-access/)
 - [使用 Aspose.GIS for .NET 從 Shapefile 取得所有要素屬性值（C#）](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [建立新 Shapefile 並修改圖層要素 – Aspose.GIS](/gis/net/layer-interaction-and-data-access/modify-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

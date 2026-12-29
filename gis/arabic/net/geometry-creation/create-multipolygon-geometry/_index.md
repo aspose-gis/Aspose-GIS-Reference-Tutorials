@@ -52,10 +52,6 @@ url: /ar/net/geometry-creation/create-multipolygon-geometry/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء هندسة MultiPolygon باستخدام Aspose.GIS
 
 ## مقدمة
@@ -163,11 +159,3 @@ multiPolygon.Add(secondPolygon);
 - [كيفية إنشاء هندسة مضلع باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [استخدام Aspose.GIS لـ .NET لإنشاء Buffer Geometry](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [كيفية إنشاء ملف Shapefile باستخدام Aspose.GIS لـ .NET](/gis/net/layer-management/create-new-shapefile/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

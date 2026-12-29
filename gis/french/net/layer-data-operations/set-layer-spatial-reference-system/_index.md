@@ -66,10 +66,6 @@ url: /fr/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une couche vectorielle et définir le système de référence spatiale de la couche
 
 ## Introduction
@@ -193,15 +189,8 @@ R : Aspose.GIS fonctionne avec .NET Framework 4.6+, .NET Core 3.1+, .NET�
 **Testé avec :** Aspose.GIS 24.11 pour .NET  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Créer une couche vectorielle et définir la tolérance de linéarisation avec Aspose.GIS pour .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Créer une couche vectorielle dans File GDB – Tutoriel Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [référence spatiale wgs84 – Ajouter une couche à GDB avec Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

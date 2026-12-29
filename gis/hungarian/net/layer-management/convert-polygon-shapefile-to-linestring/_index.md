@@ -59,10 +59,6 @@ url: /hu/net/layer-management/convert-polygon-shapefile-to-linestring/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shapefile olvasása C#‑ban – Polygon Shapefile konvertálása Linestringgé
 
 ## Bevezetés
@@ -181,15 +177,8 @@ A: Látogasd meg az [Aspose.GIS fórumot](https://forum.aspose.com/c/gis/33) a k
 **Tesztelve:** Aspose.GIS for .NET (latest release)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó tutorialok
 
 - [Hogyan konvertáljunk Shapefile-t GeoJSON-re az Aspose.GIS for .NET használatával](/gis/net/layer-management/extract-features-to-geojson/)
 - [Hogyan olvassunk GeoJSON-t streamből az Aspose.GIS for .NET használatával](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Hogyan hozzunk létre Polygon geometriát az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

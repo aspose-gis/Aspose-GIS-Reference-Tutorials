@@ -64,10 +64,6 @@ url: /zh/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建矢量图层并设置图层空间参考系统
 
 ## 介绍
@@ -191,15 +187,8 @@ A: Aspose.GIS 支持 .NET Framework 4.6 及以上、.NET Core 3.1 及以上、�
 **已测试：** Aspose.GIS 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.GIS for .NET 创建矢量图层并设置线性化容差](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [在 File GDB 中创建矢量图层 – Aspose.GIS .NET 教程](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [空间参考 wgs84 – 使用 Aspose.GIS 将图层添加到 GDB](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

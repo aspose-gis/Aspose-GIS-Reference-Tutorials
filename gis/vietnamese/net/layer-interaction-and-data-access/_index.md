@@ -38,10 +38,6 @@ url: /vi/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sửa đổi lớp – Aspose.GIS .NET Layer Interaction
 
 ## Giới thiệu
@@ -158,10 +154,3 @@ A: Không – một giấy phép Aspose.GIS duy nhất bao phủ tất cả các
 - [Cách lấy giá trị thuộc tính (Mặc định) với Aspose.GIS cho .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Đọc Shapefile C# – Lọc đối tượng theo thuộc tính với Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Cách sửa đổi lớp – Aspose.GIS .NET Layer Interaction](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

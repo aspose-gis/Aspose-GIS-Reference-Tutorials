@@ -76,10 +76,6 @@ url: /ja/net/geometry-analysis/get-geometry-type/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET でジオメトリタイプを取得する方法
 
 ## はじめに  
@@ -193,15 +189,8 @@ using System.Text;
 using System.Threading.Tasks;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.GIS for .NET で LineString ジオメトリを作成する方法を学ぶ](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS for .NET を使用した C# でポリゴンジオメトリを作成し、交差を確認する](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET でジオメトリの重心を計算する方法](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

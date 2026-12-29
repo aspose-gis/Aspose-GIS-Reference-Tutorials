@@ -64,10 +64,6 @@ url: /id/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat poligon dari titik-titik di C# dan deteksi interseksi
 
 ## Pendahuluan
@@ -199,11 +195,3 @@ Anda sekarang memiliki contoh lengkap yang siap produksi yang menunjukkan cara *
 - [Cara Membuat Geometri Poligon dengan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Cara Melakukan Analisis Overlap Spasial Geometri dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Membuat Poligon dengan Geometri Lubang menggunakan Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

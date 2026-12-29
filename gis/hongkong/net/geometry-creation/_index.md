@@ -74,10 +74,6 @@ url: /zh-hant/net/geometry-creation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換幾何為 WKT：MultiLineString 與 Aspose.GIS
 
 ## 介紹
@@ -342,8 +338,3 @@ A: 請參閱 Aspose.GIS 文件中的 “Performance Tuning” 章節，以及 �
 **最後更新：** 2026-08-13  
 **測試環境：** Aspose.GIS 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

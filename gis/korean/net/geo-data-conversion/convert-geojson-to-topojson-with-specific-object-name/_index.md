@@ -102,10 +102,6 @@ url: /ko/net/geo-data-conversion/convert-geojson-to-topojson-with-specific-objec
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 특정 객체 이름으로 GeoJSON을 TopoJSON으로 변환하는 방법
 
 ## 소개
@@ -223,10 +219,3 @@ VectorLayer.Convert(sampleGeoJsonPath, Drivers.GeoJson, outputFilePath, Drivers.
 - [Aspose.GIS를 사용하여 GeoJSON을 TopoJSON으로 변환하는 방법](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Aspose.GIS를 사용한 그룹화와 함께 GeoJSON을 TopoJSON으로 변환하는 방법](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
 - [TopoJSON을 GeoJSON으로 변환](/gis/net/geo-data-conversion/convert-topojson-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

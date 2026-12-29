@@ -72,10 +72,6 @@ url: /cs/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření vnitřního prstence polygonu s otvorem pomocí Aspose.GIS
 
 ## Úvod
@@ -200,11 +196,3 @@ Dočasnou licenci pro Aspose.GIS můžete získat ze **stránky dočasné licenc
 - [Jak vytvořit geometrii polygonu pomocí Aspose.GIS pro .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Naučte se vytvořit geometrii MultiPolygon pomocí Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Převést polygon na čáru pomocí Aspose.GIS pro .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

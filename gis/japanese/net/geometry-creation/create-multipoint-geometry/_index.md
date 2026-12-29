@@ -70,10 +70,6 @@ url: /ja/net/geometry-creation/create-multipoint-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS を使用した .NET のマルチポイントジオメトリの作成
 
 ## はじめに
@@ -192,11 +188,3 @@ A: はい、評価や短期利用向けに一時ライセンスが利用可能�
 - [Aspose.GIS for .NET を使用した LineString ジオメトリの作成方法を学ぶ](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS for .NET を使用した MultiLineString ジオメトリの作成](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Aspose.GIS を使用した MultiPolygon ジオメトリの作成方法を学ぶ](/gis/net/geometry-creation/create-multipolygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

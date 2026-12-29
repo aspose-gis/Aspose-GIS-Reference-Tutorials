@@ -77,10 +77,6 @@ url: /sv/net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera WKT till sammansatt kurvgeometri med Aspose.GIS för .NET
 
 ## Introduktion
@@ -206,11 +202,3 @@ A: Kontakta Aspose.GIS‑community‑forum eller konsultera de officiella suppor
 - [Skapa sammansatt kurvgeometri](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [Hur man räknar punkter från WKT med Aspose.GIS för .NET](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [Skapa MultiLineString‑geometri med Aspose.GIS för .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

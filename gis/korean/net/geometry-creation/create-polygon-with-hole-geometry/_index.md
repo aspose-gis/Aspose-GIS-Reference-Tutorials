@@ -72,10 +72,6 @@ url: /ko/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS를 사용하여 구멍이 있는 폴리곤 내부 링 만들기
 
 ## 소개
@@ -200,10 +196,3 @@ Aspose.GIS 임시 라이선스는 **Aspose.GIS 임시 라이선스 페이지**([
 - [Aspose.GIS for .NET을 사용하여 폴리곤 기하학 만들기](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS를 사용하여 MultiPolygon 기하학 만드는 방법 배우기](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Aspose.GIS for .NET을 사용하여 폴리곤을 라인으로 변환하기](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

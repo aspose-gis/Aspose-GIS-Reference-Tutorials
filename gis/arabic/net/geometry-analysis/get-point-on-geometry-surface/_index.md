@@ -64,10 +64,6 @@ url: /ar/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من وجود نقطة داخل مضلع والحصول على نقطة على السطح
 
 ## مقدمة
@@ -184,15 +180,8 @@ Console.WriteLine(polygon.SpatiallyContains(pointOnSurface)); // True
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء شكل مضلع باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [نقطة داخل مضلع C# – التحقق من احتواء الشكل الهندسي لآخر](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [كيفية حساب مركز الشكل الهندسي باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

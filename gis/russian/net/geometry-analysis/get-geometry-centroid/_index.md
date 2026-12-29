@@ -74,10 +74,6 @@ url: /ru/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вычислить центр тяжести геометрии с помощью Aspose.GIS для .NET
 
 ## Введение
@@ -213,11 +209,3 @@ A: Да. После получения `IPoint` вы можете сериали
 - [Как создать точечную геометрию и получить тип геометрии с Aspose.GIS для .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [Как вычислить длину геометрии в .NET с Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Как создать полигональную геометрию с Aspose.GIS для .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

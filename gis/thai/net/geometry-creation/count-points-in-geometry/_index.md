@@ -65,10 +65,6 @@ url: /th/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีนับจุดยอดในรูปทรงเรขาคณิตด้วย Aspose.GIS สำหรับ .NET
 
 การนับจุดยอดเป็นการดำเนินการทั่วไปเมื่อคุณทำงานกับข้อมูลเชิงพื้นที่ ในบทแนะนำนี้คุณจะได้ค้นพบ **วิธีนับจุดยอด** ในอ็อบเจ็กต์รูปทรงเรขาคณิต, ดูวิธีปฏิบัติที่ **เพิ่มจุดลงในเส้น** และเรียนรู้ว่า Aspose.GIS .NET API ทำให้กระบวนการทั้งหมดเป็นเรื่องง่าย ไม่ว่าคุณจะกำลังตรวจสอบคุณภาพข้อมูลหรือเตรียมรูปทรงเรขาคณิตสำหรับการวิเคราะห์ต่อไป การเชี่ยวชาญรูปแบบนี้จะช่วยเร่งการพัฒนา GIS ของคุณ
@@ -178,11 +174,3 @@ Console.WriteLine(pointsCount);  // 2
 - [Learn How to Create LineString Geometry with Aspose.GIS for .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [How to Add Point to LineString and Convert Geometry to Editable Format with Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [How to Count Geometries in Geometry with Aspose.GIS](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

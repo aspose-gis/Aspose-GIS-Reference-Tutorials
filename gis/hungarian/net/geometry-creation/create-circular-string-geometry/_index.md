@@ -70,10 +70,6 @@ url: /hu/net/geometry-creation/create-circular-string-geometry/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre shapefile-t körkörös sztringgel az Aspose.GIS segítségével
 
 ## Bevezetés
@@ -225,11 +221,3 @@ Ezeknek a lépéseknek a követésével most már tudod, **hogyan hozhatsz létr
 - [Hogyan hozhatunk létre Shapefile-t az Aspose.GIS for .NET használatával](/gis/net/layer-management/create-new-shapefile/)
 - [Vektor réteg és görbe poligon létrehozása az Aspose.GIS-szel](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Hogyan hozhatunk létre vektor réteget SRS-szel az Aspose.GIS for .NET használatával](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

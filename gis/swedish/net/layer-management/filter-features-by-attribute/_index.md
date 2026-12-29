@@ -43,10 +43,6 @@ url: /sv/net/layer-management/filter-features-by-attribute/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs shapefile c# – filtrera attribut med Aspose.GIS
 
 ## Introduktion
@@ -150,10 +146,3 @@ Ja, du kan hitta fler handledningar och dokumentation på [Aspose.GIS reference]
 - [Lär dig att hämta och uppdatera lagerattribut med Aspose.GIS för .NET](/gis/net/layer-interaction-and-data-access/)
 - [Hämta alla funktionsattributvärden från en Shapefile i C# med Aspose.GIS för .NET](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [Skapa ny Shapefile och modifiera lagerfunktioner – Aspose.GIS](/gis/net/layer-interaction-and-data-access/modify-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

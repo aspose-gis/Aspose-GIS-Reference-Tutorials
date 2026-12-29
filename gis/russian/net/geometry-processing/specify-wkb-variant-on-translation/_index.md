@@ -55,10 +55,6 @@ url: /ru/net/geometry-processing/specify-wkb-variant-on-translation/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание геометрии Linestring и варианта WKB в Aspose.GIS для .NET
 
 ## Введение
@@ -160,15 +156,8 @@ File.WriteAllBytes(Path.Combine("Your Document Directory", "EWkbFile.ewkb"), wkb
 **Тестировано с:** Aspose.GIS for .NET 23.9 (latest at time of writing)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Перевод геометрии в формат WKB с помощью Aspose.GIS для .NET](/gis/net/geometry-processing/translate-geometry-to-wkb/)
 - [Указание варианта WKT при переводе с использованием Aspose.GIS](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
 - [Создание геометрии MultiLineString с помощью Aspose.GIS для .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

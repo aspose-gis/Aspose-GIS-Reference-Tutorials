@@ -73,10 +73,6 @@ url: /cs/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypočítat konvexní obálku pomocí Aspose.GIS pro .NET
 
 ## Úvod
@@ -208,9 +204,3 @@ V tomto tutoriálu jste se naučili **jak vypočítat konvexní obálku** pro ge
 - [Jak vypočítat plochu pomocí Aspose.GIS pro .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Jak vypočítat těžiště geometrie pomocí Aspose.GIS pro .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Jak vytvořit buffer geometrie pomocí Aspose.GIS pro .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

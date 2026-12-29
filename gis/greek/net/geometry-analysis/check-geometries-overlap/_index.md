@@ -38,10 +38,6 @@ url: /el/net/geometry-analysis/check-geometries-overlap/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάλυση Χωρικής Επικάλυψης Γεωμετριών με Aspose.GIS
 
 ## Εισαγωγή
@@ -142,18 +138,11 @@ A4: Μπορείτε να αποκτήσετε προσωρινές άδειες
 **Q5: Πού μπορώ να ζητήσω υποστήριξη για το Aspose.GIS για .NET;**  
 A5: Για οποιαδήποτε βοήθεια ή ερωτήματα, επισκεφθείτε το φόρουμ Aspose.GIS [εδώ](https://forum.aspose.com/c/gis/33).
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Ανάλυση GIS Overlay - Πώς να Εκτελέσετε Λειτουργίες Overlay με Aspose.GIS για .NET](/gis/net/geometry-analysis/find-geometry-overlays/)
 - [Δημιουργία Πολυγώνου C# και Έλεγχος Τομής με Aspose.GIS για .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Έλεγχος Δρομολόγησης Δικτύου: Γεωμετρίες που Αγγίζουν με Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

@@ -56,10 +56,6 @@ url: /hu/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetjük a geometriát az Aspose.GIS for .NET segítségével
 
 ## Bevezetés
@@ -195,15 +191,8 @@ Tanulja meg, hogyan dolgozhat hatékonyan geospaciális adatokkal az Aspose.GIS 
 **Tested With:** Aspose.GIS for .NET (latest stable release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Create Polygon Geometry C# and Check Intersection with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [How to Perform Spatial Overlap Analysis of Geometries with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [How to Calculate Area with Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-area/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

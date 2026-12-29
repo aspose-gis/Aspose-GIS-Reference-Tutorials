@@ -65,10 +65,6 @@ url: /ar/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء طبقة متجهة وتعيين نظام الإسناد المكاني للطبقة
 
 ## مقدمة
@@ -192,15 +188,8 @@ A: يعمل Aspose.GIS مع .NET Framework 4.6+، .NET Core 3.1+، .NET 5/6/7.
 **تم الاختبار مع:** Aspose.GIS 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء طبقة متجهة وتعيين تسامح التخطية باستخدام Aspose.GIS for .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [إنشاء طبقة متجهة في File GDB – درس Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [الإسناد المكاني wgs84 – إضافة طبقة إلى GDB باستخدام Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

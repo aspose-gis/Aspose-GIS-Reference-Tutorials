@@ -35,10 +35,6 @@ url: /zh-hant/net/layer-data-operations/read-features-from-mapinfo-tab/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS 計算 MapInfo Tab 檔案中的要素數量
 
 ## 介紹
@@ -170,11 +166,3 @@ A: 你可以在 [Aspose.GIS 論壇](https://forum.aspose.com/c/gis/33) 向社群
 - [從 Aspose.GIS 讀取檔案地理資料庫的要素](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [從 Aspose.GIS 讀取 GML 要素](/gis/net/layer-data-operations/read-features-from-gml/)
 - [取得圖層屬性 – 使用 Aspose.GIS for .NET 取得圖層屬性資訊](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

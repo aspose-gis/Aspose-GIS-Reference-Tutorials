@@ -48,10 +48,6 @@ url: /zh/net/geometry-processing/iterate-over-points-in-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中添加点并遍历几何体
 
 ## 介绍
@@ -158,16 +154,8 @@ A：通过 Aspose 论坛和工单系统提供专门的技术支持，确保您�
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.GIS for .NET 统计几何体中的点](/gis/net/geometry-creation/count-points-in-geometry/)
 - [如何向 LineString 添加点并将几何体转换为可编辑格式（使用 Aspose.GIS）](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [使用 Aspose.GIS for .NET 创建 MultiPoint 几何体](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

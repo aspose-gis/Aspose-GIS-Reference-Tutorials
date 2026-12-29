@@ -55,10 +55,6 @@ url: /net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to check geometry with Aspose.GIS for .NET
 
 ## Introduction
@@ -194,15 +190,8 @@ A: Absolutely. After performing geometry checks, you can export results to GeoJS
 **Tested With:** Aspose.GIS for .NET (latest stable release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Create Polygon Geometry C# and Check Intersection with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [How to Perform Spatial Overlap Analysis of Geometries with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [How to Calculate Area with Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-area/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

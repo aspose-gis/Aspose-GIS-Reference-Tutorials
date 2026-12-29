@@ -52,10 +52,6 @@ url: /vi/net/geometry-creation/create-multipolygon-geometry/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình học multipolygon với Aspose.GIS
 
 ## Giới thiệu
@@ -165,11 +161,3 @@ A: Có, bạn có thể mua Aspose.GIS từ trang web [trang mua Aspose.GIS](htt
 - [Cách tạo hình đa giác với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Sử dụng Aspose.GIS cho .NET để tạo vùng đệm cho hình học](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [Cách tạo Shapefile với Aspose.GIS cho .NET](/gis/net/layer-management/create-new-shapefile/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

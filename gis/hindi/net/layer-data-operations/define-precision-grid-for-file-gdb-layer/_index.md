@@ -76,10 +76,6 @@ url: /hi/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल GDB लेयर के लिए ग्रिड कैसे सेट करें Aspose.GIS में
 
 ## परिचय
@@ -235,11 +231,3 @@ A: हाँ, आप मुफ्त ट्रायल [website](https://releas
 - [Aspose.GIS for .NET के साथ GDB डेटासेट कैसे बनाएं](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Aspose.GIS का उपयोग करके WGS84 स्पैशियल रेफ़रेंस के साथ फ़ाइल GDB डेटासेट में लेयर कैसे जोड़ें](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [GDB डेटासेट बनाएं और लेयर के लिए टॉलरेंस कैसे सेट करें](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

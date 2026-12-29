@@ -40,10 +40,6 @@ url: /hi/net/layer-management/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल GDB कैसे बनाएं और Aspose.GIS for .NET के साथ लेयर्स प्रबंधित करें
 
 ## परिचय
@@ -216,10 +212,3 @@ A: `dataset.GetLayers()` कॉल करें और लौटाई गई �
 - [Aspose.GIS के साथ फ़ाइल जियोडेटाबेस .NET डेटासेट बनाएं](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [स्पैशियल रेफ़रेंस wgs84 – Aspose.GIS का उपयोग करके GDB में लेयर जोड़ें](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Aspose.GIS के साथ फ़ाइल GDB डेटासेट से लेयर कैसे हटाएँ](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

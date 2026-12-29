@@ -50,10 +50,6 @@ url: /it/net/geometry-creation/create-multilinestring-geometry/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea geometria multilinestring usando Aspose.GIS per .NET
 
 ## Introduzione
@@ -173,11 +169,3 @@ Sì, Aspose.GIS per .NET può essere utilizzato in una varietà di applicazioni,
 - [Scopri come creare geometria MultiPolygon con Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Come creare geometria Polygon con Aspose.GIS per .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Converti WKT in geometria: MultiCurve con Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

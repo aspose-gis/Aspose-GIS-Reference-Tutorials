@@ -67,10 +67,6 @@ url: /id/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghitung vertex dalam geometri dengan Aspose.GIS untuk .NET
 
 Menghitung vertex adalah operasi rutin ketika Anda bekerja dengan data spasial. Dalam tutorial ini Anda akan menemukan **cara menghitung vertex** dalam objek geometri, melihat cara praktis untuk **menambahkan titik ke sebuah garis**, dan mempelajari bagaimana Aspose.GIS .NET API membuat seluruh proses menjadi mudah. Baik Anda sedang memvalidasi kualitas data atau menyiapkan geometri untuk analisis lebih lanjut, menguasai pola ini akan mempercepat pengembangan GIS Anda.
@@ -180,10 +176,3 @@ A: Ya, Anda dapat memanfaatkan percobaan gratis dari [halaman rilis Aspose.GIS](
 - [Pelajari Cara Membuat Geometri LineString dengan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Cara Menambahkan Titik ke LineString dan Mengonversi Geometri ke Format yang Dapat Diedit dengan Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Cara Menghitung Geometri dalam Geometri dengan Aspose.GIS](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

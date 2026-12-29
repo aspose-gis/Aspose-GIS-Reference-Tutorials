@@ -67,10 +67,6 @@ url: /th/net/geometry-processing/iterate-over-geometries-in-collection/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างคอลเลกชันเรขาคณิตและวนซ้ำผ่านเรขาคณิต
 
 ในคู่มือเชิงปฏิบัตินี้ คุณจะได้เรียนรู้วิธี **create geometry collection** และวนซ้ำผ่านสมาชิกของมันโดยใช้ Aspose.GIS for .NET ไม่ว่าคุณจะกำลังสร้างบริการแผนที่, ทำการวิเคราะห์เชิงพื้นที่, หรือจำเป็นต้อง **process geospatial data** สำหรับแอปพลิเคชันที่รับรู้ตำแหน่ง รูปแบบที่แสดงในที่นี้ช่วยให้คุณจัดการรูปทรงที่หลากหลายได้อย่างเรียบร้อยและมีประสิทธิภาพ
@@ -210,10 +206,3 @@ A: ได้แน่นอน, คุณสามารถขยายฟัง
 - [สร้างเรขาคณิต MultiLineString ด้วย Aspose.GIS for .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [เรียนรู้วิธีสร้างเรขาคณิต MultiPolygon ด้วย Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [วิธีเพิ่มจุดและวนซ้ำผ่านเรขาคณิตใน .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

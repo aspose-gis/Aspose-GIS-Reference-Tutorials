@@ -64,10 +64,6 @@ url: /el/net/geometry-processing/limit-precision-reading-geometries/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε στρώση διανύσματος με Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -221,10 +217,3 @@ A: Το API υποστηρίζει μόνο τη ενσωματωμένη μέθ
 - [Πώς να περιορίσετε την ακρίβεια κατά τη γραφή γεωμετριών με Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Πώς να δημιουργήσετε στρώση διανύσματος με SRS χρησιμοποιώντας Aspose.GIS for .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Δημιουργία στρώσης διανύσματος σε File GDB – Μαθήματα Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

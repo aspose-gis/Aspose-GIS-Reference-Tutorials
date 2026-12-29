@@ -52,10 +52,6 @@ url: /th/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลดขนาดไฟล์เรขาคณิตโดยการปัดเศษค่า Z ใน .NET
 
 ## บทนำ
@@ -181,11 +177,3 @@ A: คุณสามารถรับการสนับสนุนโด�
 - [วิธีจำกัดความแม่นยำเมื่อเขียนเรขาคณิตด้วย Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [สร้างเลเยอร์เวกเตอร์, จำกัดความแม่นยำด้วย Aspose.GIS for .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [วิธีแปลงเรขาคณิตเป็น WKT ด้วย Aspose.GIS for .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ url: /tr/net/layer-interaction-and-data-access/interact-with-kml-layer/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile KML Katmanı Nasıl Oluşturulur - Aspose.GIS ile
 
 ## Giriş
@@ -167,10 +163,3 @@ Evet, geçici bir lisansı [buradan](https://purchase.aspose.com/temporary-licen
 - [Katmanı Nasıl Değiştiririz – Aspose.GIS .NET Katman Etkileşimi](/gis/net/layer-interaction-and-data-access/)
 - [Katman Özniteliklerini Al – Aspose.GIS for .NET ile Katman Öznitelik Bilgilerini Getir](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Katman Özelliklerini Kırp – Aspose.GIS for .NET ile](/gis/net/layer-management/crop-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

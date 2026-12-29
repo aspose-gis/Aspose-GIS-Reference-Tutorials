@@ -36,10 +36,6 @@ url: /id/net/layer-interaction-and-data-access/interact-with-kml-layer/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Lapisan KML di C# dengan Aspose.GIS
 
 ## Pendahuluan
@@ -167,11 +163,3 @@ Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.co
 - [Cara Memodifikasi Lapisan – Interaksi Lapisan Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
 - [Dapatkan Atribut Lapisan – Mengambil Informasi Atribut Lapisan dengan Aspose.GIS untuk .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Cara Memotong Fitur Lapisan dengan Aspose.GIS untuk .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

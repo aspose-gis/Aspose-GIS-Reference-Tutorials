@@ -64,10 +64,6 @@ url: /zh-hant/net/geometry-creation/convert-coordinates/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS 將十進位度轉換為度分秒 (DMS)
 
 ## 簡介
@@ -182,10 +178,3 @@ Console.WriteLine(geoRef);
 - [如何使用 Aspose.GIS for .NET 建立點幾何並取得幾何類型](/gis/net/geometry-analysis/get-geometry-type/)
 - [如何轉換 GeoJSON – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [使用 Aspose.GIS 建立 MultiPoint 幾何（.NET）](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

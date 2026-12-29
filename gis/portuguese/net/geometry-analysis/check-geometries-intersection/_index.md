@@ -64,10 +64,6 @@ url: /pt/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar polígono a partir de pontos em C# e detectar interseção
 
 ## Introdução
@@ -199,11 +195,3 @@ Agora você tem um exemplo completo e pronto para produção que mostra como **c
 - [Como criar geometria de polígono com Aspose.GIS para .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Como realizar análise de sobreposição espacial de geometrias com Aspose.GIS para .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Criar polígono com geometria de furo usando Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

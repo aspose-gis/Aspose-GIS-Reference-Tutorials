@@ -71,10 +71,6 @@ url: /el/net/layer-data-operations/read-object-id-from-file-gdb-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε το ObjectID από στρώση File GDB χρησιμοποιώντας το Aspose.GIS
 
 ## Εισαγωγή
@@ -207,11 +203,3 @@ A: Ναι, το Aspose.GIS για .NET είναι δια-πλατφόρμα κα
 - [Δημιουργία Διανυσματικού Στρώματος σε File GDB – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Μάθετε να Ανακτάτε και να Ενημερώνετε Χαρακτηριστικά Στρώματος με Aspose.GIS για .NET](/gis/net/layer-interaction-and-data-access/)
 - [Πώς να Λάβετε Χαρακτηριστικά – Ανάκτηση Πληροφοριών Χαρακτηριστικών Στρώματος με Aspose.GIS για .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

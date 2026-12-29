@@ -37,10 +37,6 @@ url: /id/net/layer-management/create-new-shapefile/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Shapefile Baru
 
 ## Pendahuluan
@@ -166,11 +162,3 @@ A: Anda dapat membeli perpustakaan tersebut [di sini](https://purchase.aspose.co
 - [Dapatkan Atribut Lapisan – Ambil Informasi Atribut Lapisan dengan Aspose.GIS untuk .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Buat Lapisan Vektor dan Atur Sistem Referensi Spasial Lapisan](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Buat Lapisan Vektor dalam File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -32,10 +32,6 @@ url: /zh-hant/net/layer-data-operations/read-features-from-openstreetmap-xml/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 OSM 轉換為 Shapefile – 於 Aspose.GIS 中讀取 OpenStreetMap XML 的要素
 
 如果您需要 **將 OSM 轉換為 Shapefile**，或只是想在 .NET 應用程式中讀取 OpenStreetMap (OSM) XML 資料，您來對地方了。Aspose.GIS for .NET 讓您輕鬆匯入 OSM XML 檔案、擷取節點、路徑與關係，並將它們匯出為 Shapefile、GeoJSON 或其他 GIS 格式。在本教學中，我們將逐步說明完整工作流程——從環境設定到要素迭代——讓您立即開始建置地圖或空間分析解決方案。
@@ -113,8 +109,6 @@ Aspose.GIS 可直接以單一 `Save` 呼叫將相同的 OSM 圖層匯出為 GeoJ
 **測試環境：** Aspose.GIS 24.5 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.Gis;
 using Aspose.GIS.Examples.CSharp;
@@ -155,8 +149,3 @@ foreach (Feature feature in layer)
 - [如何使用 Aspose.GIS for .NET 將 Shapefile 轉換為 GeoJSON – 完整教學](/gis/net/)
 - [如何使用 Aspose.GIS 將 GeoJSON 轉換為 TopoJSON](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [讀取 Shapefile C# – 使用 Aspose.GIS 依屬性篩選要素](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

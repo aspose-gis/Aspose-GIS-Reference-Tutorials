@@ -65,10 +65,6 @@ url: /cs/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak počítat vrcholy v geometrii pomocí Aspose.GIS pro .NET
 
 Počítání vrcholů je rutinní operace, když pracujete s prostorovými daty. V tomto tutoriálu se dozvíte **jak počítat vrcholy** v objektu geometrie, uvidíte praktický způsob **přidání bodů do linie** a naučíte se, jak Aspose.GIS .NET API usnadňuje celý proces. Ať už ověřujete kvalitu dat nebo připravujete geometrii pro další analýzu, zvládnutí tohoto vzoru urychlí váš vývoj GIS.
@@ -178,11 +174,3 @@ A: Ano, bezplatnou zkušební verzi můžete získat na [stránce vydání Aspos
 - [Naučte se vytvořit geometrii LineString pomocí Aspose.GIS pro .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Jak přidat bod do LineString a převést geometrii do editovatelného formátu pomocí Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Jak počítat geometrie v geometrii pomocí Aspose.GIS](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

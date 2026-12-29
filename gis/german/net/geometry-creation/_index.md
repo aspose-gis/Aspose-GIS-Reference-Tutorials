@@ -78,10 +78,6 @@ url: /de/net/geometry-creation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometrie in WKT konvertieren: MultiLineString mit Aspose.GIS
 
 ## Einführung
@@ -285,8 +281,3 @@ Lernen Sie, wie Sie Koordinaten mit Aspose.GIS für .NET konvertieren. Schritt�
 **Zuletzt aktualisiert:** 2026-08-13  
 **Getestet mit:** Aspose.GIS 24.12 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

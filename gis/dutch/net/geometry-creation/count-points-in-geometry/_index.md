@@ -66,10 +66,6 @@ url: /nl/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe vertices te tellen in geometrie met Aspose.GIS voor .NET
 
 Het tellen van vertices is een routinematige bewerking wanneer je met ruimtelijke gegevens werkt. In deze tutorial ontdek je **hoe je vertices kunt tellen** in een geometrie‑object, zie je een praktische manier om **punten aan een lijn toe te voegen**, en leer je hoe de Aspose.GIS .NET API het hele proces moeiteloos maakt. Of je nu de gegevenskwaliteit valideert of geometrie voorbereidt voor verdere analyse, het beheersen van dit patroon zal je GIS‑ontwikkeling versnellen.
@@ -179,11 +175,3 @@ A: Ja, je kunt de gratis proefversie verkrijgen via de [Aspose.GIS releases page
 - [Leer hoe je LineString‑geometrie maakt met Aspose.GIS voor .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Hoe een punt toe te voegen aan LineString en geometrie om te zetten naar bewerkbaar formaat met Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Hoe geometrieën te tellen in geometrie met Aspose.GIS](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

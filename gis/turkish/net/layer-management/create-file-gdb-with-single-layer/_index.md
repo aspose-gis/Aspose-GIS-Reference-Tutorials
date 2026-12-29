@@ -54,10 +54,6 @@ url: /tr/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # File GDB'de Vektör Katmanı Oluştur
 
 ## Giriş
@@ -176,8 +172,3 @@ Evet, Aspose.GIS for .NET için bir [geçici lisans](https://purchase.aspose.com
 - [Aspose.GIS ile File Geodatabase .NET Veri Kümesi Oluştur](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Vektör Katmanı Oluştur ve Katman Uzamsal Referans Sistemini Ayarla](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Aspose.GIS ile File GDB Veri Kümesinden Katmanı Silme](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -65,10 +65,6 @@ url: /th/net/map-rendering/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำป้ายกำกับแผนที่และนำเข้า SLD ด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -183,10 +179,3 @@ A: ขนาดแรสเตอร์ถูกจำกัดโดยหน�
 - [วิธีสร้างแผนที่ SVG และเพิ่มเมืองด้วย Aspose.GIS สำหรับ .NET](/gis/net/map-rendering/render-a-map/)
 - [วิธีสร้างแผนที่ที่จัดรูปแบบด้วย asp.net โดยใช้ Aspose.GIS](/gis/net/map-rendering/import-styled-layer-descriptor/)
 - [วิธีนำเข้า SLD และเรนเดอร์แผนที่ด้วย Aspose.GIS สำหรับ .NET](/gis/net/map-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

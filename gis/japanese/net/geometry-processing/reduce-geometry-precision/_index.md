@@ -50,10 +50,6 @@ url: /ja/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NETでZを丸めてジオメトリファイルサイズを削減する方法
 
 ## はじめに
@@ -181,11 +177,3 @@ A: [Aspose.GIS フォーラム](https://forum.aspose.com/c/gis/33) を訪れる�
 - [Aspose.GIS を使用したジオメトリ書き込み時の精度制限方法](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Aspose.GIS for .NET でベクタレイヤを作成し、精度を制限する方法](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Aspose.GIS for .NET を使用したジオメトリの WKT への変換方法](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

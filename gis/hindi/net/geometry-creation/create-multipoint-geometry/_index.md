@@ -72,10 +72,6 @@ url: /hi/net/geometry-creation/create-multipoint-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS के साथ .NET में मल्टीपॉइंट जियोमेट्री बनाएं
 
 ## परिचय
@@ -195,11 +191,3 @@ A: हाँ, मूल्यांकन या छोटे‑अवधि उ
 - [Aspose.GIS for .NET के साथ LineString जियोमेट्री बनाना सीखें](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS for .NET का उपयोग करके MultiLineString जियोमेट्री बनाएं](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Aspose.GIS के साथ MultiPolygon जियोमेट्री बनाना सीखें](/gis/net/geometry-creation/create-multipolygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /sv/net/geometry-creation/count-geometries-in-geometry/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räknar geometrier i en geometri med Aspose.GIS
 
 ## Introduktion
@@ -176,12 +172,6 @@ I den här guiden gick vi igenom **hur man räknar geometrier** i en `GeometryCo
 **Testad med:** Aspose.GIS 24.11 for .NET  
 **Författare:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.Gis.Geometries;
 using System;
@@ -220,11 +210,3 @@ Console.WriteLine(geometriesCount); // 2
 - [Hur man räknar hörn i geometri med Aspose.GIS för .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Skapa geometrisamling med Aspose.GIS för .NET](/gis/net/geometry-creation/create-geometry-collection/)
 - [Hur man skapar polygongeometri med Aspose.GIS för .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

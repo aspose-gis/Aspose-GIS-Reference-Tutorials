@@ -65,10 +65,6 @@ url: /cs/net/geometry-creation/convert-coordinates/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést desetinné stupně na dms pomocí Aspose.GIS
 
 ## Úvod
@@ -183,10 +179,3 @@ Console.WriteLine(geoRef);
 - [Jak vytvořit bodovou geometrii a získat typ geometrie pomocí Aspose.GIS pro .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [Jak převést GeoJSON – Aspose.GIS pro .NET](/gis/net/geo-data-conversion/)
 - [Vytvořit MultiPoint geometrii .NET s Aspose.GIS](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

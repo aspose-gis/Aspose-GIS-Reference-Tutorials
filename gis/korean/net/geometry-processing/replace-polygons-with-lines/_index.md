@@ -69,10 +69,6 @@ url: /ko/net/geometry-processing/replace-polygons-with-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET을 사용하여 폴리곤을 라인으로 변환
 
 ## 소개
@@ -168,11 +164,3 @@ A: 물론입니다. 모든 수준의 개발자를 위해 포괄적인 문서, �
 - [Aspose.GIS for .NET으로 LineString 기하학 만들기 배우기](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS for .NET에서 허용오차와 함께 GeoJSON 만들기](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Aspose.GIS for .NET으로 기하학을 WKT로 변환하는 방법](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

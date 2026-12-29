@@ -73,10 +73,6 @@ url: /ja/net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用した曲線を直線に変換（ジオメトリの線形化）
 
 ## はじめに
@@ -219,10 +215,3 @@ A: デフォルトのメソッドは内部の許容誤差を使用します。�
 - [Aspose.GIS for .NET で許容誤差付き GeoJSON を作成する方法](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Aspose.GIS for .NET でポリゴンをラインに変換する](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [Aspose.GIS for .NET で LineString ジオメトリを作成する方法](/gis/net/geometry-creation/create-linestring-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

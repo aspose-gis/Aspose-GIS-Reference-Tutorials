@@ -65,10 +65,6 @@ url: /hu/net/geometry-creation/count-geometries-in-geometry/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számoljuk meg a geometriákat egy geometriában az Aspose.GIS használatával
 
 ## Bevezetés
@@ -178,12 +174,6 @@ Ebben az útmutatóban bemutattuk, hogyan **számoljuk meg a geometriákat** egy
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.Gis.Geometries;
 using System;
@@ -222,11 +212,3 @@ Console.WriteLine(geometriesCount); // 2
 - [Hogyan számoljuk meg a csúcsokat egy geometriában az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Geometria gyűjtemény létrehozása az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-geometry-collection/)
 - [Hogyan hozzunk létre poligon geometriát az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

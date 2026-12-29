@@ -62,10 +62,6 @@ url: /ja/net/geometry-processing/limit-precision-reading-geometries/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用したベクトルレイヤーの作成方法
 
 ## はじめに
@@ -227,11 +223,3 @@ A: API は組み込みの `PrecisionModel.Rounding(int)` メソッドのみを�
 - [Aspose.GIS を使用したジオメトリ書き込み時の精度制限方法](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Aspose.GIS for .NET を使用した SRS 付きベクトルレイヤーの作成方法](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [File GDB にベクトルレイヤーを作成 – Aspose.GIS .NET チュートリアル](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /ru/net/geometry-creation/count-geometries-in-geometry/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как подсчитать геометрии в геометрии с Aspose.GIS
 
 ## Введение
@@ -174,12 +170,6 @@ weight: 23
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.Gis.Geometries;
 using System;
@@ -218,11 +208,3 @@ Console.WriteLine(geometriesCount); // 2
 - [Как подсчитать вершины в геометрии с Aspose.GIS for .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Создать коллекцию геометрий с Aspose.GIS for .NET](/gis/net/geometry-creation/create-geometry-collection/)
 - [Как создать полигональную геометрию с Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

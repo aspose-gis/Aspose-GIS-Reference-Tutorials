@@ -65,10 +65,6 @@ url: /vi/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Lớp Vector và Đặt Hệ Tham chiếu Không gian cho Lớp
 
 ## Giới thiệu
@@ -192,15 +188,8 @@ A: Aspose.GIS hoạt động với .NET Framework 4.6+, .NET Core 3.1+, .NET 5/6
 **Kiểm tra với:** Aspose.GIS 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo Lớp Vector và Đặt Độ Dung Sai Tuyến tính bằng Aspose.GIS cho .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Tạo Lớp Vector trong File GDB – Hướng dẫn Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [tham chiếu không gian wgs84 – Thêm Lớp vào GDB bằng Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

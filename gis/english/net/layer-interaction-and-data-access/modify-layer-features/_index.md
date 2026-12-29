@@ -56,10 +56,6 @@ schemas:
     answer: The Aspose.GIS documentation is available [here](https://reference.aspose.com/gis/net/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Layer Feature Modification
 
 ## Introduction
@@ -200,9 +196,3 @@ A: The Aspose.GIS documentation is available [here](https://reference.aspose.com
 - [How to Crop Layer Features with Aspose.GIS for .NET](/gis/net/layer-management/crop-layer-features/)
 - [Read Shapefile C# – Filter Features by Attribute with Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Create Vector Layer in File GDB – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

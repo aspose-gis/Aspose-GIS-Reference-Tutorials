@@ -54,10 +54,6 @@ url: /vi/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Lớp Vector trong File GDB
 
 ## Giới thiệu
@@ -176,9 +172,3 @@ Có, bạn có thể nhận một [temporary license](https://purchase.aspose.co
 - [Tạo File Geodatabase .NET Dataset với Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Tạo Vector Layer và Đặt Hệ Tham chiếu Không gian cho Lớp](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Cách Xóa Lớp khỏi File GDB Dataset với Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

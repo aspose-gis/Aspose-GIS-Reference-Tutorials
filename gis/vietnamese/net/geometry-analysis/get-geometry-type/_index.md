@@ -77,10 +77,6 @@ url: /vi/net/geometry-analysis/get-geometry-type/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy loại hình học với Aspose.GIS cho .NET
 
 ## Giới thiệu  
@@ -194,15 +190,8 @@ using System.Text;
 using System.Threading.Tasks;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Tìm hiểu cách tạo hình học LineString với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Tạo hình học Polygon C# và kiểm tra giao nhau với Aspose.GIS cho .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Cách tính trung tâm (Centroid) của một hình học với Aspose.GIS cho .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

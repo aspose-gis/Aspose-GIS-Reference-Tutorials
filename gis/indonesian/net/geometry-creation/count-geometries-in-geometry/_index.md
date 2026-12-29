@@ -64,10 +64,6 @@ url: /id/net/geometry-creation/count-geometries-in-geometry/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghitung geometri dalam geometry dengan Aspose.GIS
 
 ## Pendahuluan
@@ -177,12 +173,6 @@ Dalam panduan ini kami membahas **how to count geometries** di dalam `GeometryCo
 **Diuji dengan:** Aspose.GIS 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.Gis.Geometries;
 using System;
@@ -221,11 +211,3 @@ Console.WriteLine(geometriesCount); // 2
 - [Cara Menghitung Vertex dalam Geometry dengan Aspose.GIS untuk .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Buat Koleksi Geometry dengan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-geometry-collection/)
 - [Cara Membuat Geometry Poligon dengan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

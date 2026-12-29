@@ -36,10 +36,6 @@ url: /ar/net/layer-data-operations/read-features-from-mapinfo-tab/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية عد العناصر في ملفات MapInfo Tab باستخدام Aspose.GIS
 
 ## مقدمة
@@ -167,10 +163,3 @@ foreach (Feature feature in layer)
 - [قراءة العناصر من قاعدة بيانات ملفات في Aspose.GIS](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [قراءة العناصر من GML في Aspose.GIS](/gis/net/layer-data-operations/read-features-from-gml/)
 - [الحصول على سمات الطبقة – استرجاع معلومات سمات الطبقة باستخدام Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

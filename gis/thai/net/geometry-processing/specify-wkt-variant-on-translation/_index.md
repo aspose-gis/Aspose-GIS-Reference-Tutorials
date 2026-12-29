@@ -58,10 +58,6 @@ url: /th/net/geometry-processing/specify-wkt-variant-on-translation/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดระบบพิกัด, ตั้งค่า WKT variant ด้วย Aspose.GIS
 
 ## บทนำ
@@ -168,11 +164,3 @@ Console.WriteLine("Flat3: " + point.AsText(WktVariant.Iso, NumericFormat.Flat(3)
 - [สร้าง Vector Layer และตั้งค่า Spatial Reference System ของมัน](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [วิธีแปลง Geometry เป็น WKT ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [วิธีจำกัดความแม่นยำเมื่อเขียน Geometries ด้วย Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

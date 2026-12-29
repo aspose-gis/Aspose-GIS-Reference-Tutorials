@@ -68,10 +68,6 @@ url: /tr/net/layer-data-operations/read-object-id-from-file-gdb-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS kullanarak File GDB katmanından ObjectID nasıl okunur
 
 ## Giriş
@@ -206,11 +202,3 @@ C: Evet, Aspose.GIS for .NET çapraz platformdur ve .NET Core/5+ ile Linux’da 
 - [File GDB’de Vektör Katmanı Oluşturma – Aspose.GIS .NET Öğreticisi](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Aspose.GIS for .NET ile Katman Özelliklerini Alıp Güncelleme](/gis/net/layer-interaction-and-data-access/)
 - [Özellikleri Al – Aspose.GIS for .NET ile Katman Özellik Bilgilerini Getirme](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /pt/net/geometry-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processamento de geometria
 
 ## Introdução
@@ -201,10 +197,3 @@ A: Absolutamente – a API permite especificar o número desejado de casas decim
 - [Converter WKT para Geometria: MultiCurve com Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
 - [Converter Geometria WKB com Aspose.GIS para .NET](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Como Reduzir a Precisão da Geometria e Arredondar Z em .NET](/gis/net/geometry-processing/reduce-geometry-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

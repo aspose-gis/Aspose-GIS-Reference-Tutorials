@@ -54,10 +54,6 @@ url: /hi/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल GDB में वेक्टर लेयर बनाएं
 
 ## परिचय
@@ -178,8 +174,3 @@ using (var layer = dataset.OpenLayer("layer"))
 - [Aspose.GIS के साथ फ़ाइल जियोडेटाबेस .NET डेटासेट बनाएं](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [वेक्टर लेयर बनाएं और लेयर स्पैटियल रेफ़रेंस सिस्टम सेट करें](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Aspose.GIS के साथ फ़ाइल GDB डेटासेट से लेयर कैसे हटाएँ](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

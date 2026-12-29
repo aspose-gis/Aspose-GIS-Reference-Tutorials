@@ -55,10 +55,6 @@ url: /th/net/layer-interaction-and-data-access/get-feature-attribute-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับค่าแอตทริบิวต์ของฟีเจอร์โดยใช้การแคสท์แบบไดนามิก
 
 ## บทนำ
@@ -191,15 +187,8 @@ A: ใช่, Aspose.GIS for .NET รองรับ .NET Core, .NET 5 แล�
 **ทดสอบด้วย:** Aspose.GIS for .NET (latest)  
 **ผู้เขียน:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีรับค่าแอตทริบิวต์ (ค่าเริ่มต้น) ด้วย Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [รับแอตทริบิวต์ของเลเยอร์ – ดึงข้อมูลแอตทริบิวต์ของเลเยอร์ด้วย Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [อ่าน Shapefile ด้วย C# – ดึงค่าแอตทริบิวต์ทั้งหมดของฟีเจอร์](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

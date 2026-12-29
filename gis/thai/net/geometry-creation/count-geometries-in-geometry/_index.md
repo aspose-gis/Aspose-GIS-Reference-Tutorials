@@ -62,10 +62,6 @@ url: /th/net/geometry-creation/count-geometries-in-geometry/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีนับเรขาคณิตในเรขาคณิตด้วย Aspose.GIS
 
 ## บทนำ
@@ -171,12 +167,6 @@ A: ใช่, Aspose.GIS for .NET ทำงานได้อย่างรา�
 **ทดสอบด้วย:** Aspose.GIS 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.Gis.Geometries;
 using System;
@@ -215,11 +205,3 @@ Console.WriteLine(geometriesCount); // 2
 - [วิธีนับจุดยอดในเรขาคณิตด้วย Aspose.GIS for .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [สร้างคอลเลกชันเรขาคณิตด้วย Aspose.GIS for .NET](/gis/net/geometry-creation/create-geometry-collection/)
 - [วิธีสร้างเรขาคณิตโพลิกอนด้วย Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

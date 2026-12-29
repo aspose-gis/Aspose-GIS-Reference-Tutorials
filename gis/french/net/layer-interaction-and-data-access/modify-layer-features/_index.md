@@ -59,10 +59,6 @@ url: /fr/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser la modification des entités de couche
 
 ## Introduction
@@ -203,8 +199,3 @@ A : La documentation d'Aspose.GIS est disponible [ici](https://reference.aspos
 - [Comment recadrer les entités de couche avec Aspose.GIS pour .NET](/gis/net/layer-management/crop-layer-features/)
 - [Lire un Shapefile C# – Filtrer les entités par attribut avec Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Créer une couche vectorielle dans File GDB – Tutoriel Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

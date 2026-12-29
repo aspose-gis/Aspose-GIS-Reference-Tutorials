@@ -50,10 +50,6 @@ url: /nl/net/geometry-creation/create-multilinestring-geometry/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak multilinestring-geometry met Aspose.GIS voor .NET
 
 ## Introductie
@@ -175,11 +171,3 @@ A: Ja, je kunt een Z‑waarde toevoegen met `AddPoint(x, y, z);` en de geometry 
 - [Leer hoe u MultiPolygon-geometry maakt met Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Hoe Polygon-geometry te maken met Aspose.GIS voor .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [WKT naar Geometry converteren: MultiCurve met Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

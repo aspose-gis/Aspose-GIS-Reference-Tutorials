@@ -54,10 +54,6 @@ url: /el/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Διανυσματικού Στρώματος σε File GDB
 
 ## Εισαγωγή
@@ -179,9 +175,3 @@ using (var layer = dataset.OpenLayer("layer"))
 - [Δημιουργία File Geodatabase .NET Dataset με Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Δημιουργία Διανυσματικού Στρώματος και Ορισμός Συστήματος Χωρικής Αναφοράς Στρώματος](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Πώς να Διαγράψετε Στρώμα από File GDB Dataset με Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

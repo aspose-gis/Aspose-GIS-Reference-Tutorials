@@ -61,10 +61,6 @@ url: /ar/net/geometry-processing/translate-geometry-to-wkb/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء wkb من linestring باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -178,11 +174,3 @@ Well‑Known Binary (WKB) هو ترميز ثنائي موحد للكائنات �
 - [تعلم كيفية إنشاء شكل هندسي LineString باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [إنشاء شكل هندسي Linestring وتنوع WKB في Aspose.GIS لـ .NET](/gis/net/geometry-processing/specify-wkb-variant-on-translation/)
 - [إنشاء شكل هندسي MultiLineString باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

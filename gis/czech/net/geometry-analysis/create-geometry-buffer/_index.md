@@ -72,10 +72,6 @@ url: /cs/net/geometry-analysis/create-geometry-buffer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit buffer geometrie pomocí Aspose.GIS pro .NET
 
 ## Úvod
@@ -239,15 +235,8 @@ A: Navštivte komunitní fórum Aspose.GIS na adrese [https://forum.aspose.com/c
 **Testováno s:** Aspose.GIS for .NET (latest release)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak vytvořit polygonovou geometrii pomocí Aspose.GIS pro .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Jak provést analýzu prostorového překrytí geometrí pomocí Aspose.GIS pro .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Jak získat těžiště geometrie pomocí Aspose.GIS pro .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

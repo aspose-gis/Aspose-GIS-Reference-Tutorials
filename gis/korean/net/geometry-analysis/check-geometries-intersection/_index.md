@@ -62,10 +62,6 @@ url: /ko/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 포인트로 폴리곤 생성 및 교차 감지
 
 ## 소개
@@ -197,11 +193,3 @@ Console.WriteLine(geometry1.Disjoint(geometry2)); // False
 - [Aspose.GIS for .NET으로 폴리곤 지오메트리 생성 방법](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS for .NET으로 지오메트리 공간 겹침 분석 수행 방법](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Aspose.GIS를 사용한 구멍이 있는 폴리곤 생성](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

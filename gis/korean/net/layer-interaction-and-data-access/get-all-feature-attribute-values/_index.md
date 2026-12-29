@@ -35,10 +35,6 @@ url: /ko/net/layer-interaction-and-data-access/get-all-feature-attribute-values/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 모든 피처 속성 값 가져오기
 
 ## 소개
@@ -167,8 +163,3 @@ A: 커뮤니티 지원 및 공식 지원을 위해 Aspose GIS [지원 포럼](ht
 - [레이어 속성 가져오기 – Aspose.GIS for .NET으로 레이어 속성 정보 검색](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Aspose.GIS for .NET으로 속성 값 가져오기 (기본)](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Shapefile C# 읽기 – Aspose.GIS로 속성별 피처 필터링](/gis/net/layer-management/filter-features-by-attribute/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

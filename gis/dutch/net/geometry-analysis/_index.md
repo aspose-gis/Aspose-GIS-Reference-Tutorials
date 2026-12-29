@@ -54,10 +54,6 @@ url: /nl/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe geometrie controleren met Aspose.GIS voor .NET
 
 ## Introductie
@@ -193,14 +189,8 @@ A: Absoluut. Na het uitvoeren van geometriecontroles kunt u resultaten exportere
 **Getest met:** Aspose.GIS for .NET (latest stable release)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Polygon‑geometrie maken in C# en intersectie controleren met Aspose.GIS voor .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Hoe ruimtelijke overlap‑analyse van geometrieën uit te voeren met Aspose.GIS voor .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Hoe oppervlakte te berekenen met Aspose.GIS voor .NET](/gis/net/geometry-analysis/get-geometry-area/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

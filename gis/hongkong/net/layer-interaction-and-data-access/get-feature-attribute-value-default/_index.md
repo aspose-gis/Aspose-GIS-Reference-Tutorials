@@ -56,10 +56,6 @@ url: /zh-hant/net/layer-interaction-and-data-access/get-feature-attribute-value-
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 取得屬性值（預設）
 
 ## 簡介
@@ -214,15 +210,8 @@ A: 您可以遍歷要素集合，對每個要素呼叫 `SetValue`；對於大型
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [取得圖層屬性 – 使用 Aspose.GIS for .NET 取得圖層屬性資訊](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [使用動態型別轉換取得要素屬性值](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value/)
 - [讀取 Shapefile C# – 取得所有要素屬性值](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

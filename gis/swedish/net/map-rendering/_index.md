@@ -66,10 +66,6 @@ url: /sv/net/map-rendering/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man märker karta och importerar SLD med Aspose.GIS för .NET
 
 ## Introduktion
@@ -188,10 +184,3 @@ Utforska världen av rasterdatavisualisering med Aspose.GIS för .NET. Lär dig 
 - [Hur man genererar SVG-karta och lägger till städer med Aspose.GIS för .NET](/gis/net/map-rendering/render-a-map/)
 - [Hur man skapar stiliserad karta asp.net med Aspose.GIS](/gis/net/map-rendering/import-styled-layer-descriptor/)
 - [Hur man importerar SLD och renderar kartor med Aspose.GIS för .NET](/gis/net/map-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

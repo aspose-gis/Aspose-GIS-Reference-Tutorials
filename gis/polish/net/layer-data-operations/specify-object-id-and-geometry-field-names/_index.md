@@ -39,10 +39,6 @@ url: /pl/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz bazę danych plikowych – Określ nazwy pól Object ID i Geometry
 
 ## Wprowadzenie
@@ -154,11 +150,3 @@ A: Odwiedź forum Aspose.GIS [tutaj](https://forum.aspose.com/c/gis/33) w celu u
 - [Utwórz warstwę wektorową w File GDB – Samouczek Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Jak ustawić siatkę dla warstwy File GDB w Aspose.GIS](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Odczytaj Object ID z warstwy File GDB w Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

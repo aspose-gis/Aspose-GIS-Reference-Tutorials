@@ -73,10 +73,6 @@ url: /el/net/geometry-analysis/create-geometry-buffer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε buffer γεωμετρίας χρησιμοποιώντας το Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -236,14 +232,8 @@ for (int i = 0; i < ring.Count; ++i)
 **Tested With:** Aspose.GIS for .NET (τελευταία έκδοση)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να δημιουργήσετε πολύγωνο γεωμετρίας με το Aspose.GIS για .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Πώς να εκτελέσετε ανάλυση χωρικής επικάλυψης γεωμετρών με το Aspose.GIS για .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Πώς να λάβετε το κέντρο (Centroid) μιας γεωμετρίας με το Aspose.GIS για .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

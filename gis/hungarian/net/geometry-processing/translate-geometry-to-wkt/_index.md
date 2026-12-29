@@ -72,10 +72,6 @@ url: /hu/net/geometry-processing/translate-geometry-to-wkt/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljuk a geometriát WKT-re az Aspose.GIS for .NET segítségével
 
 ## Bevezetés
@@ -182,11 +178,3 @@ A: A 22.10-es verziótól a könyvtár támogatja a Z és M értékeket, olyan k
 - [Hogyan számoljunk pontokat WKT-ből az Aspose.GIS for .NET használatával](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [WKB geometria konvertálása az Aspose.GIS for .NET használatával](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Térbeli referencia hozzárendelése és WKT variáns beállítása az Aspose.GIS használatával](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /ko/net/geometry-creation/create-geometry-collection/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS를 사용하여 .NET에서 지오메트리 컬렉션 만들기
 
 ## 소개
@@ -233,9 +229,3 @@ geometryCollection.Add(line);
 - [Aspose.GIS를 사용하여 MultiPolygon 지오메트리 만들기](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Aspose.GIS for .NET을 사용하여 MultiLineString 지오메트리 만들기](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Aspose.GIS를 사용하여 MultiPoint 지오메트리 .NET 만들기](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

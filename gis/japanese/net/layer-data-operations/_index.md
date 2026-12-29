@@ -70,10 +70,6 @@ url: /ja/net/layer-data-operations/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MapInfo TAB フィーチャの読み取り – レイヤーデータ操作
 
 ## はじめに
@@ -234,10 +230,3 @@ A: `Layer` をロードした後、`layer.Save("output.geojson", FileFormat.GeoJ
 **最終更新日:** 2026-09-20  
 **テスト環境:** Aspose.GIS for .NET 24.11 (執筆時点での最新バージョン)  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

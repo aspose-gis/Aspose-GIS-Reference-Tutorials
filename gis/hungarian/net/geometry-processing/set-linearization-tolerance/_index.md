@@ -64,10 +64,6 @@ url: /hu/net/geometry-processing/set-linearization-tolerance/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre GeoJSON-t toleranciával az Aspose.GIS for .NET
 
 ## Bevezetés
@@ -188,15 +184,8 @@ A lépések követésével most már tudja, **hogyan hozzon létre GeoJSON-t**, 
 **Tesztelve a következővel:** Aspose.GIS 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan konvertáljunk GeoJSON-t – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [Vektor réteg létrehozása, pontosság korlátozása az Aspose.GIS for .NET használatával](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Vektor réteg létrehozása File GDB-ben – Aspose.GIS .NET útmutató](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

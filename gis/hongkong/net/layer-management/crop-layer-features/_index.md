@@ -36,10 +36,6 @@ url: /zh-hant/net/layer-management/crop-layer-features/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何裁剪圖層特徵
 
 ## 介紹
@@ -155,15 +151,8 @@ A: Aspose.GIS 支援底層 GDAL 驅動程式所提供的所有格式，包括 JP
 **測試環境：** Aspose.GIS 24.10 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.GIS for .NET 建立多邊形幾何](/gis/net/geometry-creation/create-polygon-geometry/)
 - [取得圖層屬性 – 使用 Aspose.GIS for .NET 取得圖層屬性資訊](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [建立多邊形幾何（C#）並檢查交集 – 使用 Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

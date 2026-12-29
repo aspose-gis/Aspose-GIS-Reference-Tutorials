@@ -39,10 +39,6 @@ url: /vi/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo File Geodatabase – Xác định Tên Trường Object ID và Geometry
 
 ## Giới thiệu
@@ -154,11 +150,3 @@ A: Truy cập diễn đàn Aspose.GIS [here](https://forum.aspose.com/c/gis/33) 
 - [Tạo Lớp Vector trong File GDB – Hướng dẫn Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Cách Đặt Lưới cho Lớp File GDB trong Aspose.GIS](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Đọc Object ID từ Lớp File GDB trong Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

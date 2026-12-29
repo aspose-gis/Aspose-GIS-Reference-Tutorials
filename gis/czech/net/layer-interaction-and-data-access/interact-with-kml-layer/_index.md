@@ -36,10 +36,6 @@ url: /cs/net/layer-interaction-and-data-access/interact-with-kml-layer/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit KML vrstvu v C# pomocí Aspose.GIS
 
 ## Úvod
@@ -167,11 +163,3 @@ Ano, můžete získat dočasnou licenci [zde](https://purchase.aspose.com/tempor
 - [Jak upravit vrstvu – Aspose.GIS .NET Interakce vrstvy](/gis/net/layer-interaction-and-data-access/)
 - [Získat atributy vrstvy – Získat informace o atributech vrstvy pomocí Aspose.GIS pro .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Jak oříznout prvky vrstvy pomocí Aspose.GIS pro .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

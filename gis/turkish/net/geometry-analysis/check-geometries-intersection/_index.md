@@ -64,10 +64,6 @@ url: /tr/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Noktalardan Çokgen Oluşturma ve Kesişimini Algılama
 
 ## Giriş
@@ -199,11 +195,3 @@ Artık **C#'ta noktalardan çokgen oluşturma**, çakışmaları tespit etmek i�
 - [Aspose.GIS for .NET ile Çokgen Geometrisi Oluşturma](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS for .NET ile Geometrilerin Mekansal Çakışma Analizini Gerçekleştirme](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Aspose.GIS kullanarak Delikli Çokgen Oluşturma](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

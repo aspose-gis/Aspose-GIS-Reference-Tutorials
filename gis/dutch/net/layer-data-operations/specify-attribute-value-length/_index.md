@@ -73,10 +73,6 @@ url: /nl/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak shapefile‑attribuutbreedte aan met Aspose.GIS voor .NET
 
 In dit vectorlaag‑voorbeeld leer je hoe je **shapefile‑attribuutbreedte** maakt bij het genereren van een Shapefile met Aspose.GIS voor .NET. Het beheersen van de attribuutlengte is essentieel voor gegevensintegriteit, vooral bij het delen van bestanden met andere GIS‑tools die een vaste‑grootte DBF‑kolom verwachten.
@@ -189,10 +185,3 @@ Download de nieuwste Aspose.GIS voor .NET via de [download link](https://release
 - [Laag‑attributen ophalen – Laag‑attribuutinformatie ophalen met Aspose.GIS voor .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Hoe attribuutwaarde (standaard) op te halen met Aspose.GIS voor .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Vectorlaag maken in File GDB – Aspose.GIS .NET tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

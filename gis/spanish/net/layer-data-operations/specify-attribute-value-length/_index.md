@@ -73,10 +73,6 @@ url: /es/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear ancho de atributo de shapefile usando Aspose.GIS para .NET
 
 En este ejemplo de capa vectorial aprenderá cómo **crear el ancho de atributo de shapefile** al generar un Shapefile con Aspose.GIS para .NET. Controlar la longitud del atributo es esencial para la integridad de los datos, especialmente al compartir archivos con otras herramientas GIS que esperan una columna DBF de tamaño fijo.
@@ -189,10 +185,3 @@ Descargue la última versión de Aspose.GIS para .NET desde el [enlace de descar
 - [Obtener atributos de capa – Recuperar información de atributos de capa con Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Cómo obtener el valor del atributo (predeterminado) con Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Crear capa vectorial en File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

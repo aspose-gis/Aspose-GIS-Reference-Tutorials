@@ -36,10 +36,6 @@ schemas:
     answer: No – a single Aspose.GIS license covers all supported formats.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Modify Layer – Aspose.GIS .NET Layer Interaction
 
 ## Introduction
@@ -92,49 +88,49 @@ Aspose.GIS delivers high performance, processing a 500‑page shapefile in under
 Below is a curated list of hands‑on tutorials that walk you through specific tasks. Choose any tutorial to open the full walkthrough.
 
 ## Discover the Power: Get Layer Attribute Information
-In the tutorial [**Get Layer Attribute Information**]({{< relref "get-layer-attribute-information/_index.md" >}}), we guide you through the process of effortlessly retrieving layer attribute information. Uncover the capabilities of Aspose.GIS for .NET and enhance your geospatial projects with valuable insights.
+In the tutorial [**Get Layer Attribute Information**](get-layer-attribute-information/), we guide you through the process of effortlessly retrieving layer attribute information. Uncover the capabilities of Aspose.GIS for .NET and enhance your geospatial projects with valuable insights.
 
 ## Geospatial exploration: get feature attribute value
-Embark on a journey of geospatial exploration with [Get Feature Attribute Value]({{< relref "get-feature-attribute-value/_index.md" >}}). This step‑by‑step guide demonstrates the seamless integration of Aspose.GIS for .NET, the ultimate tool for manipulating and accessing GIS data. Elevate your coding experience with spatial precision.
+Embark on a journey of geospatial exploration with [Get Feature Attribute Value](get-feature-attribute-value/). This step‑by‑step guide demonstrates the seamless integration of Aspose.GIS for .NET, the ultimate tool for manipulating and accessing GIS data. Elevate your coding experience with spatial precision.
 
 ## Effortless Manipulation: Get Feature Attribute Value (Default)
-Unlock the true potential of Aspose.GIS for .NET with [Get Feature Attribute Value (Default)]({{< relref "get-feature-attribute-value-default/_index.md" >}}). This tutorial takes you through the effortless retrieval and manipulation of feature attribute values. Master the art of geospatial data handling with Aspose.GIS.
+Unlock the true potential of Aspose.GIS for .NET with [Get Feature Attribute Value (Default)](get-feature-attribute-value-default/). This tutorial takes you through the effortless retrieval and manipulation of feature attribute values. Master the art of geospatial data handling with Aspose.GIS.
 
 ## Spatial coding adventure: get all feature attribute values
-In [Get All Feature Attribute Values]({{< relref "get-all-feature-attribute-values/_index.md" >}}), we invite you to explore geospatial development with Aspose.GIS for .NET. Effortlessly retrieve feature attribute values and embark on a spatial coding adventure. Download now to kickstart your geospatial journey.
+In [Get All Feature Attribute Values](get-all-feature-attribute-values/), we invite you to explore geospatial development with Aspose.GIS for .NET. Effortlessly retrieve feature attribute values and embark on a spatial coding adventure. Download now to kickstart your geospatial journey.
 
 ## GPX exploration: interact with GPX layer
-Unleash the capabilities of Aspose.GIS for .NET as you [Interact with GPX Layer]({{< relref "interact-with-gpx-layer/_index.md" >}}). This tutorial provides a step‑by‑step guide to effortlessly interact with GPX layers. Download the library, try the free trial, and elevate your geospatial applications.
+Unleash the capabilities of Aspose.GIS for .NET as you [Interact with GPX Layer](interact-with-gpx-layer/). This tutorial provides a step‑by‑step guide to effortlessly interact with GPX layers. Download the library, try the free trial, and elevate your geospatial applications.
 
 ## KML data manipulation: interact with KML layer
-Dive into the power of geospatial data manipulation in .NET with [Interact with KML Layer]({{< relref "interact-with-kml-layer/_index.md" >}}). Our step‑by‑step guide walks you through interacting with KML layers, showcasing the versatility of Aspose.GIS for .NET in handling diverse geospatial data formats.
+Dive into the power of geospatial data manipulation in .NET with [Interact with KML Layer](interact-with-kml-layer/). Our step‑by‑step guide walks you through interacting with KML layers, showcasing the versatility of Aspose.GIS for .NET in handling diverse geospatial data formats.
 
 ## Precision modification: modify layer features
-Explore Aspose.GIS for .NET and [Modify Layer Features]({{< relref "modify-layer-features/_index.md" >}}) with ease. Master the art of modifying layer features in shapefiles effortlessly, boosting the precision and functionality of your geospatial applications.
+Explore Aspose.GIS for .NET and [Modify Layer Features](modify-layer-features/) with ease. Master the art of modifying layer features in shapefiles effortlessly, boosting the precision and functionality of your geospatial applications.
 
 As you embark on this geospatial journey with Aspose.GIS for .NET, remember that each tutorial is designed to empower you with the knowledge and skills needed for proficient geospatial development. Download the library, try the free trial, and let Aspose.GIS for .NET be your companion in elevating your geospatial applications to new heights.
 
 ## Layer interaction & data access tutorials
 
-### [Get layer attribute information]({{< relref "get-layer-attribute-information/_index.md" >}})
+### [Get layer attribute information](get-layer-attribute-information/)
 Discover the power of Aspose.GIS for .NET in this step‑by‑step tutorial. Retrieve layer attribute information effortlessly. 
 
-### [Get feature attribute value]({{< relref "get-feature-attribute-value/_index.md" >}})
+### [Get feature attribute value](get-feature-attribute-value/)
 Explore Aspose.GIS for .NET – the ultimate tool for seamless GIS data integration.
 
-### [Get Feature Attribute Value (Default)]({{< relref "get-feature-attribute-value-default/_index.md" >}})
+### [Get Feature Attribute Value (Default)](get-feature-attribute-value-default/)
 Unlock the power of Aspose.GIS for .NET! Retrieve and manipulate feature attribute values effortlessly with this step‑by‑step guide.
 
-### [Get all feature attribute values]({{< relref "get-all-feature-attribute-values/_index.md" >}})
+### [Get all feature attribute values](get-all-feature-attribute-values/)
 Explore geospatial development with Aspose.GIS for .NET! Retrieve feature attribute values seamlessly. Download now for a spatial coding adventure.
 
-### [Interact with GPX Layer]({{< relref "interact-with-gpx-layer/_index.md" >}})
+### [Interact with GPX Layer](interact-with-gpx-layer/)
 Explore Aspose.GIS for .NET and effortlessly interact with GPX layers. Download the library, try the free trial, and elevate your geospatial applications!
 
-### [Interact with KML Layer]({{< relref "interact-with-kml-layer/_index.md" >}})
+### [Interact with KML Layer](interact-with-kml-layer/)
 Explore the power of geospatial data manipulation in .NET with Aspose.GIS. Step‑by‑step guide for interacting with KML layers. 
 
-### [Modify layer features]({{< relref "modify-layer-features/_index.md" >}})
+### [Modify layer features](modify-layer-features/)
 Explore Aspose.GIS for .NET and master the art of modifying layer features in shapefiles effortlessly. Boost your geospatial applications with precision and ease.
 
 ## Frequently asked questions
@@ -162,14 +158,6 @@ A: No – a single Aspose.GIS license covers all supported formats.
 
 ## Related Tutorials
 
-- [How to Get Attribute Value (Default) with Aspose.GIS for .NET]({{< relref "/net/layer-interaction-and-data-access/get-feature-attribute-value-default/_index.md" >}})
-- [Read Shapefile C# – Filter Features by Attribute with Aspose.GIS]({{< relref "/net/layer-management/filter-features-by-attribute/_index.md" >}})
-- [How to Modify Layer – Aspose.GIS .NET Layer Interaction]({{< relref "/net/layer-interaction-and-data-access/_index.md" >}})
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [How to Get Attribute Value (Default) with Aspose.GIS for .NET](get-feature-attribute-value-default/)
+- [Read Shapefile C# – Filter Features by Attribute with Aspose.GIS](../layer-management/filter-features-by-attribute/)
+- [How to Modify Layer – Aspose.GIS .NET Layer Interaction](./)

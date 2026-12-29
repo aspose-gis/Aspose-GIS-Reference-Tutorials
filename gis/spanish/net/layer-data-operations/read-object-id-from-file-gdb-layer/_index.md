@@ -68,10 +68,6 @@ url: /es/net/layer-data-operations/read-object-id-from-file-gdb-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo leer ObjectID de una capa File GDB usando Aspose.GIS
 
 ## Introducción
@@ -207,11 +203,3 @@ R: Sí, Aspose.GIS for .NET es multiplataforma y funciona en Linux con .NET Core
 - [Crear capa vectorial en File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Aprenda a recuperar y actualizar atributos de capa con Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/)
 - [Cómo obtener atributos – Recuperar información de atributos de capa con Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

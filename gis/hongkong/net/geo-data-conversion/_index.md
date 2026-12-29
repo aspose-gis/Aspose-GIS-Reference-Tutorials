@@ -62,10 +62,6 @@ url: /zh-hant/net/geo-data-conversion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GeoJSON 轉換為 Shapefile（使用 Aspose.GIS for .NET）
 
 ## 介紹
@@ -194,11 +190,3 @@ Aspose.GIS 支援 **50 多種輸入與輸出格式**，可在不將整個檔案�
 - [將 Shapefile 轉換為 Geojson](/gis/net/geo-data-conversion/convert-shapefile-to-geojson/)
 - [如何使用 Aspose.GIS for .NET 建立 Shapefile](/gis/net/layer-management/create-new-shapefile/)
 - [如何使用 Aspose.GIS for .NET 從串流讀取 GeoJSON](/gis/net/layer-data-operations/read-geojson-from-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

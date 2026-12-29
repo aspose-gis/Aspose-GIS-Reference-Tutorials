@@ -67,10 +67,6 @@ url: /fr/net/map-rendering/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment étiqueter une carte et importer un SLD avec Aspose.GIS pour .NET
 
 ## Introduction
@@ -192,10 +188,3 @@ Explorez le monde de la visualisation des données raster avec Aspose.GIS pour .
 - [Comment générer une carte SVG et ajouter des villes avec Aspose.GIS pour .NET](/gis/net/map-rendering/render-a-map/)
 - [Comment créer une carte stylisée asp.net en utilisant Aspose.GIS](/gis/net/map-rendering/import-styled-layer-descriptor/)
 - [Comment importer un SLD et rendre des cartes avec Aspose.GIS pour .NET](/gis/net/map-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

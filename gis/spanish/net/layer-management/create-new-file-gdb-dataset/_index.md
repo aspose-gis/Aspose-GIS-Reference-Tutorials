@@ -60,10 +60,6 @@ url: /es/net/layer-management/create-new-file-gdb-dataset/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un conjunto de datos GDB con Aspose.GIS para .NET
 
 ## Introducción
@@ -206,9 +202,3 @@ Ahora ha dominado **cómo crear gdb** conjuntos de datos, añadido dos capas dis
 - [Crear capa vectorial en File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Crear conjunto de datos File GDB y establecer tolerancias para una capa](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
 - [Cómo eliminar una capa de un conjunto de datos File GDB con Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

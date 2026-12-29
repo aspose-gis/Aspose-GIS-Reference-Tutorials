@@ -65,10 +65,6 @@ url: /hu/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vektor réteg létrehozása és a réteg térbeli referenciarendszerének beállítása
 
 ## Bevezetés
@@ -190,15 +186,8 @@ A: Az Aspose.GIS működik .NET Framework 4.6+, .NET Core 3.1+, .NET 5/6/7 verzi
 **Tesztelve ezzel:** Aspose.GIS 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Vektor réteg létrehozása és a linearizációs tolerancia beállítása az Aspose.GIS for .NET használatával](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Vektor réteg létrehozása File GDB‑ben – Aspose.GIS .NET útmutató](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [spatial reference wgs84 – Réteg hozzáadása GDB‑hez az Aspose.GIS használatával](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

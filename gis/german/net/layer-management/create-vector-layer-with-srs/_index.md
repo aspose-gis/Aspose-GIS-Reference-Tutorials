@@ -40,10 +40,6 @@ url: /de/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Vektorlayer mit SRS unter Verwendung von Aspose.GIS für .NET erstellt
 
 ## Einleitung
@@ -206,11 +202,3 @@ Sie haben nun gelernt **wie man einen Vektorlayer** mit einem benutzerdefinierte
 - [Vektorlayer erstellen und Layer-Raumbezugsystem festlegen](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Vektorlayer in File GDB erstellen – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Layer ändern – Aspose.GIS .NET Layer-Interaktion](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

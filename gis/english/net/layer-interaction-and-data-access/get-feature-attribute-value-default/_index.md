@@ -56,10 +56,6 @@ schemas:
       feature; for large datasets, use the `FeatureCursor` API to improve performance.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Get Attribute Value (Default) with Aspose.GIS for .NET
 
 ## Introduction
@@ -214,15 +210,8 @@ In this guide we covered **how to get attribute** values, how to define and over
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Get Layer Attributes – Retrieve Layer Attribute Information with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Get Feature Attribute Value using Dynamic Type Casting](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value/)
 - [Read Shapefile C# – Get All Feature Attribute Values](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

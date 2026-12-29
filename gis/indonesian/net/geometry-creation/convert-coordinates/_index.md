@@ -65,10 +65,6 @@ url: /id/net/geometry-creation/convert-coordinates/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi derajat desimal ke dms dengan Aspose.GIS
 
 ## Pendahuluan
@@ -182,10 +178,3 @@ Console.WriteLine(geoRef);
 - [Cara Membuat Geometri Titik dan Mendapatkan Tipe Geometri dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [Cara Mengonversi GeoJSON – Aspose.GIS untuk .NET](/gis/net/geo-data-conversion/)
 - [Buat Geometri MultiPoint .NET dengan Aspose.GIS](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /ru/net/geometry-processing/specify-wkt-variant-on-translation/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Назначить систему координат, установить вариант WKT с помощью Aspose.GIS
 
 ## Введение
@@ -170,11 +166,3 @@ Console.WriteLine("Flat3: " + point.AsText(WktVariant.Iso, NumericFormat.Flat(3)
 - [Создать векторный слой и установить его систему пространственной привязки](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Как преобразовать геометрию в WKT с помощью Aspose.GIS для .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [Как ограничить точность при записи геометрий с Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

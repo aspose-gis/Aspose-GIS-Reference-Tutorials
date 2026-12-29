@@ -74,10 +74,6 @@ url: /hi/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS का उपयोग करके एक छेद के साथ बहुभुज आंतरिक रिंग बनाएं
 
 ## परिचय
@@ -202,11 +198,3 @@ Aspose.GIS एक .NET लाइब्रेरी है जो डेवलप
 - [Aspose.GIS for .NET के साथ बहुभुज ज्यामिति कैसे बनाएं](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS के साथ मल्टीपॉलिगन ज्यामिति कैसे बनाएं सीखें](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Aspose.GIS for .NET के साथ बहुभुज को लाइन में बदलें](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

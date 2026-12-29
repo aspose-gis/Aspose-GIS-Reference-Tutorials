@@ -58,10 +58,6 @@ url: /pl/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie modyfikacji cech warstwy
 
 ## Wprowadzenie
@@ -200,9 +196,3 @@ A: Dokumentacja Aspose.GIS jest dostępna [tutaj](https://reference.aspose.com/g
 - [Jak przyciąć cechy warstwy za pomocą Aspose.GIS dla .NET](/gis/net/layer-management/crop-layer-features/)
 - [Odczyt Shapefile C# – filtrowanie cech po atrybucie za pomocą Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Utworzyć warstwę wektorową w File GDB – samouczek Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

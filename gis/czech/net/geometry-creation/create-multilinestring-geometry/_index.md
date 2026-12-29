@@ -50,10 +50,6 @@ url: /cs/net/geometry-creation/create-multilinestring-geometry/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření geometrie multilinestring pomocí Aspose.GIS pro .NET
 
 ## Úvod
@@ -175,11 +171,3 @@ A: Ano, můžete přidat hodnotu Z pomocí `AddPoint(x, y, z);` a geometrie bude
 - [Naučte se, jak vytvořit geometrie MultiPolygon s Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Jak vytvořit geometrie Polygon s Aspose.GIS pro .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Převod WKT na geometrii: MultiCurve s Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

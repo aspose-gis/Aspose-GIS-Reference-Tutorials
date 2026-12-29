@@ -77,10 +77,6 @@ url: /vi/net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi WKT sang hình học đường cong hỗn hợp với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -208,11 +204,3 @@ A: Liên hệ qua diễn đàn cộng đồng Aspose.GIS hoặc tham khảo tài
 - [Tạo hình học đường cong hỗn hợp](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [Cách đếm điểm từ WKT với Aspose.GIS cho .NET](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [Tạo hình học MultiLineString bằng Aspose.GIS cho .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

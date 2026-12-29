@@ -50,10 +50,6 @@ url: /zh-hant/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中四捨五入 Z 以減少幾何檔案大小
 
 ## 簡介
@@ -181,11 +177,3 @@ A: 您可前往 [Aspose.GIS 論壇](https://forum.aspose.com/c/gis/33) 或參考
 - [如何使用 Aspose.GIS 限制寫入幾何的精度](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [建立向量圖層，使用 Aspose.GIS for .NET 限制精度](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [如何使用 Aspose.GIS for .NET 將幾何轉換為 WKT](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

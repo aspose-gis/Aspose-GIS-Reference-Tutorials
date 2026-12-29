@@ -73,10 +73,6 @@ url: /tr/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET ile konveks kabuk nasıl hesaplanır
 
 ## Giriş
@@ -210,9 +206,3 @@ Bu öğreticide bir geometri için **konveks kabuğun nasıl hesaplanacağını*
 - [Aspose.GIS for .NET ile Alan Nasıl Hesaplanır](/gis/net/geometry-analysis/get-geometry-area/)
 - [Aspose.GIS for .NET ile Geometri Merkez Noktası Nasıl Hesaplanır](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Aspose.GIS for .NET ile Geometri Nasıl Tamponlanır](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -75,10 +75,6 @@ url: /hu/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számítsuk ki a konvex burkot az Aspose.GIS for .NET használatával
 
 ## Bevezetés
@@ -212,9 +208,3 @@ Ebben az oktatóanyagban megtanulta, **hogyan számítsa ki a konvex burkot** eg
 - [Hogyan számítsuk ki a területet az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/get-geometry-area/)
 - [Hogyan számítsuk ki egy geometria középpontját az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Hogyan buffereljünk geometriát az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

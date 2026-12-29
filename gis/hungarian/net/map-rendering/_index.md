@@ -70,10 +70,6 @@ url: /hu/net/map-rendering/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan címkézzük a térképet és importáljuk az SLD-t az Aspose.GIS for .NET segítségével
 
 ## Bevezetés
@@ -195,10 +191,3 @@ Fedezze fel a raszter adatvizualizáció világát az Aspose.GIS for .NET segít
 - [Hogyan generáljunk SVG térképet és adjunk hozzá városokat az Aspose.GIS for .NET használatával](/gis/net/map-rendering/render-a-map/)
 - [Hogyan hozzunk létre stílusozott térképet ASP.NET-ben az Aspose.GIS használatával](/gis/net/map-rendering/import-styled-layer-descriptor/)
 - [Hogyan importáljunk SLD-t és rendereljünk térképeket az Aspose.GIS for .NET segítségével](/gis/net/map-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /hi/net/geometry-processing/translate-geometry-to-wkt/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET के साथ ज्यामिति को WKT में कैसे परिवर्तित करें
 
 ## परिचय
@@ -177,10 +173,3 @@ A: संस्करण 22.10 से, लाइब्रेरी Z और M 
 - [Aspose.GIS for .NET के साथ WKT से बिंदु गिनने का तरीका](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [Aspose.GIS for .NET के साथ WKB ज्यामिति को बदलें](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Aspose.GIS का उपयोग करके स्पैशियल रेफ़रेंस असाइन करें और WKT वैरिएंट सेट करें](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

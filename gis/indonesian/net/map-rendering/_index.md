@@ -67,10 +67,6 @@ url: /id/net/map-rendering/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memberi label peta dan mengimpor SLD dengan Aspose.GIS untuk .NET
 
 ## Pendahuluan
@@ -189,11 +185,3 @@ Jelajahi dunia visualisasi data raster dengan Aspose.GIS untuk .NET. Pelajari ca
 - [Cara Membuat Peta SVG dan Menambahkan Kota dengan Aspose.GIS untuk .NET](/gis/net/map-rendering/render-a-map/)
 - [Cara Membuat Peta Bergaya asp.net menggunakan Aspose.GIS](/gis/net/map-rendering/import-styled-layer-descriptor/)
 - [Cara Mengimpor SLD dan Merender Peta dengan Aspose.GIS untuk .NET](/gis/net/map-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

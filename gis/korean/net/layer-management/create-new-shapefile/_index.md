@@ -36,10 +36,6 @@ url: /ko/net/layer-management/create-new-shapefile/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 새 Shapefile 만들기
 
 ## 소개
@@ -162,10 +158,3 @@ A: 라이브러리는 [here](https://purchase.aspose.com/buy)에서 구매할 �
 - [레이어 속성 가져오기 – Aspose.GIS for .NET으로 레이어 속성 정보 검색](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [벡터 레이어 생성 및 레이어 공간 참조 시스템 설정](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [File GDB에서 벡터 레이어 생성 – Aspose.GIS .NET 튜토리얼](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

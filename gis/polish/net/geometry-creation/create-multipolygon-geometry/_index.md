@@ -52,10 +52,6 @@ url: /pl/net/geometry-creation/create-multipolygon-geometry/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć geometrię multipolygonu przy użyciu Aspose.GIS
 
 ## Wprowadzenie
@@ -161,11 +157,3 @@ A: Tak, możesz zakupić Aspose.GIS na stronie [Aspose.GIS purchase page](https:
 - [Jak utworzyć geometrię wielokąta przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Użyj Aspose.GIS for .NET do buforowania geometrii](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [Jak utworzyć plik Shapefile przy użyciu Aspose.GIS dla .NET](/gis/net/layer-management/create-new-shapefile/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

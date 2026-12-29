@@ -72,10 +72,6 @@ url: /pt/net/layer-data-operations/read-features-from-file-geodatabase/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ler recursos de geodatabase no .NET com Aspose.GIS
 
 ## Introdução
@@ -201,11 +197,3 @@ Seguindo as etapas acima, você agora sabe **como ler recursos de geodatabase no
 - [Criar File Geodatabase & Definir Grade para Camada GDB (Aspose.GIS)](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Como Ler ObjectID da Camada File GDB Usando Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
 - [Aprenda a Recuperar e Atualizar Atributos de Camada com Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

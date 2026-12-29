@@ -78,10 +78,6 @@ url: /id/net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi WKT menjadi geometri kurva gabungan dengan Aspose.GIS untuk .NET
 
 ## Pendahuluan
@@ -174,8 +170,6 @@ Fitur akan disimpan ke shapefile ketika blok `using` berakhir.
 layer.Add(feature);
 ```
 
-
-
 ## Masalah umum dan solusi
 | Masalah | Penyebab | Solusi |
 |-------|--------|-----|
@@ -211,11 +205,3 @@ J: Hubungi melalui forum komunitas Aspose.GIS atau konsultasikan sumber dukungan
 - [Buat Geometri Kurva Gabungan](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [Cara Menghitung Titik dari WKT dengan Aspose.GIS untuk .NET](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [Buat Geometri MultiLineString menggunakan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

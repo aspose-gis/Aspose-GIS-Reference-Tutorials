@@ -73,10 +73,6 @@ url: /th/net/geometry-analysis/find-geometry-overlays/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ความแตกต่างสมมาตร GIS: ทำการดำเนินการ overlay ด้วย Aspose.GIS สำหรับ .NET
 
 การวิเคราะห์ overlay เป็นเทคนิคหลักใน **spatial overlay tutorial** ใด ๆ — มันช่วยให้คุณรวม, เปรียบเทียบ, และสกัดข้อมูลเชิงลึกจากหลายชั้นภูมิศาสตร์ ในคู่มือนี้คุณจะได้เรียนรู้ **วิธีทำ overlay** เช่น Intersection, Union, Difference, และ Symmetric Difference ด้วยไลบรารี Aspose.GIS สำหรับ .NET ที่มีประสิทธิภาพ เมื่อจบคู่มือคุณจะสามารถนำวิธีเหล่านี้ไปใช้กับปัญหา GIS ในโลกจริง เช่น การวางแผนการใช้ที่ดิน, การศึกษาผลกระทบต่อสิ่งแวดล้อม, และการเพิ่มประสิทธิภาพเส้นทาง.
@@ -246,12 +242,3 @@ PrintRing(((IPolygon)multiPolygon[1]).ExteriorRing);
 - [สร้าง Geometry Polygon C# และตรวจสอบ Intersection ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [วิธีทำการวิเคราะห์ Spatial Overlap ของ Geometry ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [สร้าง Geometry Buffer ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

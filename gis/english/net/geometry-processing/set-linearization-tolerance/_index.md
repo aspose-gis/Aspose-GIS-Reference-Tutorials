@@ -62,10 +62,6 @@ schemas:
       link in the product dashboard.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create GeoJSON with Tolerance Aspose.GIS for .NET
 
 ## Introduction
@@ -192,15 +188,8 @@ By following these steps you now know **how to create GeoJSON**, configure the l
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Convert GeoJSON – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [Create Vector Layer, Limit Precision with Aspose.GIS for .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Create Vector Layer in File GDB – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -41,10 +41,6 @@ url: /th/net/layer-management/filter-features-by-attribute/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านไฟล์ shapefile c# – กรองแอตทริบิวต์ด้วย Aspose.GIS
 
 ## คำแนะนำ
@@ -146,11 +142,3 @@ Aspose.GIS รองรับรูปแบบ GIS มากกว่า 30 แ
 - [เรียนรู้การดึงและอัปเดตแอตทริบิวต์ของเลเยอร์ด้วย Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/)
 - [รับค่าทั้งหมดของแอตทริบิวต์ฟีเจอร์จาก Shapefile ใน C# ด้วย Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [สร้าง Shapefile ใหม่และแก้ไขฟีเจอร์ของเลเยอร์ – Aspose.GIS](/gis/net/layer-interaction-and-data-access/modify-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /ja/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用した凸包の計算方法
 
 ## はじめに
@@ -208,8 +204,3 @@ A: はい、`convexHull` ジオメトリを `Save` メソッドを使用して�
 - [Aspose.GIS for .NET で面積を計算する方法](/gis/net/geometry-analysis/get-geometry-area/)
 - [Aspose.GIS for .NET でジオメトリの重心を計算する方法](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Aspose.GIS for .NET を使用したジオメトリのバッファ作成方法](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -50,10 +50,6 @@ url: /zh/net/geometry-creation/create-multipolygon-geometry/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS 创建 MultiPolygon 几何
 
 ## 介绍
@@ -161,11 +157,3 @@ A: 可以，您可以在网站的 [Aspose.GIS purchase page](https://purchase.as
 - [如何使用 Aspose.GIS for .NET 创建多边形几何](/gis/net/geometry-creation/create-polygon-geometry/)
 - [使用 Aspose.GIS for .NET 对几何进行缓冲](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [如何使用 Aspose.GIS for .NET 创建 Shapefile](/gis/net/layer-management/create-new-shapefile/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

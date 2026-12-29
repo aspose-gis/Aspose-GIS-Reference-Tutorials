@@ -61,10 +61,6 @@ url: /th/net/geometry-processing/translate-geometry-to-wkb/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง wkb จาก linestring ด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -178,11 +174,3 @@ Well‑Known Binary (WKB) เป็นการเข้ารหัสไบน
 - [เรียนรู้วิธีสร้างเรขาคณิต LineString ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [สร้างเรขาคณิต Linestring & รูปแบบ WKB ใน Aspose.GIS สำหรับ .NET](/gis/net/geometry-processing/specify-wkb-variant-on-translation/)
 - [สร้างเรขาคณิต MultiLineString ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

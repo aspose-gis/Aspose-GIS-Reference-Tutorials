@@ -60,10 +60,6 @@ url: /el/net/layer-management/create-new-file-gdb-dataset/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε σύνολο δεδομένων GDB με το Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -206,9 +202,3 @@ A: Μπορείτε να αγοράσετε άδεια στη επίσημη [pu
 - [Δημιουργία Διανυσματικού Στρώματος σε File GDB – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Δημιουργία File GDB Dataset και Ορισμός Ανοχών για ένα Στρώμα](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
 - [Πώς να Διαγράψετε Στρώμα από File GDB Dataset με Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

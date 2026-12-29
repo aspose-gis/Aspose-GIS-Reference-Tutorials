@@ -62,10 +62,6 @@ url: /zh/net/layer-interaction-and-data-access/get-layer-attribute-information/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何获取属性
 
 ## 介绍
@@ -216,8 +212,3 @@ A: `layer.SpatialReference` 返回图层的坐标参考系，您可以使用 `la
 - [如何使用 Aspose.GIS for .NET 获取属性值（默认）](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [如何修改图层 – Aspose.GIS .NET 图层交互](/gis/net/layer-interaction-and-data-access/)
 - [在 Aspose.GIS 中读取 File GDB 图层的对象 ID](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

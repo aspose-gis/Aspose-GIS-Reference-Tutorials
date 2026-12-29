@@ -50,10 +50,6 @@ url: /vi/net/layer-data-operations/warp-raster-formats/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy kích thước ô raster – biến dạng các định dạng raster
 
 ## Giới thiệu
@@ -190,11 +186,3 @@ A: Có, nếu bạn cần giấy phép tạm thời, bạn có thể nhận mộ
 - [Các thao tác dữ liệu lớp](/gis/net/layer-data-operations/)
 - [Cách thêm lớp vào bộ dữ liệu File GDB với hệ tham chiếu không gian WGS84 bằng Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Cách tạo lớp vector với SRS bằng Aspose.GIS cho .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /hu/net/layer-data-operations/set-tolerances-for-file-gdb-layer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre file GDB adatkészletet és állítsunk be réteg toleranciákat
 
 ## Bevezetés
@@ -217,11 +213,3 @@ Ebben az útmutatóban bemutattuk, **hogyan hozzunk létre gdb** fájlokat, konf
 - [Hogyan hozzunk létre GDB adatkészletet az Aspose.GIS for .NET használatával](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Hogyan adjunk réteget a File GDB adatkészlethez WGS84 térbeli hivatkozással az Aspose.GIS használatával](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Pontossági rács meghatározása File GDB réteghez](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /zh/net/map-rendering/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何标注地图并导入 SLD 使用 Aspose.GIS for .NET
 
 ## 介绍
@@ -189,10 +185,3 @@ A: 栅格尺寸受可用内存限制；对于大于 10 000 × 10 000 像
 - [如何使用 Aspose.GIS for .NET 生成 SVG 地图并添加城市](/gis/net/map-rendering/render-a-map/)
 - [如何使用 Aspose.GIS 在 asp.net 中创建样式化地图](/gis/net/map-rendering/import-styled-layer-descriptor/)
 - [如何使用 Aspose.GIS for .NET 导入 SLD 并渲染地图](/gis/net/map-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

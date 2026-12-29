@@ -73,10 +73,6 @@ url: /th/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคำนวณ convex hull ด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -210,8 +206,3 @@ A: ได้, คุณสามารถบันทึกเรขาคณิ
 - [วิธีคำนวณพื้นที่ด้วย Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [วิธีคำนวณจุดศูนย์กลางของเรขาคณิตด้วย Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [วิธีสร้าง Buffer ให้กับเรขาคณิตโดยใช้ Aspose.GIS for .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

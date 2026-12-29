@@ -39,10 +39,6 @@ url: /cs/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit souborovou geodatabázi – specifikovat názvy polí Object ID a Geometry
 
 ## Úvod
@@ -154,11 +150,3 @@ A: Navštivte fórum Aspose.GIS [zde](https://forum.aspose.com/c/gis/33) pro pod
 - [Vytvořit vektorovou vrstvu v File GDB – tutoriál Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Jak nastavit mřížku pro vrstvu File GDB v Aspose.GIS](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Přečíst Object ID z vrstvy File GDB v Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

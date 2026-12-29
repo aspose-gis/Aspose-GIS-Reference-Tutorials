@@ -74,10 +74,6 @@ url: /it/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come calcolare il centroide di una geometria con Aspose.GIS per .NET
 
 ## Introduzione
@@ -217,10 +213,3 @@ A: Sì. Dopo aver ottenuto l'`IPoint`, puoi serializzarlo usando il `GeoJsonWrit
 - [Come creare una geometria punto e ottenere il tipo di geometria con Aspose.GIS per .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [Come calcolare la lunghezza della geometria .NET con Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Come creare una geometria poligonale con Aspose.GIS per .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

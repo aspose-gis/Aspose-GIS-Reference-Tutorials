@@ -36,10 +36,6 @@ schemas:
       for comprehensive guides and sample projects.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Generate SVG Map and Add Cities with Aspose.GIS for .NET
 
 ## Introduction
@@ -150,15 +146,8 @@ A: Yes, check the [documentation](https://reference.aspose.com/gis/net/) for com
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Create Vector Layer and Set Linearization Tolerance using Aspose.GIS for .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [How to Read GeoJSON from Stream with Aspose.GIS for .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Create Vector Layer and Set Layer Spatial Reference System](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

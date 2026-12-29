@@ -75,10 +75,6 @@ url: /pt/net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter curvas em linhas (linearizar geometria) com Aspose.GIS para .NET
 
 ## Introdução
@@ -223,11 +219,3 @@ Neste tutorial, abordamos **como converter curvas em linhas** (linearizar geomet
 - [Como criar GeoJSON com tolerância Aspose.GIS para .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Converter polígono em linha com Aspose.GIS para .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [Aprenda como criar geometria LineString com Aspose.GIS para .NET](/gis/net/geometry-creation/create-linestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

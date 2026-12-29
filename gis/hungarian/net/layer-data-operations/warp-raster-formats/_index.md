@@ -51,10 +51,6 @@ url: /hu/net/layer-data-operations/warp-raster-formats/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ráster cellaméret lekérése – ráster formátumok átalakítása
 
 ## Bevezetés
@@ -191,11 +187,3 @@ A: Igen, ha ideiglenes licencre van szüksége, azt [itt](https://purchase.aspos
 - [Réteg adat műveletek](/gis/net/layer-data-operations/)
 - [Hogyan adjon hozzá réteget a File GDB adathalmazhoz WGS84 térbeli referenciával az Aspose.GIS használatával](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Hogyan hozzon létre vektor réteget SRS‑sel az Aspose.GIS for .NET használatával](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

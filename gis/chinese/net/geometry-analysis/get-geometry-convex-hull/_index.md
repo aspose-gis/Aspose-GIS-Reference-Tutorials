@@ -71,10 +71,6 @@ url: /zh/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 计算凸包
 
 ## 介绍
@@ -207,8 +203,3 @@ A: 可以，您可以使用 `Save` 方法将 `convexHull` 几何体写入任何�
 - [如何使用 Aspose.GIS for .NET 计算面积](/gis/net/geometry-analysis/get-geometry-area/)
 - [如何使用 Aspose.GIS for .NET 计算几何体的质心](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [如何使用 Aspose.GIS for .NET 对几何体进行缓冲](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

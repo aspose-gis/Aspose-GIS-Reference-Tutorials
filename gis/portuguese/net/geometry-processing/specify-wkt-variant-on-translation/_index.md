@@ -60,10 +60,6 @@ url: /pt/net/geometry-processing/specify-wkt-variant-on-translation/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atribuir sistema de coordenadas, definir variante WKT usando Aspose.GIS
 
 ## Introdução
@@ -170,10 +166,3 @@ Agora você sabe como **atribuir sistema de coordenadas**, escolher a variante W
 - [Criar uma camada vetorial e definir seu sistema de referência espacial](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Como traduzir geometria para WKT com Aspose.GIS para .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [Como limitar a precisão ao escrever geometrias com Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

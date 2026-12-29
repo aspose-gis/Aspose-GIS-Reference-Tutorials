@@ -37,10 +37,6 @@ url: /es/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear una capa vectorial con SRS usando Aspose.GIS para .NET
 
 ## Introducción
@@ -205,11 +201,3 @@ Ahora has aprendido **cómo crear una capa vectorial** con un sistema de referen
 - [Crear capa vectorial y establecer el sistema de referencia espacial de la capa](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Crear capa vectorial en File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Cómo modificar capa – Interacción de capas Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

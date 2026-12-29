@@ -53,10 +53,6 @@ url: /ja/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # File GDB でベクトルレイヤーを作成する
 
 ## はじめに
@@ -177,9 +173,3 @@ using (var layer = dataset.OpenLayer("layer"))
 - [Aspose.GIS を使用したファイルジオデータベース .NET データセットの作成](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [ベクトルレイヤーの作成とレイヤー空間参照系の設定](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Aspose.GIS を使用したファイル GDB データセットからレイヤーを削除する方法](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

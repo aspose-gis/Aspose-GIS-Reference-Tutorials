@@ -81,10 +81,6 @@ url: /el/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος γεωμετρίας που καλύπτει άλλη
 
 ## Εισαγωγή
@@ -208,15 +204,8 @@ A: Οι ενημερώσεις για το Aspose.GIS για .NET κυκλοφο
 **Δοκιμή με:** Aspose.GIS for .NET (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Μάθετε πώς να δημιουργήσετε γεωμετρία LineString με Aspose.GIS για .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Πώς να προσθέσετε σημείο σε LineString και να μετατρέψετε τη γεωμετρία σε επεξεργάσιμη μορφή με Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [point inside polygon c# – Έλεγχος αν η γεωμετρία περιέχει άλλη](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

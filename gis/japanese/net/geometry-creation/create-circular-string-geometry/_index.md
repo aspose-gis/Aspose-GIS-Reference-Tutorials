@@ -66,10 +66,6 @@ url: /ja/net/geometry-creation/create-circular-string-geometry/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS を使用した円形ストリングの Shapefile の作成方法
 
 ## はじめに
@@ -221,11 +217,3 @@ using (VectorLayer layer = VectorLayer.Create(path, Drivers.Shapefile))
 - [Aspose.GIS for .NET を使用した Shapefile の作成方法](/gis/net/layer-management/create-new-shapefile/)
 - [Aspose.GIS を使用したベクターレイヤーと曲線ポリゴンの作成](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Aspose.GIS for .NET を使用した SRS 付きベクターレイヤーの作成方法](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

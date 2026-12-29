@@ -31,10 +31,6 @@ url: /ja/net/layer-management/access-features-in-topojson/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET で TopoJSON フィーチャーを活用する
 
 ## はじめに
@@ -135,14 +131,8 @@ A: ライセンスは [こちら](https://purchase.aspose.com/buy) から購入�
 **テスト環境:** Aspose.GIS 23.10 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.GIS を使用して GeoJSON を TopoJSON に変換する方法](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [レイヤ属性の取得 – Aspose.GIS for .NET でレイヤ属性情報を取得する](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Aspose.GIS for .NET を使用してレイヤフィーチャーをトリミングする方法](/gis/net/layer-management/crop-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -75,10 +75,6 @@ url: /hu/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shapefile attribútum szélességének létrehozása az Aspose.GIS for .NET használatával
 
 Ebben a vektor réteg példában megtanulja, hogyan **hozzon létre shapefile attribútum szélességet** egy Shapefile generálásakor az Aspose.GIS for .NET használatával. Az attribútum hosszának szabályozása elengedhetetlen az adat integritásához, különösen akkor, amikor fájlokat oszt meg más GIS eszközökkel, amelyek fix méretű DBF oszlopot várnak.
@@ -191,10 +187,3 @@ Download the latest Aspose.GIS for .NET from the [letöltési link](https://rele
 - [Get Layer Attributes – Retrieve Layer Attribute Information with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [How to Get Attribute Value (Default) with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Create Vector Layer in File GDB – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

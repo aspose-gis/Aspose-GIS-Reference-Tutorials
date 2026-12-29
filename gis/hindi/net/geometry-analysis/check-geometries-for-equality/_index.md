@@ -33,10 +33,6 @@ url: /hi/net/geometry-analysis/check-geometries-for-equality/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET का उपयोग करके ज्यामितियों की समानता की तुलना कैसे करें
 
 ## परिचय
@@ -154,15 +150,8 @@ A: हाँ, अस्थायी लाइसेंस [खरीद पे�
 **परीक्षण किया गया:** Aspose.GIS for .NET 24.11  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [C# में पॉलीगॉन ज्यामिति बनाएं और Aspose.GIS for .NET के साथ इंटरसेक्शन जांचें](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET के साथ ज्यामितियों का स्पैशियल ओवरलैप विश्लेषण कैसे करें](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [नेटवर्क रूटिंग जांच: Aspose.GIS के साथ टचिंग ज्यामितियाँ](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

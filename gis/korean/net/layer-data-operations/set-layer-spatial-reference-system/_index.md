@@ -64,10 +64,6 @@ url: /ko/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 벡터 레이어 생성 및 레이어 공간 기준 시스템 설정
 
 ## 소개
@@ -191,15 +187,8 @@ A: Aspose.GIS는 .NET Framework 4.6 이상, .NET Core 3.1 이상, .NET 5/6/7과 
 **테스트 환경:** Aspose.GIS 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.GIS for .NET을 사용하여 벡터 레이어 생성 및 선형화 허용오차 설정](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [File GDB에서 벡터 레이어 생성 – Aspose.GIS .NET 튜토리얼](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [spatial reference wgs84 – Aspose.GIS를 사용하여 GDB에 레이어 추가](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

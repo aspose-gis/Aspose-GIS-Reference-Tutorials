@@ -52,10 +52,6 @@ url: /zh/net/geometry-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 几何处理
 
 ## 介绍
@@ -194,10 +190,3 @@ A: 当然——API 允许您指定所需的小数位数或容差值。
 - [使用 Aspose.GIS .NET 将 WKT 转换为几何：MultiCurve](/gis/net/geometry-creation/create-multicurve-geometry/)
 - [使用 Aspose.GIS for .NET 转换 WKB 几何](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [如何在 .NET 中降低几何精度并对 Z 进行四舍五入](/gis/net/geometry-processing/reduce-geometry-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

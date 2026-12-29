@@ -66,10 +66,6 @@ url: /pl/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz liniowy ciąg ASP.NET – Sprawdzenie dotykających się geometrii przy użyciu Aspose.GIS
 
 ## Wprowadzenie
@@ -184,11 +180,3 @@ A: By confirming that road segments only meet at shared endpoints (touch), you c
 - [Obsługa danych geoprzestrzennych z Aspose.GIS dla .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Utwórz geometrię wielokąta C# i sprawdź przecięcie z Aspose.GIS dla .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Jak obliczyć długość geometrii w .NET przy użyciu Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

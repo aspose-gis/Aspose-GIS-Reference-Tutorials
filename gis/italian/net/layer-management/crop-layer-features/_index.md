@@ -39,10 +39,6 @@ url: /it/net/layer-management/crop-layer-features/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ritagliare le funzionalità del layer
 
 ## Introduzione
@@ -158,15 +154,8 @@ Seguendo questa guida ora sai **come ritagliare le funzionalità del layer** in 
 **Testato con:** Aspose.GIS 24.10 for .NET  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come creare una geometria poligonale con Aspose.GIS per .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Ottenere gli attributi del layer – Recuperare le informazioni sugli attributi del layer con Aspose.GIS per .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Creare una geometria poligonale C# e verificare l'intersezione con Aspose.GIS per .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

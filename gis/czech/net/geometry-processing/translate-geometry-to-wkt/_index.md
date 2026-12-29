@@ -70,10 +70,6 @@ url: /cs/net/geometry-processing/translate-geometry-to-wkt/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést geometrii na WKT pomocí Aspose.GIS pro .NET
 
 ## Úvod
@@ -180,11 +176,3 @@ A: Od verze 22.10 knihovna podporuje hodnoty Z a M a vytváří řetězce jako
 - [Jak počítat body z WKT pomocí Aspose.GIS pro .NET](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [Konvertovat WKB geometrii pomocí Aspose.GIS pro .NET](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Přiřadit prostorový odkaz & nastavit variantu WKT pomocí Aspose.GIS](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

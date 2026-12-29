@@ -57,10 +57,6 @@ url: /th/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญการปรับเปลี่ยนคุณลักษณะของเลเยอร์
 
 ## บทนำ
@@ -199,9 +195,3 @@ A: เอกสารของ Aspose.GIS มีให้ที่ [here](https:
 - [วิธีตัดคุณลักษณะของเลเยอร์ด้วย Aspose.GIS for .NET](/gis/net/layer-management/crop-layer-features/)
 - [อ่าน Shapefile C# – กรองคุณลักษณะตามแอตทริบิวต์ด้วย Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [สร้าง Vector Layer ใน File GDB – บทแนะนำ Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

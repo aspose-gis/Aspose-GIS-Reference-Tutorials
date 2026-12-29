@@ -72,10 +72,6 @@ url: /ja/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用したジオメトリの重心の計算方法
 
 ## はじめに
@@ -214,11 +210,3 @@ A: はい。`IPoint` を取得した後、Aspose.GIS の `GeoJsonWriter` また�
 - [Aspose.GIS for .NET を使用したポイントジオメトリの作成とジオメトリタイプの取得方法](/gis/net/geometry-analysis/get-geometry-type/)
 - [Aspose.GIS for .NET でジオメトリ長さを計算する方法](/gis/net/geometry-analysis/get-geometry-length/)
 - [Aspose.GIS for .NET でポリゴンジオメトリを作成する方法](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /ar/net/layer-data-operations/write-geojson-to-stream/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء geojson من الإحداثيات وكتابته إلى تدفق
 
 ## مقدمة
@@ -192,10 +188,3 @@ Console.WriteLine(Encoding.UTF8.GetString(memoryStream.ToArray()));
 - [كيفية قراءة GeoJSON من تدفق باستخدام Aspose.GIS لـ .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [كيفية تحويل GeoJSON إلى TopoJSON باستخدام Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [كيفية تحويل Shapefile إلى GeoJSON باستخدام Aspose.GIS لـ .NET](/gis/net/layer-management/extract-features-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /hu/net/geometry-creation/create-multipolygon-geometry/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre multipolygon geometriát az Aspose.GIS segítségével
 
 ## Bevezetés
@@ -166,11 +162,3 @@ A: Igen, megvásárolhatod az Aspose.GIS‑t a weboldalon a [Aspose.GIS vásárl
 - [Hogyan hozzunk létre poligon geometriát az Aspose.GIS for .NET segítségével](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Az Aspose.GIS for .NET használata geometriák buffereléséhez](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [Hogyan hozzunk létre shapefile-t az Aspose.GIS for .NET segítségével](/gis/net/layer-management/create-new-shapefile/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

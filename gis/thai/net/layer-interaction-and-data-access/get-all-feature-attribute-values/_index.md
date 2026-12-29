@@ -35,10 +35,6 @@ url: /th/net/layer-interaction-and-data-access/get-all-feature-attribute-values/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับค่าคุณลักษณะทั้งหมดของฟีเจอร์
 
 ## บทนำ
@@ -168,9 +164,3 @@ A: เยี่ยมชม [support forum](https://forum.aspose.com/c/gis/33) �
 - [รับคุณลักษณะของเลเยอร์ – ดึงข้อมูลคุณลักษณะของเลเยอร์ด้วย Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [วิธีรับค่า Attribute (ค่าเริ่มต้น) ด้วย Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [อ่าน Shapefile C# – กรองฟีเจอร์ตามคุณลักษณะด้วย Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

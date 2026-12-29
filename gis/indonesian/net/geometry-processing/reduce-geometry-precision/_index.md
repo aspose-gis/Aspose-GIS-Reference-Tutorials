@@ -54,10 +54,6 @@ url: /id/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengurangi ukuran file geometri dengan membulatkan Z di .NET
 
 ## Pendahuluan
@@ -185,11 +181,3 @@ Console.WriteLine("{0}, {1}", line[1].X, line[1].Y);
 - [Cara Membatasi Presisi Menulis Geometri dengan Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Buat Layer Vektor, Batasi Presisi dengan Aspose.GIS untuk .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Cara Menerjemahkan Geometri ke WKT dengan Aspose.GIS untuk .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

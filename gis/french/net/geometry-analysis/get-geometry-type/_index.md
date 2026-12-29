@@ -78,10 +78,6 @@ url: /fr/net/geometry-analysis/get-geometry-type/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment obtenir le type de géométrie avec Aspose.GIS pour .NET
 
 ## Introduction  
@@ -195,15 +191,8 @@ using System.Text;
 using System.Threading.Tasks;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Apprenez à créer une géométrie LineString avec Aspose.GIS pour .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Créer une géométrie Polygon en C# et vérifier l’intersection avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Comment calculer le centroïde d’une géométrie avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -58,10 +58,6 @@ url: /pl/net/layer-interaction-and-data-access/get-feature-attribute-value-defau
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uzyskać wartość atrybutu (domyślną) przy użyciu Aspose.GIS dla .NET
 
 ## Wprowadzenie
@@ -216,15 +212,8 @@ W tym przewodniku omówiliśmy **jak uzyskać wartości atrybutów**, jak defini
 **Testowano z:** Aspose.GIS 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane tutoriale
 
 - [Pobierz atrybuty warstwy – Pobierz informacje o atrybutach warstwy przy użyciu Aspose.GIS dla .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Pobierz wartość atrybutu obiektu przy użyciu dynamicznego rzutowania typów](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value/)
 - [Odczyt pliku Shapefile C# – Pobierz wszystkie wartości atrybutów obiektów](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

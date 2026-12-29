@@ -71,10 +71,6 @@ url: /fr/net/geometry-processing/translate-geometry-to-wkt/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir une géométrie en WKT avec Aspose.GIS pour .NET
 
 ## Introduction
@@ -179,11 +175,3 @@ R : À partir de la version 22.10, la bibliothèque prend en charge les vale
 - [Comment compter les points à partir du WKT avec Aspose.GIS pour .NET](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [Convertir une géométrie WKB avec Aspose.GIS pour .NET](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Attribuer une référence spatiale & définir la variante WKT avec Aspose.GIS](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

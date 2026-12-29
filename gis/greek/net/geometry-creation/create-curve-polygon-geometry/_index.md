@@ -95,10 +95,6 @@ url: /el/net/geometry-creation/create-curve-polygon-geometry/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία διανυσματικού στρώματος και πολύγωνου καμπύλης με το Aspose.GIS
 
 ## Εισαγωγή
@@ -274,11 +270,3 @@ layer.Add(feature);
 - [Δημιουργία Διανυσματικού Στρώματος & Κυκλικής Αλυσίδας στο Aspose.GIS for .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Πώς να δημιουργήσετε Διανυσματικό Στρώμα με SRS χρησιμοποιώντας το Aspose.GIS for .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Δημιουργία Πολυγώνου με Γεωμετρία Τρύπας χρησιμοποιώντας το Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,10 +80,6 @@ url: /pt/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verificar se a geometria cobre outra
 
 ## Introdução
@@ -207,15 +203,8 @@ Seguindo as etapas acima, você agora sabe como **create linestring c#**, **add 
 **Tested With:** Aspose.GIS for .NET (latest release)  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Aprenda como criar geometria LineString com Aspose.GIS para .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Como adicionar ponto ao LineString e converter geometria para formato editável com Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [ponto dentro do polígono c# – Verificar se a geometria contém outra](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

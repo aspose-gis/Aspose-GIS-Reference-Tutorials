@@ -36,10 +36,6 @@ url: /pt/net/layer-interaction-and-data-access/interact-with-kml-layer/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar Camada KML em C# com Aspose.GIS
 
 ## Introdução
@@ -167,11 +163,3 @@ Sim, você pode obter uma licença temporária [aqui](https://purchase.aspose.co
 - [Como Modificar Camada – Interação de Camada Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
 - [Obter Atributos da Camada – Recuperar Informações de Atributos da Camada com Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Como Recortar Recursos da Camada com Aspose.GIS para .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

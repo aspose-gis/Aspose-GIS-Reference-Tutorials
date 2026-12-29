@@ -73,10 +73,6 @@ url: /th/net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงเส้นโค้งเป็นเส้นตรง (ทำให้เรขาคณิตเป็นเชิงเส้น) ด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -219,11 +215,3 @@ A: วิธีเริ่มต้นใช้ tolerance ภายใน; ห�
 - [วิธีสร้าง GeoJSON พร้อมความทนทาน Aspose.GIS for .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [แปลง Polygon เป็น Line ด้วย Aspose.GIS for .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [เรียนรู้วิธีสร้างเรขาคณิต LineString ด้วย Aspose.GIS for .NET](/gis/net/geometry-creation/create-linestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

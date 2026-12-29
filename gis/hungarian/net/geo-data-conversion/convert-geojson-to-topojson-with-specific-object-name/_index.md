@@ -104,10 +104,6 @@ url: /hu/net/geo-data-conversion/convert-geojson-to-topojson-with-specific-objec
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk GeoJSON-t TopoJSON-re egy adott objektumnévvel
 
 ## Bevezetés
@@ -227,10 +223,3 @@ A: Igen – a forrás streamingjével vagy az alkalmazás memória‑allokáció
 - [Hogyan konvertáljunk GeoJSON-t TopoJSON-re az Aspose.GIS segítségével](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Hogyan konvertáljunk GeoJSON-t TopoJSON-re csoportosítással az Aspose.GIS használatával](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
 - [TopoJSON konvertálása GeoJSON-re](/gis/net/geo-data-conversion/convert-topojson-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

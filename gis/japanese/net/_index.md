@@ -52,10 +52,6 @@ url: /ja/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用した Shapefile から GeoJSON への変換方法
 
 ## はじめに
@@ -212,10 +208,3 @@ A: サンプルプロジェクトは上記の **GeoData 変換** チュートリ
 - [Aspose.GIS for .NET を使用した Shapefile から GeoJSON への変換方法](/gis/net/layer-management/extract-features-to-geojson/)
 - [Aspose.GIS for .NET を使用した GeoJSON から File GDB への変換方法](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [Aspose.GIS を使用した GeoJSON から TopoJSON への変換方法](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

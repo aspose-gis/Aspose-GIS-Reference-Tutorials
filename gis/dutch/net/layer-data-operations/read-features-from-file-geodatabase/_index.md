@@ -72,10 +72,6 @@ url: /nl/net/layer-data-operations/read-features-from-file-geodatabase/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lees geodatabase‑features in .NET met Aspose.GIS
 
 ## Introductie
@@ -200,11 +196,3 @@ Door de bovenstaande stappen te volgen, weet je nu **hoe je geodatabase‑featur
 - [Maak File Geodatabase & Stel raster in voor GDB‑laag (Aspose.GIS)](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Hoe ObjectID te lezen uit File GDB‑laag met Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
 - [Leer laag‑attributen op te halen en bij te werken met Aspose.GIS voor .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

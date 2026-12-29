@@ -58,10 +58,6 @@ url: /vi/net/geometry-analysis/get-geometry-area/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tính diện tích hình học .net với Aspose.GIS
 
 ## Giới thiệu
@@ -174,8 +170,6 @@ Tải hình học, gọi `GetArea()`, và đọc giá trị double trả về �
 **Đã kiểm tra với:** Aspose.GIS 24.11 cho .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 Console.WriteLine("{0:F}", triangle.GetArea());     // 4.50
 Console.WriteLine("{0:F}", square.GetArea());       // 4.00
@@ -187,10 +181,3 @@ Console.WriteLine("{0:F}", multiPolygon.GetArea()); // 8.50
 - [Cách tính độ dài hình học .NET với Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Cách tính trung tâm (Centroid) của một hình học với Aspose.GIS cho .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Cách tạo hình đa giác (Polygon) với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

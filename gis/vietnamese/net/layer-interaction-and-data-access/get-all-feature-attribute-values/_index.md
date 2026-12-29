@@ -37,10 +37,6 @@ url: /vi/net/layer-interaction-and-data-access/get-all-feature-attribute-values/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Tất Cả Giá Trị Thuộc Tính Đặc Trưng
 
 ## Giới thiệu
@@ -171,9 +167,3 @@ A: Truy cập diễn đàn hỗ trợ Aspose GIS [tại đây](https://forum.asp
 - [Lấy Thuộc Tính Lớp – Truy Xuất Thông Tin Thuộc Tính Lớp với Aspose.GIS cho .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Cách Lấy Giá Trị Thuộc Tính (Mặc Định) với Aspose.GIS cho .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Đọc Shapefile C# – Lọc Đặc Trưng Theo Thuộc Tính với Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -49,10 +49,6 @@ url: /fr/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une carte étiquetée en C# avec Aspose.GIS pour .NET
 
 ## Introduction
@@ -175,8 +171,6 @@ var labeling = new SimpleLabeling(labelAttribute: "name")
 **Q : Puis‑je automatiser la génération d'étiquettes dans un processus batch ?**  
 **R :** Bien sûr. Enveloppez le code de rendu de la carte dans une boucle ou un service d'arrière‑plan pour traiter plusieurs calques ou fichiers sans intervention manuelle.
 
-{{< blocks/products/products-backtop-button >}}
-
 **Dernière mise à jour :** 2026-07-14  
 **Testé avec :** Aspose.GIS 24.11 pour .NET  
 **Auteur :** Aspose
@@ -186,11 +180,6 @@ var labeling = new SimpleLabeling(labelAttribute: "name")
 - [Comment ajouter des villes à la carte avec Aspose.GIS pour .NET](/gis/net/map-rendering/render-a-map/)
 - [Créer une couche vectorielle dans File GDB – Tutoriel Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Comment recadrer les entités de couche avec Aspose.GIS pour .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

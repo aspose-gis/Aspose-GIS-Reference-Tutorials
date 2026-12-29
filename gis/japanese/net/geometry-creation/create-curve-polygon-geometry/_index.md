@@ -92,10 +92,6 @@ url: /ja/net/geometry-creation/create-curve-polygon-geometry/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS を使用したベクトルレイヤーと曲線ポリゴンの作成
 
 ## はじめに
@@ -271,11 +267,3 @@ A: もちろんです！[Aspose.GIS 無料トライアルダウンロード](htt
 - [Aspose.GIS for .NET でベクトルレイヤーと円弧文字列を作成](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Aspose.GIS for .NET を使用して SRS 付きベクトルレイヤーを作成する方法](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Aspose.GIS を使用した穴付きポリゴンジオメトリの作成](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

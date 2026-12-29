@@ -77,10 +77,6 @@ url: /net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert WKT to compound curve geometry with Aspose.GIS for .NET
 
 ## Introduction
@@ -173,8 +169,6 @@ The feature is persisted to the shapefile when the `using` block ends.
 layer.Add(feature);
 ```
 
-
-
 ## Common issues and solutions
 | Issue | Reason | Fix |
 |-------|--------|-----|
@@ -210,11 +204,3 @@ A: Reach out via the Aspose.GIS community forums or consult the official support
 - [Create Compound Curve Geometry](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [How to Count Points from WKT with Aspose.GIS for .NET](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [Create MultiLineString Geometry using Aspose.GIS for .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

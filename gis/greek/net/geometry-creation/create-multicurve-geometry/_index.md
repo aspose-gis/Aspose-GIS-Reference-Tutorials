@@ -77,10 +77,6 @@ url: /el/net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή WKT σε γεωμετρία σύνθετης καμπύλης με Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -173,8 +169,6 @@ feature.Geometry = multiCurve;
 layer.Add(feature);
 ```
 
-
-
 ## Κοινά προβλήματα και λύσεις
 | Πρόβλημα | Αιτία | Διόρθωση |
 |----------|-------|----------|
@@ -210,11 +204,3 @@ layer.Add(feature);
 - [Δημιουργία γεωμετρίας σύνθετης καμπύλης](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [Πώς να μετρήσετε σημεία από WKT με Aspose.GIS για .NET](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [Δημιουργία γεωμετρίας MultiLineString χρησιμοποιώντας Aspose.GIS για .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

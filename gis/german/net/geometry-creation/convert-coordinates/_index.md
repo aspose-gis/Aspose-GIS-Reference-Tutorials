@@ -64,10 +64,6 @@ url: /de/net/geometry-creation/convert-coordinates/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Dezimalgrad in DMS mit Aspose.GIS konvertiert
 
 ## Einleitung
@@ -181,10 +177,3 @@ Console.WriteLine(geoRef);
 - [Wie man Punktgeometrie erstellt und Geometrietyp abruft mit Aspose.GIS für .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [Wie man GeoJSON konvertiert – Aspose.GIS für .NET](/gis/net/geo-data-conversion/)
 - [MultiPoint-Geometrie in .NET mit Aspose.GIS erstellen](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

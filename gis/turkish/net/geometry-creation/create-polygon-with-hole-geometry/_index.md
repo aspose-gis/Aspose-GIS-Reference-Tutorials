@@ -72,10 +72,6 @@ url: /tr/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS kullanarak bir delikli çokgen iç halka oluşturma
 
 ## Giriş
@@ -200,11 +196,3 @@ Aspose.GIS için geçici bir lisansı **Aspose.GIS geçici lisans sayfasından**
 - [Aspose.GIS for .NET ile Çokgen Geometrisi Oluşturma](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS ile MultiPolygon Geometrisi Oluşturmayı Öğrenin](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Aspose.GIS for .NET ile Çokgeni Çizgiye Dönüştürme](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

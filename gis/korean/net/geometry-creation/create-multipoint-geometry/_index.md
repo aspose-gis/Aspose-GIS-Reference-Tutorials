@@ -71,10 +71,6 @@ url: /ko/net/geometry-creation/create-multipoint-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS로 .NET에서 MultiPoint 지오메트리 만들기
 
 ## 소개
@@ -192,11 +188,3 @@ A: 네, 평가 또는 단기 사용을 위한 임시 라이선스를 제공합�
 - [Aspose.GIS for .NET으로 LineString 지오메트리 만드는 방법 배우기](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS for .NET을 사용해 MultiLineString 지오메트리 만들기](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Aspose.GIS로 MultiPolygon 지오메트리 만드는 방법 배우기](/gis/net/geometry-creation/create-multipolygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

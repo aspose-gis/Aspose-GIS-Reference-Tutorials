@@ -76,10 +76,6 @@ url: /id/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur grid untuk lapisan File GDB di Aspose.GIS
 
 ## Pendahuluan
@@ -236,11 +232,3 @@ J: Ya, Anda dapat mengunduh percobaan gratis dari [website](https://releases.asp
 - [Cara Membuat Dataset GDB dengan Aspose.GIS untuk .NET](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Cara Menambahkan Lapisan ke Dataset File GDB dengan referensi spasial WGS84 menggunakan Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Cara Membuat Dataset GDB dan Menetapkan Toleransi untuk Lapisan](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

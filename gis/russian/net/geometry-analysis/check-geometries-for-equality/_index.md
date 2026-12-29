@@ -33,10 +33,6 @@ url: /ru/net/geometry-analysis/check-geometries-for-equality/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сравнить геометрии на равенство с помощью Aspose.GIS для .NET
 
 ## Введение
@@ -154,15 +150,8 @@ Console.WriteLine(geometry1.SpatiallyEquals(geometry2)); // False
 **Тестировано с:** Aspose.GIS for .NET 24.11  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать полигональную геометрию C# и проверить пересечение с Aspose.GIS для .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Как выполнить анализ пространственного перекрытия геометрий с Aspose.GIS для .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Проверка сетевого маршрутизации: соприкасающиеся геометрии с Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

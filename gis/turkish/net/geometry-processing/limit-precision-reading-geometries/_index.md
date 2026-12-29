@@ -64,10 +64,6 @@ url: /tr/net/geometry-processing/limit-precision-reading-geometries/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET ile vektör katmanı nasıl oluşturulur
 
 ## Giriş
@@ -218,11 +214,3 @@ C: API yalnızca yerleşik `PrecisionModel.Rounding(int)` metodunu destekler. Ö
 - [Aspose.GIS ile Geometrileri Yazarken Hassasiyeti Sınırlama](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Aspose.GIS for .NET ile SRS Kullanarak Vektör Katmanı Oluşturma](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [File GDB'de Vektör Katmanı Oluşturma – Aspose.GIS .NET Eğitimi](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

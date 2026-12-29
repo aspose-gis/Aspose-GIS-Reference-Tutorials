@@ -77,10 +77,6 @@ url: /ar/net/geometry-analysis/get-geometry-type/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على نوع الهندسة باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -194,15 +190,8 @@ using System.Text;
 using System.Threading.Tasks;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تعلم كيفية إنشاء هندسة LineString باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [إنشاء هندسة Polygon بـ C# والتحقق من التقاطع باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [كيفية حساب مركز الهندسة باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

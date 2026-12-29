@@ -37,10 +37,6 @@ url: /ko/net/layer-management/crop-layer-features/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 레이어 기능 자르기
 
 ## 소개
@@ -156,15 +152,8 @@ A: Aspose.GIS는 JPEG2000, PNG 등을 포함한 기본 GDAL 드라이버가 노�
 **테스트 대상:** Aspose.GIS 24.10 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.GIS for .NET을 사용하여 다각형 기하학 만들기](/gis/net/geometry-creation/create-polygon-geometry/)
 - [레이어 속성 가져오기 – Aspose.GIS for .NET을 사용한 레이어 속성 정보 검색](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [C#로 다각형 기하학 만들기 및 Aspose.GIS for .NET으로 교차 확인](/gis/net/geometry-analysis/check-geometries-intersection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

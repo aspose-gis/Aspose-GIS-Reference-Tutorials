@@ -65,10 +65,6 @@ url: /it/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un layer vettoriale e imposta il sistema di riferimento spaziale del layer
 
 ## Introduzione
@@ -192,15 +188,8 @@ R: Aspose.GIS funziona con .NET Framework 4.6+, .NET Core 3.1+, .NET 5/6/7.
 **Testato con:** Aspose.GIS 24.11 per .NET  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Crea un layer vettoriale e imposta la tolleranza di linearizzazione usando Aspose.GIS per .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Crea un layer vettoriale in File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [riferimento spaziale wgs84 – Aggiungi layer a GDB usando Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

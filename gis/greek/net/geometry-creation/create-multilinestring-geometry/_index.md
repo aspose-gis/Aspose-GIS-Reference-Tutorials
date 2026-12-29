@@ -51,10 +51,6 @@ url: /el/net/geometry-creation/create-multilinestring-geometry/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία γεωμετρίας MultiLineString χρησιμοποιώντας το Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -176,11 +172,3 @@ A: Ναι, μπορείτε να προσθέσετε μια τιμή Z με `Ad
 - [Μάθετε πώς να δημιουργήσετε γεωμετρία MultiPolygon με Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Πώς να δημιουργήσετε γεωμετρία Polygon με Aspose.GIS για .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Μετατροπή WKT σε Geometry: MultiCurve με Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

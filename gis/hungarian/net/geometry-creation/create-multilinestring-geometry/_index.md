@@ -50,10 +50,6 @@ url: /hu/net/geometry-creation/create-multilinestring-geometry/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Multilinestring geometria létrehozása az Aspose.GIS for .NET használatával
 
 ## Bevezetés
@@ -175,11 +171,3 @@ A: Igen, a `AddPoint(x, y, z);` segítségével Z értéket is hozzáadhatsz, é
 - [Ismerje meg, hogyan hozhat létre MultiPolygon geometriát az Aspose.GIS-szel](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Hogyan hozhat létre Polygon geometriát az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-polygon-geometry/)
 - [WKT konvertálása geometriává: MultiCurve az Aspose.GIS .NET segítségével](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

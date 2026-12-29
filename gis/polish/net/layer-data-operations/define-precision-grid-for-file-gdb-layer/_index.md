@@ -76,10 +76,6 @@ url: /pl/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić siatkę dla warstwy File GDB w Aspose.GIS
 
 ## Wprowadzenie
@@ -235,11 +231,3 @@ A: Tak, możesz pobrać darmową wersję próbną ze [strony internetowej](https
 - [Jak utworzyć zestaw danych GDB przy użyciu Aspose.GIS dla .NET](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Jak dodać warstwę do zestawu danych File GDB z odniesieniem przestrzennym WGS84 przy użyciu Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Jak utworzyć zestaw danych GDB i ustawić tolerancje dla warstwy](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

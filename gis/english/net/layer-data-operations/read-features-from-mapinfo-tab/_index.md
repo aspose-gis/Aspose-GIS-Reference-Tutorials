@@ -35,10 +35,6 @@ schemas:
       on the [Aspose.GIS forum](https://forum.aspose.com/c/gis/33).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Count Features in MapInfo Tab Files with Aspose.GIS
 
 ## Introduction
@@ -170,11 +166,3 @@ A: You can ask questions and get help from the community and Aspose engineers on
 - [Read Features from File Geodatabase In Aspose.GIS](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [Read Features from GML In Aspose.GIS](/gis/net/layer-data-operations/read-features-from-gml/)
 - [Get Layer Attributes – Retrieve Layer Attribute Information with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

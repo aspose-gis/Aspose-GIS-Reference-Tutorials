@@ -35,10 +35,6 @@ url: /el/net/geometry-analysis/check-geometries-for-equality/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Συγκρίνετε Γεωμετρίες για Ισότητα χρησιμοποιώντας το Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -154,15 +150,8 @@ A: Ναι, προσωρινές άδειες διατίθενται στη [purc
 **Δοκιμή Με:** Aspose.GIS for .NET 24.11  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Δημιουργία Πολυγώνου Γεωμετρίας C# και Έλεγχος Τομής με το Aspose.GIS για .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Πώς να Εκτελέσετε Ανάλυση Χωρικής Επικάλυψης Γεωμετριών με το Aspose.GIS για .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Έλεγχος Δρομολόγησης Δικτύου: Αγγίγματα Γεωμετριών με το Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

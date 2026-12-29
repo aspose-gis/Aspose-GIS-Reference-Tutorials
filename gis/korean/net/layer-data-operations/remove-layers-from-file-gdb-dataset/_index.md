@@ -36,10 +36,6 @@ url: /ko/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # File GDB 데이터셋에서 레이어 삭제 방법
 
 ## 소개
@@ -156,15 +152,8 @@ A: 샘플 데이터셋 및 추가 리소스는 Aspose.GIS 문서를 확인하십
 **테스트 환경:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.GIS를 사용한 .NET 파일 지오데이터베이스 데이터셋 생성](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – Aspose.GIS를 사용해 GDB에 레이어 추가](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [레이어 수정 방법 – Aspose.GIS .NET 레이어 상호작용](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -55,10 +55,6 @@ url: /nl/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de bestandsgrootte van geometrie te verkleinen door Z af te ronden in .NET
 
 ## Inleiding
@@ -186,11 +182,3 @@ A: U kunt ondersteuning krijgen door het [Aspose.GIS forum](https://forum.aspose
 - [Hoe de precisie te beperken bij het schrijven van geometrieën met Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Vectorlaag maken, precisie beperken met Aspose.GIS voor .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Hoe geometrie te vertalen naar WKT met Aspose.GIS voor .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

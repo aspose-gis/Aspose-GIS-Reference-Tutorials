@@ -36,10 +36,6 @@ url: /ja/net/layer-management/create-new-shapefile/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新しいシェープファイルの作成
 
 ## はじめに
@@ -165,11 +161,3 @@ A: ライブラリは[here](https://purchase.aspose.com/buy)から購入でき�
 - [レイヤー属性の取得 – Aspose.GIS for .NETでレイヤー属性情報を取得](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [ベクターレイヤーの作成とレイヤー空間参照系の設定](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [File GDBでベクターレイヤーを作成 – Aspose.GIS .NETチュートリアル](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

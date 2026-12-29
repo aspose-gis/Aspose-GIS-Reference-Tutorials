@@ -56,10 +56,6 @@ url: /cs/net/layer-interaction-and-data-access/get-feature-attribute-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání hodnoty atributu prvku pomocí dynamického přetypování
 
 ## Úvod
@@ -191,15 +187,8 @@ Gratulujeme! Úspěšně jste se naučili, jak **get feature attribute** hodnoty
 **Testováno s:** Aspose.GIS for .NET (latest)  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak získat výchozí hodnotu atributu s Aspose.GIS pro .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Získání atributů vrstvy – načtení informací o atributech vrstvy s Aspose.GIS pro .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Čtení shapefile v C# – Získání všech hodnot atributů prvku](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

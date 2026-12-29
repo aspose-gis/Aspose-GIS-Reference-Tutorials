@@ -61,10 +61,6 @@ url: /ko/net/geometry-processing/limit-precision-writing-geometries/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS를 사용하여 기하학 쓰기 시 정밀도 제한하기
 
 .NET GIS 애플리케이션에서 기하학을 쓸 때 **정밀도를 제한하는 방법**을 궁금해한다면, Aspose.GIS for .NET은 좌표 반올림을 제어하는 간단하고 고성능의 방법을 제공합니다. 이 튜토리얼에서는 환경 설정부터 출력이 정의한 정밀도 규칙을 준수하는지 확인하는 전체 과정을 단계별로 안내합니다.
@@ -196,13 +192,6 @@ A: 예, Aspose.GIS는 빠른 프로토타입부터 고처리량 서버 워크로
 - [GeoJSON 변환 방법 – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [Aspose.GIS for .NET으로 기하학 확인하기](/gis/net/geometry-analysis/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
 {
@@ -212,5 +201,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
     Console.WriteLine("{0}, {1}, {2}", point.X, point.Y, point.Z);
 }
 ```
-
-{{< /blocks/products/pf/main-wrap-class >}}

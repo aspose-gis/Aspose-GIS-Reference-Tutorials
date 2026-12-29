@@ -34,10 +34,6 @@ url: /ko/net/layer-management/add-layer-to-file-gdb-dataset/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 레이어 추가 방법 – 공간 기준 wgs84와 Aspose.GIS
 
 ## 소개
@@ -156,8 +152,6 @@ A: 모든 클래스, 메서드 및 모범 사례에 대한 심층 정보를 제�
 **테스트 환경:** Aspose.GIS for .NET (최신 안정 버전)  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (var layer = dataset.OpenLayer("data"))
 {
@@ -171,8 +165,3 @@ using (var layer = dataset.OpenLayer("data"))
 - [Aspose.GIS로 파일 지오데이터베이스 .NET 데이터셋 만들기](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [File GDB에서 벡터 레이어 만들기 – Aspose.GIS .NET 튜토리얼](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [File GDB 데이터셋 만들고 레이어에 대한 공차 설정](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

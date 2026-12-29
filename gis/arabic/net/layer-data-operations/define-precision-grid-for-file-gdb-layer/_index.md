@@ -74,10 +74,6 @@ url: /ar/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين شبكة لطبقة File GDB في Aspose.GIS
 
 ## مقدمة
@@ -233,11 +229,3 @@ catch (GisException e)
 - [كيفية إنشاء مجموعة بيانات GDB باستخدام Aspose.GIS لـ .NET](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [كيفية إضافة طبقة إلى مجموعة بيانات File GDB مع مرجع مكاني WGS84 باستخدام Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [كيفية إنشاء مجموعة بيانات GDB وتعيين التحملات لطبقة](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

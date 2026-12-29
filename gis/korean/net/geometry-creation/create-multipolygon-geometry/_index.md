@@ -50,10 +50,6 @@ url: /ko/net/geometry-creation/create-multipolygon-geometry/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS를 사용하여 멀티폴리곤 지오메트리 만들기
 
 ## 소개
@@ -163,11 +159,3 @@ A: 예, 웹사이트의 [Aspose.GIS purchase page](https://purchase.aspose.com/b
 - [Aspose.GIS for .NET을 사용하여 폴리곤 지오메트리 만들기](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS for .NET을 사용하여 버퍼 지오메트리 만들기](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [Aspose.GIS for .NET을 사용하여 Shapefile 만들기](/gis/net/layer-management/create-new-shapefile/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

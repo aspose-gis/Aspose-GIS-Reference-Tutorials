@@ -62,10 +62,6 @@ url: /th/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างพอลิโกนจากจุดใน C# และตรวจจับการตัดกัน
 
 ## บทนำ
@@ -197,11 +193,3 @@ You now have a complete, production‑ready example that shows how to **create p
 - [วิธีสร้างเรขาคณิตพอลิโกนด้วย Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [วิธีทำการวิเคราะห์การทับซ้อนเชิงพื้นที่ของเรขาคณิตด้วย Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [สร้างพอลิโกนที่มีรูในเรขาคณิตโดยใช้ Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

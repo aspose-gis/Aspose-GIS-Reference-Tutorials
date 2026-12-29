@@ -37,10 +37,6 @@ url: /tr/net/layer-interaction-and-data-access/get-all-feature-attribute-values/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tüm Özellik Nitelik Değerlerini Al
 
 ## Giriş
@@ -171,9 +167,3 @@ C: Topluluk desteği ve resmi yardım için Aspose GIS [destek forumunu](https:/
 - [Katman Niteliklerini Al – Aspose.GIS for .NET ile Katman Nitelik Bilgilerini Getirme](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Özellik Nitelik Değerini (Varsayılan) Alma – Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Shapefile C# Okuma – Aspose.GIS ile Niteliklere Göre Özellikleri Filtreleme](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

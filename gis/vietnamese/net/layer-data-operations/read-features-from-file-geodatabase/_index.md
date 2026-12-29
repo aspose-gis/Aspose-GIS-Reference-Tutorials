@@ -72,10 +72,6 @@ url: /vi/net/layer-data-operations/read-features-from-file-geodatabase/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc các tính năng geodatabase trong .NET với Aspose.GIS
 
 ## Giới thiệu
@@ -201,11 +197,3 @@ Bằng cách thực hiện các bước trên, bạn đã biết **cách đọc 
 - [Tạo File Geodatabase & Đặt lưới cho lớp GDB (Aspose.GIS)](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Cách đọc ObjectID từ lớp File GDB bằng Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
 - [Học cách truy xuất và cập nhật thuộc tính lớp với Aspose.GIS cho .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

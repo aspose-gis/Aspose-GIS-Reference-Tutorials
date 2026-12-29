@@ -76,10 +76,6 @@ url: /el/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε πλέγμα για στρώση File GDB στο Aspose.GIS
 
 ## Εισαγωγή
@@ -235,11 +231,3 @@ A: Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκ
 - [Πώς να δημιουργήσετε σύνολο δεδομένων GDB με Aspose.GIS για .NET](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Πώς να προσθέσετε στρώση σε σύνολο δεδομένων File GDB με χωρική αναφορά WGS84 χρησιμοποιώντας Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Πώς να δημιουργήσετε σύνολο δεδομένων GDB και να ορίσετε ανοχές για μια στρώση](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

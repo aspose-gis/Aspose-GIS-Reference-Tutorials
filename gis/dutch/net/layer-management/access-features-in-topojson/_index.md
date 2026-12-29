@@ -32,10 +32,6 @@ url: /nl/net/layer-management/access-features-in-topojson/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TopoJSON-functies ontgrendelen met Aspose.GIS voor .NET
 
 ## Introductie
@@ -136,14 +132,8 @@ Gefeliciteerd! Je hebt met succes TopoJSON-functies .NET benaderd met Aspose.GIS
 **Tested With:** Aspose.GIS 23.10 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe GeoJSON te converteren naar TopoJSON met Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Laag‑attributen ophalen – Laag‑attribuutinformatie ophalen met Aspose.GIS voor .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Hoe laag‑functies bij te snijden met Aspose.GIS voor .NET](/gis/net/layer-management/crop-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

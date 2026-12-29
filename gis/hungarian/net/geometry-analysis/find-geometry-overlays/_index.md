@@ -73,10 +73,6 @@ url: /hu/net/geometry-analysis/find-geometry-overlays/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szimmetrikus különbség GIS: átfedés műveletek végrehajtása az Aspose.GIS for .NET segítségével
 
 Az átfedés elemzés alapvető technika minden **spatial overlay tutorial**‑ban — lehetővé teszi több földrajzi réteg kombinálását, összehasonlítását és betekintések kinyerését. Ebben az útmutatóban megtanulja, **hogyan hajtson végre átfedés** műveleteket, mint például az Intersection, Union, Difference és Symmetric Difference, a hatékony Aspose.GIS for .NET könyvtár segítségével. A tutorial végére képes lesz ezeket a módszereket valós GIS problémákra alkalmazni, mint például a földhasználati tervezés, környezeti hatástanulmányok és útvonal optimalizálás.
@@ -248,12 +244,3 @@ A: Licencet közvetlenül a weboldalon vásárolhat: [Aspose purchase page](http
 - [Polygon geometria létrehozása C#-ban és metszet ellenőrzése az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Hogyan végezzünk térbeli átfedés elemzést a geometriákon az Aspose.GIS for .NET segítségével](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Geometria buffer létrehozása az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

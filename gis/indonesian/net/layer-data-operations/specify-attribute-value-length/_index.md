@@ -74,10 +74,6 @@ url: /id/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat lebar atribut shapefile menggunakan Aspose.GIS untuk .NET
 
 Dalam contoh lapisan vektor ini Anda akan belajar cara **membuat lebar atribut shapefile** saat menghasilkan Shapefile dengan Aspose.GIS untuk .NET. Mengontrol panjang atribut sangat penting untuk integritas data, terutama saat berbagi file dengan alat GIS lain yang mengharapkan kolom DBF berukuran tetap.
@@ -190,10 +186,3 @@ Unduh Aspose.GIS terbaru untuk .NET dari [download link](https://releases.aspose
 - [Get Layer Attributes – Retrieve Layer Attribute Information with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [How to Get Attribute Value (Default) with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Create Vector Layer in File GDB – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

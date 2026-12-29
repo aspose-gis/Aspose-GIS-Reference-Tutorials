@@ -40,10 +40,6 @@ url: /de/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dateigeodatenbank erstellen – Objekt‑ID- und Geometriefeldnamen festlegen
 
 ## Einführung
@@ -155,11 +151,3 @@ A: Besuchen Sie das Aspose.GIS‑Forum [hier](https://forum.aspose.com/c/gis/33)
 - [Vektorlayer in File GDB erstellen – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Wie man ein Raster für eine File GDB Ebene in Aspose.GIS festlegt](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Objekt‑ID aus File GDB Ebene in Aspose.GIS lesen](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

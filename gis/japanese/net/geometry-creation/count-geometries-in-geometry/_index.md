@@ -61,10 +61,6 @@ url: /ja/net/geometry-creation/count-geometries-in-geometry/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ジオメトリ内のジオメトリ数をカウントする方法（Aspose.GIS）
 
 ## はじめに
@@ -172,12 +168,6 @@ A: はい、Aspose.GIS for .NET はデスクトップ、ウェブ、クラウド
 **テスト環境:** Aspose.GIS 24.11 for .NET  
 **作者:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.Gis.Geometries;
 using System;
@@ -216,11 +206,3 @@ Console.WriteLine(geometriesCount); // 2
 - [Aspose.GIS for .NET でジオメトリの頂点数をカウントする方法](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Aspose.GIS for .NET でジオメトリコレクションを作成する](/gis/net/geometry-creation/create-geometry-collection/)
 - [Aspose.GIS for .NET でポリゴンジオメトリを作成する](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

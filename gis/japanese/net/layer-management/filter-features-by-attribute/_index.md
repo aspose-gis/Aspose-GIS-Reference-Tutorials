@@ -41,10 +41,6 @@ url: /ja/net/layer-management/filter-features-by-attribute/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # shapefile を C# で読み込む – Aspose.GIS で属性をフィルタリング
 
 ## はじめに
@@ -146,10 +142,3 @@ Aspose の一時ライセンスページから一時ライセンスを取得し�
 - [Aspose.GIS for .NET を使用したレイヤー属性の取得と更新方法を学ぶ](/gis/net/layer-interaction-and-data-access/)
 - [Aspose.GIS for .NET を使用して C# でシェープファイルからすべてのフィーチャ属性値を取得する](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [新しいシェープファイルを作成し、レイヤーのフィーチャを変更する – Aspose.GIS](/gis/net/layer-interaction-and-data-access/modify-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

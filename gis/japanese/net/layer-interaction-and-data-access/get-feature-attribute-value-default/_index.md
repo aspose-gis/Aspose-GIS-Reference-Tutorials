@@ -57,10 +57,6 @@ url: /ja/net/layer-interaction-and-data-access/get-feature-attribute-value-defau
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用した属性値（デフォルト）の取得方法
 
 ## はじめに
@@ -215,15 +211,8 @@ A: フィーチャ コレクションを反復処理し、各フィーチャで 
 **テスト環境:** Aspose.GIS 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [レイヤー属性の取得 – Aspose.GIS for .NET でレイヤー属性情報を取得](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [動的型キャストを使用したフィーチャ属性値の取得](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value/)
 - [Shapefile 読み取り C# – すべてのフィーチャ属性値を取得](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

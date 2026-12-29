@@ -79,10 +79,6 @@ url: /ja/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ジオメトリが別のジオメトリをカバーするか確認する
 
 ## はじめに
@@ -206,15 +202,8 @@ A: 新機能、改善、バグ修正を含むアップデートが定期的に�
 **テスト環境:** Aspose.GIS for .NET (latest release)  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.GIS for .NET を使用した LineString ジオメトリの作成方法を学ぶ](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS を使用して LineString にポイントを追加し、ジオメトリを編集可能形式に変換する方法](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [point inside polygon c# – ジオメトリが別のジオメトリを含むかチェック](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

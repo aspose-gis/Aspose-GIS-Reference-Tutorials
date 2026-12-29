@@ -54,10 +54,6 @@ url: /ru/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как уменьшить размер файлов геометрии, округляя Z в .NET
 
 ## Введение
@@ -185,11 +181,3 @@ A: Вы можете получить поддержку, посетив [фор
 - [Как ограничить точность при записи геометрий с Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Создать векторный слой, ограничить точность с Aspose.GIS для .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Как преобразовать геометрию в WKT с Aspose.GIS для .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

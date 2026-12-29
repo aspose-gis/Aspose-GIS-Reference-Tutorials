@@ -68,10 +68,6 @@ url: /vi/net/layer-data-operations/read-object-id-from-file-gdb-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc ObjectID từ lớp File GDB bằng Aspose.GIS
 
 ## Giới thiệu
@@ -205,11 +201,3 @@ Bạn có thể tham khảo [tài liệu](https://reference.aspose.com/gis/net/)
 - [Tạo lớp Vector trong File GDB – Hướng dẫn Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Học cách lấy và cập nhật thuộc tính lớp với Aspose.GIS cho .NET](/gis/net/layer-interaction-and-data-access/)
 - [Cách lấy thuộc tính – Truy xuất thông tin thuộc tính lớp với Aspose.GIS cho .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

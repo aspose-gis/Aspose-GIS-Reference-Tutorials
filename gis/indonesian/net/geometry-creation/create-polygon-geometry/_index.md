@@ -61,10 +61,6 @@ url: /id/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Geometri Poligon dengan Aspose.GIS untuk .NET
 
 ## Pendahuluan  
@@ -173,15 +169,8 @@ A: Perpustakaan ini saat ini fokus pada geometri 2‑D; untuk 3‑D Anda perlu m
 **Diuji Dengan:** Aspose.GIS 24.11 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Poligon dengan Geometri Lubang menggunakan Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [Buat Geometri Poligon C# dan Periksa Interseksi dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Cara Membuat Buffer Menggunakan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

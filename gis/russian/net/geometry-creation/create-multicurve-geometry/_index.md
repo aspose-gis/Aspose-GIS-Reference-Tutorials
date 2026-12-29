@@ -78,10 +78,6 @@ url: /ru/net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование WKT в геометрию составной кривой с Aspose.GIS для .NET
 
 ## Введение
@@ -209,11 +205,3 @@ layer.Add(feature);
 - [Создание геометрии составной кривой](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [Подсчёт точек из WKT с Aspose.GIS для .NET](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [Создание геометрии MultiLineString с Aspose.GIS для .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

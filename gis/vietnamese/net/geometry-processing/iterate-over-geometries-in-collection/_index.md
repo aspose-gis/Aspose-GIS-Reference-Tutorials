@@ -67,10 +67,6 @@ url: /vi/net/geometry-processing/iterate-over-geometries-in-collection/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bộ sưu tập hình học và lặp lại các hình học
 
 Trong hướng dẫn thực hành này, bạn sẽ học cách **tạo bộ sưu tập hình học** và lặp qua các thành viên của nó bằng Aspose.GIS cho .NET. Dù bạn đang xây dựng dịch vụ bản đồ, thực hiện phân tích không gian, hay cần **xử lý dữ liệu địa lý** cho một ứng dụng nhận thức vị trí, các mẫu được trình bày ở đây cho phép bạn xử lý các hình dạng hỗn hợp một cách sạch sẽ và hiệu quả.
@@ -205,11 +201,3 @@ Bằng cách thành thạo cách **create geometry collection** và lặp qua c�
 - [Create MultiLineString Geometry using Aspose.GIS for .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Learn How to Create MultiPolygon Geometry with Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [How to Add Points and Iterate Over Geometry in .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

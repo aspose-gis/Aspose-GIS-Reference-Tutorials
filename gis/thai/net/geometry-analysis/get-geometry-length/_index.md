@@ -68,10 +68,6 @@ url: /th/net/geometry-analysis/get-geometry-length/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคำนวณความยาวเรขาคณิต .NET ด้วย Aspose.GIS
 
 ## บทนำ
@@ -197,10 +193,3 @@ A: ใช่, Aspose.GIS for .NET มีตัวเลือกการจั�
 - [เรียนรู้วิธีสร้างเรขาคณิต LineString ด้วย Aspose.GIS for .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [วิธีคำนวณพื้นที่ด้วย Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [วิธีสร้างเรขาคณิตจุดและรับประเภทเรขาคณิตด้วย Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-type/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

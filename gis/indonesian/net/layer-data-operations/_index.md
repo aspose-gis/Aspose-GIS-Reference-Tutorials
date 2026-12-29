@@ -73,10 +73,6 @@ url: /id/net/layer-data-operations/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca fitur mapinfo tab – operasi data lapisan
 
 ## Pendahuluan
@@ -241,10 +237,3 @@ J: Setelah memuat `Layer`, Anda dapat memanggil `layer.Save("output.geojson", Fi
 **Terakhir Diperbarui:** 2026-09-20  
 **Diuji Dengan:** Aspose.GIS untuk .NET 24.11 (terbaru pada saat penulisan)  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

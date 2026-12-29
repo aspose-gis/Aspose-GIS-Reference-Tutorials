@@ -31,10 +31,6 @@ url: /ja/net/layer-data-operations/read-features-from-openstreetmap-xml/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OSM を Shapefile に変換 – Aspose.GIS で OpenStreetMap XML からフィーチャを読み取る
 
 .NET アプリケーション内で **OSM を Shapefile に変換** したり、単に OpenStreetMap (OSM) XML データを読み取ったりしたい場合は、ここが最適です。Aspose.GIS for .NET を使用すれば、OSM XML ファイルの取り込み、ノード・ウェイ・リレーションの抽出、そして Shapefile、GeoJSON、その他の GIS フォーマットへのエクスポートが簡単に行えます。このチュートリアルでは、環境設定からフィーチャの反復処理まで、全体のワークフローを順を追って説明しますので、すぐにマッピングや空間分析ソリューションの構築を開始できます。
@@ -112,8 +108,6 @@ OSM レイヤー内の総フィーチャ数を取得し、コンソールに出�
 **テスト環境:** Aspose.GIS 24.5 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.Gis;
 using Aspose.GIS.Examples.CSharp;
@@ -154,8 +148,3 @@ foreach (Feature feature in layer)
 - [Aspose.GIS for .NET で Shapefile を GeoJSON に変換する方法 – 包括的チュートリアル](/gis/net/)
 - [Aspose.GIS で GeoJSON を TopoJSON に変換する方法](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [C# で Shapefile を読む – Aspose.GIS を使用した属性でフィーチャをフィルタリング](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

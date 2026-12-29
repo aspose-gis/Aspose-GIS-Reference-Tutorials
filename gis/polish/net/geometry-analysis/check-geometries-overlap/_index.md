@@ -37,10 +37,6 @@ url: /pl/net/geometry-analysis/check-geometries-overlap/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analiza nakładania się geometrii przy użyciu Aspose.GIS
 
 ## Wprowadzenie
@@ -141,18 +137,11 @@ A4: Tymczasowe licencje dla Aspose.GIS dla .NET możesz uzyskać [tutaj](https:/
 **Q5: Gdzie mogę uzyskać wsparcie dla Aspose.GIS dla .NET?**  
 A5: W razie pomocy lub pytań odwiedź forum Aspose.GIS [tutaj](https://forum.aspose.com/c/gis/33).
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Analiza nakładania GIS – Jak wykonać operacje nakładania przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-analysis/find-geometry-overlays/)
 - [Tworzenie geometrii wielokąta C# i sprawdzanie przecięcia przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Sprawdzanie routingu sieciowego: Dotykające geometrie z Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

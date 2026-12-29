@@ -65,10 +65,6 @@ url: /hi/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET के साथ जियोमेट्री में वर्टिसेज़ (शिखर) कैसे गिनें
 
 स्पेशियल डेटा के साथ काम करते समय वर्टिसेज़ गिनना एक सामान्य कार्य है। इस ट्यूटोरियल में आप एक जियोमेट्री ऑब्जेक्ट में **वर्टिसेज़ कैसे गिनें** जानेंगे, **लाइन में पॉइंट्स जोड़ने** का व्यावहारिक तरीका देखेंगे, और सीखेंगे कि Aspose.GIS .NET API पूरी प्रक्रिया को कितनी आसान बनाता है। चाहे आप डेटा क्वालिटी वैलिडेट कर रहे हों या आगे के विश्लेषण के लिए जियोमेट्री तैयार कर रहे हों, इस पैटर्न में महारत हासिल करने से आपका GIS विकास तेज़ हो जाएगा।
@@ -178,10 +174,3 @@ Console.WriteLine(pointsCount);  // 2
 - [Aspose.GIS for .NET के साथ LineString जियोमेट्री बनाना सीखें](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS के साथ LineString में पॉइंट जोड़ना और जियोमेट्री को एडिटेबल फ़ॉर्मेट में बदलना](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Aspose.GIS के साथ जियोमेट्री में जियोमेट्रीज़ को गिनना](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ url: /ja/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # File GDB データセットからレイヤーを削除する方法
 
 ## はじめに
@@ -154,15 +150,8 @@ A: Aspose.GIS のドキュメントでサンプルデータセットやその他
 **テスト環境:** Aspose.GIS for .NET 24.11（執筆時点での最新バージョン）  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.GIS を使用した .NET データセットで File Geodatabase を作成する](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [空間参照 wgs84 – Aspose.GIS を使用して GDB にレイヤーを追加する](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [レイヤーの変更方法 – Aspose.GIS .NET レイヤーインタラクション](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

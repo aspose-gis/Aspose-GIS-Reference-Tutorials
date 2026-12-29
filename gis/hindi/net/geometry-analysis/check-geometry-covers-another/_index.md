@@ -79,10 +79,6 @@ url: /hi/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ज्यामिति एक अन्य को कवर करती है
 
 ## परिचय
@@ -211,15 +207,8 @@ A: Aspose.GIS for .NET के अपडेट नियमित रूप स�
 **परीक्षण किया गया:** Aspose.GIS for .NET (latest release)  
 **लेखक:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.GIS for .NET के साथ LineString ज्योमेट्री बनाना सीखें](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS के साथ LineString में बिंदु जोड़ना और ज्योमेट्री को संपादन योग्य फ़ॉर्मेट में बदलना](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [polygon के अंदर बिंदु c# – ज्योमेट्री एक अन्य को समाहित करती है जांचें](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

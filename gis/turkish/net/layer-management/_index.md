@@ -41,10 +41,6 @@ url: /tr/net/layer-management/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET ile File GDB Oluşturma ve Katmanları Yönetme
 
 ## Giriş
@@ -206,10 +202,3 @@ C: `dataset.GetLayers()` metodunu çağırın ve dönen koleksiyonu inceleyin; a
 - [Aspose.GIS ile .NET Dataset Oluşturma – File Geodatabase](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – Aspose.GIS kullanarak GDB'ye Katman Ekle](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Aspose.GIS ile File GDB Veri Setinden Katman Silme](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

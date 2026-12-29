@@ -74,10 +74,6 @@ url: /de/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Schwerpunkt einer Geometrie mit Aspose.GIS für .NET berechnet
 
 ## Einleitung
@@ -215,11 +211,3 @@ A: Ja. Nachdem Sie das `IPoint` erhalten haben, können Sie es mit Aspose.GIS's 
 - [Wie man Punktgeometrie erstellt und den Geometrietyp mit Aspose.GIS für .NET abruft](/gis/net/geometry-analysis/get-geometry-type/)
 - [Wie man die Geometrielänge in .NET mit Aspose.GIS berechnet](/gis/net/geometry-analysis/get-geometry-length/)
 - [Wie man Polygongeometrie mit Aspose.GIS für .NET erstellt](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

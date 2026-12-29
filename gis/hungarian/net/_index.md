@@ -54,10 +54,6 @@ url: /hu/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk Shapefile-t GeoJSON-re az Aspose.GIS for .NET segítségével
 
 ## Bevezetés
@@ -202,10 +198,3 @@ V: Mintaprojektek a **GeoData konverzió** oktatóanyag szekcióban találhatók
 - [Hogyan konvertáljunk Shapefile‑t GeoJSON‑re az Aspose.GIS for .NET használatával](/gis/net/layer-management/extract-features-to-geojson/)
 - [Hogyan konvertáljunk GeoJSON‑t File GDB‑re az Aspose.GIS for .NET használatával](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [Hogyan konvertáljunk GeoJSON‑t TopoJSON‑re az Aspose.GIS használatával](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

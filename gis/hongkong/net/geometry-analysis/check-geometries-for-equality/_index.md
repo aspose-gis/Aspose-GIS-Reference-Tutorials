@@ -32,10 +32,6 @@ url: /zh-hant/net/geometry-analysis/check-geometries-for-equality/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS for .NET 比較幾何圖形相等性
 
 ## 介紹
@@ -153,14 +149,8 @@ A: 可以，臨時授權可於 [購買頁面](https://purchase.aspose.com/tempor
 **測試環境：** Aspose.GIS for .NET 24.11  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [建立 Polygon Geometry C# 並使用 Aspose.GIS for .NET 檢查交集](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [使用 Aspose.GIS for .NET 執行幾何圖形的空間重疊分析](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [網路路由檢查：使用 Aspose.GIS 判斷相切幾何圖形](/gis/net/geometry-analysis/check-geometries-touching/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

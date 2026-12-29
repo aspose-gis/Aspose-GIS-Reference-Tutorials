@@ -37,10 +37,6 @@ url: /hi/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल GDB डेटासेट से लेयर कैसे हटाएँ
 
 ## परिचय
@@ -159,15 +155,8 @@ A: नमूना डेटासेट और अतिरिक्त सं�
 **परीक्षण किया गया:** Aspose.GIS for .NET 24.11 (लेखन के समय नवीनतम)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.GIS के साथ फ़ाइल जियोडेटाबेस .NET डेटासेट बनाएं](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [स्पैशियल रेफ़रेंस wgs84 – Aspose.GIS का उपयोग करके GDB में लेयर जोड़ें](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [लेयर को संशोधित कैसे करें – Aspose.GIS .NET लेयर इंटरैक्शन](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

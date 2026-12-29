@@ -76,10 +76,6 @@ url: /cs/net/geometry-analysis/calculate-distance-between-geometries/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypočítat vzdálenost mezi geometriemi pomocí Aspose.GIS
 
 ## Úvod
@@ -226,11 +222,3 @@ Výpočet vzdálenosti mezi geometriemi je základní operací v každé .NET ap
 - [Jak vypočítat délku geometrie v .NET pomocí Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Jak vypočítat plochu pomocí Aspose.GIS pro .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Jak provést analýzu prostorového překrytí geometrie pomocí Aspose.GIS pro .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

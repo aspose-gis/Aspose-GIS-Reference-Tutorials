@@ -36,10 +36,6 @@ url: /ru/net/layer-data-operations/read-features-from-mapinfo-tab/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как подсчитать объекты в файлах MapInfo Tab с помощью Aspose.GIS
 
 ## Введение
@@ -171,11 +167,3 @@ A: Вы можете задавать вопросы и получать пом�
 - [Чтение объектов из файловой геобазы данных в Aspose.GIS](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [Чтение объектов из GML в Aspose.GIS](/gis/net/layer-data-operations/read-features-from-gml/)
 - [Получить атрибуты слоя – извлечение информации об атрибутах слоя с помощью Aspose.GIS для .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

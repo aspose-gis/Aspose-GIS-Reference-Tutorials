@@ -72,10 +72,6 @@ url: /ja/net/layer-data-operations/read-features-from-file-geodatabase/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS を使用した .NET でのジオデータベース フィーチャの読み取り
 
 ## はじめに
@@ -201,10 +197,3 @@ A: もちろんです。[release page](https://releases.aspose.com/) から Aspo
 - [File Geodatabase の作成と GDB レイヤーのグリッド設定 (Aspose.GIS)](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Aspose.GIS を使用した File GDB レイヤーから ObjectID を読み取る方法](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
 - [Aspose.GIS for .NET でレイヤー属性を取得・更新する方法を学ぶ](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

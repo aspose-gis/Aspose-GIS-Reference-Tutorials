@@ -53,10 +53,6 @@ url: /vi/net/geometry-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý hình học
 
 ## Giới thiệu
@@ -199,10 +195,3 @@ A: Chắc chắn – API cho phép bạn chỉ định số chữ số thập ph
 - [Chuyển đổi WKT sang Hình học: MultiCurve với Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
 - [Chuyển đổi Hình học WKB với Aspose.GIS cho .NET](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Cách giảm độ chính xác của hình học và làm tròn Z trong .NET](/gis/net/geometry-processing/reduce-geometry-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

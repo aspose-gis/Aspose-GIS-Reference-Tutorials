@@ -62,10 +62,6 @@ url: /ko/net/geometry-processing/limit-precision-reading-geometries/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET을 사용하여 벡터 레이어 만들기
 
 ## 소개
@@ -218,11 +214,3 @@ A: API는 내장된 `PrecisionModel.Rounding(int)` 메서드만 지원합니다.
 - [Aspose.GIS로 정밀도 제한하여 지오메트리 쓰는 방법](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Aspose.GIS for .NET를 사용하여 SRS와 함께 벡터 레이어 만들기](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [File GDB에 벡터 레이어 만들기 – Aspose.GIS .NET 튜토리얼](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,10 +77,6 @@ url: /hu/net/geometry-creation/convert-geometry-to-editable/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk pontot a vonallánchoz és alakítsuk át a geometriát szerkeszthető formátumba az Aspose.GIS segítségével
 
 ## Bevezetés
@@ -216,11 +212,3 @@ Most már tudod, hogyan **add point to linestring** és hogyan konvertálj egy c
 - [Tanulja meg, hogyan hozhat létre LineString geometriát az Aspose.GIS for .NET segítségével](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Hogyan számolhatók a csúcsok a geometriában az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Geometria gyűjtemény létrehozása az Aspose.GIS for .NET segítségével](/gis/net/geometry-creation/create-geometry-collection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

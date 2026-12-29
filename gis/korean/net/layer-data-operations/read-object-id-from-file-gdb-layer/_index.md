@@ -68,10 +68,6 @@ url: /ko/net/layer-data-operations/read-object-id-from-file-gdb-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS를 사용하여 File GDB 레이어에서 ObjectID 읽는 방법
 
 ## 소개
@@ -207,11 +203,3 @@ A: 예, Aspose.GIS for .NET는 크로스‑플랫폼이며 .NET Core/5+ 환경�
 - [File GDB에서 벡터 레이어 만들기 – Aspose.GIS .NET 튜토리얼](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Aspose.GIS for .NET로 레이어 속성 검색 및 업데이트 배우기](/gis/net/layer-interaction-and-data-access/)
 - [속성 가져오기 – Aspose.GIS for .NET로 레이어 속성 정보 검색](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

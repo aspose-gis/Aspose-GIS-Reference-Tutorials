@@ -75,10 +75,6 @@ url: /ko/net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET를 사용한 WKT를 복합 곡선 지오메트리로 변환
 
 ## 소개
@@ -204,11 +200,3 @@ A: Aspose.GIS 커뮤니티 포럼을 통해 문의하거나 라이선스에 포�
 - [복합 곡선 지오메트리 만들기](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [Aspose.GIS for .NET으로 WKT에서 포인트 개수 세기](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [Aspose.GIS for .NET을 사용해 MultiLineString 지오메트리 만들기](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

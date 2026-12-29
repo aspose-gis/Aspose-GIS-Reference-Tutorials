@@ -54,10 +54,6 @@ url: /nl/net/geometry-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometrieverwerking
 
 ## Introductie
@@ -194,10 +190,3 @@ A: Absoluut – de API stelt je in staat het gewenste aantal decimalen of een to
 - [WKT naar geometrie converteren: MultiCurve met Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
 - [WKB-geometry converteren met Aspose.GIS voor .NET](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Hoe geometrie‑precisie te reduceren en Z af te ronden in .NET](/gis/net/geometry-processing/reduce-geometry-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

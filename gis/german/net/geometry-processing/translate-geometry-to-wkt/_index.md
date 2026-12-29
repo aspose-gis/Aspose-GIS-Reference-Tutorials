@@ -71,10 +71,6 @@ url: /de/net/geometry-processing/translate-geometry-to-wkt/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Geometrie in WKT mit Aspose.GIS für .NET konvertiert
 
 ## Einleitung
@@ -177,11 +173,3 @@ A: Ab Version 22.10 unterstützt die Bibliothek Z‑ und M‑Werte und erzeugt
 - [Wie man Punkte aus WKT mit Aspose.GIS für .NET zählt](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [WKB‑Geometrie mit Aspose.GIS für .NET konvertieren](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Räumliche Referenz zuweisen & WKT‑Variante festlegen mit Aspose.GIS](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

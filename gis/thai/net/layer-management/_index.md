@@ -40,10 +40,6 @@ url: /th/net/layer-management/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง File GDB และจัดการชั้นข้อมูลด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -201,10 +197,3 @@ A: เรียก `dataset.GetLayers()` และตรวจสอบคอล
 - [สร้างชุดข้อมูล File Geodatabase .NET ด้วย Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – เพิ่มชั้นลงใน GDB ด้วย Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [วิธีลบชั้นจากชุดข้อมูล File GDB ด้วย Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

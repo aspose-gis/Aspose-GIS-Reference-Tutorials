@@ -45,10 +45,6 @@ url: /zh/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS for .NET 在 C# 中创建标注地图
 
 ## 简介
@@ -171,8 +167,6 @@ A: 是的。`PointLabelPlacement` 允许您控制锚点、偏移、旋转，甚�
 **Q: 我可以在批处理过程中自动生成标签吗？**  
 A: 当然。将地图渲染代码封装在循环或后台服务中，可在无需人工干预的情况下处理多个图层或文件。
 
-{{< blocks/products/products-backtop-button >}}
-
 **最后更新：** 2026-07-14  
 **测试环境：** Aspose.GIS 24.11 for .NET  
 **作者：** Aspose
@@ -182,10 +176,6 @@ A: 当然。将地图渲染代码封装在循环或后台服务中，可在无�
 - [如何使用 Aspose.GIS for .NET 向地图添加城市](/gis/net/map-rendering/render-a-map/)
 - [在 File GDB 中创建矢量图层 – Aspose.GIS .NET 教程](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [如何使用 Aspose.GIS for .NET 裁剪图层要素](/gis/net/layer-management/crop-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

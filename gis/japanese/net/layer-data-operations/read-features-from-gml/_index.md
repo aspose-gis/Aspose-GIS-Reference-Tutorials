@@ -65,10 +65,6 @@ url: /ja/net/layer-data-operations/read-features-from-gml/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS を使用した gml .net の読み取り方法
 
 ## はじめに
@@ -208,11 +204,3 @@ A: はい – フィーチャ属性を変更し、`layer.Save("output.gml", Driv
 - [Aspose.GIS for .NET で MapInfo MIF ファイルを読む](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
 - [Aspose.GIS for .NET を使用した C# で Shapefile のすべてのフィーチャ属性値を取得](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [Aspose.GIS for .NET を使用して SRS 付きベクトルレイヤを作成する方法](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

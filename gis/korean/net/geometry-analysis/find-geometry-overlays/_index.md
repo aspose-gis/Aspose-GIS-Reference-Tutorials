@@ -71,10 +71,6 @@ url: /ko/net/geometry-analysis/find-geometry-overlays/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 대칭 차이 GIS: Aspose.GIS for .NET으로 오버레이 작업 수행
 
 Overlay analysis은 모든 **spatial overlay tutorial**의 핵심 기술이며, 여러 지리 레이어를 결합하고 비교하며 인사이트를 추출할 수 있게 해줍니다. 이 가이드에서는 강력한 Aspose.GIS for .NET 라이브러리를 사용하여 Intersection, Union, Difference, Symmetric Difference와 같은 오버레이 작업을 수행하는 **오버레이 수행 방법**을 배웁니다. 튜토리얼이 끝날 때쯤에는 이러한 방법을 토지 이용 계획, 환경 영향 연구, 경로 최적화와 같은 실제 GIS 문제에 적용할 수 있게 됩니다.
@@ -247,12 +243,3 @@ A: 웹사이트 [Aspose purchase page](https://purchase.aspose.com/buy)에서 �
 - [Aspose.GIS for .NET을 사용한 폴리곤 기하 생성 및 교차 확인 (C#)](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET을 사용한 기하의 공간 겹침 분석 수행 방법](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Aspose.GIS for .NET을 사용한 기하 버퍼 생성](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

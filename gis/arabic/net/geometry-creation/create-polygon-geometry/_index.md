@@ -60,10 +60,6 @@ url: /ar/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء هندسة مضلع باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة  
@@ -170,15 +166,8 @@ polygon.ExteriorRing = ring;
 **تم الاختبار مع:** Aspose.GIS 24.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء مضلع مع هندسة ثقب باستخدام Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [إنشاء هندسة مضلع C# والتحقق من التقاطع باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [كيفية إنشاء منطقة عازلة (Buffer) باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

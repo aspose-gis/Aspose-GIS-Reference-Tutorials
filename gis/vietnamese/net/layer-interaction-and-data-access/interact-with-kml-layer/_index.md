@@ -36,10 +36,6 @@ url: /vi/net/layer-interaction-and-data-access/interact-with-kml-layer/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo lớp KML trong C# với Aspose.GIS
 
 ## Giới thiệu
@@ -167,11 +163,3 @@ Có, bạn có thể nhận giấy phép tạm thời [tại đây](https://purc
 - [Cách sửa đổi lớp – Tương tác lớp Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
 - [Lấy thuộc tính lớp – Truy xuất thông tin thuộc tính lớp với Aspose.GIS cho .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Cách cắt các đối tượng lớp với Aspose.GIS cho .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

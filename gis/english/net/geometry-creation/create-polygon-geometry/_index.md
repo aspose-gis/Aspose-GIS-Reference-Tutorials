@@ -59,10 +59,6 @@ schemas:
       manage Z‑values manually or use another specialized library.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Polygon Geometry with Aspose.GIS for .NET
 
 ## Introduction  
@@ -171,15 +167,8 @@ A: The library currently focuses on 2‑D geometries; for 3‑D you’ll need to
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Create Polygon with Hole Geometry using Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [Create Polygon Geometry C# and Check Intersection with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [How to Create Buffer Using Aspose.GIS for .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

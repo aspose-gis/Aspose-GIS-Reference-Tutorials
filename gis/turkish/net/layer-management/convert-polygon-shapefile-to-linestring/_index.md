@@ -59,10 +59,6 @@ url: /tr/net/layer-management/convert-polygon-shapefile-to-linestring/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shapefile C# Okuma – Polygon Shapefile'ı Linestring'e Dönüştürme
 
 ## Giriş
@@ -181,14 +177,8 @@ C: Topluluk yardımı ve resmi destek için [Aspose.GIS forumunu](https://forum.
 **Test Edilen:** Aspose.GIS for .NET (en son sürüm)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.GIS for .NET kullanarak Shapefile'ı GeoJSON'a Dönüştürme](/gis/net/layer-management/extract-features-to-geojson/)
 - [Aspose.GIS for .NET ile Akıştan GeoJSON Okuma](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Aspose.GIS for .NET ile Polygon Geometrisi Oluşturma](/gis/net/geometry-creation/create-polygon-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

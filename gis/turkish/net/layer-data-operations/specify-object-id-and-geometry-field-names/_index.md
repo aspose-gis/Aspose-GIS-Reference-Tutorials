@@ -39,10 +39,6 @@ url: /tr/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosya Coğrafi Veritabanı Oluştur – Nesne Kimliği ve Geometri Alanı Adlarını Belirle
 
 ## Giriş
@@ -154,11 +150,3 @@ A: Destek ve topluluk tartışmaları için Aspose.GIS forumunu [burada](https:/
 - [File GDB'de Vektör Katmanı Oluştur – Aspose.GIS .NET Öğreticisi](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Aspose.GIS'te File GDB Katmanı için Grid Nasıl Ayarlanır](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Aspose.GIS'te File GDB Katmanından Nesne ID Okuma](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

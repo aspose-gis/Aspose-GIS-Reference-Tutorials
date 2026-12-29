@@ -36,10 +36,6 @@ url: /sv/net/layer-interaction-and-data-access/interact-with-kml-layer/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar KML‑lager i C# med Aspose.GIS
 
 ## Introduktion
@@ -167,11 +163,3 @@ Ja, du kan skaffa en tillfällig licens [här](https://purchase.aspose.com/tempo
 - [Hur man ändrar lager – Aspose.GIS .NET lagerinteraktion](/gis/net/layer-interaction-and-data-access/)
 - [Hämta lagerattribut – Hämta lagerattributinformation med Aspose.GIS för .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Hur man beskär lagerfunktioner med Aspose.GIS för .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /hi/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET का उपयोग करके शैपफ़ाइल एट्रिब्यूट चौड़ाई बनाएं
 
 इस वेक्टर लेयर उदाहरण में आप सीखेंगे कि Aspose.GIS for .NET के साथ शैपफ़ाइल बनाते समय **शैपफ़ाइल एट्रिब्यूट चौड़ाई बनाना** कैसे किया जाता है। एट्रिब्यूट की लंबाई को नियंत्रित करना डेटा की अखंडता के लिए आवश्यक है, विशेष रूप से जब फ़ाइलें अन्य GIS टूल्स के साथ साझा की जाती हैं जो निश्चित आकार के DBF कॉलम की अपेक्षा करते हैं।
@@ -190,10 +186,3 @@ A: शैपफ़ाइल स्ट्रिंग फ़ील्ड को �
 - [लेयर एट्रिब्यूट प्राप्त करें – Aspose.GIS for .NET के साथ लेयर एट्रिब्यूट जानकारी प्राप्त करें](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [कैसे प्राप्त करें एट्रिब्यूट वैल्यू (डिफ़ॉल्ट) Aspose.GIS for .NET के साथ](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [फ़ाइल GDB में वेक्टर लेयर बनाएं – Aspose.GIS .NET ट्यूटोरियल](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

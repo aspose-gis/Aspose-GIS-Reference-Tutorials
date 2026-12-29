@@ -63,10 +63,6 @@ url: /zh/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 计算几何体的顶点
 
 计数顶点是处理空间数据时的常规操作。在本教程中，您将了解 **如何计数几何对象的顶点**，看到一种实用的 **向线添加点** 的方法，并学习 Aspose.GIS .NET API 如何让整个过程变得轻松。无论是验证数据质量还是为进一步分析准备几何体，掌握此模式都能加快您的 GIS 开发。
@@ -174,10 +170,3 @@ Console.WriteLine(pointsCount);  // 2
 - [学习如何使用 Aspose.GIS for .NET 创建 LineString 几何](/gis/net/geometry-creation/create-linestring-geometry/)
 - [如何向 LineString 添加点并将几何转换为可编辑格式（使用 Aspose.GIS）](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [如何使用 Aspose.GIS 计数几何体中的几何](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

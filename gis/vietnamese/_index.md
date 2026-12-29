@@ -54,10 +54,6 @@ url: /vi/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích dữ liệu không gian với Aspose.GIS – Hướng dẫn .NET
 
 Chào mừng đến với các Bài hướng dẫn Aspose.GIS, nguồn tài nguyên hàng đầu của bạn để **phân tích dữ liệu không gian với Aspose.GIS** bằng cách sử dụng API mạnh mẽ của Aspose.GIS. Dù bạn là một nhà phát triển dày dặn kinh nghiệm hay mới bắt đầu hành trình GIS, những hướng dẫn này cung cấp các chỉ dẫn rõ ràng, từng bước một, mẹo thực tiễn và các ví dụ thực tế giúp bạn biến các tệp địa lý thô thành những thông tin có giá trị.
@@ -82,9 +78,8 @@ Aspose.GIS cho phép bạn **tạo, chỉnh sửa, hợp nhất và tách các l
 - Visual Studio 2022 hoặc bất kỳ IDE .NET nào bạn ưa thích.  
 - Giấy phép Aspose.GIS (giấy phép đánh giá đủ cho việc học).  
 
-{{% alert color="primary" %}}
-Bắt đầu một hành trình chuyển đổi trong phát triển địa không gian với các bài hướng dẫn Aspose.GIS cho .NET. Từ việc làm chủ **chuyển đổi dữ liệu địa lý** đến **tạo hình học** chính xác, quản lý lớp, và render bản đồ hấp dẫn, các hướng dẫn toàn diện của chúng tôi cho phép bạn thao tác và trực quan hóa dữ liệu không gian một cách dễ dàng. Dù bạn là người mới bắt đầu hay nhà phát triển có kinh nghiệm, các bài hướng dẫn từng bước của chúng tôi cung cấp con đường liền mạch để khai thác toàn bộ tiềm năng của Aspose.GIS, đảm bảo bạn tự tin điều hướng các chi tiết phức tạp của phát triển GIS. Hãy bắt đầu khám phá ngay hôm nay và nâng cao kỹ năng của bạn lên tầm cao mới!
-{{% /alert %}}
+> [!NOTE]
+> Bắt đầu một hành trình chuyển đổi trong phát triển địa không gian với các bài hướng dẫn Aspose.GIS cho .NET. Từ việc làm chủ **chuyển đổi dữ liệu địa lý** đến **tạo hình học** chính xác, quản lý lớp, và render bản đồ hấp dẫn, các hướng dẫn toàn diện của chúng tôi cho phép bạn thao tác và trực quan hóa dữ liệu không gian một cách dễ dàng. Dù bạn là người mới bắt đầu hay nhà phát triển có kinh nghiệm, các bài hướng dẫn từng bước của chúng tôi cung cấp con đường liền mạch để khai thác toàn bộ tiềm năng của Aspose.GIS, đảm bảo bạn tự tin điều hướng các chi tiết phức tạp của phát triển GIS. Hãy bắt đầu khám phá ngay hôm nay và nâng cao kỹ năng của bạn lên tầm cao mới!
 
 ## Aspose.GIS xử lý các bộ dữ liệu lớn như thế nào?
 
@@ -149,10 +144,3 @@ These are links to some useful resources:
 **Cập nhật lần cuối:** 2026-11-12  
 **Kiểm tra với:** Aspose.GIS 24.11 cho .NET  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

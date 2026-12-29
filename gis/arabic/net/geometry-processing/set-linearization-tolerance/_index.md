@@ -63,10 +63,6 @@ url: /ar/net/geometry-processing/set-linearization-tolerance/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء GeoJSON مع التسامح Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -188,14 +184,8 @@ A: استخدم منتديات Aspose، بوابة الدعم المخصصة، �
 **تم الاختبار مع:** Aspose.GIS 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية تحويل GeoJSON – Aspose.GIS لـ .NET](/gis/net/geo-data-conversion/)
 - [إنشاء طبقة متجهة، تحديد الدقة مع Aspose.GIS لـ .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [إنشاء طبقة متجهة في File GDB – دليل Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

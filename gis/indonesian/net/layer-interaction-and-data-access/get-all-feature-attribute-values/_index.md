@@ -35,10 +35,6 @@ url: /id/net/layer-interaction-and-data-access/get-all-feature-attribute-values/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Semua Nilai Atribut Fitur
 
 ## Pendahuluan
@@ -169,9 +165,3 @@ A: Kunjungi forum dukungan Aspose GIS [di sini](https://forum.aspose.com/c/gis/3
 - [Dapatkan Atribut Layer – Ambil Informasi Atribut Layer dengan Aspose.GIS untuk .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Cara Mendapatkan Nilai Atribut (Default) dengan Aspose.GIS untuk .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Baca Shapefile C# – Filter Fitur berdasarkan Atribut dengan Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

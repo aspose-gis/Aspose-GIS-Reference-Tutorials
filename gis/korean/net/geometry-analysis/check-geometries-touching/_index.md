@@ -64,10 +64,6 @@ url: /ko/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ASP.NET 라인 문자열 만들기 – Aspose.GIS를 사용한 접촉 지오메트리 확인
 
 ## 소개
@@ -183,10 +179,3 @@ A: 도로 구간이 공유된 끝점(접촉)에서만 만나도록 확인함으�
 - [Aspose.GIS for .NET을 사용한 지리공간 데이터 처리](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS for .NET을 사용한 폴리곤 기하 생성 및 교차 확인 (C#)](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS를 사용한 .NET에서 기하 길이 계산 방법](/gis/net/geometry-analysis/get-geometry-length/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /hu/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pont ellenőrzése sokszögön belül és pont a felületen
 
 ## Bevezetés
@@ -189,15 +185,8 @@ Ebben a tutorialban megtanultuk, hogyan **ellenőrizzük a pontot a sokszögön 
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó tutorialok
 
 - [Hogyan hozzunk létre sokszög geometriát az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-polygon-geometry/)
 - [pont a sokszögön belül c# – Geometria tartalmazásának ellenőrzése](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [Hogyan számítsuk ki egy geometria középpontját az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

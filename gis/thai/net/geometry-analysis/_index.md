@@ -53,10 +53,6 @@ url: /th/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบเรขาคณิตด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -192,14 +188,8 @@ A: แน่นอน หลังจากทำการตรวจสอบ�
 **Tested With:** Aspose.GIS for .NET (latest stable release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้างเรขาคณิตโพลิกอน C# และตรวจสอบการตัดกันด้วย Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [วิธีทำการวิเคราะห์การทับซ้อนเชิงพื้นที่ของเรขาคณิตด้วย Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [วิธีคำนวณพื้นที่ด้วย Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-area/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

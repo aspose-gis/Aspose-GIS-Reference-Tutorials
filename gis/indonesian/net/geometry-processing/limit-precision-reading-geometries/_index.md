@@ -64,10 +64,6 @@ url: /id/net/geometry-processing/limit-precision-reading-geometries/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat lapisan vektor dengan Aspose.GIS untuk .NET
 
 ## Pendahuluan
@@ -219,11 +215,3 @@ A: API hanya mendukung metode bawaan `PrecisionModel.Rounding(int)`. Untuk logik
 - [Cara Membatasi Presisi Menulis Geometri dengan Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Cara Membuat Lapisan Vektor dengan SRS menggunakan Aspose.GIS untuk .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Membuat Lapisan Vektor di File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

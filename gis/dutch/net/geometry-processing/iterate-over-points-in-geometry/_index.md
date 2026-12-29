@@ -50,10 +50,6 @@ url: /nl/net/geometry-processing/iterate-over-points-in-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe punten toe te voegen en over geometrie itereren in .NET
 
 ## Introductie
@@ -156,16 +152,8 @@ A: Toegewijde technische ondersteuning wordt geleverd via de Aspose‑forums en 
 **Getest met:** Aspose.GIS voor .NET 24.5 (latest at time of writing)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [How to Count Points in Geometry with Aspose.GIS for .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [How to Add Point to LineString and Convert Geometry to Editable Format with Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Create MultiPoint Geometry with Aspose.GIS for .NET](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

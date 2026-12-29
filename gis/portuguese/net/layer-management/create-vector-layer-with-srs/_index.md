@@ -38,10 +38,6 @@ url: /pt/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar Camada Vetorial com SRS usando Aspose.GIS para .NET
 
 ## Introdução
@@ -206,11 +202,3 @@ Você aprendeu agora **como criar camada vetorial** com um sistema de referênci
 - [Criar Camada Vetorial e Definir Sistema de Referência da Camada](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Criar Camada Vetorial em File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Como Modificar Camada – Interação de Camada Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

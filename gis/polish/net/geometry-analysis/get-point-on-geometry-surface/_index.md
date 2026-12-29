@@ -65,10 +65,6 @@ url: /pl/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sprawdź punkt wewnątrz wielokąta i uzyskaj punkt na powierzchni
 
 ## Wprowadzenie
@@ -188,15 +184,8 @@ W tym samouczku nauczyliśmy się, jak **sprawdzić punkt wewnątrz wielokąta**
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak utworzyć geometrię wielokąta przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [punkt wewnątrz wielokąta c# – Sprawdź, czy geometria zawiera inną](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [Jak obliczyć centroid geometrii przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

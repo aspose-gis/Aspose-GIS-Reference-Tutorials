@@ -35,10 +35,6 @@ url: /th/net/layer-interaction-and-data-access/interact-with-gpx-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านเลเยอร์ GPX ด้วย C# กับ Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -162,11 +158,3 @@ A: คุณสามารถซื้อ Aspose.GIS ได้ที่ [here](
 - [รับแอตทริบิวต์ของเลเยอร์ – ดึงข้อมูลแอตทริบิวต์ของเลเยอร์ด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [วิธีอ่าน GeoJSON จากสตรีมด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [วิธีอ่านไฟล์ MIF ด้วย Aspose.GIS](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

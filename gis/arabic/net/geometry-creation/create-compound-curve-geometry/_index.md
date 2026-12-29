@@ -81,10 +81,6 @@ url: /ar/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء هندسة خط منحني باستخدام Aspose.GIS
 
 ## مقدمة
@@ -228,11 +224,3 @@ A: زر [منتدى Aspose.GIS](https://forum.aspose.com/c/gis/33) لطرح ال
 - [إنشاء طبقة متجهة وسلسلة دائرية في Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [إنشاء طبقة متجهة ومنحنى مضلع باستخدام Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [تحويل WKT إلى هندسة: MultiCurve باستخدام Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

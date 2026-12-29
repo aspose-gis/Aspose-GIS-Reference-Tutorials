@@ -40,10 +40,6 @@ url: /nl/net/layer-management/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een File GDB en beheer je lagen met Aspose.GIS voor .NET
 
 ## Introductie
@@ -182,10 +178,3 @@ Roep `dataset.GetLayers()` aan en inspecteer de geretourneerde collectie; je kun
 - [Maak File Geodatabase .NET-dataset met Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – Voeg laag toe aan GDB met Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Hoe verwijder je een laag uit File GDB-dataset met Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

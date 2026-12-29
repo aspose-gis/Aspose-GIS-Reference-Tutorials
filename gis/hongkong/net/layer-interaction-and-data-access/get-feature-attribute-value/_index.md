@@ -55,10 +55,6 @@ url: /zh-hant/net/layer-interaction-and-data-access/get-feature-attribute-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用動態類型轉換取得要素屬性值
 
 ## 介紹
@@ -190,15 +186,8 @@ A: 可以，Aspose.GIS for .NET 完全支援 .NET Core、.NET 5 及更高版�
 **測試環境：** Aspose.GIS for .NET (latest)  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.GIS for .NET 取得屬性值（預設）](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [取得圖層屬性 – 使用 Aspose.GIS for .NET 取得圖層屬性資訊](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [讀取 Shapefile C# – 取得所有要素屬性值](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

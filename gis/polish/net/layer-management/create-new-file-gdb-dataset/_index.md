@@ -60,10 +60,6 @@ url: /pl/net/layer-management/create-new-file-gdb-dataset/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć zestaw danych GDB przy użyciu Aspose.GIS dla .NET
 
 ## Wprowadzenie
@@ -206,9 +202,3 @@ Teraz opanowałeś **tworzenie gdb** zestawów danych, dodałeś dwie odrębne w
 - [Utwórz warstwę wektorową w File GDB – Samouczek Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Utwórz zestaw danych File GDB i ustaw tolerancje dla warstwy](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
 - [Jak usunąć warstwę z zestawu danych File GDB przy użyciu Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

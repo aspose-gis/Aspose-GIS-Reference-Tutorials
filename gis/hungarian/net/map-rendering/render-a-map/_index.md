@@ -38,10 +38,6 @@ url: /hu/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk SVG térképet és adjunk hozzá városokat az Aspose.GIS for .NET segítségével
 
 ## Bevezetés
@@ -152,15 +148,8 @@ A: Yes, check the [documentation](https://reference.aspose.com/gis/net/) for com
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Vektor réteg létrehozása és lineáris tolerancia beállítása az Aspose.GIS for .NET használatával](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Hogyan olvassunk GeoJSON-t streamből az Aspose.GIS for .NET segítségével](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Vektor réteg létrehozása és a réteg térbeli referenciarendszerének beállítása](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

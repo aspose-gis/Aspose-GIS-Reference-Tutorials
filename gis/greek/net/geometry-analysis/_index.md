@@ -54,10 +54,6 @@ url: /el/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ελέγξετε τη γεωμετρία με Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -207,14 +203,8 @@ A: Απολύτως. Μετά την εκτέλεση ελέγχων γεωμε�
 **Tested With:** Aspose.GIS for .NET (latest stable release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά tutorials
 
 - [Δημιουργία Πολυγώνου Geometry C# και Έλεγχος Τομής με Aspose.GIS για .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Πώς να Εκτελέσετε Ανάλυση Επικάλυψης Χώρου Γεωμετριών με Aspose.GIS για .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Πώς να Υπολογίσετε Εμβαδόν με Aspose.GIS για .NET](/gis/net/geometry-analysis/get-geometry-area/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

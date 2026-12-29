@@ -39,10 +39,6 @@ url: /th/net/geometry-creation/create-linestring-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเรขาคณิต linestring ด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -140,11 +136,3 @@ Aspose.GIS ปล่อยอัปเดตเป็นประจำเพื
 - [วิธีเพิ่มจุดและวนซ้ำผ่านเรขาคณิตใน .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [ใช้ Aspose.GIS สำหรับ .NET เพื่อสร้างบัฟเฟอร์เรขาคณิต](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [สร้างเรขาคณิต MultiLineString ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

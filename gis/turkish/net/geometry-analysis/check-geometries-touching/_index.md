@@ -65,10 +65,6 @@ url: /tr/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Satır Dizisi ASP.NET – Aspose.GIS ile Dokunan Geometriler Kontrolü
 
 ## Giriş
@@ -185,11 +181,3 @@ C: Yol segmentlerinin yalnızca ortak uç noktalarda (dokunan) buluştuğunu do�
 - [Aspose.GIS for .NET ile Coğrafi Veri İşleme](/gis/net/geometry-creation/create-linestring-geometry/)
 - [C# ile Çokgen Geometri Oluşturma ve Aspose.GIS for .NET ile Kesişimi Kontrol Etme](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [.NET'te Aspose.GIS ile Geometri Uzunluğunu Hesaplama](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

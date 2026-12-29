@@ -68,10 +68,6 @@ url: /hu/net/map-rendering/import-styled-layer-descriptor/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre stílusos térképet asp.net-en az Aspose.GIS használatával
 
 Ha GIS‑támogatott webalkalmazást építesz ASP.NET-en, a **create styled map asp.net** egy gyakori követelmény, amely lehetővé teszi, hogy a nyers földrajzi adatokat vizuálisan vonzó térképpé alakítsd. Az Aspose.GIS for .NET könnyedén megoldja ezt a folyamatot: importálhatsz egy Styled Layer Descriptor (SLD) fájlt, alkalmazhatod a stílus szabályait, és néhány másodperc alatt megjelenítheted az eredményt. A következő néhány percben végigvezetünk mindenen, amire szükséged van – a projekt beállításától a PNG térkép rendereléséig – hogy magabiztosan **create styled map asp.net**.
@@ -197,9 +193,3 @@ A: Csatlakozz az Aspose.GIS közösséghez a hivatalos [forum](https://forum.asp
 - [Hogyan adjunk városokat a térképhez az Aspose.GIS for .NET használatával](/gis/net/map-rendering/render-a-map/)
 - [Térképfunkciók címkézése az Aspose.GIS for .NET használatával](/gis/net/map-rendering/label-features-on-map/)
 - [Vektor réteg létrehozása File GDB-ben – Aspose.GIS .NET oktatóanyag](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

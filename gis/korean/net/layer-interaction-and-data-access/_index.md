@@ -37,10 +37,6 @@ url: /ko/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 레이어 수정 방법 – Aspose.GIS .NET 레이어 상호 작용
 
 ## 소개
@@ -158,10 +154,3 @@ A: 아니요 – 하나의 Aspose.GIS 라이선스로 모든 지원 형식을 �
 - [Aspose.GIS for .NET으로 속성 값 가져오기 (기본값)](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Shapefile C# 읽기 – Aspose.GIS로 속성별 피처 필터링](/gis/net/layer-management/filter-features-by-attribute/)
 - [레이어 수정 – Aspose.GIS .NET 레이어 상호 작용](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

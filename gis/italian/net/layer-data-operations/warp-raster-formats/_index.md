@@ -51,10 +51,6 @@ url: /it/net/layer-data-operations/warp-raster-formats/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni dimensione della cella raster – warp formati raster
 
 ## Introduzione
@@ -192,11 +188,3 @@ A: Sì, se ti serve una licenza temporanea, puoi ottenerla [qui](https://purchas
 - [Operazioni sui dati del layer](/gis/net/layer-data-operations/)
 - [Come aggiungere un layer al dataset File GDB con riferimento spaziale WGS84 usando Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Come creare un layer vettoriale con SRS usando Aspose.GIS per .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

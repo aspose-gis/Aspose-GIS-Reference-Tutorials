@@ -35,10 +35,6 @@ url: /sv/net/layer-interaction-and-data-access/get-all-feature-attribute-values/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta alla attributvärden för funktioner
 
 ## Introduktion
@@ -169,9 +165,3 @@ A: Besök Aspose GIS [supportforum](https://forum.aspose.com/c/gis/33) för geme
 - [Hämta lagerattribut – Hämta lagerattributinformation med Aspose.GIS för .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Hur man hämtar attributvärde (standard) med Aspose.GIS för .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Läs Shapefile C# – Filtrera funktioner efter attribut med Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -33,10 +33,6 @@ url: /cs/net/geometry-analysis/check-geometries-for-equality/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak porovnat geometrie pro rovnost pomocí Aspose.GIS pro .NET
 
 ## Úvod
@@ -154,15 +150,8 @@ Nyní už víte **jak porovnat geometrie** pomocí Aspose.GIS pro .NET, od vytvo
 **Testováno s:** Aspose.GIS for .NET 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořit polygonovou geometrii C# a zkontrolovat průnik s Aspose.GIS pro .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Jak provést analýzu prostorového překrytí geometrie s Aspose.GIS pro .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Kontrola síťového směrování: dotýkající se geometrie s Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

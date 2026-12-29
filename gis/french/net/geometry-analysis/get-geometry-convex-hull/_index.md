@@ -75,10 +75,6 @@ url: /fr/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment calculer l'enveloppe convexe avec Aspose.GIS pour .NET
 
 ## Introduction
@@ -212,9 +208,3 @@ Dans ce tutoriel, vous avez appris **comment calculer l’enveloppe convexe** po
 - [Comment calculer la surface avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Comment calculer le centroïde d’une géométrie avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Comment créer une zone tampon autour d’une géométrie avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

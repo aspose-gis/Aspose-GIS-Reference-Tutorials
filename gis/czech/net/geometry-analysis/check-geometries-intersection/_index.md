@@ -64,10 +64,6 @@ url: /cs/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit polygon z bodů v C# a detekovat průnik
 
 ## Úvod
@@ -199,11 +195,3 @@ Nyní máte kompletní, připravený příklad pro produkci, který ukazuje, jak
 - [Jak vytvořit polygonovou geometrii s Aspose.GIS pro .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Jak provést analýzu prostorového překrytí geometrie s Aspose.GIS pro .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Vytvořit polygon s dírou pomocí Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /hu/net/geometry-creation/convert-coordinates/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljuk a decimális fokokat dms-re az Aspose.GIS segítségével
 
 ## Bevezetés
@@ -184,10 +180,3 @@ Console.WriteLine(geoRef);
 - [Hogyan hozhatunk létre pontgeometriát és kérhetjük le a geometria típusát az Aspose.GIS for .NET‑el](/gis/net/geometry-analysis/get-geometry-type/)
 - [Hogyan konvertáljuk a GeoJSON‑t – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [MultiPoint geometria létrehozása .NET‑ben az Aspose.GIS‑sel](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

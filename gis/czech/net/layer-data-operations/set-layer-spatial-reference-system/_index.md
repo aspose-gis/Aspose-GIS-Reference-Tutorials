@@ -65,10 +65,6 @@ url: /cs/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření vektorové vrstvy a nastavení prostorového referenčního systému vrstvy
 
 ## Úvod
@@ -190,15 +186,8 @@ A: Aspose.GIS funguje s .NET Framework 4.6+, .NET Core 3.1+, .NET 5/6/7.
 **Testováno s:** Aspose.GIS 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvoření vektorové vrstvy a nastavení tolerance linearizace pomocí Aspose.GIS pro .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Vytvoření vektorové vrstvy v File GDB – Aspose.GIS .NET tutoriál](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [spatial reference wgs84 – Přidání vrstvy do GDB pomocí Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

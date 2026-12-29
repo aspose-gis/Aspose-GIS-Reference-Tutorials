@@ -64,10 +64,6 @@ url: /tr/net/geometry-creation/count-geometries-in-geometry/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS ile geometri içinde geometrileri sayma
 
 ## Giriş
@@ -175,12 +171,6 @@ Bu rehberde **how to count geometries** konusunu `GeometryCollection` içinde el
 **Test Edilen Versiyon:** Aspose.GIS 24.11 for .NET  
 **Yazar:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.Gis.Geometries;
 using System;
@@ -219,11 +209,3 @@ Console.WriteLine(geometriesCount); // 2
 - [Geometri içinde köşe sayma Aspose.GIS for .NET ile](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Aspose.GIS for .NET ile Geometri Koleksiyonu Oluşturma](/gis/net/geometry-creation/create-geometry-collection/)
 - [Aspose.GIS for .NET ile Çokgen Geometrisi Oluşturma](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

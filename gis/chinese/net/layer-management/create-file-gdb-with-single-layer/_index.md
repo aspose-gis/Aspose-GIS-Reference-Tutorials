@@ -53,10 +53,6 @@ url: /zh/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在文件 GDB 中创建矢量图层
 
 ## 介绍
@@ -177,9 +173,3 @@ using (var layer = dataset.OpenLayer("layer"))
 - [使用 Aspose.GIS 创建文件地理数据库 .NET 数据集](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [创建矢量图层并设置图层空间参考系统](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [如何使用 Aspose.GIS 从文件 GDB 数据集删除图层](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

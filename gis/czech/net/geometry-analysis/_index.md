@@ -53,10 +53,6 @@ url: /cs/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkontrolovat geometrii pomocí Aspose.GIS pro .NET
 
 ## Úvod
@@ -192,15 +188,8 @@ A: Rozhodně. Po provedení kontrol geometrie můžete exportovat výsledky do G
 **Testováno s:** Aspose.GIS for .NET (nejnovější stabilní verze)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvoření polygonové geometrie C# a kontrola průniku s Aspose.GIS pro .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Jak provést analýzu prostorového překrytí geometrie s Aspose.GIS pro .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Jak vypočítat plochu s Aspose.GIS pro .NET](/gis/net/geometry-analysis/get-geometry-area/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

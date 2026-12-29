@@ -36,10 +36,6 @@ url: /sv/net/layer-data-operations/read-features-from-mapinfo-tab/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räknar funktioner i MapInfo Tab-filer med Aspose.GIS
 
 ## Introduktion
@@ -168,10 +164,3 @@ A: Du kan ställa frågor och få hjälp från communityn och Aspose‑ingenjör
 - [Läs funktioner från File Geodatabase i Aspose.GIS](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [Läs funktioner från GML i Aspose.GIS](/gis/net/layer-data-operations/read-features-from-gml/)
 - [Hämta lagerattribut – Hämta lagerattributinformation med Aspose.GIS för .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

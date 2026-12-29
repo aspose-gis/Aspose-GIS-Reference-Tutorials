@@ -74,10 +74,6 @@ url: /es/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo calcular el casco convexo con Aspose.GIS para .NET
 
 ## Introducción
@@ -211,9 +207,3 @@ En este tutorial has aprendido **cómo calcular el casco convexo** para una geom
 - [Cómo calcular el área con Aspose.GIS para .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Cómo calcular el centroide de una geometría con Aspose.GIS para .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Cómo crear un buffer de geometría usando Aspose.GIS para .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

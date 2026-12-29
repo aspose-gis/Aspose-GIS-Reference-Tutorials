@@ -37,10 +37,6 @@ url: /ar/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حذف الطبقة من مجموعة بيانات File GDB
 
 ## مقدمة
@@ -159,14 +155,8 @@ Console.WriteLine(dataset.LayersCount); // 1
 **تم الاختبار مع:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء مجموعة بيانات File Geodatabase .NET باستخدام Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [الإشارة المكانية wgs84 – إضافة طبقة إلى GDB باستخدام Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [كيفية تعديل الطبقة – تفاعل طبقة Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -64,10 +64,6 @@ url: /zh-hant/net/layer-data-operations/read-geojson-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 從串流讀取 GeoJSON
 
 ## 簡介
@@ -170,11 +166,3 @@ using (var layer = VectorLayer.Open(AbstractPath.FromStream(memoryStream), Drive
 - [如何使用 Aspose.GIS for .NET 將 GeoJSON 寫入串流](/gis/net/layer-data-operations/write-geojson-to-stream/)
 - [如何使用 Aspose.GIS for .NET 將 GeoJSON 轉換為 GDB](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [使用 Aspose.GIS for .NET 將 Shapefile 轉換為 GeoJSON](/gis/net/layer-management/extract-features-to-geojson/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

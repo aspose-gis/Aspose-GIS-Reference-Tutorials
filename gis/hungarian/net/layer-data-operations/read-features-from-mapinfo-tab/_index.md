@@ -37,10 +37,6 @@ url: /hu/net/layer-data-operations/read-features-from-mapinfo-tab/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számoljuk meg a jellemzőket a MapInfo Tab fájlokban az Aspose.GIS segítségével
 
 ## Bevezetés
@@ -172,10 +168,3 @@ A: Kérdéseket tehetsz fel és segítséget kaphatsz a közösségtől és az A
 - [Jellemzők olvasása fájlgeodatabase-ból az Aspose.GIS-ben](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [Jellemzők olvasása GML-ből az Aspose.GIS-ben](/gis/net/layer-data-operations/read-features-from-gml/)
 - [Réteg attribútumok lekérése – Réteg attribútuminformációk megszerzése az Aspose.GIS for .NET segítségével](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /ar/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء عرض سمة ملف shapefile باستخدام Aspose.GIS لـ .NET
 
 في هذا المثال لطبقة المتجهات ستتعلم كيفية **إنشاء عرض سمة ملف shapefile** عند إنشاء Shapefile باستخدام Aspose.GIS لـ .NET. التحكم في طول السمة أمر أساسي لسلامة البيانات، خاصةً عند مشاركة الملفات مع أدوات GIS أخرى تتوقع عمود DBF بحجم ثابت.
@@ -188,10 +184,3 @@ layer.Add(feature);
 - [الحصول على سمات الطبقة – استرجاع معلومات سمة الطبقة باستخدام Aspose.GIS لـ .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [كيفية الحصول على قيمة السمة (الافتراضية) باستخدام Aspose.GIS لـ .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [إنشاء طبقة متجهة في ملف GDB – درس Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

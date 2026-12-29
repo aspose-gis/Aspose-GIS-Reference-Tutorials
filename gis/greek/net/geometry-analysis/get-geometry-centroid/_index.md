@@ -74,10 +74,6 @@ url: /el/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να υπολογίσετε το centroid της γεωμετρίας με το Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -216,11 +212,3 @@ A: Ναι. Αφού λάβετε το `IPoint`, μπορείτε να το σε�
 - [Πώς να δημιουργήσετε γεωμετρία σημείου και να λάβετε τον τύπο γεωμετρίας με το Aspose.GIS για .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [Πώς να υπολογίσετε το μήκος γεωμετρίας .NET με το Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Πώς να δημιουργήσετε γεωμετρία πολυγώνου με το Aspose.GIS για .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

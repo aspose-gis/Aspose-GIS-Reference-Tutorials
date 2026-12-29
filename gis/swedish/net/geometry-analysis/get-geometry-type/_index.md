@@ -77,10 +77,6 @@ url: /sv/net/geometry-analysis/get-geometry-type/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man får geometrityp med Aspose.GIS för .NET
 
 ## Introduktion  
@@ -194,15 +190,8 @@ using System.Text;
 using System.Threading.Tasks;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Lär dig hur man skapar LineString‑geometri med Aspose.GIS för .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Skapa Polygon‑geometri C# och kontrollera korsning med Aspose.GIS för .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Hur man beräknar geometrins centroid med Aspose.GIS för .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

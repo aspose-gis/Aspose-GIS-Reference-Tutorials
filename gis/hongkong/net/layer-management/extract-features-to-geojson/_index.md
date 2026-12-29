@@ -61,10 +61,6 @@ url: /zh-hant/net/layer-management/extract-features-to-geojson/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS for .NET 轉換 Shapefile 為 GeoJSON
 
 ## 介紹
@@ -201,11 +197,3 @@ using System.Threading.Tasks;
 - [如何使用 Aspose.GIS for .NET 將 GeoJSON 轉換為 File GDB](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [如何使用 Aspose.GIS for .NET 從串流讀取 GeoJSON](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [如何使用 Aspose.GIS 將 GeoJSON 轉換為 TopoJSON](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /ar/net/geometry-processing/limit-precision-writing-geometries/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحديد دقة كتابة الأشكال الهندسية باستخدام Aspose.GIS
 
 إذا كنت تتساءل **عن كيفية تحديد الدقة** عند كتابة الأشكال الهندسية في تطبيق GIS باستخدام .NET، فإن Aspose.GIS لـ .NET يوفر طريقة بسيطة وعالية الأداء للتحكم في تقريب الإحداثيات. في هذا البرنامج التعليمي سنستعرض العملية بالكامل — من إعداد البيئة إلى التحقق من أن الناتج يلتزم بقواعد الدقة التي تحددها.
@@ -192,12 +188,6 @@ using (VectorLayer layer = VectorLayer.Create(path, Drivers.GeoJson, options))
 - [كيفية تحويل GeoJSON – Aspose.GIS لـ .NET](/gis/net/geo-data-conversion/)
 - [كيفية فحص الشكل الهندسي باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
 {
@@ -207,5 +197,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
     Console.WriteLine("{0}, {1}, {2}", point.X, point.Y, point.Z);
 }
 ```
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -79,10 +79,6 @@ url: /zh/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检查几何体是否覆盖另一个
 
 ## 介绍
@@ -206,15 +202,8 @@ Console.WriteLine(point.CoveredBy(line)); // True
 **Tested With:** Aspose.GIS for .NET (latest release)  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [了解如何使用 Aspose.GIS for .NET 创建 LineString 几何体](/gis/net/geometry-creation/create-linestring-geometry/)
 - [如何向 LineString 添加点并使用 Aspose.GIS 将几何体转换为可编辑格式](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [point inside polygon c# – 检查几何体是否包含另一个](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

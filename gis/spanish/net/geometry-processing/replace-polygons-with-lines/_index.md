@@ -70,10 +70,6 @@ url: /es/net/geometry-processing/replace-polygons-with-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir polígono a línea con Aspose.GIS para .NET
 
 ## Introducción
@@ -171,11 +167,3 @@ Al seguir estos pasos, ha aprendido cómo **convert polygon to line** y efectiva
 - [Aprenda cómo crear geometría LineString con Aspose.GIS para .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Cómo crear GeoJSON con tolerancia Aspose.GIS para .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Cómo traducir geometría a WKT con Aspose.GIS para .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

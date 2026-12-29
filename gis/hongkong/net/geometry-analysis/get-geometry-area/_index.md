@@ -57,10 +57,6 @@ url: /zh-hant/net/geometry-analysis/get-geometry-area/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS 在 .NET 中計算幾何面積
 
 ## 介紹
@@ -176,8 +172,6 @@ var multiPolygon = new MultiPolygon { triangle, square };
 **測試環境：** Aspose.GIS 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 Console.WriteLine("{0:F}", triangle.GetArea());     // 4.50
 Console.WriteLine("{0:F}", square.GetArea());       // 4.00
@@ -189,10 +183,3 @@ Console.WriteLine("{0:F}", multiPolygon.GetArea()); // 8.50
 - [如何使用 Aspose.GIS 在 .NET 中計算幾何長度](/gis/net/geometry-analysis/get-geometry-length/)
 - [如何使用 Aspose.GIS for .NET 計算幾何中心點](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [如何使用 Aspose.GIS for .NET 建立多邊形幾何](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

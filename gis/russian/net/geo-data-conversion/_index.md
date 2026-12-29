@@ -64,10 +64,6 @@ url: /ru/net/geo-data-conversion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование GeoJSON в Shapefile с помощью Aspose.GIS для .NET
 
 ## Введение
@@ -198,10 +194,3 @@ A: Да. API сохраняет метаданные CRS, если вы явно
 - [Преобразовать Shapefile в Geojson](/gis/net/geo-data-conversion/convert-shapefile-to-geojson/)
 - [Как создать Shapefile с помощью Aspose.GIS для .NET](/gis/net/layer-management/create-new-shapefile/)
 - [Как прочитать GeoJSON из потока с помощью Aspose.GIS для .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

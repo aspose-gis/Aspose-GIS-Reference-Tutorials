@@ -67,10 +67,6 @@ url: /el/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Διανυσματικού Στρώματος και Ορισμός Συστήματος Χωρικής Αναφοράς Στρώματος
 
 ## Εισαγωγή
@@ -194,15 +190,8 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.Shapefile))
 **Δοκιμή με:** Aspose.GIS 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Δημιουργία Διανυσματικού Στρώματος και Ορισμός Αντοχής Γραμμικοποίησης χρησιμοποιώντας Aspose.GIS for .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Δημιουργία Διανυσματικού Στρώματος σε File GDB – Σεμινάριο Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [spatial reference wgs84 – Προσθήκη Στρώματος σε GDB χρησιμοποιώντας Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

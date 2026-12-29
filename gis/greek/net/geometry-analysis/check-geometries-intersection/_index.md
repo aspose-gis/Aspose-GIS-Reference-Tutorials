@@ -64,10 +64,6 @@ url: /el/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία πολυγώνου από σημεία σε C# και ανίχνευση τομής
 
 ## Εισαγωγή
@@ -199,11 +195,3 @@ Console.WriteLine(geometry1.Disjoint(geometry2)); // False
 - [Πώς να δημιουργήσετε γεωμετρία πολυγώνου με το Aspose.GIS για .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Πώς να εκτελέσετε ανάλυση χωρικής επικάλυψης γεωμετριών με το Aspose.GIS για .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Δημιουργία πολυγώνου με γεωμετρία οπής χρησιμοποιώντας το Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

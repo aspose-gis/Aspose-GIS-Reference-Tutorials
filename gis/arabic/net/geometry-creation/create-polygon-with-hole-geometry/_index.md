@@ -72,10 +72,6 @@ url: /ar/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء حلقة داخلية لمضلع مع فتحة باستخدام Aspose.GIS
 
 ## مقدمة
@@ -200,11 +196,3 @@ Aspose.GIS هي مكتبة .NET تمكّن المطورين من العمل مع
 - [كيفية إنشاء هندسة مضلع باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [تعلم كيفية إنشاء هندسة مضلع متعدد باستخدام Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [تحويل المضلع إلى خط باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

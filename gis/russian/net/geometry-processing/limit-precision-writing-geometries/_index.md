@@ -61,10 +61,6 @@ url: /ru/net/geometry-processing/limit-precision-writing-geometries/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как ограничить точность при записи геометрий с помощью Aspose.GIS
 
 Если вы задаётесь вопросом **как ограничить точность** при записи геометрий в .NET GIS‑приложении, Aspose.GIS для .NET предоставляет простой, высокопроизводительный способ контролировать округление координат. В этом руководстве мы пройдём весь процесс — от настройки среды до проверки того, что вывод соблюдает заданные вами правила точности.
@@ -196,13 +192,6 @@ using (VectorLayer layer = VectorLayer.Create(path, Drivers.GeoJson, options))
 - [Как конвертировать GeoJSON — Aspose.GIS для .NET](/gis/net/geo-data-conversion/)
 - [Как проверить геометрию с Aspose.GIS для .NET](/gis/net/geometry-analysis/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
 {
@@ -212,5 +201,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
     Console.WriteLine("{0}, {1}, {2}", point.X, point.Y, point.Z);
 }
 ```
-
-{{< /blocks/products/pf/main-wrap-class >}}

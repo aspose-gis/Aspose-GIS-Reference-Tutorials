@@ -78,10 +78,6 @@ url: /hu/net/geometry-analysis/get-geometry-type/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kapjuk meg a geometria típusát az Aspose.GIS for .NET segítségével
 
 ## Bevezetés  
@@ -195,15 +191,8 @@ using System.Text;
 using System.Threading.Tasks;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Ismerje meg, hogyan hozhat létre LineString geometriát az Aspose.GIS for .NET segítségével](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Polygon geometria létrehozása C#-ban és metszet ellenőrzése az Aspose.GIS for .NET segítségével](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Hogyan számítsa ki egy geometria középpontját az Aspose.GIS for .NET segítségével](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

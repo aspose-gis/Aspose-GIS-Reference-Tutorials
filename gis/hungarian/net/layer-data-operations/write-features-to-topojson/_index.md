@@ -13,10 +13,6 @@ url: /hu/net/layer-data-operations/write-features-to-topojson/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk TopoJSON-t az Aspose.GIS for .NET segítségével
 
 ## Bevezetés
@@ -130,10 +126,3 @@ A: Ideiglenes licencet [itt](https://purchase.aspose.com/temporary-license/) sze
 **Last Updated:** 2026-05-05  
 **Tested With:** Aspose.GIS for .NET (latest version as of May 2026)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

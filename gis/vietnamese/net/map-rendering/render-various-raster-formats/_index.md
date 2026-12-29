@@ -46,10 +46,6 @@ url: /vi/net/map-rendering/render-various-raster-formats/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi GeoTIFF sang PNG với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -177,14 +173,8 @@ Chúc mừng! Bạn đã học cách **chuyển đổi GeoTIFF sang PNG**, xuấ
 **Kiểm tra với:** Aspose.GIS 24.11 cho .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách nhập SLD và render bản đồ với Aspose.GIS cho .NET](/gis/net/map-rendering/)
 - [Cách thêm thành phố vào bản đồ với Aspose.GIS cho .NET](/gis/net/map-rendering/render-a-map/)
 - [Cách chuyển đổi Shapefile sang GeoJSON với Aspose.GIS cho .NET – Hướng dẫn toàn diện](/gis/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

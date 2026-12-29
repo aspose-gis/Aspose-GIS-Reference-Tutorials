@@ -59,10 +59,6 @@ url: /pl/net/layer-management/convert-polygon-shapefile-to-linestring/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt Shapefile C# – Konwersja pliku Shapefile wielokąta na Linestring
 
 ## Wprowadzenie
@@ -185,15 +181,8 @@ A: Odwiedź [forum Aspose.GIS](https://forum.aspose.com/c/gis/33), aby uzyskać 
 **Testowano z:** Aspose.GIS for .NET (latest release)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak przekonwertować Shapefile na GeoJSON przy użyciu Aspose.GIS dla .NET](/gis/net/layer-management/extract-features-to-geojson/)
 - [Jak odczytać GeoJSON ze strumienia przy użyciu Aspose.GIS dla .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Jak utworzyć geometrię wielokąta przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

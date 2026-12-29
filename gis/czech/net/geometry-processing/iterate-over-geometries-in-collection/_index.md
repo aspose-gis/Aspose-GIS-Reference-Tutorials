@@ -67,10 +67,6 @@ url: /cs/net/geometry-processing/iterate-over-geometries-in-collection/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření kolekce geometrie a iterace přes geometrie
 
 V tomto praktickém průvodci se naučíte, jak **create geometry collection** objekty a iterovat přes jejich členy pomocí Aspose.GIS pro .NET. Ať už budujete mapovací službu, provádíte prostorovou analýzu, nebo potřebujete **process geospatial data** pro aplikaci citlivou na polohu, vzory zde ukázané vám umožní čistě a efektivně pracovat s heterogenními tvary.
@@ -207,11 +203,3 @@ Ovládnutím toho, jak **create geometry collection** a iterovat přes její čl
 - [Vytvořit MultiLineString Geometrii pomocí Aspose.GIS pro .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Naučte se vytvořit MultiPolygon Geometrii s Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Jak přidat body a iterovat přes geometrii v .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

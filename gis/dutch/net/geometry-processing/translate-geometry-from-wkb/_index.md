@@ -60,10 +60,6 @@ url: /nl/net/geometry-processing/translate-geometry-from-wkb/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe wkb naar wkt converteren met Aspose.GIS voor .NET
 
 ## Introductie
@@ -174,11 +170,3 @@ Console.WriteLine(geometry.AsText()); // LINESTRING (1.2 3.4, 5.6 7.8)
 - [Hoe wkb maken van linestring met Aspose.GIS voor .NET](/gis/net/geometry-processing/translate-geometry-to-wkb/)
 - [Linestring‑geometrie & WKB‑variant maken in Aspose.GIS voor .NET](/gis/net/geometry-processing/specify-wkb-variant-on-translation/)
 - [Hoe geometrie naar WKT vertalen met Aspose.GIS voor .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

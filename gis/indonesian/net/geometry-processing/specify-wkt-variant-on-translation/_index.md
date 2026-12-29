@@ -59,10 +59,6 @@ url: /id/net/geometry-processing/specify-wkt-variant-on-translation/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tetapkan sistem koordinat, atur varian WKT menggunakan Aspose.GIS
 
 ## Pendahuluan
@@ -169,10 +165,3 @@ Anda kini tahu cara **assign coordinate system**, memilih varian WKT yang tepat,
 - [Buat Layer Vektor dan Atur Sistem Referensi Spasialnya](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Cara Menerjemahkan Geometri ke WKT dengan Aspose.GIS untuk .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [Cara Membatasi Presisi Penulisan Geometri dengan Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

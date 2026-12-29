@@ -38,10 +38,6 @@ url: /de/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Layer modifiziert – Aspose.GIS .NET Layer-Interaktion
 
 ## Einführung
@@ -157,10 +153,3 @@ A: Nein – eine einzige Aspose.GIS‑Lizenz deckt alle unterstützten Formate a
 - [Wie man Attributwert (Standard) mit Aspose.GIS für .NET abruft](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Shapefile in C# lesen – Features nach Attribut filtern mit Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Wie man Layer modifiziert – Aspose.GIS .NET Layer-Interaktion](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

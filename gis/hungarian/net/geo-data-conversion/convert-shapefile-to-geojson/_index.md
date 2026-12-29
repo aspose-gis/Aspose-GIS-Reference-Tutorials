@@ -54,10 +54,6 @@ url: /hu/net/geo-data-conversion/convert-shapefile-to-geojson/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shapefile konvertálása GeoJSON formátumba
 
 ## Bevezetés
@@ -174,10 +170,3 @@ VectorLayer.Convert(shapefilePath, Drivers.Shapefile, jsonPath, Drivers.GeoJson)
 - [Hogyan olvassunk GeoJSON-t streamből az Aspose.GIS for .NET használatával](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Hogyan konvertáljunk GeoJSON-t TopoJSON formátumba az Aspose.GIS segítségével](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Shapefile olvasása C# – Jellemzők szűrése attribútum alapján az Aspose.GIS-szel](/gis/net/layer-management/filter-features-by-attribute/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

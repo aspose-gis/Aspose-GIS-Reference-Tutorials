@@ -40,10 +40,6 @@ url: /ja/net/layer-management/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用した File GDB の作成とレイヤー管理方法
 
 ## はじめに
@@ -198,10 +194,3 @@ A: `dataset.GetLayers()` を呼び出して返されたコレクションを確�
 - [Aspose.GIS を使用した File Geodatabase .NET データセットの作成](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [空間参照 wgs84 – Aspose.GIS を使用した GDB へのレイヤー追加](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Aspose.GIS を使用した File GDB データセットからレイヤーを削除する方法](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

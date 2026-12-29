@@ -54,10 +54,6 @@ url: /hi/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में Z को राउंड करके ज्यामिति फ़ाइल आकार कैसे घटाएँ
 
 ## परिचय
@@ -184,11 +180,3 @@ A: आप [Aspose.GIS फ़ोरम](https://forum.aspose.com/c/gis/33) पर
 - [Aspose.GIS के साथ ज्यामिति लिखने में प्रिसीजन सीमित कैसे करें](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [वेक्टर लेयर बनाएं, Aspose.GIS for .NET के साथ प्रिसीजन सीमित करें](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Aspose.GIS for .NET के साथ ज्यामिति को WKT में कैसे ट्रांसलेट करें](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

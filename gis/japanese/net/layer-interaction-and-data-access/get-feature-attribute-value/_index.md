@@ -55,10 +55,6 @@ url: /ja/net/layer-interaction-and-data-access/get-feature-attribute-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 動的型キャストを使用したフィーチャ属性値の取得
 
 ## はじめに
@@ -191,15 +187,8 @@ A: はい、Aspose.GIS for .NET は .NET Core、.NET 5、以降のバージョ
 **テスト環境:** Aspose.GIS for .NET (latest)  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.GIS for .NETで属性値（デフォルト）を取得する方法](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [レイヤー属性の取得 – Aspose.GIS for .NETでレイヤー属性情報を取得する](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Shapefileの読み取り C# – すべてのフィーチャ属性値を取得する](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -62,10 +62,6 @@ url: /ja/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でポイントからポリゴンを作成し、交差を検出する
 
 ## はじめに
@@ -197,10 +193,3 @@ Console.WriteLine(geometry1.Disjoint(geometry2)); // False
 - [Aspose.GIS for .NET を使用したポリゴンジオメトリの作成方法](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS for .NET を使用したジオメトリの空間重複分析の実行方法](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Aspose.GIS を使用した穴付きポリゴンの作成](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /cs/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření řetězce line ASP.NET – Kontrola dotýkajících se geometrií pomocí Aspose.GIS
 
 ## Úvod
@@ -185,11 +181,3 @@ A: Potvrzením, že úseky silnic se setkávají pouze na sdílených koncových
 - [Zpracování geoprostorových dat s Aspose.GIS pro .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Vytvoření polygonové geometrie v C# a kontrola průniku s Aspose.GIS pro .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Jak vypočítat délku geometrie v .NET s Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

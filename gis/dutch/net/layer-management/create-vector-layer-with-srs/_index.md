@@ -37,10 +37,6 @@ url: /nl/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een vectorlaag met SRS te maken met Aspose.GIS voor .NET
 
 ## Introductie
@@ -203,11 +199,3 @@ Je hebt nu geleerd **hoe je een vectorlaag maakt** met een aangepast ruimtelijk 
 - [Vectorlaag maken en laag ruimtelijk referentiesysteem instellen](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Vectorlaag maken in File GDB – Aspose.GIS .NET tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Hoe een laag te wijzigen – Aspose.GIS .NET laaginteractie](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /zh/net/geometry-creation/create-circular-string-geometry/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS 创建带圆弧字符串的 shapefile
 
 ## 介绍
@@ -221,11 +217,3 @@ using (VectorLayer layer = VectorLayer.Create(path, Drivers.Shapefile))
 - [如何使用 Aspose.GIS for .NET 创建 Shapefile](/gis/net/layer-management/create-new-shapefile/)
 - [使用 Aspose.GIS 创建 vector layer 和曲线多边形](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [如何使用 Aspose.GIS for .NET 创建带 SRS 的 Vector Layer](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

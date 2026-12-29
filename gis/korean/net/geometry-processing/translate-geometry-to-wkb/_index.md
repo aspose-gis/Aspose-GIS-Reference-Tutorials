@@ -61,10 +61,6 @@ url: /ko/net/geometry-processing/translate-geometry-to-wkb/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET를 사용하여 라인스트링에서 wkb 생성하는 방법
 
 ## 소개
@@ -178,10 +174,3 @@ Well‑Known Binary (WKB)는 기하학 객체를 위한 표준화된 바이너�
 - [Aspose.GIS for .NET로 LineString 기하학 생성 방법 배우기](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS for .NET에서 Linestring 기하학 및 WKB 변형 생성](/gis/net/geometry-processing/specify-wkb-variant-on-translation/)
 - [Aspose.GIS for .NET를 사용하여 MultiLineString 기하학 생성](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

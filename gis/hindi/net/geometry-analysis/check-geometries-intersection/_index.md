@@ -64,10 +64,6 @@ url: /hi/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बिंदुओं से बहुभुज बनाएं C# में और प्रतिच्छेदन का पता लगाएँ
 
 ## परिचय
@@ -199,11 +195,3 @@ Console.WriteLine(geometry1.Disjoint(geometry2)); // False
 - [Aspose.GIS for .NET के साथ बहुभुज ज्यामिति कैसे बनाएं](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS for .NET के साथ ज्यामितियों का स्पैटियल ओवरलैप विश्लेषण कैसे करें](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Aspose.GIS का उपयोग करके होल ज्यामिति के साथ बहुभुज बनाएं](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

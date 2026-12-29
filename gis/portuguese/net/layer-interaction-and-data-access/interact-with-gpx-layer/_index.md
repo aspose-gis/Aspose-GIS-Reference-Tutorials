@@ -36,10 +36,6 @@ url: /pt/net/layer-interaction-and-data-access/interact-with-gpx-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Ler Camadas GPX Usando C# com Aspose.GIS para .NET
 
 ## Introdução
@@ -168,11 +164,3 @@ A: Você pode comprar o Aspose.GIS [aqui](https://purchase.aspose.com/buy).
 - [Obter Atributos da Camada – Recuperar Informações de Atributos da Camada com Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Como Ler GeoJSON de Stream com Aspose.GIS para .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Como Ler Arquivos MIF com Aspose.GIS](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

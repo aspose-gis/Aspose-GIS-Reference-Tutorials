@@ -37,10 +37,6 @@ url: /th/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการลบเลเยอร์จากชุดข้อมูล File GDB
 
 ## คำแนะนำ
@@ -157,15 +153,8 @@ A: สำรวจเอกสาร Aspose.GIS เพื่อค้นหา�
 **Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างชุดข้อมูล File Geodatabase .NET ด้วย Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – เพิ่มเลเยอร์ไปยัง GDB ด้วย Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [วิธีการแก้ไขเลเยอร์ – การโต้ตอบเลเยอร์ Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

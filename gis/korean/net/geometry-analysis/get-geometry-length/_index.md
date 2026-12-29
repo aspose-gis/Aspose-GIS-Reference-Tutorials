@@ -68,10 +68,6 @@ url: /ko/net/geometry-analysis/get-geometry-length/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 Aspose.GIS를 사용한 기하학 길이 계산 방법
 
 ## 소개
@@ -197,11 +193,3 @@ A: 예, Aspose.GIS for .NET은 요구 사항에 맞게 출력 형식을 맞춤 �
 - [Aspose.GIS for .NET으로 LineString 기하학 만들기 배우기](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS for .NET으로 면적 계산 방법](/gis/net/geometry-analysis/get-geometry-area/)
 - [Aspose.GIS for .NET으로 포인트 기하학 생성 및 기하학 유형 가져오기](/gis/net/geometry-analysis/get-geometry-type/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

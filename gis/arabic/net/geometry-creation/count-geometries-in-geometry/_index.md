@@ -62,10 +62,6 @@ url: /ar/net/geometry-creation/count-geometries-in-geometry/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية عد الأشكال الهندسية في الهندسة باستخدام Aspose.GIS
 
 ## المقدمة
@@ -175,12 +171,6 @@ weight: 23
 **تم الاختبار مع:** Aspose.GIS 24.11 for .NET  
 **المؤلف:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.Gis.Geometries;
 using System;
@@ -219,11 +209,3 @@ Console.WriteLine(geometriesCount); // 2
 - [How to Count Vertices in Geometry with Aspose.GIS for .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Create Geometry Collection with Aspose.GIS for .NET](/gis/net/geometry-creation/create-geometry-collection/)
 - [How to Create Polygon Geometry with Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

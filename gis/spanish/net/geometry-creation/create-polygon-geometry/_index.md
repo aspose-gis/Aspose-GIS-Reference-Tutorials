@@ -61,10 +61,6 @@ url: /es/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear geometría de polígono con Aspose.GIS para .NET
 
 ## Introducción  
@@ -171,15 +167,8 @@ A: La biblioteca se centra actualmente en geometrías 2‑D; para 3‑D deberás
 **Probado con:** Aspose.GIS 24.11 para .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Crear polígono con geometría de agujero usando Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [Crear geometría de polígono C# y comprobar intersección con Aspose.GIS para .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Cómo crear un buffer usando Aspose.GIS para .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

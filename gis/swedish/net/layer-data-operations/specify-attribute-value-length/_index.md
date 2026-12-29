@@ -74,10 +74,6 @@ url: /sv/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa shapefile-attributbredd med Aspose.GIS för .NET
 
 I det här vektorlagerexemplet kommer du att lära dig hur du **skapar shapefile-attributbredd** när du genererar en Shapefile med Aspose.GIS för .NET. Att kontrollera attributlängden är avgörande för dataintegritet, särskilt när du delar filer med andra GIS-verktyg som förväntar sig en fast‑storlek DBF-kolumn.
@@ -190,10 +186,3 @@ Ladda ner den senaste Aspose.GIS för .NET från [download link](https://release
 - [Hämta lagerattribut – Hämta lagerattributinformation med Aspose.GIS för .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Hur man hämtar attributvärde (standard) med Aspose.GIS för .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Skapa vektorlager i File GDB – Aspose.GIS .NET-handledning](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

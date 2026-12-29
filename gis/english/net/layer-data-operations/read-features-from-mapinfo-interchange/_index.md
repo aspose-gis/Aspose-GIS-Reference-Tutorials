@@ -66,10 +66,6 @@ schemas:
       assistance and official support from Aspose engineers.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MapInfo MIF Files in .NET
 
 ## Introduction
@@ -159,13 +155,11 @@ A: Visit the [Aspose.GIS forum](https://forum.aspose.com/c/gis/33) for community
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
-- [How to Count Features in MapInfo Tab Files with Aspose.GIS]({{< relref "/net/layer-data-operations/read-features-from-mapinfo-tab/_index.md" >}})
-- [Read Features from GML In Aspose.GIS]({{< relref "/net/layer-data-operations/read-features-from-gml/_index.md" >}})
-- [How to Read GeoJSON from Stream with Aspose.GIS for .NET]({{< relref "/net/layer-data-operations/read-geojson-from-stream/_index.md" >}})
+- [How to Count Features in MapInfo Tab Files with Aspose.GIS](../read-features-from-mapinfo-tab/)
+- [Read Features from GML In Aspose.GIS](../read-features-from-gml/)
+- [How to Read GeoJSON from Stream with Aspose.GIS for .NET](../read-geojson-from-stream/)
 
 ```csharp
 using Aspose.Gis;
@@ -199,10 +193,3 @@ foreach (Feature feature in layer)
     Console.WriteLine(feature.Geometry.AsText());
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

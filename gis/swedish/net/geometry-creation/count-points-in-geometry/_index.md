@@ -65,10 +65,6 @@ url: /sv/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räknar hörn i geometri med Aspose.GIS för .NET
 
 Att räkna hörn är en rutinoperation när du arbetar med rumsliga data. I den här handledningen kommer du att upptäcka **hur man räknar hörn** i ett geometriskt objekt, se ett praktiskt sätt att **lägga till punkter på en linje**, och lära dig hur Aspose.GIS .NET API gör hela processen smärtfri. Oavsett om du validerar datakvalitet eller förbereder geometri för vidare analys, så kommer behärskning av detta mönster att påskynda din GIS-utveckling.
@@ -178,10 +174,3 @@ A: Ja, du kan utnyttja den kostnadsfria provversionen från [Aspose.GIS releases
 - [Lär dig hur man skapar LineString-geometri med Aspose.GIS för .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Hur man lägger till punkt i LineString och konverterar geometri till redigerbart format med Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Hur man räknar geometrier i geometri med Aspose.GIS](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

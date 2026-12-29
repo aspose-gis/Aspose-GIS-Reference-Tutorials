@@ -37,10 +37,6 @@ url: /th/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนที่ SVG และเพิ่มเมืองด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -152,14 +148,8 @@ A: มี, ตรวจสอบ [documentation](https://reference.aspose.com/gi
 **ทดสอบด้วย:** Aspose.GIS 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้างเลเยอร์เวกเตอร์และตั้งค่าความทนทานต่อการเชิงเส้นโดยใช้ Aspose.GIS for .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [วิธีอ่าน GeoJSON จาก Stream ด้วย Aspose.GIS for .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [สร้างเลเยอร์เวกเตอร์และตั้งค่าระบบอ้างอิงเชิงพื้นที่ของเลเยอร์](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

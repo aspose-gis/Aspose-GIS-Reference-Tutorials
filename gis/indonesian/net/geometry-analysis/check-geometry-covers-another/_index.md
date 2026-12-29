@@ -81,10 +81,6 @@ url: /id/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Periksa geometri menutupi yang lain
 
 ## Pendahuluan
@@ -208,15 +204,8 @@ Dengan mengikuti langkah‑langkah di atas, Anda kini tahu cara **membuat linest
 **Diuji Dengan:** Aspose.GIS for .NET (latest release)  
 **Penulis:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Pelajari Cara Membuat Geometri LineString dengan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Cara Menambahkan Titik ke LineString dan Mengonversi Geometri ke Format yang Dapat Diedit dengan Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [titik di dalam poligon c# – Periksa Geometri Mengandung Lainnya](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

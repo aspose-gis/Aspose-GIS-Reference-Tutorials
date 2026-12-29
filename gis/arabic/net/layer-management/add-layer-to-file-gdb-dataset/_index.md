@@ -35,10 +35,6 @@ url: /ar/net/layer-management/add-layer-to-file-gdb-dataset/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة طبقة – المرجع المكاني wgs84 باستخدام Aspose.GIS
 
 ## مقدمة
@@ -154,8 +150,6 @@ using (var layer = dataset.CreateLayer("data", SpatialReferenceSystem.Wgs84))
 **تم الاختبار مع:** Aspose.GIS for .NET (latest stable version)  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (var layer = dataset.OpenLayer("data"))
 {
@@ -169,7 +163,3 @@ using (var layer = dataset.OpenLayer("data"))
 - [إنشاء مجموعة بيانات File Geodatabase .NET باستخدام Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [إنشاء طبقة متجهة في File GDB – درس Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [إنشاء مجموعة بيانات File GDB وتعيين حدود للطبقة](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

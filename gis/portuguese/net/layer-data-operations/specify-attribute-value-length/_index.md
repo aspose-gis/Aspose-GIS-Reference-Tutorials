@@ -73,10 +73,6 @@ url: /pt/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar largura de atributo de shapefile usando Aspose.GIS para .NET
 
 Neste exemplo de camada vetorial, você aprenderá como **criar largura de atributo de shapefile** ao gerar um Shapefile com Aspose.GIS para .NET. Controlar o comprimento do atributo é essencial para a integridade dos dados, especialmente ao compartilhar arquivos com outras ferramentas GIS que esperam uma coluna DBF de tamanho fixo.
@@ -189,10 +185,3 @@ Baixe a versão mais recente do Aspose.GIS para .NET no [download link](https://
 - [Obter atributos da camada – Recuperar informações de atributos da camada com Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Como obter valor de atributo (padrão) com Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Criar camada vetorial em File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

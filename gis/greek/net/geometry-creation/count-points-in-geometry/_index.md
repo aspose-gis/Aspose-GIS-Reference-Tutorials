@@ -67,10 +67,6 @@ url: /el/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετρήσετε κορυφές σε γεωμετρία με το Aspose.GIS για .NET
 
 Η μέτρηση κορυφών είναι μια συνηθισμένη λειτουργία όταν εργάζεστε με χωρικά δεδομένα. Σε αυτό το σεμινάριο θα ανακαλύψετε **πώς να μετρήσετε κορυφές** σε ένα αντικείμενο γεωμετρίας, θα δείτε έναν πρακτικό τρόπο να **προσθέσετε σημεία σε μια γραμμή**, και θα μάθετε πώς το Aspose.GIS .NET API καθιστά όλη τη διαδικασία απροβλημάτιστη. Είτε επικυρώνετε την ποιότητα των δεδομένων είτε προετοιμάζετε τη γεωμετρία για περαιτέρω ανάλυση, η εξοικείωση με αυτό το μοτίβο θα επιταχύνει την ανάπτυξη GIS.
@@ -180,11 +176,3 @@ A: Ναι, μπορείτε να εκμεταλλευτείτε τη δωρεά�
 - [Μάθετε πώς να δημιουργήσετε γεωμετρία LineString με το Aspose.GIS for .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Πώς να προσθέσετε σημείο σε LineString και να μετατρέψετε τη γεωμετρία σε επεξεργάσιμη μορφή με το Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Πώς να μετρήσετε γεωμετρίες σε γεωμετρία με το Aspose.GIS](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

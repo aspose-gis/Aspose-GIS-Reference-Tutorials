@@ -67,10 +67,6 @@ url: /pl/net/geometry-creation/convert-coordinates/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować stopnie dziesiętne na dms przy użyciu Aspose.GIS
 
 ## Wprowadzenie
@@ -185,10 +181,3 @@ Console.WriteLine(geoRef);
 - [Jak utworzyć geometrię punktu i uzyskać typ geometrii przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [Jak przekonwertować GeoJSON – Aspose.GIS dla .NET](/gis/net/geo-data-conversion/)
 - [Utwórz geometrię MultiPoint .NET przy użyciu Aspose.GIS](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /vi/net/map-rendering/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách gắn nhãn bản đồ và nhập SLD với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -189,10 +185,3 @@ Khám phá thế giới trực quan hoá dữ liệu raster với Aspose.GIS cho
 - [Cách tạo bản đồ SVG và thêm thành phố với Aspose.GIS cho .NET](/gis/net/map-rendering/render-a-map/)
 - [Cách tạo bản đồ có kiểu asp.net sử dụng Aspose.GIS](/gis/net/map-rendering/import-styled-layer-descriptor/)
 - [Cách nhập SLD và kết xuất bản đồ với Aspose.GIS cho .NET](/gis/net/map-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

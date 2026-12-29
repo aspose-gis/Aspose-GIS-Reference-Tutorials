@@ -37,10 +37,6 @@ url: /id/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Layer Vektor dengan SRS menggunakan Aspose.GIS untuk .NET
 
 ## Pendahuluan
@@ -205,11 +201,3 @@ Anda kini telah mempelajari **cara membuat layer vektor** dengan sistem referens
 - [Buat Layer Vektor dan Atur Sistem Referensi Spatial Layer](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Buat Layer Vektor dalam File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Cara Memodifikasi Layer – Interaksi Layer Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /es/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo comprobar la geometría con Aspose.GIS para .NET
 
 ## Introducción
@@ -193,15 +189,8 @@ A: Absolutamente. Después de realizar comprobaciones de geometría, puede expor
 **Probado con:** Aspose.GIS for .NET (última versión estable)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Crear geometría de polígono C# y comprobar intersección con Aspose.GIS para .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Cómo realizar análisis de superposición espacial de geometrías con Aspose.GIS para .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Cómo calcular el área con Aspose.GIS para .NET](/gis/net/geometry-analysis/get-geometry-area/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

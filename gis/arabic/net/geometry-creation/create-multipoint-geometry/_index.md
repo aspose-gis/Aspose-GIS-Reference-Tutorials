@@ -71,10 +71,6 @@ url: /ar/net/geometry-creation/create-multipoint-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء هندسة نقاط متعددة .NET باستخدام Aspose.GIS
 
 ## مقدمة
@@ -194,11 +190,3 @@ multipoint.Add(new Point(3, 4));
 - [تعلم كيفية إنشاء هندسة LineString باستخدام Aspose.GIS for .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [إنشاء هندسة MultiLineString باستخدام Aspose.GIS for .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [تعلم كيفية إنشاء هندسة MultiPolygon باستخدام Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

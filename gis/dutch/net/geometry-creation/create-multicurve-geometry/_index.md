@@ -77,10 +77,6 @@ url: /nl/net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer WKT naar samengestelde curvegeometrie met Aspose.GIS voor .NET
 
 ## Inleiding
@@ -173,8 +169,6 @@ Het feature wordt naar het shapefile weggeschreven wanneer het `using`‑blok ei
 layer.Add(feature);
 ```
 
-
-
 ## Veelvoorkomende problemen en oplossingen
 | Probleem | Reden | Oplossing |
 |----------|-------|-----------|
@@ -208,11 +202,3 @@ A: Neem contact op via de Aspose.GIS‑communityforums of raadpleeg de officiël
 - [Maak samengestelde curvegeometrie](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [Hoe tel je punten vanuit WKT met Aspose.GIS voor .NET](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [Maak MultiLineString-geometry met Aspose.GIS voor .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

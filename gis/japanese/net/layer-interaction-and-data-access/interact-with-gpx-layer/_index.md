@@ -35,10 +35,6 @@ url: /ja/net/layer-interaction-and-data-access/interact-with-gpx-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.GIS for .NET を使用した GPX レイヤーの読み取り方法
 
 ## はじめに
@@ -164,11 +160,3 @@ A: Aspose.GIS は [here](https://purchase.aspose.com/buy) から購入できま�
 - [レイヤー属性の取得 – Aspose.GIS for .NET でレイヤー属性情報を取得する](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Aspose.GIS for .NET を使用してストリームから GeoJSON を読む方法](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Aspose.GIS で MIF ファイルを読む方法](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

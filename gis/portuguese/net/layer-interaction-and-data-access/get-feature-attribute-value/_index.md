@@ -56,10 +56,6 @@ url: /pt/net/layer-interaction-and-data-access/get-feature-attribute-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter Valor de Atributo de Recurso usando Conversão de Tipo Dinâmica
 
 ## Introdução
@@ -192,15 +188,8 @@ Parabéns! Você aprendeu com sucesso como **obter valores de atributo de recurs
 **Tested With:** Aspose.GIS for .NET (latest)  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como Obter Valor de Atributo (Padrão) com Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Obter Atributos da Camada – Recuperar Informações de Atributos da Camada com Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Ler Shapefile C# – Obter Todos os Valores de Atributos de Recurso](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

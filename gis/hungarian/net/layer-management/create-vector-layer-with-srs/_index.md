@@ -38,10 +38,6 @@ url: /hu/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre vektor réteget SRS-sel az Aspose.GIS for .NET használatával
 
 ## Bevezetés
@@ -206,10 +202,3 @@ Most már megtanulta, **hogyan hozhat létre vektor réteget** egy egyedi térbe
 - [Vektor réteg létrehozása és a réteg térbeli referenciarendszerének beállítása](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Vektor réteg létrehozása File GDB‑ben – Aspose.GIS .NET oktatóanyag](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Hogyan módosítsuk a réteget – Aspose.GIS .NET réteginterakció](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

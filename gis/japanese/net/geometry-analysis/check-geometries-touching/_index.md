@@ -64,10 +64,6 @@ url: /ja/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ASP.NETでラインストリングを作成 – Aspose.GISによるタッチジオメトリチェック
 
 ## はじめに
@@ -181,11 +177,3 @@ A: 道路セグメントが共有エンドポイント（タッチ）でのみ�
 - [Aspose.GIS for .NET を使用したジオスペーシャルデータ処理](/gis/net/geometry-creation/create-linestring-geometry/)
 - [C# でポリゴンジオメトリを作成し、Aspose.GIS for .NET で交差をチェック](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS を使用して .NET でジオメトリの長さを計算する方法](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /th/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างวงแหวนภายในของโพลิกอนที่มีรูโดยใช้ Aspose.GIS
 
 ## บทนำ
@@ -200,11 +196,3 @@ Aspose.GIS เป็นไลบรารี .NET ที่ช่วยให้
 - [วิธีสร้างเรขาคณิตโพลิกอนด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [เรียนรู้วิธีสร้างเรขาคณิต MultiPolygon ด้วย Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [แปลงโพลิกอนเป็นเส้นด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ url: /de/net/layer-management/convert-geojson-layer-to-file-gdb/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man GeoJSON in GDB mit Aspose.GIS für .NET konvertiert
 
 ## Einführung
@@ -169,11 +165,3 @@ Ja, Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/tempor
 - [File‑Geodatabase‑Dataset für .NET mit Aspose.GIS erstellen](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Features aus File‑Geodatabase in Aspose.GIS lesen](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [Vektor‑Ebene in File‑GDB erstellen – Aspose.GIS .NET‑Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

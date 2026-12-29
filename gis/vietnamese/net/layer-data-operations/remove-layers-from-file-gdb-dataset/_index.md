@@ -37,10 +37,6 @@ url: /vi/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xóa lớp khỏi tập dữ liệu File GDB
 
 ## Giới thiệu
@@ -159,15 +155,8 @@ A: Khám phá tài liệu Aspose.GIS để tìm bộ dữ liệu mẫu và các 
 **Kiểm tra với:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Tạo tập dữ liệu File Geodatabase .NET với Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [tham chiếu không gian wgs84 – Thêm lớp vào GDB bằng Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Cách chỉnh sửa lớp – Tương tác lớp Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

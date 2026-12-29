@@ -74,10 +74,6 @@ url: /nl/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe bereken je het zwaartepunt van geometrie met Aspose.GIS voor .NET
 
 ## Inleiding
@@ -216,11 +212,3 @@ A: Ja. Na het verkrijgen van de `IPoint` kun je deze serialiseren met Aspose.GIS
 - [Hoe maak je puntgeometrie en krijg je het geometrie‑type met Aspose.GIS voor .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [Hoe bereken je de geometrie‑lengte .NET met Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Hoe maak je polygongeometrie met Aspose.GIS voor .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

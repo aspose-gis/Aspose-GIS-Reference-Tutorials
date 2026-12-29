@@ -56,10 +56,6 @@ url: /zh/net/layer-interaction-and-data-access/get-feature-attribute-value-defau
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 获取属性值（默认）
 
 ## 介绍
@@ -214,15 +210,8 @@ using (var layer = Drivers.GeoJson.CreateLayer(dataDir + "data2_out.json"))
 **测试环境：** Aspose.GIS 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [获取图层属性 – 使用 Aspose.GIS for .NET 检索图层属性信息](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [使用动态类型转换获取要素属性值](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value/)
 - [读取 Shapefile C# – 获取所有要素属性值](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

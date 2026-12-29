@@ -43,10 +43,6 @@ url: /pl/net/layer-management/filter-features-by-attribute/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt shapefile c# – filtrowanie atrybutów z Aspose.GIS
 
 ## Wprowadzenie
@@ -150,10 +146,3 @@ Tak, możesz znaleźć więcej samouczków i dokumentacji w [Aspose.GIS referenc
 - [Naucz się pobierać i aktualizować atrybuty warstwy przy użyciu Aspose.GIS dla .NET](/gis/net/layer-interaction-and-data-access/)
 - [Pobierz wszystkie wartości atrybutów cech z Shapefile w C# przy użyciu Aspose.GIS dla .NET](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [Utwórz nowy Shapefile i modyfikuj cechy warstwy – Aspose.GIS](/gis/net/layer-interaction-and-data-access/modify-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /es/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear mapa etiquetado en C# con Aspose.GIS para .NET
 
 ## Introducción
@@ -175,8 +171,6 @@ A: Sí. `PointLabelPlacement` le permite controlar los puntos de anclaje, despla
 **Q: ¿Puedo automatizar la generación de etiquetas en un proceso por lotes?**  
 A: Por supuesto. Encierre el código de renderizado del mapa en un bucle o servicio en segundo plano para procesar múltiples capas o archivos sin intervención manual.
 
-{{< blocks/products/products-backtop-button >}}
-
 **Last Updated:** 2026-07-14  
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose
@@ -186,11 +180,6 @@ A: Por supuesto. Encierre el código de renderizado del mapa en un bucle o servi
 - [Cómo agregar ciudades al mapa con Aspose.GIS para .NET](/gis/net/map-rendering/render-a-map/)
 - [Crear capa vectorial en File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Cómo recortar características de capa con Aspose.GIS para .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

@@ -73,10 +73,6 @@ url: /it/net/geometry-analysis/find-geometry-overlays/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Differenza simmetrica GIS: eseguire operazioni di overlay con Aspose.GIS per .NET
 
 L'analisi di overlay è una tecnica fondamentale in qualsiasi **tutorial di overlay spaziale** — consente di combinare, confrontare ed estrarre informazioni da più livelli geografici. In questa guida imparerai **come eseguire overlay** operazioni come Intersection, Union, Difference e Symmetric Difference utilizzando la potente libreria Aspose.GIS per .NET. Alla fine del tutorial sarai in grado di applicare questi metodi a problemi GIS del mondo reale come la pianificazione dell'uso del suolo, studi di impatto ambientale e ottimizzazione dei percorsi.
@@ -247,12 +243,3 @@ R: È possibile acquistare una licenza direttamente dal sito web [pagina di acqu
 - [Crea geometria Polygon C# e verifica l'intersezione con Aspose.GIS per .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Come eseguire l'analisi di sovrapposizione spaziale delle geometrie con Aspose.GIS per .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Crea buffer geometrico usando Aspose.GIS per .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

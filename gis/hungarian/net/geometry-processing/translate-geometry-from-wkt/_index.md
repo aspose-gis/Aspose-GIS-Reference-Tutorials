@@ -68,10 +68,6 @@ url: /hu/net/geometry-processing/translate-geometry-from-wkt/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kell WKT-t elemezni és pontokat számolni az Aspose.GIS for .NET segítségével
 
 ## Bevezetés
@@ -167,11 +163,3 @@ V: Támogatást kaphat az Aspose.GIS fórumon: [Aspose.GIS forum](https://forum.
 - [Geometria WKT-re konvertálása](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [Hogyan adjunk hozzá pontokat és iteráljunk a geometrián .NET-ben](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [Pontok számlálása a geometriában](/gis/net/geometry-creation/count-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

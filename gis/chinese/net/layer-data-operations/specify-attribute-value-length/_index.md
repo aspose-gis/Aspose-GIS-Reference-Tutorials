@@ -72,10 +72,6 @@ url: /zh/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS for .NET 创建 shapefile 属性宽度
 
 在本向量图层示例中，您将学习如何在使用 Aspose.GIS for .NET 生成 Shapefile 时 **创建 shapefile 属性宽度**。控制属性长度对于数据完整性至关重要，尤其是在与其他期望固定大小 DBF 列的 GIS 工具共享文件时。
@@ -188,10 +184,3 @@ A: Shapefile 对字符串字段使用固定长度存储，因此增加宽度会�
 - [获取图层属性 – 使用 Aspose.GIS for .NET 检索图层属性信息](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [如何获取属性值（默认）使用 Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [在 File GDB 中创建向量图层 – Aspose.GIS .NET 教程](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

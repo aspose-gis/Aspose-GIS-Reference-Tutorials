@@ -65,10 +65,6 @@ url: /sv/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrollera punkt i polygon och hämta punkt på ytan
 
 ## Introduktion
@@ -188,15 +184,8 @@ I den här handledningen har vi lärt oss hur man **kontrollerar om en punkt lig
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man skapar polygongeometri med Aspose.GIS för .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [punkt i polygon c# – Kontrollera om geometri innehåller en annan](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [Hur man beräknar geometrins centroid med Aspose.GIS för .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

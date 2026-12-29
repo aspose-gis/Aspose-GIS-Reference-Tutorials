@@ -57,10 +57,6 @@ url: /ar/net/layer-interaction-and-data-access/get-feature-attribute-value-defau
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على قيمة السمة (الافتراضية) باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -215,15 +211,8 @@ using (var layer = Drivers.GeoJson.CreateLayer(dataDir + "data2_out.json"))
 **تم الاختبار مع:** Aspose.GIS 24.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [الحصول على سمات الطبقة – استرجاع معلومات سمات الطبقة باستخدام Aspose.GIS لـ .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [الحصول على قيمة سمة الميزة باستخدام التحويل الديناميكي للنوع](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value/)
 - [قراءة ملف Shapefile C# – الحصول على جميع قيم سمات الميزة](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

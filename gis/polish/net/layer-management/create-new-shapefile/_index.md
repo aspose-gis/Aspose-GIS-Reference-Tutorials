@@ -37,10 +37,6 @@ url: /pl/net/layer-management/create-new-shapefile/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy shapefile
 
 ## Wprowadzenie
@@ -166,11 +162,3 @@ A: Bibliotekę możesz kupić [tutaj](https://purchase.aspose.com/buy).
 - [Pobierz atrybuty warstwy – Uzyskaj informacje o atrybutach warstwy przy użyciu Aspose.GIS dla .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Utwórz warstwę wektorową i ustaw system odniesienia przestrzennego warstwy](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Utwórz warstwę wektorową w pliku GDB – Samouczek Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -69,10 +69,6 @@ url: /zh-hant/net/geometry-analysis/find-geometry-overlays/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 對稱差異 GIS：使用 Aspose.GIS for .NET 執行疊加操作
 
 疊加分析是任何 **spatial overlay tutorial** 的核心技術——它讓您能夠結合、比較並從多個地理圖層中提取見解。在本指南中，您將學習 **how to perform overlay** 操作，如 Intersection、Union、Difference 和 Symmetric Difference，使用功能強大的 Aspose.GIS for .NET 函式庫。完成本教學後，您將能將這些方法應用於實際 GIS 問題，例如土地利用規劃、環境影響研究以及路徑最佳化。
@@ -242,11 +238,3 @@ A: 您可直接在網站上購買授權 [Aspose purchase page](https://purchase.
 - [建立多邊形幾何 C# 並使用 Aspose.GIS for .NET 檢查交集](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [如何使用 Aspose.GIS for .NET 執行幾何空間重疊分析](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [使用 Aspose.GIS for .NET 建立幾何緩衝區](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

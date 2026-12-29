@@ -77,10 +77,6 @@ url: /vi/net/geometry-creation/convert-geometry-to-editable/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm điểm vào linestring và chuyển đổi hình học sang định dạng có thể chỉnh sửa với Aspose.GIS
 
 ## Giới thiệu
@@ -215,11 +211,3 @@ Bạn đã biết cách **add point to linestring** và chuyển đổi một h�
 - [Tìm hiểu cách tạo hình học LineString với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Cách đếm các đỉnh trong hình học với Aspose.GIS cho .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Tạo bộ sưu tập hình học với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-geometry-collection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /hi/net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कर्व्स को लाइनों में बदलें (ज्यामिति को रैखिक बनाएं) Aspose.GIS for .NET
 
 ## परिचय
@@ -223,10 +219,3 @@ layer.Add(feature);
 - [Aspose.GIS for .NET के साथ टॉलरेंस के साथ GeoJSON कैसे बनाएं](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Aspose.GIS for .NET के साथ पॉलीगॉन को लाइन में बदलें](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [Aspose.GIS for .NET के साथ LineString ज्यामिति कैसे बनाएं सीखें](/gis/net/geometry-creation/create-linestring-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

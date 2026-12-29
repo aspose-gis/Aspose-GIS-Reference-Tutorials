@@ -12,10 +12,6 @@ url: /zh-hant/net/geometry-processing/limit-precision-reading-geometries/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立向量圖層，限制 Aspose.GIS for .NET 的精度
 
 ## 介紹
@@ -147,10 +143,3 @@ A: API 僅支援內建的 `PrecisionModel.Rounding(int)` 方法。若需自訂�
 **最後更新：** 2026-04-03  
 **測試環境：** Aspose.GIS 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

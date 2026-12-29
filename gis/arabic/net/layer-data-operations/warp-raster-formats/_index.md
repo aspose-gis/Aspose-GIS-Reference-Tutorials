@@ -49,10 +49,6 @@ url: /ar/net/layer-data-operations/warp-raster-formats/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على حجم خلية الراستر – تحويل صيغ الراستر
 
 ## المقدمة
@@ -189,10 +185,3 @@ Aspose.GIS يدعم **أكثر من 30 صيغة راستر** ويمكنه معا
 - [عمليات بيانات الطبقة](/gis/net/layer-data-operations/)
 - [كيفية إضافة طبقة إلى مجموعة بيانات File GDB مع مرجع مكاني WGS84 باستخدام Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [كيفية إنشاء طبقة متجهة مع SRS باستخدام Aspose.GIS لـ .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

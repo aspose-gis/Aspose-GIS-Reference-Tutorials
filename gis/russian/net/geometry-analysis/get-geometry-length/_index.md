@@ -70,10 +70,6 @@ url: /ru/net/geometry-analysis/get-geometry-length/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вычислить длину геометрии .NET с помощью Aspose.GIS
 
 ## Введение
@@ -199,11 +195,3 @@ Console.WriteLine("{0:F}", rectangle.GetLength()); // Output: 4.00
 - [Узнайте, как создать геометрию LineString с Aspose.GIS для .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Как вычислить площадь с Aspose.GIS для .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Как создать точечную геометрию и получить тип геометрии с Aspose.GIS для .NET](/gis/net/geometry-analysis/get-geometry-type/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

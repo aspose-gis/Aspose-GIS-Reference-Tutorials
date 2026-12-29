@@ -104,10 +104,6 @@ url: /tr/net/geo-data-conversion/convert-geojson-to-topojson-with-specific-objec
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GeoJSON'ı Belirli Nesne Adı ile TopoJSON'a Dönüştürme
 
 ## Giriş
@@ -226,10 +222,3 @@ C: Evet—kaynağı akış olarak okuyarak veya uygulamanın bellek tahsisatın�
 - [Aspose.GIS ile GeoJSON'ı TopoJSON'a Dönüştürme](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Aspose.GIS Kullanarak Gruplama ile GeoJSON'ı TopoJSON'a Dönüştürme](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
 - [TopoJSON'ı GeoJSON'a Dönüştürme](/gis/net/geo-data-conversion/convert-topojson-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

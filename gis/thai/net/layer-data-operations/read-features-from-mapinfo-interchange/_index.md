@@ -67,10 +67,6 @@ url: /th/net/layer-data-operations/read-features-from-mapinfo-interchange/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านไฟล์ MapInfo MIF ใน .NET ด้วย Aspose.GIS
 
 ## บทนำ
@@ -158,18 +154,11 @@ A: เยี่ยมชม [Aspose.GIS forum](https://forum.aspose.com/c/gis/33
 **ทดสอบด้วย:** Aspose.GIS 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีนับฟีเจอร์ในไฟล์ MapInfo Tab ด้วย Aspose.GIS](/gis/net/layer-data-operations/read-features-from-mapinfo-tab/)
 - [อ่านฟีเจอร์จาก GML ใน Aspose.GIS](/gis/net/layer-data-operations/read-features-from-gml/)
 - [วิธีอ่าน GeoJSON จาก Stream ด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 using Aspose.Gis;

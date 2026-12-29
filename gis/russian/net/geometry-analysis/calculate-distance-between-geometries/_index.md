@@ -77,10 +77,6 @@ url: /ru/net/geometry-analysis/calculate-distance-between-geometries/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вычислить расстояние между геометриями с помощью Aspose.GIS
 
 ## Введение
@@ -228,11 +224,3 @@ Aspose.GIS for .NET обеспечивает совместимость с др�
 - [How to Calculate Geometry Length .NET with Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [How to Calculate Area with Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [How to Perform Spatial Overlap Analysis of Geometries with Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

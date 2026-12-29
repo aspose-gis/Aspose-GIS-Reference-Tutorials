@@ -77,10 +77,6 @@ url: /el/net/geometry-creation/convert-geometry-to-editable/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε σημείο σε linestring και να μετατρέψετε τη γεωμετρία σε επεξεργάσιμη μορφή με Aspose.GIS
 
 ## Εισαγωγή
@@ -218,10 +214,3 @@ A: Δημιουργεί ένα μεταβλητό αντίγραφο που μο
 - [Μάθετε πώς να δημιουργήσετε γεωμετρία LineString με Aspose.GIS για .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Πώς να μετρήσετε κορυφές σε γεωμετρία με Aspose.GIS για .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Δημιουργία Συλλογής Γεωμετριών με Aspose.GIS για .NET](/gis/net/geometry-creation/create-geometry-collection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

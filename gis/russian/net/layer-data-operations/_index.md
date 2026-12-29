@@ -72,10 +72,6 @@ url: /ru/net/layer-data-operations/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение функций MapInfo TAB – операции с данными слоя
 
 ## Введение
@@ -238,10 +234,3 @@ Aspose.GIS поддерживает **более 50 форматов ввода 
 **Последнее обновление:** 2026-09-20  
 **Тестировано с:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

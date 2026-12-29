@@ -38,10 +38,6 @@ url: /nl/net/layer-management/crop-layer-features/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe laagfuncties bijsnijden
 
 ## Inleiding
@@ -157,15 +153,8 @@ Door deze gids te volgen weet je nu **how to crop layer** functies efficiënt te
 **Getest met:** Aspose.GIS 24.10 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe polygongeometrie maken met Aspose.GIS voor .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Laagattributen ophalen – Laagattribuutinformatie ophalen met Aspose.GIS voor .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Polygongeometrie maken in C# en intersectie controleren met Aspose.GIS voor .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

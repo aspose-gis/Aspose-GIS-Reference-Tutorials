@@ -36,10 +36,6 @@ url: /fr/net/layer-interaction-and-data-access/interact-with-kml-layer/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer une couche KML en C# avec Aspose.GIS
 
 ## Introduction
@@ -167,11 +163,3 @@ Oui, vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.co
 - [Comment modifier une couche – Interaction de couche Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
 - [Obtenir les attributs d’une couche – Récupérer les informations d’attributs de couche avec Aspose.GIS pour .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Comment recadrer les entités d’une couche avec Aspose.GIS pour .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

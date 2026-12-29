@@ -37,10 +37,6 @@ url: /ru/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать SVG‑карту и добавить города с помощью Aspose.GIS для .NET
 
 ## Введение
@@ -150,15 +146,8 @@ A: Да, ознакомьтесь с [документацией](https://refere
 **Тестировано с:** Aspose.GIS 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Создать векторный слой и установить допуск линейризации с помощью Aspose.GIS for .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Как прочитать GeoJSON из потока с помощью Aspose.GIS for .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Создать векторный слой и установить систему пространственной привязки слоя](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -37,10 +37,6 @@ url: /ko/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET를 사용하여 SRS가 있는 벡터 레이어 만들기
 
 ## 소개
@@ -205,11 +201,3 @@ A: 이 라이브러리는 .NET Framework 4.5+, .NET Core 3.1+, .NET 5/6/7에서 
 - [벡터 레이어 만들기 및 레이어 공간 참조 시스템 설정](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [File GDB에서 벡터 레이어 만들기 – Aspose.GIS .NET 튜토리얼](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [레이어 수정 방법 – Aspose.GIS .NET 레이어 상호 작용](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

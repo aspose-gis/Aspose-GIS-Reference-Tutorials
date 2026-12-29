@@ -60,10 +60,6 @@ url: /zh/net/geometry-creation/count-geometries-in-geometry/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS 计数几何体中的几何对象
 
 ## 介绍
@@ -173,12 +169,6 @@ weight: 23
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.Gis.Geometries;
 using System;
@@ -217,11 +207,3 @@ Console.WriteLine(geometriesCount); // 2
 - [如何在几何体中计数顶点（使用 Aspose.GIS for .NET）](/gis/net/geometry-creation/count-points-in-geometry/)
 - [使用 Aspose.GIS for .NET 创建几何集合](/gis/net/geometry-creation/create-geometry-collection/)
 - [如何使用 Aspose.GIS for .NET 创建多边形几何体](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

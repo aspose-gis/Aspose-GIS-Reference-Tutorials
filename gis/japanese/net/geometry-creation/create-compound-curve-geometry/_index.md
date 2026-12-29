@@ -80,10 +80,6 @@ url: /ja/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS を使用した曲線ジオメトリの作成方法
 
 ## はじめに
@@ -227,11 +223,3 @@ A: 他の開発者と質問やアイデアを共有するには、[Aspose.GIS fo
 - [Aspose.GIS for .NET でベクターレイヤーとサーキュラーストリングを作成](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Aspose.GIS でベクターレイヤーと曲線ポリゴンを作成](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [WKT からジオメトリへ変換: Aspose.GIS .NET で MultiCurve を作成](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

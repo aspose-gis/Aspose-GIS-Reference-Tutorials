@@ -74,10 +74,6 @@ url: /it/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un anello interno di poligono con un foro usando Aspose.GIS
 
 ## Introduzione
@@ -202,11 +198,3 @@ Puoi ottenere una licenza temporanea per Aspose.GIS dalla **pagina di licenza te
 - [Come creare una geometria di poligono con Aspose.GIS per .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Impara a creare una geometria MultiPolygon con Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Converti Poligono in Linea con Aspose.GIS per .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /zh-hant/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 建立多邊形幾何
 
 ## 簡介  
@@ -171,15 +167,8 @@ A: 此函式庫目前僅專注於 2‑D 幾何；若需 3‑D，必須自行處�
 **測試版本：** Aspose.GIS 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.GIS 建立帶洞的多邊形](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [使用 C# 建立多邊形幾何並檢查與 Aspose.GIS for .NET 的交集](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [如何使用 Aspose.GIS for .NET 建立緩衝區](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

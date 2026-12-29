@@ -40,10 +40,6 @@ url: /pt/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Modificar Camada – Interação de Camada Aspose.GIS .NET
 
 ## Introdução
@@ -152,11 +148,3 @@ A: Não – uma única licença Aspose.GIS cobre todos os formatos suportados.
 - [Como Obter Valor de Atributo (Padrão) com Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Ler Shapefile C# – Filtrar Feições por Atributo com Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Como Modificar Camada – Interação de Camada Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

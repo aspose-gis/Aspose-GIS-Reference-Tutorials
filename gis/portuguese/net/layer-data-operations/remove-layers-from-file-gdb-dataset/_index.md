@@ -37,10 +37,6 @@ url: /pt/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Excluir Camada de um Conjunto de Dados File GDB
 
 ## Introdução
@@ -159,15 +155,8 @@ A: Explore a documentação Aspose.GIS para conjuntos de dados de exemplo e recu
 **Testado com:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Criar Conjunto de Dados File Geodatabase .NET com Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [referência espacial wgs84 – Adicionar Camada ao GDB usando Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Como Modificar Camada – Interação de Camada Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

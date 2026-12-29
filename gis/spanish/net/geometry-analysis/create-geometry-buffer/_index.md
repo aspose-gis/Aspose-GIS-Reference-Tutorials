@@ -73,10 +73,6 @@ url: /es/net/geometry-analysis/create-geometry-buffer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un búfer de geometría usando Aspose.GIS para .NET
 
 ## Introducción
@@ -240,15 +236,8 @@ R: Visita el foro de la comunidad de Aspose.GIS en [https://forum.aspose.com/c/g
 **Probado con:** Aspose.GIS para .NET (última versión)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo crear una geometría de polígono con Aspose.GIS para .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Cómo realizar un análisis de superposición espacial de geometrías con Aspose.GIS para .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Cómo obtener el centroide de una geometría con Aspose.GIS para .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

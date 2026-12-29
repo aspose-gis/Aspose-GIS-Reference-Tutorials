@@ -69,10 +69,6 @@ url: /el/net/geometry-analysis/check-geometry-contains-another/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # έλεγχος σημείου μέσα σε πολύγωνο c# – έλεγχος γεωμετρίας που περιέχει άλλο
 
 ## Εισαγωγή
@@ -217,15 +213,8 @@ Console.WriteLine(geometry3.Within(geometry1)); // True
 **Δοκιμάστηκε με:** Aspose.GIS 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά μαθήματα
 
 - [Πώς να δημιουργήσετε γεωμετρία πολυγώνου με Aspose.GIS για .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Δημιουργία γεωμετρίας πολυγώνου C# και έλεγχος τομής με Aspose.GIS για .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Πώς να υπολογίσετε το κέντρο μάζας μιας γεωμετρίας με Aspose.GIS για .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

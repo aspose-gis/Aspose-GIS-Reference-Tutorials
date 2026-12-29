@@ -78,10 +78,6 @@ url: /hu/net/geometry-analysis/calculate-distance-between-geometries/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számítsuk ki a távolságot a geometriai objektumok között az Aspose.GIS segítségével
 
 ## Bevezetés
@@ -229,10 +225,3 @@ A geometriai objektumok közötti távolság számítása alapvető művelet min
 - [Hogyan számítsuk ki a geometriai hosszúságot .NET-ben az Aspose.GIS segítségével](/gis/net/geometry-analysis/get-geometry-length/)
 - [Hogyan számítsuk ki a területet az Aspose.GIS for .NET segítségével](/gis/net/geometry-analysis/get-geometry-area/)
 - [Hogyan végezzünk térbeli átfedés elemzést geometriai objektumokon az Aspose.GIS for .NET segítségével](/gis/net/geometry-analysis/check-geometries-overlap/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

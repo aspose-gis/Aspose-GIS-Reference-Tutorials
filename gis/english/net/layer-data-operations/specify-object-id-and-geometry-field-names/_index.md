@@ -38,10 +38,6 @@ schemas:
       support and community discussions.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create File Geodatabase – Specify Object ID and Geometry Field Names
 
 ## Introduction
@@ -155,11 +151,3 @@ A: Visit the Aspose.GIS forum [here](https://forum.aspose.com/c/gis/33) for supp
 - [Create Vector Layer in File GDB – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [How to Set Grid for File GDB Layer in Aspose.GIS](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Read Object ID from File GDB Layer In Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

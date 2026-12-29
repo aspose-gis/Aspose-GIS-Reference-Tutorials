@@ -55,10 +55,6 @@ url: /hu/net/geometry-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometria feldolgozás
 
 ## Bevezetés
@@ -208,10 +204,3 @@ V: Természetesen – az API lehetővé teszi a kívánt tizedesjegyek számána
 - [WKT konvertálása geometriává: MultiCurve az Aspose.GIS .NET‑tel](/gis/net/geometry-creation/create-multicurve-geometry/)
 - [WKB geometria konvertálása az Aspose.GIS for .NET‑tel](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Hogyan csökkentsük a geometria pontosságát és kerekítsük a Z‑t .NET‑ben](/gis/net/geometry-processing/reduce-geometry-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

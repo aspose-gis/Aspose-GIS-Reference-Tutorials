@@ -65,10 +65,6 @@ url: /vi/net/geometry-processing/translate-geometry-from-wkt/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách phân tích WKT và đếm điểm với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -165,11 +161,3 @@ A: Bạn có thể nhận hỗ trợ từ diễn đàn Aspose.GIS: [Aspose.GIS f
 - [Chuyển đổi hình học sang Wkt](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [Cách thêm điểm và lặp qua hình học trong .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [Đếm điểm trong hình học](/gis/net/geometry-creation/count-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

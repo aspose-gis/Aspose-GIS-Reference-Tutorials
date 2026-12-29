@@ -72,10 +72,6 @@ url: /zh-hant/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 計算幾何圖形的質心
 
 ## 簡介
@@ -215,11 +211,3 @@ A: 可以。取得 `IPoint` 後，您可使用 Aspose.GIS 的 `GeoJsonWriter` �
 - [如何使用 Aspose.GIS for .NET 建立點幾何並取得幾何類型](/gis/net/geometry-analysis/get-geometry-type/)
 - [如何使用 Aspose.GIS 計算幾何長度 (.NET)](/gis/net/geometry-analysis/get-geometry-length/)
 - [如何使用 Aspose.GIS for .NET 建立多邊形幾何](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

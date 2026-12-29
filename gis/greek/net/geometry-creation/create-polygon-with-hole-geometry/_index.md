@@ -75,10 +75,6 @@ url: /el/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εσωτερικού δακτυλίου πολυγώνου με τρύπα χρησιμοποιώντας το Aspose.GIS
 
 ## Εισαγωγή
@@ -203,11 +199,3 @@ polygon.AddInteriorRing(hole);
 - [Πώς να δημιουργήσετε γεωμετρία πολυγώνου με Aspose.GIS για .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Μάθετε πώς να δημιουργήσετε γεωμετρία MultiPolygon με Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Μετατροπή πολυγώνου σε γραμμή με Aspose.GIS για .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

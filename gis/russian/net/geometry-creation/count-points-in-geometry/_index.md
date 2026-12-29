@@ -67,10 +67,6 @@ url: /ru/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как подсчитать вершины в геометрии с помощью Aspose.GIS для .NET
 
 Подсчёт вершин — это рутинная операция при работе с пространственными данными. В этом руководстве вы узнаете **как подсчитать вершины** в объекте геометрии, увидите практический способ **добавления точек в линию** и узнаете, как API Aspose.GIS для .NET делает весь процесс безболезненным. Независимо от того, проверяете ли вы качество данных или готовите геометрию для дальнейшего анализа, освоение этого шаблона ускорит вашу разработку GIS.
@@ -180,11 +176,3 @@ A: Да, вы можете воспользоваться бесплатной �
 - [Узнайте, как создать геометрию LineString с помощью Aspose.GIS для .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Как добавить точку в LineString и преобразовать геометрию в редактируемый формат с Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Как подсчитать геометрии в объекте Geometry с Aspose.GIS](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

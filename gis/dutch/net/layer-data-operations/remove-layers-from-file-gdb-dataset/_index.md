@@ -37,10 +37,6 @@ url: /nl/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een laag te verwijderen uit File GDB-dataset
 
 ## Inleiding
@@ -157,15 +153,8 @@ A: Verken de Aspose.GIS‑documentatie voor voorbeelddatasets en aanvullende bro
 **Getest met:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Maak File Geodatabase .NET-dataset met Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – Voeg laag toe aan GDB met Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Hoe laag te wijzigen – Aspose.GIS .NET laaginteractie](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

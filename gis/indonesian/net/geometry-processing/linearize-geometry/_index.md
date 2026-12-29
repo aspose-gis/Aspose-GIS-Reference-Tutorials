@@ -75,10 +75,6 @@ url: /id/net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi kurva menjadi garis (linearize geometry) dengan Aspose.GIS untuk .NET
 
 ## Pendahuluan
@@ -223,11 +219,3 @@ Dalam tutorial ini kami membahas **cara mengonversi kurva menjadi garis** (linea
 - [Cara Membuat GeoJSON dengan Toleransi Aspose.GIS untuk .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Mengonversi Poligon menjadi Garis dengan Aspose.GIS untuk .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [Pelajari Cara Membuat Geometri LineString dengan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-linestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

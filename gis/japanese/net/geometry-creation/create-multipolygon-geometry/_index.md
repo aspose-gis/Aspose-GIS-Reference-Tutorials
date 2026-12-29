@@ -48,10 +48,6 @@ url: /ja/net/geometry-creation/create-multipolygon-geometry/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS を使用したマルチポリゴンジオメトリの作成方法
 
 ## はじめに
@@ -157,11 +153,3 @@ A: はい、ウェブサイトの [Aspose.GIS purchase page](https://purchase.as
 - [Aspose.GIS for .NET を使用したポリゴンジオメトリの作成方法](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS for .NET を使用したジオメトリのバッファリング](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [Aspose.GIS for .NET を使用したシェープファイルの作成方法](/gis/net/layer-management/create-new-shapefile/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

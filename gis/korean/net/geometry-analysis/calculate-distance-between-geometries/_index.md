@@ -75,10 +75,6 @@ url: /ko/net/geometry-analysis/calculate-distance-between-geometries/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS를 사용한 기하학 간 거리 계산 방법
 
 ## 소개
@@ -226,11 +222,3 @@ Aspose.GIS for .NET은 다른 GIS 라이브러리와의 상호 운용성을 제�
 - [Aspose.GIS를 사용한 .NET에서 기하학 길이 계산 방법](/gis/net/geometry-analysis/get-geometry-length/)
 - [Aspose.GIS for .NET을 사용한 면적 계산 방법](/gis/net/geometry-analysis/get-geometry-area/)
 - [Aspose.GIS for .NET을 사용한 기하학 간 공간 겹침 분석 수행 방법](/gis/net/geometry-analysis/check-geometries-overlap/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

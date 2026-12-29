@@ -66,10 +66,6 @@ url: /ar/net/geometry-creation/create-circular-string-geometry/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء shapefile بسلسلة دائرية Aspose.GIS
 
 ## مقدمة
@@ -221,11 +217,3 @@ using (VectorLayer layer = VectorLayer.Create(path, Drivers.Shapefile))
 - [كيفية إنشاء Shapefile باستخدام Aspose.GIS لـ .NET](/gis/net/layer-management/create-new-shapefile/)
 - [إنشاء طبقة متجهة ومضلع منحني باستخدام Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [كيفية إنشاء طبقة متجهة مع SRS باستخدام Aspose.GIS لـ .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /hu/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vektor réteg létrehozása File GDB-ben
 
 ## Bevezetés
@@ -178,9 +174,3 @@ Igen, egy [ideiglenes licenc](https://purchase.aspose.com/temporary-license/) sz
 - [File Geodatabase .NET adatkészlet létrehozása Aspose.GIS-szel](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Vektor réteg létrehozása és a réteg térreferenciarendszer beállítása](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Hogyan töröljünk réteget a File GDB adatkészletből az Aspose.GIS-szel](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

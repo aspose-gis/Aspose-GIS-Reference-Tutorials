@@ -82,10 +82,6 @@ url: /sv/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar kurvlinjegeometri med Aspose.GIS
 
 ## Introduktion
@@ -229,11 +225,3 @@ A: Besök [Aspose.GIS‑forum](https://forum.aspose.com/c/gis/33) för att stäl
 - [Skapa vektorlager & cirkulär sträng i Aspose.GIS för .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Skapa vektorlager och kurvpolygon med Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Konvertera WKT till geometri: MultiCurve med Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

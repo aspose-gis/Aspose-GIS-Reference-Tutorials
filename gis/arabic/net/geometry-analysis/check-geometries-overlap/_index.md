@@ -36,10 +36,6 @@ url: /ar/net/geometry-analysis/check-geometries-overlap/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحليل التداخل المكاني للأشكال الهندسية باستخدام Aspose.GIS
 
 ## مقدمة
@@ -140,18 +136,11 @@ A4: يمكنك الحصول على تراخيص مؤقتة لـ Aspose.GIS لـ 
 **Q5: أين يمكنني طلب الدعم لـ Aspose.GIS لـ .NET؟**  
 A5: لأي مساعدة أو استفسارات، زر منتدى Aspose.GIS [هنا](https://forum.aspose.com/c/gis/33).
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [تحليل تراكب GIS - كيفية تنفيذ عمليات التراكب باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/find-geometry-overlays/)
 - [إنشاء شكل مضلع C# والتحقق من التقاطع باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [فحص توجيه الشبكة: الأشكال المتلامسة باستخدام Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

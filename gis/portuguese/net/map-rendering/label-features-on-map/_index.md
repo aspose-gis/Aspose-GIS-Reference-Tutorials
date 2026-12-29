@@ -49,10 +49,6 @@ url: /pt/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Mapa Rotulado em C# com Aspose.GIS para .NET
 
 ## Introdução
@@ -175,8 +171,6 @@ A: Sim. `PointLabelPlacement` permite controlar pontos de ancoragem, deslocament
 **Q: Posso automatizar a geração de rótulos em um processo em lote?**  
 A: Certamente. Envolva o código de renderização do mapa em um loop ou serviço em segundo plano para processar várias camadas ou arquivos sem intervenção manual.
 
-{{< blocks/products/products-backtop-button >}}
-
 **Última atualização:** 2026-07-14  
 **Testado com:** Aspose.GIS 24.11 for .NET  
 **Autor:** Aspose
@@ -186,11 +180,6 @@ A: Certamente. Envolva o código de renderização do mapa em um loop ou serviç
 - [Como adicionar cidades ao mapa com Aspose.GIS para .NET](/gis/net/map-rendering/render-a-map/)
 - [Criar camada vetorial em File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Como recortar recursos de camada com Aspose.GIS para .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

@@ -40,10 +40,6 @@ url: /sv/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa filgeodatabas – ange namn för Object ID- och Geometry-fält
 
 ## Introduktion
@@ -157,11 +153,3 @@ A: Besök Aspose.GIS‑forumet [here](https://forum.aspose.com/c/gis/33) för su
 - [Skapa vektorlager i fil‑GDB – Aspose.GIS .NET‑handledning](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Hur man ställer in rutnät för fil‑GDB‑lager i Aspose.GIS](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Läs Object ID från fil‑GDB‑lager i Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

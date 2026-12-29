@@ -72,10 +72,6 @@ url: /cs/net/geometry-analysis/find-geometry-overlays/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Symetrický rozdíl GIS: provádějte překryvné operace pomocí Aspose.GIS pro .NET
 
 Celoanalýza překryvu je základní technikou v každém **návod na prostorový překryv**—umožňuje kombinovat, porovnávat a získávat poznatky z více geografických vrstev. V tomto průvodci se naučíte **jak provádět překryv** operace jako Intersection, Union, Difference a Symmetric Difference pomocí výkonné knihovny Aspose.GIS pro .NET. Na konci tutoriálu budete schopni tyto metody použít na reálné GIS problémy, jako je plánování využití půdy, studie dopadu na životní prostředí a optimalizace tras.
@@ -247,12 +243,3 @@ A: Licenci můžete zakoupit přímo na webu [stránka nákupu Aspose](https://p
 - [Vytvořit polygonovou geometrii C# a zkontrolovat průnik pomocí Aspose.GIS pro .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Jak provést analýzu prostorového překryvu geometrií pomocí Aspose.GIS pro .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Vytvořit buffer geometrie pomocí Aspose.GIS pro .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

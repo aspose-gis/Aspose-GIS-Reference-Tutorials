@@ -75,10 +75,6 @@ url: /th/net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง WKT เป็นเรขาคณิตเส้นโค้งเชิงประกอบด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -206,11 +202,3 @@ A: ติดต่อผ่านฟอรั่มชุมชน Aspose.GIS �
 - [สร้างเรขาคณิตเส้นโค้งเชิงประกอบ](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [วิธีนับจุดจาก WKT ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [สร้างเรขาคณิต MultiLineString ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

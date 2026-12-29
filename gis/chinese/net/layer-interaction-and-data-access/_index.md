@@ -37,10 +37,6 @@ url: /zh/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何修改图层 – Aspose.GIS .NET 图层交互
 
 ## 介绍
@@ -159,10 +155,3 @@ A: 不需要 – 单一的 Aspose.GIS 许可证覆盖所有受支持的格式。
 - [如何获取属性值（默认）使用 Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [读取 Shapefile C# – 使用 Aspose.GIS 按属性过滤要素](/gis/net/layer-management/filter-features-by-attribute/)
 - [如何修改图层 – Aspose.GIS .NET 图层交互](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

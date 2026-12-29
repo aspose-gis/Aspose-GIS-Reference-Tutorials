@@ -77,10 +77,6 @@ url: /el/net/layer-data-operations/set-tolerances-for-file-gdb-layer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε σύνολο δεδομένων file GDB και να ορίσετε ανοχές στρώματος
 
 ## Εισαγωγή
@@ -218,11 +214,3 @@ A: Μπορείτε να αγοράσετε την άδεια από τη [buy p
 - [Πώς να δημιουργήσετε GDB Dataset με Aspose.GIS for .NET](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Πώς να προσθέσετε Layer σε File GDB Dataset με αναφορά χώρου WGS84 χρησιμοποιώντας Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Ορισμός Πλέγματος Ακρίβειας για Layer File Gdb](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

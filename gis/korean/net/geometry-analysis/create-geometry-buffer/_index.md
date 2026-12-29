@@ -72,10 +72,6 @@ url: /ko/net/geometry-analysis/create-geometry-buffer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET을 사용한 기하학 버퍼링 방법
 
 ## 소개
@@ -239,15 +235,8 @@ A: 지원이 필요하면 [https://forum.aspose.com/c/gis/33](https://forum.aspo
 **Tested With:** Aspose.GIS for .NET (latest release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.GIS for .NET을 사용한 폴리곤 기하학 생성 방법](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS for .NET을 사용한 기하학 공간 중첩 분석 수행 방법](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Aspose.GIS for .NET을 사용한 기하학 중심점 얻는 방법](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -37,10 +37,6 @@ url: /sv/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar SVG‑karta och lägger till städer med Aspose.GIS för .NET
 
 ## Introduktion
@@ -151,15 +147,8 @@ A: Ja, se [dokumentationen](https://reference.aspose.com/gis/net/) för omfattan
 **Testat med:** Aspose.GIS 24.11 för .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Skapa vektorlager och ställ in lineariserings‑tolerans med Aspose.GIS för .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Hur man läser GeoJSON från ström med Aspose.GIS för .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Skapa vektorlager och ställ in lagerets rumsliga referenssystem](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

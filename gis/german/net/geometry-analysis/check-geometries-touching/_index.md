@@ -66,10 +66,6 @@ url: /de/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von Linienstrings in ASP.NET – Prüfung berührender Geometrien mit Aspose.GIS
 
 ## Einleitung
@@ -183,11 +179,3 @@ A: Indem sie bestätigt, dass Straßenabschnitte nur an gemeinsamen Endpunkten (
 - [Geodatenverarbeitung mit Aspose.GIS für .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Polygon‑Geometrie in C# erstellen und Schnittprüfung mit Aspose.GIS für .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Wie man die Länge einer Geometrie in .NET mit Aspose.GIS berechnet](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

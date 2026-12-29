@@ -62,10 +62,6 @@ url: /ko/net/geo-data-conversion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET을 사용한 GeoJSON에서 Shapefile로 변환
 
 ## 소개
@@ -194,10 +190,3 @@ Aspose.GIS for .NET을 사용해 TopoJSON을 GeoJSON으로 원활하게 변환�
 - [Shapefile을 Geojson으로 변환](/gis/net/geo-data-conversion/convert-shapefile-to-geojson/)
 - [Aspose.GIS for .NET을 사용하여 Shapefile 만들기](/gis/net/layer-management/create-new-shapefile/)
 - [Aspose.GIS for .NET을 사용하여 스트림에서 GeoJSON 읽기](/gis/net/layer-data-operations/read-geojson-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

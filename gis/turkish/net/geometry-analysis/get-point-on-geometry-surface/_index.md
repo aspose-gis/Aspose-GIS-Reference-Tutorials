@@ -65,10 +65,6 @@ url: /tr/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Poligon içinde nokta kontrolü ve yüzeyde nokta elde etme
 
 ## Giriş
@@ -187,15 +183,8 @@ Bu öğreticide, Aspose.GIS for .NET kullanarak **poligon içinde nokta kontrol�
 **Test Edilen Versiyon:** Aspose.GIS 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.GIS for .NET ile Poligon Geometrisi Oluşturma](/gis/net/geometry-creation/create-polygon-geometry/)
 - [c# içinde poligon noktası – Geometri Başkasını İçeriyor mu Kontrol Et](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [Aspose.GIS for .NET ile Geometrinin Merkezini Hesaplama](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

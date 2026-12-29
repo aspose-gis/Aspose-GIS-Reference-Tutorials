@@ -38,10 +38,6 @@ url: /ru/net/geometry-analysis/check-geometries-overlap/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Анализ пространственного перекрытия геометрий с Aspose.GIS
 
 ## Введение
@@ -142,18 +138,11 @@ Console.WriteLine(geometry1.Overlaps(geometry3)); // Output: True
 **В5: Где можно получить поддержку по Aspose.GIS for .NET?**  
 Для любой помощи или вопросов посетите форум Aspose.GIS [здесь](https://forum.aspose.com/c/gis/33).
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [GIS Overlay Analysis — Как выполнять операции наложения с Aspose.GIS for .NET](/gis/net/geometry-analysis/find-geometry-overlays/)
 - [Создание полигональной геометрии C# и проверка пересечения с Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Проверка сетевого маршрутизации: касающиеся геометрии с Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

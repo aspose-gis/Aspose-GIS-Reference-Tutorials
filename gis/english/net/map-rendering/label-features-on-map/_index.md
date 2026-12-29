@@ -49,10 +49,6 @@ url: /net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Labeled Map in C# with Aspose.GIS for .NET
 
 ## Introduction
@@ -175,8 +171,6 @@ A: Yes. `PointLabelPlacement` lets you control anchor points, offsets, rotation,
 **Q: Can I automate label generation in a batch process?**  
 A: Certainly. Wrap the map rendering code in a loop or background service to process multiple layers or files without manual intervention.
 
-
-
 **Last Updated:** 2026-07-14  
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose
@@ -186,11 +180,6 @@ A: Certainly. Wrap the map rendering code in a loop or background service to pro
 - [How to Add Cities to Map with Aspose.GIS for .NET](/gis/net/map-rendering/render-a-map/)
 - [Create Vector Layer in File GDB – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [How to Crop Layer Features with Aspose.GIS for .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-
-
-
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")
@@ -216,10 +205,3 @@ var pointLabeling = new SimpleLabeling("name")
 };
 // Rest of the steps remain the same
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

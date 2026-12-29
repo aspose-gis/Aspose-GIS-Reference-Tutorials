@@ -64,10 +64,6 @@ url: /sv/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa polygon från punkter i C# och upptäck överlappning
 
 ## Introduktion
@@ -199,11 +195,3 @@ Du har nu ett komplett, produktionsklart exempel som visar hur man **skapar poly
 - [Hur man skapar polygongeometri med Aspose.GIS för .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Hur man utför rumslig överlappningsanalys av geometrier med Aspose.GIS för .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Skapa polygon med hålgeometri med Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

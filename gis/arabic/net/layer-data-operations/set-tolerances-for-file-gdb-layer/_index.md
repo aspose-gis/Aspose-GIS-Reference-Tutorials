@@ -74,10 +74,6 @@ url: /ar/net/layer-data-operations/set-tolerances-for-file-gdb-layer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مجموعة بيانات ملف GDB وتعيين حدود الطبقة
 
 ## مقدمة
@@ -215,11 +211,3 @@ using (var layer = dataset.CreateLayer("layer_name", options))
 - [كيفية إنشاء مجموعة بيانات GDB باستخدام Aspose.GIS for .NET](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [كيفية إضافة طبقة إلى مجموعة بيانات ملف GDB مع مرجع فضائي WGS84 باستخدام Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [تعريف شبكة الدقة لطبقة ملف GDB](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

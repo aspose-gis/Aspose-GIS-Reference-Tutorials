@@ -77,10 +77,6 @@ url: /ru/net/geometry-creation/convert-geometry-to-editable/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить точку в LineString и преобразовать геометрию в редактируемый формат с Aspose.GIS
 
 ## Введение
@@ -216,10 +212,3 @@ A: Он создаёт изменяемую копию, которая испо�
 - [Узнайте, как создать геометрию LineString с Aspose.GIS для .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Как подсчитать вершины в геометрии с Aspose.GIS для .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Создать коллекцию геометрий с Aspose.GIS для .NET](/gis/net/geometry-creation/create-geometry-collection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

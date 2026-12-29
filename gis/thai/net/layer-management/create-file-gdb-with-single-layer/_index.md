@@ -53,10 +53,6 @@ url: /th/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเลเยอร์เวกเตอร์ใน File GDB
 
 ## บทนำ
@@ -177,9 +173,3 @@ using (var layer = dataset.OpenLayer("layer"))
 - [สร้าง File Geodatabase .NET Dataset ด้วย Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [สร้าง Vector Layer และตั้งค่า Layer Spatial Reference System](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [วิธีลบ Layer จาก File GDB Dataset ด้วย Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

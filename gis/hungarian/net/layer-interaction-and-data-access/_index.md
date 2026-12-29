@@ -41,10 +41,6 @@ url: /hu/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan módosítsuk a réteget – Aspose.GIS .NET réteginterakció
 
 ## Bevezetés
@@ -155,10 +151,3 @@ A: Nem – egyetlen Aspose.GIS licenc lefedi az összes támogatott formátumot.
 - [Hogyan kapjak attribútum értéket (Alapértelmezett) az Aspose.GIS for .NET‑tel](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Shapefile olvasása C# – Jellemzők szűrése attribútum alapján az Aspose.GIS‑sel](/gis/net/layer-management/filter-features-by-attribute/)
 - [Hogyan módosítsuk a réteget – Aspose.GIS .NET réteginterakció](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

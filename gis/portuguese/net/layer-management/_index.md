@@ -41,10 +41,6 @@ url: /pt/net/layer-management/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar File GDB e Gerenciar Camadas com Aspose.GIS para .NET
 
 ## Introdução
@@ -184,10 +180,3 @@ A: Call `dataset.GetLayers()` and inspect the returned collection; you can also 
 - [Criar Conjunto de Dados File Geodatabase .NET com Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – Adicionar Camada ao GDB usando Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Como Excluir Camada de Conjunto de Dados File GDB com Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

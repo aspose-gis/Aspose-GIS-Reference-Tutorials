@@ -103,10 +103,6 @@ url: /hi/net/geo-data-conversion/convert-geojson-to-topojson-with-specific-objec
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GeoJSON को विशिष्ट ऑब्जेक्ट नाम के साथ TopoJSON में कैसे बदलें
 
 ## परिचय
@@ -227,10 +223,3 @@ A: हाँ—स्रोत को स्ट्रीम करके या 
 - [Aspose.GIS के साथ GeoJSON को TopoJSON में कैसे बदलें](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Aspose.GIS का उपयोग करके ग्रुपिंग के साथ GeoJSON को TopoJSON में कैसे बदलें](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
 - [TopoJSON को GeoJSON में बदलें](/gis/net/geo-data-conversion/convert-topojson-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

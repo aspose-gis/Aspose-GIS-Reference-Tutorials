@@ -60,10 +60,6 @@ url: /zh-hant/net/geo-data-conversion/convert-geojson-to-topojson/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS 將 GeoJSON 轉換為 TopoJSON
 
 ## 介紹
@@ -164,14 +160,8 @@ A: 可以，正式使用需購買商業授權；您可從 [this link](https://pu
 **測試環境:** Aspose.GIS for .NET 24.12  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.GIS for .NET 解鎖 TopoJSON 功能](/gis/net/layer-management/access-features-in-topojson/)
 - [將 TopoJSON 轉換為 GeoJSON](/gis/net/geo-data-conversion/convert-topojson-to-geojson/)
 - [使用 Aspose.GIS 以分組方式將 GeoJSON 轉換為 TopoJSON](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -102,10 +102,6 @@ url: /ja/net/geo-data-conversion/convert-geojson-to-topojson-with-specific-objec
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 特定のオブジェクト名でGeoJSONをTopoJSONに変換する方法
 
 ## はじめに
@@ -222,10 +218,3 @@ A: はい、ソースをストリーミングするか、アプリケーショ�
 - [Aspose.GIS を使用した GeoJSON から TopoJSON への変換方法](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Aspose.GIS を使用したグルーピング付き GeoJSON から TopoJSON への変換方法](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
 - [TopoJSON から GeoJSON への変換](/gis/net/geo-data-conversion/convert-topojson-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

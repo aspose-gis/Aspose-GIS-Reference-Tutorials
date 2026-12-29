@@ -57,10 +57,6 @@ url: /ko/net/layer-interaction-and-data-access/get-feature-attribute-value-defau
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET을 사용하여 속성 값(기본값) 가져오기
 
 ## 소개
@@ -215,14 +211,8 @@ A: 피처 컬렉션을 반복하면서 각 피처에 `SetValue`를 호출할 수
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [레이어 속성 가져오기 – Aspose.GIS for .NET으로 레이어 속성 정보 검색](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [동적 타입 캐스팅을 사용한 피처 속성 값 가져오기](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value/)
 - [Shapefile 읽기 C# – 모든 피처 속성 값 가져오기](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

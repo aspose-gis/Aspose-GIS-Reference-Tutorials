@@ -65,10 +65,6 @@ url: /hi/net/layer-data-operations/read-geojson-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.GIS के साथ स्ट्रीम से geojson पढ़ने का तरीका
 
 ## परिचय
@@ -171,11 +167,3 @@ using (var layer = VectorLayer.Open(AbstractPath.FromStream(memoryStream), Drive
 - [Aspose.GIS for .NET के साथ GeoJSON को स्ट्रीम में लिखने का तरीका](/gis/net/layer-data-operations/write-geojson-to-stream/)
 - [Aspose.GIS for .NET का उपयोग करके GeoJSON को GDB में बदलने का तरीका](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [Aspose.GIS for .NET के साथ Shapefile को GeoJSON में बदलें](/gis/net/layer-management/extract-features-to-geojson/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

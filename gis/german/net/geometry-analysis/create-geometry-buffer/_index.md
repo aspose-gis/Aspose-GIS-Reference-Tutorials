@@ -73,10 +73,6 @@ url: /de/net/geometry-analysis/create-geometry-buffer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Geometrien mit Aspose.GIS für .NET puffert
 
 ## Einführung
@@ -240,15 +236,8 @@ A: Besuchen Sie das Aspose.GIS‑Community‑Forum unter [https://forum.aspose.c
 **Getestet mit:** Aspose.GIS für .NET (neueste Version)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Polygon‑Geometrie mit Aspose.GIS für .NET erstellt](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Wie man räumliche Überlappungsanalysen von Geometrien mit Aspose.GIS für .NET durchführt](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Wie man den Schwerpunkt einer Geometrie mit Aspose.GIS für .NET ermittelt](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

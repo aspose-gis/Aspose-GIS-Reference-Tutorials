@@ -64,10 +64,6 @@ url: /hu/net/layer-interaction-and-data-access/get-layer-attribute-information/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet lekérni attribútumokat
 
 ## Bevezetés
@@ -216,8 +212,3 @@ Most megtanulta, **hogyan lehet lekérni attribútumokat** az Aspose.GIS for .NE
 - [Hogyan kell lekérni attribútum értéket (alapértelmezett) az Aspose.GIS for .NET használatával](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Hogyan kell módosítani a réteget – Aspose.GIS .NET réteginterakció](/gis/net/layer-interaction-and-data-access/)
 - [Objektum ID olvasása File GDB rétegből az Aspose.GIS-ben](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

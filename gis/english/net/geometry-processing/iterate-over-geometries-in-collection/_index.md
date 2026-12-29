@@ -69,10 +69,6 @@ url: /net/geometry-processing/iterate-over-geometries-in-collection/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create geometry collection and iterate over geometries
 
 In this hands‑on guide you’ll learn how to **create geometry collection** objects and iterate through their members using Aspose.GIS for .NET. Whether you’re building a mapping service, performing spatial analysis, or need to **process geospatial data** for a location‑aware application, the patterns shown here let you handle heterogeneous shapes cleanly and efficiently.
@@ -207,11 +203,3 @@ By mastering how to **create geometry collection** and iterate over its members,
 - [Create MultiLineString Geometry using Aspose.GIS for .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Learn How to Create MultiPolygon Geometry with Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [How to Add Points and Iterate Over Geometry in .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

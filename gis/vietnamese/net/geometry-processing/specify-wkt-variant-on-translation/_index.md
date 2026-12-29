@@ -58,10 +58,6 @@ url: /vi/net/geometry-processing/specify-wkt-variant-on-translation/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gán hệ tọa độ, đặt biến thể WKT bằng Aspose.GIS
 
 ## Giới thiệu
@@ -168,11 +164,3 @@ Bạn đã biết cách **gán hệ tọa độ**, chọn biến thể WKT phù 
 - [Tạo lớp Vector và đặt Hệ tham chiếu không gian của nó](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Cách chuyển đổi Geometry sang WKT với Aspose.GIS cho .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [Cách giới hạn độ chính xác khi ghi Geometry với Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

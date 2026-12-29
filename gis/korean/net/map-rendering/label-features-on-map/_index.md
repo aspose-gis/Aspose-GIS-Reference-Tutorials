@@ -47,10 +47,6 @@ url: /ko/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.GIS for .NET을 사용한 라벨이 있는 지도 만들기
 
 ## 소개
@@ -173,8 +169,6 @@ A: 예. `PointLabelPlacement`를 사용하면 앵커 포인트, 오프셋, 회�
 **Q: 배치 프로세스에서 라벨 생성을 자동화할 수 있나요?**  
 A: 물론입니다. 지도 렌더링 코드를 루프나 백그라운드 서비스에 감싸서 여러 레이어나 파일을 수동 개입 없이 처리할 수 있습니다.
 
-{{< blocks/products/products-backtop-button >}}
-
 **Last Updated:** 2026-07-14  
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose
@@ -184,11 +178,6 @@ A: 물론입니다. 지도 렌더링 코드를 루프나 백그라운드 서비�
 - [Aspose.GIS for .NET을 사용해 지도에 도시 추가하기](/gis/net/map-rendering/render-a-map/)
 - [File GDB에 벡터 레이어 만들기 – Aspose.GIS .NET 튜토리얼](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Aspose.GIS for .NET을 사용해 레이어 피처 자르기](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

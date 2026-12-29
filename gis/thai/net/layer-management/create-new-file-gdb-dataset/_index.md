@@ -59,10 +59,6 @@ url: /th/net/layer-management/create-new-file-gdb-dataset/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างชุดข้อมูล GDB ด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -205,9 +201,3 @@ Console.WriteLine(dataset.LayersCount); // Output: 2
 - [สร้างเลเยอร์เวกเตอร์ใน File GDB – บทแนะนำ Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [สร้าง File GDB Dataset และตั้งค่าความทนทานสำหรับเลเยอร์](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
 - [วิธีลบเลเยอร์จาก File GDB Dataset ด้วย Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

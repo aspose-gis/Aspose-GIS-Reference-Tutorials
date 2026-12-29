@@ -65,10 +65,6 @@ url: /ru/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка точки внутри полигона и получение точки на поверхности
 
 ## Введение
@@ -188,15 +184,8 @@ Console.WriteLine(polygon.SpatiallyContains(pointOnSurface)); // True
 **Тестировано с:** Aspose.GIS 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как создать геометрию полигона с помощью Aspose.GIS для .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [точка внутри полигона c# – Проверка, содержит ли геометрия другую](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [Как вычислить центр масс геометрии с помощью Aspose.GIS для .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

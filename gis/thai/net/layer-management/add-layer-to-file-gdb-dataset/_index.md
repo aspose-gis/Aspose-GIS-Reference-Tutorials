@@ -35,10 +35,6 @@ url: /th/net/layer-management/add-layer-to-file-gdb-dataset/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มเลเยอร์ – spatial reference wgs84 กับ Aspose.GIS
 
 ## บทนำ
@@ -154,8 +150,6 @@ A: สำรวจเอกสารที่ครอบคลุม [here](htt
 **ทดสอบด้วย:** Aspose.GIS for .NET (latest stable version)  
 **ผู้เขียน:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (var layer = dataset.OpenLayer("data"))
 {
@@ -169,8 +163,3 @@ using (var layer = dataset.OpenLayer("data"))
 - [สร้าง File Geodatabase .NET Dataset ด้วย Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [สร้าง Vector Layer ใน File GDB – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [สร้าง File GDB Dataset และตั้งค่าความคลาดเคลื่อนสำหรับเลเยอร์](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

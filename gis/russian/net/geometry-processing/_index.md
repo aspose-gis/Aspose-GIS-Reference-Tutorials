@@ -54,10 +54,6 @@ url: /ru/net/geometry-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка геометрии
 
 ## Введение
@@ -192,10 +188,3 @@ Aspose.GIS может сократить точность координат с 
 - [Преобразование WKT в геометрию: MultiCurve с Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
 - [Преобразование WKB геометрии с Aspose.GIS для .NET](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Как уменьшить точность геометрии и округлить Z в .NET](/gis/net/geometry-processing/reduce-geometry-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ schemas:
     answer: Aspose.GIS works with .NET Framework 4.6+, .NET Core 3.1+, .NET 5/6/7.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Vector Layer and Set Layer Spatial Reference System
 
 ## Introduction
@@ -192,13 +188,6 @@ A: Aspose.GIS works with .NET Framework 4.6+, .NET Core 3.1+, .NET 5/6/7.
 
 ## Related Tutorials
 
-- [Create Vector Layer and Set Linearization Tolerance using Aspose.GIS for .NET]({{< relref "/net/geometry-processing/set-linearization-tolerance/_index.md" >}})
-- [Create Vector Layer in File GDB – Aspose.GIS .NET Tutorial]({{< relref "/net/layer-management/create-file-gdb-with-single-layer/_index.md" >}})
-- [spatial reference wgs84 – Add Layer to GDB using Aspose.GIS]({{< relref "/net/layer-management/add-layer-to-file-gdb-dataset/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Create Vector Layer and Set Linearization Tolerance using Aspose.GIS for .NET](../../geometry-processing/set-linearization-tolerance/)
+- [Create Vector Layer in File GDB – Aspose.GIS .NET Tutorial](../../layer-management/create-file-gdb-with-single-layer/)
+- [spatial reference wgs84 – Add Layer to GDB using Aspose.GIS](../../layer-management/add-layer-to-file-gdb-dataset/)

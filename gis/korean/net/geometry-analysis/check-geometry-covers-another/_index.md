@@ -79,10 +79,6 @@ url: /ko/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 기하학이 다른 것을 포함하는지 확인
 
 ## 소개
@@ -206,15 +202,8 @@ A: 새로운 기능, 개선 및 버그 수정을 포함한 업데이트가 정�
 **테스트 환경:** Aspose.GIS for .NET (최신 릴리스)  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.GIS for .NET으로 LineString 기하학 생성하기](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS로 LineString에 점 추가 및 기하학을 편집 가능한 형식으로 변환하기](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [point inside polygon c# – 기하학이 다른 것을 포함하는지 확인](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

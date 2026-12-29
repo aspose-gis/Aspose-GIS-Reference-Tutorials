@@ -36,10 +36,6 @@ url: /pt/net/layer-data-operations/read-features-from-mapinfo-tab/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como contar recursos em arquivos MapInfo Tab com Aspose.GIS
 
 ## Introdução
@@ -171,11 +167,3 @@ A: Você pode fazer perguntas e obter ajuda da comunidade e dos engenheiros da A
 - [Ler recursos de File Geodatabase no Aspose.GIS](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [Ler recursos de GML no Aspose.GIS](/gis/net/layer-data-operations/read-features-from-gml/)
 - [Obter atributos da camada – Recuperar informações de atributos da camada com Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

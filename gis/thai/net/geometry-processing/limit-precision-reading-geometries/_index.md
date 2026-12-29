@@ -62,10 +62,6 @@ url: /th/net/geometry-processing/limit-precision-reading-geometries/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเลเยอร์เวกเตอร์ด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -216,11 +212,3 @@ A: API รองรับเฉพาะเมธอด `PrecisionModel.Rounding
 - [วิธีจำกัดความแม่นยำในการเขียนเรขาคณิตด้วย Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [วิธีสร้างเลเยอร์เวกเตอร์พร้อม SRS ด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [สร้างเลเยอร์เวกเตอร์ใน File GDB – บทแนะนำ Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

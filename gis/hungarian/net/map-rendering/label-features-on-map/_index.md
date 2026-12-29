@@ -48,10 +48,6 @@ url: /hu/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Címkés térkép létrehozása C#-ban az Aspose.GIS for .NET segítségével
 
 ## Bevezetés
@@ -174,8 +170,6 @@ A: Igen. A `PointLabelPlacement` lehetővé teszi a rögzítési pontok, eltolá
 **Q: Automatizálhatom a címkék generálását kötegelt folyamatban?**  
 A: Természetesen. Tegye a térkép renderelő kódot egy ciklusba vagy háttérszolgáltatásba, hogy több réteget vagy fájlt dolgozzon fel manuális beavatkozás nélkül.
 
-{{< blocks/products/products-backtop-button >}}
-
 **Utoljára frissítve:** 2026-07-14  
 **Tesztelve ezzel:** Aspose.GIS 24.11 for .NET  
 **Szerző:** Aspose
@@ -185,10 +179,6 @@ A: Természetesen. Tegye a térkép renderelő kódot egy ciklusba vagy háttér
 - [Hogyan adjon hozzá városokat a térképhez az Aspose.GIS for .NET használatával](/gis/net/map-rendering/render-a-map/)
 - [Vektor réteg létrehozása File GDB-ben – Aspose.GIS .NET útmutató](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Hogyan vágja le a réteg elemeket az Aspose.GIS for .NET használatával](/gis/net/layer-management/crop-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

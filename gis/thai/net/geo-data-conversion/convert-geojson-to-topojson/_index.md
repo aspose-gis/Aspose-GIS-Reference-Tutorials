@@ -62,10 +62,6 @@ url: /th/net/geo-data-conversion/convert-geojson-to-topojson/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง GeoJSON เป็น TopoJSON ด้วย Aspose.GIS
 
 ## บทนำ
@@ -164,15 +160,8 @@ A: ได้, จำเป็นต้องมีไลเซนส์เชิ
 **ทดสอบด้วย:** Aspose.GIS for .NET 24.12  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ปลดล็อกฟีเจอร์ TopoJSON ด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-management/access-features-in-topojson/)
 - [แปลง TopoJSON เป็น GeoJSON](/gis/net/geo-data-conversion/convert-topojson-to-geojson/)
 - [วิธีแปลง GeoJSON เป็น TopoJSON พร้อมการจัดกลุ่มโดยใช้ Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

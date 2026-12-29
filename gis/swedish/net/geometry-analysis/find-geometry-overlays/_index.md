@@ -73,10 +73,6 @@ url: /sv/net/geometry-analysis/find-geometry-overlays/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Symmetrisk differens GIS: utför överlagringsoperationer med Aspose.GIS för .NET
 
 Overlay‑analys är en grundläggande teknik i varje **spatial overlay tutorial**—den låter dig kombinera, jämföra och extrahera insikter från flera geografiska lager. I den här guiden lär du dig **how to perform overlay** operationer såsom Intersection, Union, Difference och Symmetric Difference med det kraftfulla Aspose.GIS för .NET‑biblioteket. I slutet av tutorialen kan du tillämpa dessa metoder på verkliga GIS‑problem som markanvändningsplanering, miljöpåverkansstudier och ruttoptimering.
@@ -248,12 +244,3 @@ A: Du kan köpa en licens direkt från webbplatsen [Aspose purchase page](https:
 - [Skapa polygon‑geometri C# och kontrollera Intersection med Aspose.GIS för .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Hur man utför spatial överlappningsanalys av geometrier med Aspose.GIS för .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Skapa geometribuffert med Aspose.GIS för .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

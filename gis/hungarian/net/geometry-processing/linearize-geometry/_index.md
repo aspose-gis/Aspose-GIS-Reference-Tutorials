@@ -75,10 +75,6 @@ url: /hu/net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görbék vonallá konvertálása (geometria linearizálása) az Aspose.GIS for .NET segítségével
 
 ## Bevezetés
@@ -223,11 +219,3 @@ Ebben az útmutatóban bemutattuk, **hogyan konvertáljuk a görbéket vonallá*
 - [Hogyan hozzunk létre GeoJSON-t toleranciával az Aspose.GIS for .NET használatával](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Poligon vonallá konvertálása az Aspose.GIS for .NET használatával](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [Ismerje meg, hogyan hozzunk létre LineString geometriát az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-linestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /ko/net/layer-management/create-new-file-gdb-dataset/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET를 사용하여 GDB 데이터셋 만드는 방법
 
 ## 소개
@@ -205,9 +201,3 @@ A: 공식 [purchase page](https://purchase.aspose.com/buy)에서 라이선스를
 - [File GDB에서 벡터 레이어 만들기 – Aspose.GIS .NET 튜토리얼](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [File GDB 데이터셋 생성 및 레이어에 대한 허용오차 설정](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
 - [Aspose.GIS를 사용하여 File GDB 데이터셋에서 레이어 삭제하는 방법](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

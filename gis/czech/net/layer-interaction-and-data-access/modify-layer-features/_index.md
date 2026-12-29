@@ -58,10 +58,6 @@ url: /cs/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mistrovství úpravy prvků vrstvy
 
 ## Úvod
@@ -200,9 +196,3 @@ A: Dokumentace k Aspose.GIS je k dispozici [zde](https://reference.aspose.com/gi
 - [Jak oříznout prvky vrstvy pomocí Aspose.GIS pro .NET](/gis/net/layer-management/crop-layer-features/)
 - [Číst Shapefile C# – Filtrovat prvky podle atributu pomocí Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Vytvořit vektorovou vrstvu v souboru GDB – Aspose.GIS .NET tutoriál](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

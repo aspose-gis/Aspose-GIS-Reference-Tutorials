@@ -37,10 +37,6 @@ url: /ru/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как удалить слой из набора данных File GDB
 
 ## Введение
@@ -158,15 +154,8 @@ A: Изучите документацию Aspose.GIS для получения 
 **Тестировано с:** Aspose.GIS for .NET 24.11 (последняя на момент написания)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать набор данных File Geodatabase .NET с Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [пространственная ссылка wgs84 – Добавить слой в GDB с помощью Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Как изменить слой – Взаимодействие со слоями Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

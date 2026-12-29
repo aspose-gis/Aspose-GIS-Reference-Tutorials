@@ -45,10 +45,6 @@ url: /ja/net/geo-data-conversion/convert-topojson-to-geojson/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TopoJSON を GeoJSON に変換する
 
 ## はじめに
@@ -168,11 +164,3 @@ A: 一時ライセンスは [Aspose の購入ページ](https://purchase.aspose.
 
 - [Aspose.GIS を使用した GeoJSON から TopoJSON への変換方法](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Aspose.GIS for .NET で TopoJSON の機能を活用する](/gis/net/layer-management/access-features-in-topojson/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

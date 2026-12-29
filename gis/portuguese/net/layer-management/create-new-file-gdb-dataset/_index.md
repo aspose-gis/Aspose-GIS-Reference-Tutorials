@@ -59,10 +59,6 @@ url: /pt/net/layer-management/create-new-file-gdb-dataset/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar Conjunto de Dados GDB com Aspose.GIS para .NET
 
 ## Introdução
@@ -205,9 +201,3 @@ Você agora dominou **como criar gdb** conjuntos de dados, adicionou duas camada
 - [Criar Camada Vetorial em File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Criar Conjunto de Dados File GDB e Definir Tolerâncias para uma Camada](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
 - [Como Excluir Camada de Conjunto de Dados File GDB com Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -75,10 +75,6 @@ url: /tr/net/layer-data-operations/set-tolerances-for-file-gdb-layer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosya GDB veri kümesi oluşturma ve katman toleranslarını ayarlama
 
 ## Giriş
@@ -216,11 +212,3 @@ Bu rehberde **gdb dosyalarının nasıl oluşturulacağını**, geometri toleran
 - [Aspose.GIS for .NET ile GDB Veri Kümesi Oluşturma](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Aspose.GIS kullanarak WGS84 uzamsal referansı ile Dosya GDB Veri Kümesine Katman Ekleme](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Dosya GDB Katmanı için Hassasiyet Izgarası Tanımlama](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

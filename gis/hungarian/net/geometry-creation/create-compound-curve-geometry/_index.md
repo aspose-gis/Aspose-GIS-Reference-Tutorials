@@ -83,10 +83,6 @@ url: /hu/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre ívelt vonalgeometriát az Aspose.GIS segítségével
 
 ## Bevezetés
@@ -230,11 +226,3 @@ A: Látogassa meg a [Aspose.GIS fórumot](https://forum.aspose.com/c/gis/33), ah
 - [Vektoros réteg és körívű lánc létrehozása az Aspose.GIS for .NET-ben](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Vektoros réteg és görbe poligon létrehozása az Aspose.GIS-szel](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [WKT konvertálása geometriává: MultiCurve az Aspose.GIS .NET-tel](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

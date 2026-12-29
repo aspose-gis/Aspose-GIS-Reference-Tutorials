@@ -40,10 +40,6 @@ url: /zh-hant/net/layer-management/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 建立 File GDB 並管理圖層
 
 ## 介紹
@@ -201,10 +197,3 @@ A: 呼叫 `dataset.GetLayers()` 並檢查回傳的集合；您也可以將圖層
 - [使用 Aspose.GIS 建立 .NET File Geodatabase 資料集](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [空間參考 wgs84 – 使用 Aspose.GIS 新增圖層至 GDB](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [如何使用 Aspose.GIS 從 File GDB 資料集刪除圖層](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

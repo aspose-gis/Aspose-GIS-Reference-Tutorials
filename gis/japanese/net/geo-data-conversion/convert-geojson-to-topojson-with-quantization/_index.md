@@ -68,10 +68,6 @@ url: /ja/net/geo-data-conversion/convert-geojson-to-topojson-with-quantization/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GeoJSON を TopoJSON に変換（量子化付き）
 
 ## はじめに
@@ -182,11 +178,3 @@ A: サポートとディスカッションのために Aspose.GIS コミュニ�
 - [Aspose.GIS を使用して GeoJSON を TopoJSON に変換する方法](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Aspose.GIS を使用してグルーピング付きで GeoJSON を TopoJSON に変換する方法](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
 - [Aspose.GIS for .NET で TopoJSON の機能を活用する](/gis/net/layer-management/access-features-in-topojson/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -54,10 +54,6 @@ url: /hi/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET के साथ Shapefile को GeoJSON में कैसे बदलें
 
 ## परिचय
@@ -180,10 +176,3 @@ A: नमूना प्रोजेक्ट्स ऊपर लिंक क�
 - [Aspose.GIS for .NET का उपयोग करके Shapefile को GeoJSON में कैसे बदलें](/gis/net/layer-management/extract-features-to-geojson/)
 - [Aspose.GIS for .NET का उपयोग करके GeoJSON को File GDB में कैसे बदलें](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [Aspose.GIS के साथ GeoJSON को TopoJSON में कैसे बदलें](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

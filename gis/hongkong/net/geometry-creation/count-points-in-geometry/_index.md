@@ -63,10 +63,6 @@ url: /zh-hant/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 計算幾何圖形的頂點
 
 計算頂點是處理空間資料時的常規操作。在本教學中，您將學會 **如何計算幾何物件的頂點**、了解 **將點加入線段的實用方法**，以及學習 Aspose.GIS .NET API 如何讓整個過程變得輕鬆無憂。無論是驗證資料品質或是為進一步分析準備幾何圖形，掌握此模式都能加速您的 GIS 開發。
@@ -176,11 +172,3 @@ A: 是的，您可以從 [Aspose.GIS 下載頁面](https://releases.aspose.com/)
 - [了解如何使用 Aspose.GIS for .NET 建立 LineString 幾何](/gis/net/geometry-creation/create-linestring-geometry/)
 - [如何將點加入 LineString 並將幾何轉換為可編輯格式（使用 Aspose.GIS）](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [如何在幾何中計算幾何物件（使用 Aspose.GIS）](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

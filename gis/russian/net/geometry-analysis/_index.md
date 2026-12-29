@@ -54,10 +54,6 @@ url: /ru/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как проверять геометрию с помощью Aspose.GIS для .NET
 
 ## Введение
@@ -193,14 +189,8 @@ A: Конечно. После выполнения проверок геомет
 **Тестировано с:** Aspose.GIS for .NET (latest stable release)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Создание полигональной геометрии C# и проверка пересечения с Aspose.GIS для .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Как выполнить анализ пространственного наложения геометрий с Aspose.GIS для .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Как вычислить площадь с Aspose.GIS для .NET](/gis/net/geometry-analysis/get-geometry-area/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

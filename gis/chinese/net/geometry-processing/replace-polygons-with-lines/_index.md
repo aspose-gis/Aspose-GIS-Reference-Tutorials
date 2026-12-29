@@ -67,10 +67,6 @@ url: /zh/net/geometry-processing/replace-polygons-with-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将多边形转换为线（使用 Aspose.GIS for .NET）
 
 ## 介绍
@@ -168,11 +164,3 @@ A: 当然，它提供了全面的文档、代码示例和 API 参考，适用于
 - [学习如何使用 Aspose.GIS for .NET 创建 LineString 几何](/gis/net/geometry-creation/create-linestring-geometry/)
 - [如何使用容差创建 GeoJSON（Aspose.GIS for .NET）](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [如何使用 Aspose.GIS for .NET 将几何转换为 WKT](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

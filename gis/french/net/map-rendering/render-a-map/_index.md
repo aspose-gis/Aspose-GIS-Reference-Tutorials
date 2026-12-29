@@ -37,10 +37,6 @@ url: /fr/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer une carte SVG et ajouter des villes avec Aspose.GIS pour .NET
 
 ## Introduction
@@ -151,15 +147,8 @@ R : Oui, consultez la [documentation](https://reference.aspose.com/gis/net/) p
 **Testé avec :** Aspose.GIS 24.11 pour .NET  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Create Vector Layer and Set Linearization Tolerance using Aspose.GIS for .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [How to Read GeoJSON from Stream with Aspose.GIS for .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Create Vector Layer and Set Layer Spatial Reference System](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

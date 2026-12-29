@@ -76,10 +76,6 @@ url: /ko/net/geometry-creation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 기하학을 WKT로 변환: Aspose.GIS를 사용한 MultiLineString
 
 ## 소개
@@ -303,8 +299,3 @@ A: Aspose.GIS 문서의 “Performance Tuning” 섹션과 “Count Points in Ge
 **마지막 업데이트:** 2026-08-13  
 **테스트 환경:** Aspose.GIS 24.12 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

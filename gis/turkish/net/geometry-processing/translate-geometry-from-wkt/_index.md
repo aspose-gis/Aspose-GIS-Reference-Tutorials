@@ -66,10 +66,6 @@ url: /tr/net/geometry-processing/translate-geometry-from-wkt/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WKT'yi nasıl ayrıştırır ve Aspose.GIS for .NET ile noktaları sayarsınız
 
 ## Giriş
@@ -167,11 +163,3 @@ A: Aspose.GIS forumundan destek alabilirsiniz: [Aspose.GIS forum](https://forum.
 - [Geometriyi Wkt'ye Çevir](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [Geometriye Nokta Ekleme ve .NET'te Döngüleme](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [Geometride Nokta Sayma](/gis/net/geometry-creation/count-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

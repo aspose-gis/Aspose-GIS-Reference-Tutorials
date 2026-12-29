@@ -37,10 +37,6 @@ url: /vi/net/geometry-analysis/check-geometries-overlap/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích chồng lấn không gian của các hình học với Aspose.GIS
 
 ## Giới thiệu
@@ -141,18 +137,11 @@ A4: Bạn có thể nhận giấy phép tạm thời cho Aspose.GIS cho .NET t�
 **Q5: Tôi có thể tìm hỗ trợ cho Aspose.GIS cho .NET ở đâu?**  
 A5: Đối với bất kỳ trợ giúp hoặc câu hỏi nào, hãy truy cập diễn đàn Aspose.GIS [here](https://forum.aspose.com/c/gis/33).
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Phân tích chồng lớp GIS - Cách thực hiện các thao tác chồng lớp với Aspose.GIS cho .NET](/gis/net/geometry-analysis/find-geometry-overlays/)
 - [Tạo hình đa giác C# và Kiểm tra giao nhau với Aspose.GIS cho .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Kiểm tra định tuyến mạng: Các hình học chạm nhau với Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

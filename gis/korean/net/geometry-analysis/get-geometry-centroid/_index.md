@@ -73,10 +73,6 @@ url: /ko/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET을 사용하여 기하학의 중심점(centroid) 계산 방법
 
 ## 소개
@@ -213,11 +209,3 @@ A: 네. `IPoint`를 얻은 후 Aspose.GIS의 `GeoJsonWriter` 또는 원하는 JS
 - [Aspose.GIS for .NET을 사용하여 포인트 기하학 생성 및 기하학 유형 가져오기](/gis/net/geometry-analysis/get-geometry-type/)
 - [Aspose.GIS를 사용하여 .NET에서 기하학 길이 계산하기](/gis/net/geometry-analysis/get-geometry-length/)
 - [Aspose.GIS for .NET을 사용하여 다각형 기하학 생성하기](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

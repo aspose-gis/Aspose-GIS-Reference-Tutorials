@@ -62,10 +62,6 @@ url: /zh-hant/net/layer-interaction-and-data-access/get-layer-attribute-informat
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何取得屬性
 
 ## 介紹
@@ -216,9 +212,3 @@ A: `layer.SpatialReference` 會回傳圖層的座標參考系統，您可以使�
 - [如何取得屬性值（預設）— Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [如何修改圖層 – Aspose.GIS .NET 圖層互動](/gis/net/layer-interaction-and-data-access/)
 - [從 File GDB 圖層讀取 Object ID — Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

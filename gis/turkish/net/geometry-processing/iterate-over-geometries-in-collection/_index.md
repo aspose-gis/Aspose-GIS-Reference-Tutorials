@@ -67,10 +67,6 @@ url: /tr/net/geometry-processing/iterate-over-geometries-in-collection/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometri koleksiyonu oluşturma ve geometrileri yineleme
 
 Bu uygulamalı rehberde Aspose.GIS for .NET kullanarak **geometri koleksiyonu** nesneleri oluşturmayı ve üyeleri üzerinden yineleme yapmayı öğreneceksiniz. Haritalama servisi oluşturuyor, mekânsal analiz yapıyor ya da konuma duyarlı bir uygulama için **coğrafi veri işleme** ihtiyacınız varsa, burada gösterilen desenler heterojen şekilleri temiz ve verimli bir şekilde yönetmenizi sağlar.
@@ -205,11 +201,3 @@ C: Kesinlikle, özel modüller entegre ederek ve sağlanan genişletilebilirlik 
 - [Aspose.GIS for .NET kullanarak MultiLineString Geometrisi Oluşturma](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Aspose.GIS ile MultiPolygon Geometrisi Oluşturmayı Öğrenin](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [.NET'te Noktalar Nasıl Eklenir ve Geometri Üzerinde Nasıl Döngü Kurulur](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

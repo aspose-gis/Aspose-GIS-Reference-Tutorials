@@ -66,10 +66,6 @@ url: /zh/net/geometry-creation/create-geometry-collection/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS 创建几何集合 .NET
 
 ## 介绍
@@ -231,8 +227,3 @@ geometryCollection.Add(line);
 - [学习如何使用 Aspose.GIS 创建 MultiPolygon 几何](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [使用 Aspose.GIS for .NET 创建 MultiLineString 几何](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [使用 Aspose.GIS 创建 MultiPoint 几何 .NET](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /zh-hant/net/geometry-processing/specify-wkb-variant-on-translation/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS for .NET 建立 Linestring 幾何與 WKB 變體
 
 ## 介紹
@@ -157,15 +153,8 @@ A: 可以，相同的 API 在 .NET Framework、 .NET Core 以及 .NET 5/6 上�
 **測試環境：** Aspose.GIS for .NET 23.9（撰寫時的最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.GIS for .NET 將幾何轉換為 WKB 格式](/gis/net/geometry-processing/translate-geometry-to-wkb/)
 - [使用 Aspose.GIS 指定 WKT 變體進行轉換](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
 - [使用 Aspose.GIS for .NET 建立 MultiLineString 幾何](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

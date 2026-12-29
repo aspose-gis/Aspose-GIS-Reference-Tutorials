@@ -49,10 +49,6 @@ url: /ko/net/geometry-processing/iterate-over-points-in-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 포인트 추가 및 지오메트리 반복 방법
 
 ## 소개
@@ -159,16 +155,8 @@ A: Aspose 포럼 및 티켓 시스템을 통한 전용 기술 지원이 제공�
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.GIS for .NET으로 지오메트리에서 포인트 개수 세기](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Aspose.GIS로 LineString에 포인트 추가 및 지오메트리를 편집 가능한 포맷으로 변환](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Aspose.GIS for .NET으로 MultiPoint 지오메트리 만들기](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

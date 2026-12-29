@@ -38,10 +38,6 @@ url: /hu/net/layer-management/crop-layer-features/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vágjunk le rétegjellemzőket
 
 ## Bevezetés
@@ -157,15 +153,8 @@ Ezzel az útmutatóval most már hatékonyan tudja **hogyan vágjunk le réteget
 **Tested With:** Aspose.GIS 24.10 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó bemutatók
 
 - [Hogyan hozzunk létre sokszög geometriát az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Réteg attribútumok lekérése – Réteg attribútum információk lekérése az Aspose.GIS for .NET használatával](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Sokszög geometria létrehozása C#‑ban és metszés ellenőrzése az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/check-geometries-intersection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

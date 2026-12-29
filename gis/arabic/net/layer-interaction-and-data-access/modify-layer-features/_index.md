@@ -58,10 +58,6 @@ url: /ar/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان تعديل ميزات الطبقة
 
 ## مقدمة
@@ -202,9 +198,3 @@ using (var result = VectorLayer.Create(resultPath, Drivers.Shapefile, source.Spa
 - [كيفية قص ميزات الطبقة باستخدام Aspose.GIS لـ .NET](/gis/net/layer-management/crop-layer-features/)
 - [قراءة Shapefile C# – تصفية الميزات حسب السمة باستخدام Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [إنشاء طبقة متجهة في File GDB – درس Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

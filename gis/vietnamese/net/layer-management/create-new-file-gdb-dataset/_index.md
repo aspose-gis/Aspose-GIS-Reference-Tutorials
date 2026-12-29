@@ -59,10 +59,6 @@ url: /vi/net/layer-management/create-new-file-gdb-dataset/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Bộ Dữ Liệu GDB với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -205,9 +201,3 @@ Bạn đã thành thạo **cách tạo gdb** bộ dữ liệu, thêm hai lớp r
 - [Tạo Lớp Vector trong File GDB – Hướng dẫn Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Tạo Bộ Dữ Liệu File GDB và Đặt Khoảng Sai cho Lớp](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
 - [Cách Xóa Lớp khỏi Bộ Dữ Liệu File GDB với Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

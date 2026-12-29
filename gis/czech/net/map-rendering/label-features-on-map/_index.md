@@ -47,10 +47,6 @@ url: /cs/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření popsané mapy v C# s Aspose.GIS pro .NET
 
 ## Úvod
@@ -173,8 +169,6 @@ A: Ano. `PointLabelPlacement` vám umožní řídit kotevní body, odsazení, ro
 **Q: Mohu automatizovat generování popisků v dávkovém procesu?**  
 A: Samozřejmě. Zabalte kód pro vykreslování mapy do smyčky nebo služby na pozadí, aby zpracovával více vrstev nebo souborů bez ručního zásahu.
 
-{{< blocks/products/products-backtop-button >}}
-
 **Poslední aktualizace:** 2026-07-14  
 **Testováno s:** Aspose.GIS 24.11 pro .NET  
 **Autor:** Aspose
@@ -184,11 +178,6 @@ A: Samozřejmě. Zabalte kód pro vykreslování mapy do smyčky nebo služby na
 - [Jak přidat města do mapy pomocí Aspose.GIS pro .NET](/gis/net/map-rendering/render-a-map/)
 - [Vytvořit vektorovou vrstvu v souboru GDB – tutoriál Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Jak oříznout vrstvy prvků pomocí Aspose.GIS pro .NET](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

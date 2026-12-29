@@ -61,10 +61,6 @@ url: /pl/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć geometrię wielokąta za pomocą Aspose.GIS dla .NET
 
 ## Wprowadzenie  
@@ -172,15 +168,8 @@ A: Biblioteka obecnie koncentruje się na geometriach 2‑D; w przypadku 3‑D t
 **Testowano z:** Aspose.GIS 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Utwórz wielokąt z otworem przy użyciu Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [Utwórz geometrię wielokąta C# i sprawdź przecięcie przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Jak utworzyć bufor przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

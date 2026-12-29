@@ -46,10 +46,6 @@ url: /nl/net/layer-data-operations/write-geojson-to-stream/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak geojson van coördinaten en schrijf naar een stream
 
 ## Introductie
@@ -196,10 +192,3 @@ A: De bibliotheek kan bestanden streamen die groter zijn dan 2 GB; het geheuge
 - [Hoe GeoJSON lezen vanuit een stream met Aspose.GIS voor .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Hoe GeoJSON converteren naar TopoJSON met Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Hoe Shapefile converteren naar GeoJSON met Aspose.GIS voor .NET](/gis/net/layer-management/extract-features-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

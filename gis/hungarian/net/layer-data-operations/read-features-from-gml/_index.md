@@ -66,10 +66,6 @@ url: /hu/net/layer-data-operations/read-features-from-gml/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk a gml .net-et az Aspose.GIS használatával
 
 ## Bevezetés
@@ -207,11 +203,3 @@ Most már egy teljes, termelésre kész receptet kaptál a **hogyan olvassuk a g
 - [MapInfo MIF fájlok olvasása az Aspose.GIS for .NET használatával](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
 - [Minden feature attribútumérték lekérése Shapefile-ból C#-ban az Aspose.GIS for .NET használatával](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [Hogyan hozzunk létre vektor réteget SRS-szel az Aspose.GIS for .NET használatával](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

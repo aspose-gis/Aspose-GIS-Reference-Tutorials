@@ -70,10 +70,6 @@ url: /ru/net/geometry-processing/replace-polygons-with-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование полигона в линию с помощью Aspose.GIS для .NET
 
 ## Введение
@@ -171,11 +167,3 @@ A: Абсолютно, он предоставляет полную докуме
 - [Узнайте, как создать геометрию LineString с помощью Aspose.GIS для .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Как создать GeoJSON с допуском в Aspose.GIS для .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Как преобразовать геометрию в WKT с помощью Aspose.GIS для .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

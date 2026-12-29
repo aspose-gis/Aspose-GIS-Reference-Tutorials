@@ -64,10 +64,6 @@ url: /th/net/geometry-processing/translate-geometry-from-wkt/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแยกวิเคราะห์ WKT และนับจุดด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -165,11 +161,3 @@ Console.WriteLine(line.Count); // Output: 3
 - [แปลงเรขาคณิตเป็น Wkt](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [วิธีเพิ่มจุดและวนซ้ำเรขาคณิตใน .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [นับจุดในเรขาคณิต](/gis/net/geometry-creation/count-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

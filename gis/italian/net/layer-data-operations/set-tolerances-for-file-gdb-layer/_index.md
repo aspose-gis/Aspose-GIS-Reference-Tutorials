@@ -74,10 +74,6 @@ url: /it/net/layer-data-operations/set-tolerances-for-file-gdb-layer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un dataset GDB file e impostare le tolleranze del layer
 
 ## Introduzione
@@ -217,11 +213,3 @@ In questa guida abbiamo coperto **come creare file gdb**, configurare le tollera
 - [Come creare un dataset GDB con Aspose.GIS per .NET](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Come aggiungere un layer a un dataset File GDB con riferimento spaziale WGS84 usando Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Definire la griglia di precisione per un layer File Gdb](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /ar/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء خريطة SVG وإضافة المدن باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -150,15 +146,8 @@ map.Render(dataDir + "cities_out.svg", Renderers.Svg);
 **تم الاختبار مع:** Aspose.GIS 24.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء طبقة متجهية وتعيين تسامح التخطّي الخطي باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [كيفية قراءة GeoJSON من تدفق باستخدام Aspose.GIS لـ .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [إنشاء طبقة متجهية وتعيين نظام الإحداثيات المكاني للطبقة](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

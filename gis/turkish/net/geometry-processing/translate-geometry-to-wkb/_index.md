@@ -62,10 +62,6 @@ url: /tr/net/geometry-processing/translate-geometry-to-wkb/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET kullanarak linestring'den wkb oluşturma
 
 ## Giriş
@@ -179,11 +175,3 @@ Bu öğreticide, Aspose.GIS for .NET kullanarak **create wkb from linestring** n
 - [Aspose.GIS for .NET ile LineString Geometrisi Oluşturmayı Öğrenin](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS for .NET'te Linestring Geometrisi ve WKB Varyantı Oluşturun](/gis/net/geometry-processing/specify-wkb-variant-on-translation/)
 - [Aspose.GIS for .NET ile MultiLineString Geometrisi Oluşturun](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /sv/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behärska modifiering av lagerfunktioner
 
 ## Introduktion
@@ -200,8 +196,3 @@ A: Aspose.GIS‑dokumentationen finns [här](https://reference.aspose.com/gis/ne
 - [Hur man beskär lagerfunktioner med Aspose.GIS för .NET](/gis/net/layer-management/crop-layer-features/)
 - [Läs Shapefile C# – Filtrera funktioner efter attribut med Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Skapa vektorlager i File GDB – Aspose.GIS .NET‑handledning](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ url: /ko/net/geometry-analysis/check-geometries-for-equality/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET을 사용하여 기하학을 동일성으로 비교하는 방법
 
 ## 소개
@@ -154,15 +150,8 @@ Console.WriteLine(geometry1.SpatiallyEquals(geometry2)); // False
 **테스트 환경:** Aspose.GIS for .NET 24.11  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [C#로 폴리곤 기하학 생성 및 Aspose.GIS for .NET으로 교차 확인](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET으로 기하학 공간 중첩 분석 수행 방법](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [네트워크 라우팅 검사: Aspose.GIS와 접촉하는 기하학](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

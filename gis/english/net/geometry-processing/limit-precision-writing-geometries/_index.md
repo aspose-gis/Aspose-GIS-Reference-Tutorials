@@ -60,10 +60,6 @@ schemas:
       low memory overhead.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Limit Precision Writing Geometries with Aspose.GIS
 
 If you're wondering **how to limit precision** when writing geometries in a .NET GIS application, Aspose.GIS for .NET provides a straightforward, high‑performance way to control coordinate rounding. In this tutorial we'll walk through the entire process—from setting up the environment to verifying that the output respects the precision rules you define.
@@ -195,13 +191,6 @@ A: Yes, Aspose.GIS is designed to handle everything from quick prototypes to hig
 - [How to Convert GeoJSON – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [How to Check Geometry with Aspose.GIS for .NET](/gis/net/geometry-analysis/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
 {
@@ -211,5 +200,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
     Console.WriteLine("{0}, {1}, {2}", point.X, point.Y, point.Z);
 }
 ```
-
-{{< /blocks/products/pf/main-wrap-class >}}

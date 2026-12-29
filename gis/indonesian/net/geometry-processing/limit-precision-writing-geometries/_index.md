@@ -61,10 +61,6 @@ url: /id/net/geometry-processing/limit-precision-writing-geometries/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membatasi Presisi Penulisan Geometri dengan Aspose.GIS
 
 Jika Anda bertanya-tanya **bagaimana cara membatasi presisi** saat menulis geometri dalam aplikasi .NET GIS, Aspose.GIS untuk .NET menyediakan cara yang sederhana dan berperforma tinggi untuk mengontrol pembulatan koordinat. Dalam tutorial ini kami akan membahas seluruh proses—dari menyiapkan lingkungan hingga memverifikasi bahwa output mematuhi aturan presisi yang Anda tentukan.
@@ -196,12 +192,6 @@ A: Ya, Aspose.GIS dirancang untuk menangani segala hal mulai dari prototipe cepa
 - [Cara Mengonversi GeoJSON – Aspose.GIS untuk .NET](/gis/net/geo-data-conversion/)
 - [Cara Memeriksa Geometri dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
 {
@@ -211,5 +201,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
     Console.WriteLine("{0}, {1}, {2}", point.X, point.Y, point.Z);
 }
 ```
-
-{{< /blocks/products/pf/main-wrap-class >}}

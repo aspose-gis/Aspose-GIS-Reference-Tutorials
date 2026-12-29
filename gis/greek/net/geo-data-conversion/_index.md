@@ -64,10 +64,6 @@ url: /el/net/geo-data-conversion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή GeoJSON σε Shapefile με Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -199,11 +195,3 @@ Duplicate link for completeness.
 - [Μετατροπή Shapefile σε Geojson](/gis/net/geo-data-conversion/convert-shapefile-to-geojson/)
 - [Πώς να δημιουργήσετε Shapefile με Aspose.GIS για .NET](/gis/net/layer-management/create-new-shapefile/)
 - [Πώς να διαβάσετε GeoJSON από ροή με Aspose.GIS για .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

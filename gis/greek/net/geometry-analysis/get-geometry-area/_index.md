@@ -59,10 +59,6 @@ url: /el/net/geometry-analysis/get-geometry-area/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να υπολογίσετε την περιοχή γεωμετρίας .net με το Aspose.GIS
 
 ## Εισαγωγή
@@ -175,8 +171,6 @@ var multiPolygon = new MultiPolygon { triangle, square };
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 Console.WriteLine("{0:F}", triangle.GetArea());     // 4.50
 Console.WriteLine("{0:F}", square.GetArea());       // 4.00
@@ -188,10 +182,3 @@ Console.WriteLine("{0:F}", multiPolygon.GetArea()); // 8.50
 - [Πώς να υπολογίσετε το μήκος γεωμετρίας .NET με το Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Πώς να υπολογίσετε το κέντρο μάζας μιας γεωμετρίας με το Aspose.GIS για .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Πώς να δημιουργήσετε γεωμετρία πολυγώνου με το Aspose.GIS για .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

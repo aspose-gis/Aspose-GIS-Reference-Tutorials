@@ -47,10 +47,6 @@ url: /hi/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.GIS for .NET के साथ लेबल्ड मानचित्र बनाएं
 
 ## परिचय
@@ -173,8 +169,6 @@ A: हाँ। `PointLabelPlacement` आपको एंकर पॉइंट�
 **Q: क्या मैं बैच प्रोसेस में लेबल जेनरेशन को ऑटोमेट कर सकता हूँ?**  
 A: बिल्कुल। मानचित्र रेंडरिंग कोड को लूप या बैकग्राउंड सर्विस में रैप करें ताकि कई लेयर्स या फ़ाइलों को मैनुअल हस्तक्षेप के बिना प्रोसेस किया जा सके।
 
-{{< blocks/products/products-backtop-button >}}
-
 **अंतिम अपडेट:** 2026-07-14  
 **परीक्षित संस्करण:** Aspose.GIS 24.11 for .NET  
 **लेखक:** Aspose
@@ -184,11 +178,6 @@ A: बिल्कुल। मानचित्र रेंडरिंग �
 - [Aspose.GIS for .NET के साथ मानचित्र में शहर कैसे जोड़ें](/gis/net/map-rendering/render-a-map/)
 - [फ़ाइल GDB में वेक्टर लेयर बनाएं – Aspose.GIS .NET ट्यूटोरियल](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Aspose.GIS for .NET के साथ लेयर फीचर्स को कैसे क्रॉप करें](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

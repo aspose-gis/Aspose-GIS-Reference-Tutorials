@@ -74,10 +74,6 @@ url: /fr/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer la largeur d'attribut de shapefile avec Aspose.GIS pour .NET
 
 Dans cet exemple de couche vectorielle, vous apprendrez comment **créer la largeur d'attribut d'un shapefile** lors de la génération d'un Shapefile avec Aspose.GIS pour .NET. Contrôler la longueur des attributs est essentiel pour l'intégrité des données, surtout lors du partage de fichiers avec d'autres outils SIG qui attendent une colonne DBF de taille fixe.
@@ -190,10 +186,3 @@ Téléchargez la dernière version d'Aspose.GIS pour .NET depuis le [lien de té
 - [Obtenir les attributs de couche – Récupérer les informations d'attribut de couche avec Aspose.GIS pour .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Comment obtenir la valeur d'attribut (par défaut) avec Aspose.GIS pour .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Créer une couche vectorielle dans File GDB – Tutoriel Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

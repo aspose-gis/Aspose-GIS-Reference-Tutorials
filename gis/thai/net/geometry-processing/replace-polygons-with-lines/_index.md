@@ -69,10 +69,6 @@ url: /th/net/geometry-processing/replace-polygons-with-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงโพลิกอนเป็นเส้นด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -170,11 +166,3 @@ A: แน่นอน, มันมีเอกสารครบถ้วน, �
 - [เรียนรู้วิธีสร้างเรขาคณิต LineString ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [วิธีสร้าง GeoJSON ด้วยการกำหนดค่าความคลาดเคลื่อนใน Aspose.GIS สำหรับ .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [วิธีแปลงเรขาคณิตเป็น WKT ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

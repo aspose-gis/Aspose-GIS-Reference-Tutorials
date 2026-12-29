@@ -95,10 +95,6 @@ url: /hu/net/geometry-creation/create-curve-polygon-geometry/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vektor réteg és görbe sokszög létrehozása az Aspose.GIS segítségével
 
 ## Bevezetés
@@ -274,11 +270,3 @@ Most már megtanulta, hogyan **hozzon létre vektor réteget** és **hozzon lét
 - [Vektor réteg és körös sztring létrehozása az Aspose.GIS for .NET-ben](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Hogyan hozzunk létre vektor réteget SRS-sel az Aspose.GIS for .NET használatával](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Lyukas sokszög geometria létrehozása az Aspose.GIS használatával](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

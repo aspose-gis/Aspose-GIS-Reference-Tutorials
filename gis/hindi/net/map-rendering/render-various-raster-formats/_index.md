@@ -46,10 +46,6 @@ url: /hi/net/map-rendering/render-various-raster-formats/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GeoTIFF को PNG में बदलें Aspose.GIS for .NET के साथ
 
 ## परिचय
@@ -177,14 +173,8 @@ A: सिंगल‑बैंड डेटा के लिए आप `SingleBa
 **परीक्षित संस्करण:** Aspose.GIS 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.GIS for .NET के साथ SLD आयात करना और मानचित्र रेंडर करना कैसे करें](/gis/net/map-rendering/)
 - [Aspose.GIS for .NET के साथ मानचित्र में शहर जोड़ना कैसे करें](/gis/net/map-rendering/render-a-map/)
 - [Aspose.GIS for .NET के साथ Shapefile को GeoJSON में बदलना – व्यापक ट्यूटोरियल](/gis/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

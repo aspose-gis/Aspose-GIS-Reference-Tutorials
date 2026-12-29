@@ -42,10 +42,6 @@ url: /cs/net/layer-management/filter-features-by-attribute/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení shapefile c# – filtrování atributů pomocí Aspose.GIS
 
 ## Úvod
@@ -147,11 +143,3 @@ Ano, další tutoriály a dokumentaci najdete na [Aspose.GIS reference](https://
 - [Naučte se načíst a aktualizovat atributy vrstvy pomocí Aspose.GIS pro .NET](/gis/net/layer-interaction-and-data-access/)
 - [Získat všechny hodnoty atributů prvků ze shapefile v C# pomocí Aspose.GIS pro .NET](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [Vytvořit nový shapefile a upravit prvky vrstvy – Aspose.GIS](/gis/net/layer-interaction-and-data-access/modify-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

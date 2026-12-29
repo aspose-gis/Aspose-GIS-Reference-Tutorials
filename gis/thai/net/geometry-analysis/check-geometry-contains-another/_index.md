@@ -67,10 +67,6 @@ url: /th/net/geometry-analysis/check-geometry-contains-another/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบจุดภายในโพลิกอน c# – ตรวจสอบเรขาคณิตที่มีจุดอื่น
 
 ## บทนำ
@@ -217,14 +213,8 @@ A: Aspose.GIS treats points on the boundary as **inside** for the `SpatiallyCont
 **ทดสอบด้วย:** Aspose.GIS 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีสร้างเรขาคณิตโพลิกอนด้วย Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [สร้างเรขาคณิตโพลิกอน C# และตรวจสอบการตัดกันด้วย Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [วิธีคำนวณจุดศูนย์กลางของเรขาคณิตด้วย Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -63,10 +63,6 @@ url: /ko/net/geometry-processing/set-linearization-tolerance/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET에서 허용오차를 사용하여 GeoJSON 만들기
 
 ## 소개
@@ -189,14 +185,8 @@ A: Aspose 포럼, 전용 지원 포털, 또는 제품 대시보드의 “Contact
 **테스트 환경:** Aspose.GIS 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [GeoJSON 변환 방법 – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [Vector Layer 생성, 정밀도 제한 – Aspose.GIS for .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [File GDB에서 Vector Layer 생성 – Aspose.GIS .NET 튜토리얼](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -79,10 +79,6 @@ url: /el/net/geometry-analysis/get-geometry-type/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να λάβετε τον τύπο γεωμετρίας με το Aspose.GIS για .NET
 
 ## Εισαγωγή  
@@ -196,15 +192,8 @@ using System.Text;
 using System.Threading.Tasks;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Μάθετε πώς να δημιουργήσετε γεωμετρία LineString με το Aspose.GIS για .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Δημιουργία γεωμετρίας Polygon C# και Έλεγχος τομής με το Aspose.GIS για .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Πώς να υπολογίσετε το κέντρο μάζας (Centroid) μιας γεωμετρίας με το Aspose.GIS για .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -51,10 +51,6 @@ url: /nl/net/layer-data-operations/warp-raster-formats/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rastercelgrootte ophalen – rasterformaten warpen
 
 ## Inleiding
@@ -191,11 +187,3 @@ A: Ja, als je een tijdelijke licentie nodig hebt, kun je er een verkrijgen [hier
 - [Laaggegevensbewerkingen](/gis/net/layer-data-operations/)
 - [Hoe een laag toevoegen aan File GDB-dataset met spatial reference WGS84 met Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Hoe een vectorlaag maken met SRS met Aspose.GIS voor .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /pt/net/geometry-processing/limit-precision-writing-geometries/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Limitar a Precisão ao Gravar Geometrias com Aspose.GIS
 
 Se você está se perguntando **como limitar a precisão** ao gravar geometrias em uma aplicação GIS .NET, o Aspose.GIS para .NET oferece uma maneira simples e de alto desempenho para controlar o arredondamento de coordenadas. Neste tutorial, percorreremos todo o processo — desde a configuração do ambiente até a verificação de que a saída respeita as regras de precisão que você definir.
@@ -192,12 +188,6 @@ A: Sim, o Aspose.GIS foi projetado para lidar com tudo, desde protótipos rápid
 - [Como Converter GeoJSON – Aspose.GIS para .NET](/gis/net/geo-data-conversion/)
 - [Como Verificar Geometria com Aspose.GIS para .NET](/gis/net/geometry-analysis/)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
 {
@@ -207,5 +197,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
     Console.WriteLine("{0}, {1}, {2}", point.X, point.Y, point.Z);
 }
 ```
-
-{{< /blocks/products/pf/main-wrap-class >}}

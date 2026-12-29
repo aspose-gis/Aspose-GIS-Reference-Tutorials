@@ -79,10 +79,6 @@ url: /th/net/geometry-analysis/check-geometry-covers-another/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบว่าเรขาคณิตครอบคลุมอีกอันหนึ่ง
 
 ## บทนำ
@@ -206,15 +202,8 @@ A: การอัปเดตของ Aspose.GIS สำหรับ .NET ม�
 **ทดสอบด้วย:** Aspose.GIS for .NET (latest release)  
 **ผู้เขียน:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [เรียนรู้วิธีสร้างเรขาคณิต LineString ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [วิธีเพิ่ม Point ลงใน LineString และแปลงเรขาคณิตเป็นรูปแบบที่แก้ไขได้ด้วย Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [point inside polygon c# – ตรวจสอบว่า Geometry มีอีกอันหนึ่ง](/gis/net/geometry-analysis/check-geometry-contains-another/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

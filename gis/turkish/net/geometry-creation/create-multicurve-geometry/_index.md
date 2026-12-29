@@ -77,10 +77,6 @@ url: /tr/net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WKT'yi bileşik eğri geometrisine dönüştürme Aspose.GIS for .NET ile
 
 ## Giriş
@@ -208,11 +204,3 @@ C: Aspose.GIS topluluk forumları aracılığıyla veya lisansınızla birlikte 
 - [Bileşik Eğri Geometrisi Oluştur](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [WKT'den Nokta Sayma Aspose.GIS for .NET ile](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [Aspose.GIS for .NET ile MultiLineString Geometrisi Oluştur](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

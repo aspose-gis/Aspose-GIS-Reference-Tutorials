@@ -80,10 +80,6 @@ url: /zh-hant/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS 建立曲線幾何
 
 ## 介紹
@@ -227,11 +223,3 @@ A: 請前往 [Aspose.GIS forum](https://forum.aspose.com/c/gis/33) 提問並與�
 - [在 Aspose.GIS for .NET 中建立向量圖層與圓弧串](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [使用 Aspose.GIS 建立向量圖層與曲線多邊形](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [將 WKT 轉換為幾何：使用 Aspose.GIS .NET 的 MultiCurve](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

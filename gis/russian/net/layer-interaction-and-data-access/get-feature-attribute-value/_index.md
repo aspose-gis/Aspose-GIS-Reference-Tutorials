@@ -56,10 +56,6 @@ url: /ru/net/layer-interaction-and-data-access/get-feature-attribute-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить значение атрибута объекта с помощью динамического приведения типов
 
 ## Введение
@@ -192,15 +188,8 @@ for (int i = 0; i < layer.Count; i++)
 **Тестировано с:** Aspose.GIS for .NET (latest)  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как получить значение атрибута (по умолчанию) с Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Получить атрибуты слоя – извлечь информацию об атрибутах слоя с Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Чтение Shapefile C# – получить все значения атрибутов объектов](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

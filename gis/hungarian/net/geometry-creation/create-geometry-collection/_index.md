@@ -69,10 +69,6 @@ url: /hu/net/geometry-creation/create-geometry-collection/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre geometriai gyűjteményt .NET-ben az Aspose.GIS használatával
 
 ## Bevezetés
@@ -234,8 +230,3 @@ geometryCollection.Add(line);
 - [Ismerje meg, hogyan hozhat létre MultiPolygon geometriát az Aspose.GIS‑szel](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [MultiLineString geometria létrehozása az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [MultiPoint geometria létrehozása .NET‑ben az Aspose.GIS‑szel](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

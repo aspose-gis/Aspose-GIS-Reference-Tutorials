@@ -61,10 +61,6 @@ url: /cs/net/geometry-processing/limit-precision-writing-geometries/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak omezit přesnost při zápisu geometrií s Aspose.GIS
 
 Pokud se ptáte, **jak omezit přesnost** při zápisu geometrií v .NET GIS aplikaci, Aspose.GIS pro .NET poskytuje jednoduchý, vysoce výkonný způsob, jak řídit zaokrouhlování souřadnic. V tomto tutoriálu projdeme celý proces – od nastavení prostředí až po ověření, že výstup respektuje definovaná pravidla přesnosti.
@@ -196,12 +192,6 @@ A: Ano, Aspose.GIS je navržena tak, aby zvládla vše od rychlých prototypů p
 - [Jak převést GeoJSON – Aspose.GIS pro .NET](/gis/net/geo-data-conversion/)
 - [Jak zkontrolovat geometrii s Aspose.GIS pro .NET](/gis/net/geometry-analysis/)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
 {
@@ -211,5 +201,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
     Console.WriteLine("{0}, {1}, {2}", point.X, point.Y, point.Z);
 }
 ```
-
-{{< /blocks/products/pf/main-wrap-class >}}

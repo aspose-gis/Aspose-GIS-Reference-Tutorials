@@ -70,10 +70,6 @@ url: /zh/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS 创建带孔的多边形内部环
 
 ## 简介
@@ -198,10 +194,3 @@ Aspose.GIS 是一个 .NET 库，使开发人员能够处理地理空间数据，
 - [如何使用 Aspose.GIS for .NET 创建多边形几何](/gis/net/geometry-creation/create-polygon-geometry/)
 - [学习如何使用 Aspose.GIS 创建 MultiPolygon 几何](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [使用 Aspose.GIS for .NET 将多边形转换为线](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

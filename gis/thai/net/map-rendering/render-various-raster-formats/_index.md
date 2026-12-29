@@ -45,10 +45,6 @@ url: /th/net/map-rendering/render-various-raster-formats/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง GeoTIFF เป็น PNG ด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -174,14 +170,8 @@ A: สำหรับข้อมูล single‑band คุณสามาร�
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีนำเข้า SLD และเรนเดอร์แผนที่ด้วย Aspose.GIS สำหรับ .NET](/gis/net/map-rendering/)
 - [วิธีเพิ่มเมืองลงในแผนที่ด้วย Aspose.GIS สำหรับ .NET](/gis/net/map-rendering/render-a-map/)
 - [วิธีแปลง Shapefile เป็น GeoJSON ด้วย Aspose.GIS สำหรับ .NET – บทเรียนเชิงลึก](/gis/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

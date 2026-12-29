@@ -65,10 +65,6 @@ url: /fr/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un polygone à partir de points en C# et détecter l'intersection
 
 ## Introduction
@@ -200,11 +196,3 @@ Vous disposez maintenant d’un exemple complet, prêt pour la production, qui m
 - [Comment créer une géométrie de polygone avec Aspose.GIS pour .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Comment réaliser une analyse de chevauchement spatial des géométries avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Créer un polygone avec un trou en utilisant Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

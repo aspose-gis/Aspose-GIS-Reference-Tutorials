@@ -38,10 +38,6 @@ url: /vi/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Lớp Vector với SRS bằng Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -204,11 +200,3 @@ Bạn đã học được **cách tạo lớp vector** với hệ tham chiếu k
 - [Tạo Lớp Vector và Đặt Hệ Tham chiếu Không gian cho Lớp](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Tạo Lớp Vector trong File GDB – Hướng dẫn Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Cách sửa đổi Lớp – Tương tác Lớp Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

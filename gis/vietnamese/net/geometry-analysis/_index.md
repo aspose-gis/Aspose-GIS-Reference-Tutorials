@@ -54,10 +54,6 @@ url: /vi/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách kiểm tra hình học với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -193,15 +189,8 @@ A: Hoàn toàn có. Sau khi thực hiện kiểm tra hình học, bạn có th�
 **Đã kiểm tra với:** Aspose.GIS cho .NET (phiên bản ổn định mới nhất)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các tutorial liên quan
 
 - [Tạo Hình đa giác C# và Kiểm tra Giao nhau với Aspose.GIS cho .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Cách Thực hiện Phân tích Chồng lấn Không gian của Các Hình học với Aspose.GIS cho .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Cách Tính Diện tích với Aspose.GIS cho .NET](/gis/net/geometry-analysis/get-geometry-area/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -39,10 +39,6 @@ url: /zh-hant/net/layer-data-operations/specify-object-id-and-geometry-field-nam
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立檔案地理資料庫 – 指定 Object ID 與 Geometry 欄位名稱
 
 ## 介紹
@@ -156,11 +152,3 @@ A: 請造訪 Aspose.GIS 論壇 [here](https://forum.aspose.com/c/gis/33) 取得�
 - [在檔案 GDB 中建立向量圖層 – Aspose.GIS .NET 教學](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [如何為檔案 GDB 圖層設定格網 – Aspose.GIS](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [從檔案 GDB 圖層讀取 Object ID – Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

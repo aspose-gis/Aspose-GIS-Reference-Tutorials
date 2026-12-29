@@ -58,10 +58,6 @@ url: /hi/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लेयर फीचर संशोधन में महारत
 
 ## परिचय
@@ -200,9 +196,3 @@ using (var result = VectorLayer.Create(resultPath, Drivers.Shapefile, source.Spa
 - [Aspose.GIS for .NET के साथ लेयर फीचर्स को क्रॉप कैसे करें](/gis/net/layer-management/crop-layer-features/)
 - [Shapefile C# पढ़ें – Aspose.GIS के साथ एट्रिब्यूट द्वारा फीचर फ़िल्टर करें](/gis/net/layer-management/filter-features-by-attribute/)
 - [File GDB में वेक्टर लेयर बनाएं – Aspose.GIS .NET ट्यूटोरियल](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

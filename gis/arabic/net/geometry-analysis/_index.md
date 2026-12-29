@@ -53,10 +53,6 @@ url: /ar/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية فحص الهندسة باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -192,15 +188,8 @@ Aspose.GIS لـ .NET هي مكتبة توفر واجهات برمجة التطب
 **تم الاختبار مع:** Aspose.GIS لـ .NET (أحدث إصدار ثابت)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء هندسة مضلع C# وفحص التقاطع باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [كيفية إجراء تحليل التداخل المكاني للهندسات باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [كيفية حساب المساحة باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/get-geometry-area/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

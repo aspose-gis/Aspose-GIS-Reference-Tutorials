@@ -66,10 +66,6 @@ url: /hi/net/geometry-processing/translate-geometry-from-wkt/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WKT को पार्स करने और Aspose.GIS for .NET के साथ बिंदुओं की गिनती कैसे करें
 
 ## परिचय
@@ -165,11 +161,3 @@ Console.WriteLine(line.Count); // Output: 3
 - [ज्यामिति को WKT में परिवर्तित करें](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [.NET में बिंदु जोड़ना और ज्यामिति पर इटरेट करना कैसे करें](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [ज्यामिति में बिंदुओं की गिनती](/gis/net/geometry-creation/count-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

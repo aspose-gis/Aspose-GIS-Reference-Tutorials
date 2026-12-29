@@ -65,10 +65,6 @@ url: /hi/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पॉलीगॉन के भीतर बिंदु की जाँच और सतह पर बिंदु प्राप्त करें
 
 ## परिचय
@@ -186,15 +182,8 @@ Console.WriteLine(polygon.SpatiallyContains(pointOnSurface)); // True
 **परीक्षित संस्करण:** Aspose.GIS 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.GIS for .NET के साथ पॉलीगॉन ज्यामिति कैसे बनाएं](/gis/net/geometry-creation/create-polygon-geometry/)
 - [पॉलीगॉन के भीतर बिंदु c# – जियोमेट्री कंटेनमेंट जांचें](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [Aspose.GIS for .NET के साथ जियोमेट्री का सेंटरॉइड कैसे गणना करें](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

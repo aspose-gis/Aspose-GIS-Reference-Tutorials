@@ -72,10 +72,6 @@ url: /hu/net/geometry-processing/replace-polygons-with-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Poligon konvertálása vonallá az Aspose.GIS for .NET
 
 ## Bevezetés
@@ -173,11 +169,3 @@ Ezeknek a lépéseknek a követésével megtanulta, hogyan **poligon konvertál�
 - [Ismerje meg, hogyan hozhat létre LineString geometriát az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Hogyan hozhat létre GeoJSON-t toleranciával az Aspose.GIS for .NET használatával](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Hogyan konvertálja a geometriát WKT-re az Aspose.GIS for .NET használatával](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

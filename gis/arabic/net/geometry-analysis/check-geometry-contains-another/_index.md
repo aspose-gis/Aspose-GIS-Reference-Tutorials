@@ -69,10 +69,6 @@ url: /ar/net/geometry-analysis/check-geometry-contains-another/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من وجود نقطة داخل مضلع c# – التحقق من أن الهندسة تحتوي على أخرى
 
 ## مقدمة
@@ -218,15 +214,8 @@ Console.WriteLine(geometry3.Within(geometry1)); // True
 **تم الاختبار مع:** Aspose.GIS 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء هندسة مضلع باستخدام Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [إنشاء هندسة مضلع C# والتحقق من التقاطع باستخدام Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [كيفية حساب مركز هندسة باستخدام Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -73,10 +73,6 @@ url: /hu/net/geometry-analysis/create-geometry-buffer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan buffereljünk geometriát az Aspose.GIS for .NET használatával
 
 ## Bevezetés
@@ -238,15 +234,8 @@ A: Látogassa meg az Aspose.GIS közösségi fórumot a [https://forum.aspose.co
 **Tesztelve a következővel:** Aspose.GIS for .NET (legújabb kiadás)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan hozzunk létre polygon geometriát az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Hogyan végezzünk térbeli átfedés elemzést a geometriákon az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Hogyan kapjuk meg egy geometria középpontját az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

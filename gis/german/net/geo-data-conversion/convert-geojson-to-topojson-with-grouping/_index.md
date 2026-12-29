@@ -75,10 +75,6 @@ url: /de/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man GeoJSON in TopoJSON mit Gruppierung unter Verwendung von Aspose.GIS konvertiert
 
 ## Einleitung
@@ -216,10 +212,3 @@ Sie haben nun ein vollständiges, produktionsreifes Rezept für **GeoJSON in Top
 - [Wie man GeoJSON in TopoJSON mit Aspose.GIS konvertiert](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Wie man GeoJSON in TopoJSON mit spezifischem Objektname konvertiert](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-specific-object-name/)
 - [TopoJSON‑Features mit Aspose.GIS für .NET freischalten](/gis/net/layer-management/access-features-in-topojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

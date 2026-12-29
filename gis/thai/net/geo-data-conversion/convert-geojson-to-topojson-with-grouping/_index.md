@@ -73,10 +73,6 @@ url: /th/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง geojson เป็น topojson พร้อมการจัดกลุ่มโดยใช้ Aspose.GIS
 
 ## บทนำ
@@ -211,10 +207,3 @@ A: คุณสามารถรับการสนับสนุนจา�
 - [วิธีแปลง GeoJSON เป็น TopoJSON ด้วย Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [วิธีแปลง GeoJSON เป็น TopoJSON พร้อมชื่อวัตถุเฉพาะ](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-specific-object-name/)
 - [การเปิดใช้งานฟีเจอร์ TopoJSON ด้วย Aspose.GIS for .NET](/gis/net/layer-management/access-features-in-topojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

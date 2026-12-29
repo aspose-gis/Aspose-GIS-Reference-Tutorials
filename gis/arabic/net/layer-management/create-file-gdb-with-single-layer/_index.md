@@ -53,10 +53,6 @@ url: /ar/net/layer-management/create-file-gdb-with-single-layer/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء طبقة متجهة في ملف GDB
 
 ## مقدمة
@@ -177,9 +173,3 @@ using (var layer = dataset.OpenLayer("layer"))
 - [إنشاء مجموعة بيانات ملف قاعدة بيانات جغرافية .NET باستخدام Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [إنشاء طبقة متجهة وتعيين نظام الإحداثيات المكاني للطبقة](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [كيفية حذف طبقة من مجموعة بيانات ملف GDB باستخدام Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

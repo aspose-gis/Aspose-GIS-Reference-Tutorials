@@ -34,10 +34,6 @@ url: /ja/net/layer-interaction-and-data-access/get-all-feature-attribute-values/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # すべてのフィーチャ属性値を取得
 
 ## はじめに
@@ -166,9 +162,3 @@ A: Aspose GIS の[サポートフォーラム](https://forum.aspose.com/c/gis/33
 - [レイヤ属性の取得 – Aspose.GIS for .NET でレイヤ属性情報を取得する](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [属性値の取得方法（デフォルト） – Aspose.GIS for .NET を使用](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [シェープファイル C# の読み取り – Aspose.GIS で属性でフィーチャをフィルタリング](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

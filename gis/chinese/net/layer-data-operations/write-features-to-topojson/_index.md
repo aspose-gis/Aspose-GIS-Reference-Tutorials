@@ -12,10 +12,6 @@ url: /zh/net/layer-data-operations/write-features-to-topojson/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 创建 TopoJSON
 
 ## 介绍
@@ -130,10 +126,3 @@ layer.Add(feature1);
 **最后更新：** 2026-05-05  
 **测试环境：** Aspose.GIS for .NET（截至 2026 年 5 月的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

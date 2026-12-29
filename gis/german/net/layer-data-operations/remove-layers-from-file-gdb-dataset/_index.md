@@ -37,10 +37,6 @@ url: /de/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Layer aus einem File GDB-Dataset löscht
 
 ## Einführung
@@ -159,15 +155,8 @@ A: Durchsuchen Sie die Aspose.GIS‑Dokumentation nach Beispiel‑Datasets und w
 **Getestet mit:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [File Geodatabase .NET Dataset mit Aspose.GIS erstellen](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Spatial Reference WGS84 – Layer zu GDB mit Aspose.GIS hinzufügen](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Wie man Layer modifiziert – Aspose.GIS .NET Layer-Interaktion](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

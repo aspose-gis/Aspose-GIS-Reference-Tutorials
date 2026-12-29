@@ -74,10 +74,6 @@ url: /zh/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.GIS 中为 File GDB 图层设置网格
 
 ## 介绍
@@ -235,10 +231,3 @@ A: 提供，您可以从[网站](https://releases.aspose.com/gis/net/)下载免�
 - [如何使用 Aspose.GIS for .NET 创建 GDB 数据集](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [如何使用 Aspose.GIS 将图层添加到具有空间参考 WGS84 的 File GDB 数据集](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [如何创建 GDB 数据集并为图层设置容差](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

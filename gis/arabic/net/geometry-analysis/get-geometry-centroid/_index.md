@@ -73,10 +73,6 @@ url: /ar/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حساب مركز الشكل الهندسي باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -215,11 +211,3 @@ Console.WriteLine("{0:F} {1:F}", centroid.X, centroid.Y); // Output: 3.33 2.58
 - [كيفية إنشاء نقطة هندسية والحصول على نوع الهندسة باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [كيفية حساب طول الهندسة .NET باستخدام Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [كيفية إنشاء مضلع هندسي باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

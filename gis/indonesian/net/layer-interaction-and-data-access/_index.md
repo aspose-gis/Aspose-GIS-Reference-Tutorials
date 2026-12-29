@@ -38,10 +38,6 @@ url: /id/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memodifikasi Layer – Interaksi Layer Aspose.GIS .NET
 
 ## Pendahuluan
@@ -159,10 +155,3 @@ A: Tidak – satu lisensi Aspose.GIS mencakup semua format yang didukung.
 - [Cara Mendapatkan Nilai Atribut (Default) dengan Aspose.GIS untuk .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Baca Shapefile C# – Filter Fitur berdasarkan Atribut dengan Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Cara Memodifikasi Layer – Interaksi Layer Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

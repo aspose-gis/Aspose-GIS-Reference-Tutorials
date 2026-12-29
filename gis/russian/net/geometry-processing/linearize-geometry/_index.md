@@ -75,10 +75,6 @@ url: /ru/net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование кривых в линии (линеаризация геометрии) с Aspose.GIS для .NET
 
 ## Введение
@@ -221,11 +217,3 @@ layer.Add(feature);
 - [Как создать GeoJSON с допуском Aspose.GIS для .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Преобразовать полигон в линию с Aspose.GIS для .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [Узнайте, как создать геометрию LineString с Aspose.GIS для .NET](/gis/net/geometry-creation/create-linestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

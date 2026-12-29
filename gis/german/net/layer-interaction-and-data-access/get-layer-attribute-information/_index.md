@@ -64,10 +64,6 @@ url: /de/net/layer-interaction-and-data-access/get-layer-attribute-information/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Attribute abruft
 
 ## Einführung
@@ -218,9 +214,3 @@ Sie haben gerade **wie man Attribute abruft** mit Aspose.GIS für .NET gelernt. 
 - [Wie man Attributwert (Standard) mit Aspose.GIS für .NET abruft](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Wie man Layer modifiziert – Aspose.GIS .NET Layer-Interaktion](/gis/net/layer-interaction-and-data-access/)
 - [Objekt-ID aus File GDB Layer in Aspose.GIS lesen](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

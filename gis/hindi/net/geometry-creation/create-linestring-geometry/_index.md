@@ -40,10 +40,6 @@ url: /hi/net/geometry-creation/create-linestring-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET के साथ linestring ज्यामिति कैसे बनाएं
 
 ## परिचय
@@ -144,11 +140,3 @@ Aspose.GIS के साथ .NET में `LineString` बनाना और �
 - [.NET में बिंदु जोड़ना और ज्यामिति पर इटररेट करना](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [Aspose.GIS for .NET का उपयोग करके ज्यामिति बफ़र बनाना](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [Aspose.GIS for .NET का उपयोग करके MultiLineString ज्यामिति बनाना](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /hi/net/geo-data-conversion/convert-geojson-to-topojson-with-quantization/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GeoJSON को TopoJSON में क्वांटाइज़ेशन के साथ परिवर्तित करें
 
 ## परिचय
@@ -186,10 +182,3 @@ A: समर्थन और चर्चाओं के लिए Aspose.GIS �
 - [Aspose.GIS के साथ GeoJSON को TopoJSON में कैसे परिवर्तित करें](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Aspose.GIS का उपयोग करके ग्रुपिंग के साथ GeoJSON को TopoJSON में कैसे परिवर्तित करें](/gis/net/geo-data-conversion/convert-geojson-to-topojson-with-grouping/)
 - [Aspose.GIS for .NET के साथ TopoJSON फीचर्स को अनलॉक करना](/gis/net/layer-management/access-features-in-topojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -65,10 +65,6 @@ url: /id/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Periksa titik di dalam poligon dan dapatkan titik pada permukaan
 
 ## Pendahuluan
@@ -187,15 +183,8 @@ Dalam tutorial ini, kami telah belajar cara **check point inside polygon** mengg
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Membuat Geometri Poligon dengan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [titik di dalam poligon c# – Periksa Geometri Mengandung Lainnya](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [Cara Menghitung Centroid Geometri dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

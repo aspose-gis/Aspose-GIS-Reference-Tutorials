@@ -73,10 +73,6 @@ url: /tr/net/geometry-analysis/create-geometry-buffer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET Kullanarak Geometriyi Tamponlama
 
 ## Giriş
@@ -240,15 +236,8 @@ C: Yardım için Aspose.GIS topluluk forumunu [https://forum.aspose.com/c/gis/33
 **Test Edilen Versiyon:** Aspose.GIS for .NET (latest release)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.GIS for .NET ile Çokgen Geometrisi Oluşturma](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS for .NET ile Geometrilerin Mekansal Çakışma Analizini Gerçekleştirme](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Aspose.GIS for .NET ile Geometrinin Merkez Noktasını Alma](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

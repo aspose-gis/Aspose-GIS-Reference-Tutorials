@@ -65,10 +65,6 @@ url: /ar/net/geometry-creation/convert-coordinates/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل الدرجات العشرية إلى DMS باستخدام Aspose.GIS
 
 ## مقدمة
@@ -183,10 +179,3 @@ Console.WriteLine(geoRef);
 - [How to Create Point Geometry and Get Geometry Type with Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [How to Convert GeoJSON – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [Create MultiPoint Geometry .NET with Aspose.GIS](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ url: /pl/net/layer-data-operations/read-features-from-mapinfo-tab/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zliczyć obiekty w plikach MapInfo Tab przy użyciu Aspose.GIS
 
 ## Wprowadzenie
@@ -171,11 +167,3 @@ W tym samouczku omówiliśmy **zliczanie obiektów** w warstwie MapInfo Tab przy
 - [Odczytaj obiekty z bazy danych plikowej w Aspose.GIS](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [Odczytaj obiekty z GML w Aspose.GIS](/gis/net/layer-data-operations/read-features-from-gml/)
 - [Pobierz atrybuty warstwy – uzyskaj informacje o atrybutach warstwy przy użyciu Aspose.GIS dla .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

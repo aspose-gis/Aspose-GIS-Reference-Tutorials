@@ -74,10 +74,6 @@ url: /nl/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een binnenring van een polygoon met een gat met behulp van Aspose.GIS
 
 ## Introductie
@@ -202,11 +198,3 @@ Je kunt een tijdelijke licentie voor Aspose.GIS verkrijgen via de **Aspose.GIS t
 - [Hoe polygoongeometrie te maken met Aspose.GIS voor .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Leer hoe MultiPolygon-geometrie te maken met Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Polygoon omzetten naar lijn met Aspose.GIS voor .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

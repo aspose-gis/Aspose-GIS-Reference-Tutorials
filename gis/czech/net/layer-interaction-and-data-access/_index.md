@@ -39,10 +39,6 @@ url: /cs/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak upravit vrstvu – Aspose.GIS .NET Interakce s vrstvou
 
 ## Úvod
@@ -152,10 +148,3 @@ A: Ne – jedna licence Aspose.GIS pokrývá všechny podporované formáty.
 - [Jak získat hodnotu atributu (výchozí) s Aspose.GIS pro .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Čtení Shapefile C# – Filtrování prvků podle atributu s Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Jak upravit vrstvu – Aspose.GIS .NET Interakce s vrstvou](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

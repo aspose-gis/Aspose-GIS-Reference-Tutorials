@@ -37,10 +37,6 @@ url: /id/net/map-rendering/render-a-map/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Peta SVG dan Menambahkan Kota dengan Aspose.GIS untuk .NET
 
 ## Pendahuluan
@@ -151,15 +147,8 @@ A: Ya, periksa [dokumentasi](https://reference.aspose.com/gis/net/) untuk pandua
 **Tested With:** Aspose.GIS 24.11 untuk .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Lapisan Vektor dan Atur Toleransi Linearization menggunakan Aspose.GIS untuk .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Cara Membaca GeoJSON dari Stream dengan Aspose.GIS untuk .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Buat Lapisan Vektor dan Atur Sistem Referensi Spasial Lapisan](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -48,10 +48,6 @@ url: /ko/net/layer-data-operations/warp-raster-formats/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 래스터 셀 크기 가져오기 – 래스터 형식 워프
 
 ## 소개
@@ -188,11 +184,3 @@ A: 네, 임시 라이선스가 필요하면 [here](https://purchase.aspose.com/t
 - [레이어 데이터 작업](/gis/net/layer-data-operations/)
 - [Aspose.GIS를 사용하여 공간 참조 WGS84가 있는 파일 GDB 데이터셋에 레이어 추가하는 방법](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Aspose.GIS for .NET를 사용하여 SRS가 있는 벡터 레이어 생성하는 방법](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

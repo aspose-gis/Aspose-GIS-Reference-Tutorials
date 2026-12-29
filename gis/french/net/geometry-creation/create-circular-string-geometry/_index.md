@@ -68,10 +68,6 @@ url: /fr/net/geometry-creation/create-circular-string-geometry/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un shapefile avec une chaîne circulaire Aspose.GIS
 
 ## Introduction
@@ -224,11 +220,3 @@ En suivant ces étapes, vous savez maintenant **comment créer des objets shapef
 - [Comment créer un Shapefile avec Aspose.GIS pour .NET](/gis/net/layer-management/create-new-shapefile/)
 - [Créer une couche vectorielle et un polygone courbe avec Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Comment créer une couche vectorielle avec SRS en utilisant Aspose.GIS pour .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /ru/net/geometry-processing/limit-precision-reading-geometries/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать векторный слой с помощью Aspose.GIS для .NET
 
 ## Введение
@@ -215,11 +211,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.Shapefile, options))
 - [Как ограничить точность при записи геометрий с Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Как создать векторный слой с SRS, используя Aspose.GIS для .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Создать векторный слой в File GDB – руководство Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

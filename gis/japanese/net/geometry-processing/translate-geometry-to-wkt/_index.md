@@ -69,10 +69,6 @@ url: /ja/net/geometry-processing/translate-geometry-to-wkt/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用したジオメトリの WKT への変換方法
 
 ## はじめに
@@ -179,11 +175,3 @@ A: バージョン 22.10 以降、Z および M 値をサポートし、`POINT
 - [WKT からポイントをカウントする方法 (Aspose.GIS for .NET)](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [WKB ジオメトリを変換する方法 (Aspose.GIS for .NET)](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [空間参照を設定し、WKT バリアントを指定する方法 (Aspose.GIS)](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

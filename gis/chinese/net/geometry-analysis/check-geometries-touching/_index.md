@@ -63,10 +63,6 @@ url: /zh/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建线串 ASP.NET – 使用 Aspose.GIS 检查相交几何体
 
 ## 介绍
@@ -181,10 +177,3 @@ A: 通过确认道路段仅在共享端点（touch）相连，您可以验证路
 - [使用 Aspose.GIS for .NET 处理地理空间数据](/gis/net/geometry-creation/create-linestring-geometry/)
 - [创建多边形几何 C# 并检查相交](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [使用 Aspose.GIS 计算几何体长度（.NET）](/gis/net/geometry-analysis/get-geometry-length/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /zh/net/geometry-analysis/get-geometry-type/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 获取几何类型
 
 ## 介绍  
@@ -192,14 +188,8 @@ using System.Text;
 using System.Threading.Tasks;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [学习如何使用 Aspose.GIS for .NET 创建 LineString 几何](/gis/net/geometry-creation/create-linestring-geometry/)
 - [使用 C# 创建多边形几何并检查与 Aspose.GIS for .NET 的交叉](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [如何使用 Aspose.GIS for .NET 计算几何的中心点](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

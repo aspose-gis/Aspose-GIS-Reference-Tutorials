@@ -73,10 +73,6 @@ url: /tr/net/geometry-analysis/find-geometry-overlays/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simetrik fark GIS: Aspose.GIS for .NET ile bindirme işlemleri gerçekleştirin
 
 Bindirme analizi, herhangi bir **spatial overlay tutorial** içinde temel bir tekniktir—birden fazla coğrafi katmanı birleştirmenizi, karşılaştırmanızı ve içgörüler elde etmenizi sağlar. Bu rehberde **bindirme işlemlerinin nasıl yapılacağını** Aspose.GIS for .NET kütüphanesini kullanarak Intersection, Union, Difference ve Symmetric Difference gibi işlemlerle öğreneceksiniz. Rehberin sonunda bu yöntemleri arazi kullanımı planlaması, çevresel etki çalışmaları ve rota optimizasyonu gibi gerçek dünya GIS problemlerine uygulayabileceksiniz.
@@ -248,12 +244,3 @@ PrintRing(((IPolygon)multiPolygon[1]).ExteriorRing);
 - [C# ile Poligon Geometrisi Oluştur ve Aspose.GIS for .NET ile Intersection Kontrol Et](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET ile Geometrilerin Uzaysal Örtüşme Analizini Nasıl Yapılır](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Aspose.GIS for .NET Kullanarak Geometri Buffer Oluşturma](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

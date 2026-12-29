@@ -68,10 +68,6 @@ url: /el/net/geometry-creation/create-circular-string-geometry/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε shapefile με κυκλική συμβολοσειρά Aspose.GIS
 
 ## Εισαγωγή
@@ -223,11 +219,3 @@ using (VectorLayer layer = VectorLayer.Create(path, Drivers.Shapefile))
 - [Πώς να δημιουργήσετε Shapefile με Aspose.GIS for .NET](/gis/net/layer-management/create-new-shapefile/)
 - [Δημιουργία vector layer και καμπύλης πολυγωνικής γεωμετρίας με Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Πώς να δημιουργήσετε Vector Layer με SRS χρησιμοποιώντας Aspose.GIS for .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

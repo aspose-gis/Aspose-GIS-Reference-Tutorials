@@ -55,10 +55,6 @@ url: /ja/net/geometry-analysis/get-geometry-area/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS を使用した .NET のジオメトリ面積計算
 
 ## はじめに
@@ -171,8 +167,6 @@ var multiPolygon = new MultiPolygon { triangle, square };
 **テスト環境:** Aspose.GIS 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 Console.WriteLine("{0:F}", triangle.GetArea());     // 4.50
 Console.WriteLine("{0:F}", square.GetArea());       // 4.00
@@ -184,10 +178,3 @@ Console.WriteLine("{0:F}", multiPolygon.GetArea()); // 8.50
 - [Aspose.GIS を使用した .NET のジオメトリ長さの計算](/gis/net/geometry-analysis/get-geometry-length/)
 - [Aspose.GIS for .NET を使用したジオメトリの重心計算](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Aspose.GIS for .NET を使用したポリゴンジオメトリの作成](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

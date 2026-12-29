@@ -61,10 +61,6 @@ url: /tr/net/geometry-processing/limit-precision-writing-geometries/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS ile Geometrileri Yazarken Hassasiyeti Sınırlama
 
 Eğer bir .NET GIS uygulamasında geometrileri **nasıl sınırlı hassasiyetle** yazacağınızı merak ediyorsanız, Aspose.GIS for .NET koordinat yuvarlamasını kontrol etmenin basit ve yüksek performanslı bir yolunu sunar. Bu öğreticide ortamı kurmaktan çıktının tanımladığınız hassasiyet kurallarına uyup uymadığını doğrulamaya kadar tüm süreci adım adım göstereceğiz.
@@ -196,13 +192,6 @@ using (VectorLayer layer = VectorLayer.Create(path, Drivers.GeoJson, options))
 - [GeoJSON Nasıl Dönüştürülür – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [Geometri Nasıl Kontrol Edilir – Aspose.GIS for .NET](/gis/net/geometry-analysis/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
 {
@@ -212,5 +201,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
     Console.WriteLine("{0}, {1}, {2}", point.X, point.Y, point.Z);
 }
 ```
-
-{{< /blocks/products/pf/main-wrap-class >}}

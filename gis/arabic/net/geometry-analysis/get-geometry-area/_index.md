@@ -58,10 +58,6 @@ url: /ar/net/geometry-analysis/get-geometry-area/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حساب مساحة الشكل الهندسي .net باستخدام Aspose.GIS
 
 ## مقدمة
@@ -177,8 +173,6 @@ var multiPolygon = new MultiPolygon { triangle, square };
 **تم الاختبار مع:** Aspose.GIS 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 Console.WriteLine("{0:F}", triangle.GetArea());     // 4.50
 Console.WriteLine("{0:F}", square.GetArea());       // 4.00
@@ -190,9 +184,3 @@ Console.WriteLine("{0:F}", multiPolygon.GetArea()); // 8.50
 - [كيفية حساب طول الشكل الهندسي .NET باستخدام Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [كيفية حساب مركز الشكل الهندسي باستخدام Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [كيفية إنشاء شكل مضلع باستخدام Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

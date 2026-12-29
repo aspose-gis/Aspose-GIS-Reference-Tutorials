@@ -73,10 +73,6 @@ url: /fr/net/geometry-analysis/find-geometry-overlays/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Différence symétrique GIS : effectuer des opérations de superposition avec Aspose.GIS pour .NET
 
 L'analyse de superposition est une technique fondamentale dans tout **tutoriel de superposition spatiale** — elle vous permet de combiner, comparer et extraire des informations à partir de plusieurs couches géographiques. Dans ce guide, vous apprendrez **comment effectuer une superposition** avec des opérations telles qu'Intersection, Union, Différence et Différence symétrique en utilisant la puissante bibliothèque Aspose.GIS pour .NET. À la fin du tutoriel, vous serez capable d'appliquer ces méthodes à des problèmes GIS concrets tels que la planification de l'utilisation des sols, les études d'impact environnemental et l'optimisation d'itinéraires.
@@ -246,12 +242,3 @@ R : Vous pouvez acheter une licence directement sur le site web [Aspose purcha
 - [Créer une géométrie Polygon C# et vérifier l'intersection avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Comment effectuer une analyse de chevauchement spatial des géométries avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Créer un tampon de géométrie avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

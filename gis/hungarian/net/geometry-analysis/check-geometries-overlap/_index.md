@@ -38,10 +38,6 @@ url: /hu/net/geometry-analysis/check-geometries-overlap/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometriák térbeli átfedés elemzése az Aspose.GIS segítségével
 
 ## Bevezetés
@@ -142,18 +138,11 @@ A4: Ideiglenes licenceket az Aspose.GIS for .NET-hez a [itt](https://purchase.as
 **Q5: Hol kaphatok támogatást az Aspose.GIS for .NET-hez?**  
 A5: Bármilyen segítség vagy kérdés esetén látogassa meg az Aspose.GIS fórumot [itt](https://forum.aspose.com/c/gis/33).
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [GIS átfedés elemzés – Hogyan végezzünk átfedés műveleteket az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/find-geometry-overlays/)
 - [Poligon geometria létrehozása C#-ban és metszet ellenőrzése az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Hálózati útvonal ellenőrzés: Érintkező geometriák az Aspose.GIS-szel](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

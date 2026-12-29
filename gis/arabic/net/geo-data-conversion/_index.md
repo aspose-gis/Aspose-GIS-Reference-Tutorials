@@ -63,10 +63,6 @@ url: /ar/net/geo-data-conversion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل GeoJSON إلى Shapefile باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -197,10 +193,3 @@ Aspose.GIS يدعم **أكثر من 50** صيغة إدخال وإخراج، يع
 - [تحويل Shapefile إلى Geojson](/gis/net/geo-data-conversion/convert-shapefile-to-geojson/)
 - [كيفية إنشاء Shapefile باستخدام Aspose.GIS لـ .NET](/gis/net/layer-management/create-new-shapefile/)
 - [كيفية قراءة GeoJSON من Stream باستخدام Aspose.GIS لـ .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

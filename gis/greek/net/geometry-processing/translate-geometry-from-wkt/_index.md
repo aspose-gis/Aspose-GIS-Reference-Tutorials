@@ -65,10 +65,6 @@ url: /el/net/geometry-processing/translate-geometry-from-wkt/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αναλύσετε το WKT και να μετρήσετε τα σημεία με Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -164,11 +160,3 @@ A: Μπορείτε να λάβετε υποστήριξη από το φόρο�
 - [Μετατροπή Γεωμετρίας σε Wkt](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [Πώς να προσθέσετε σημεία και να επαναλάβετε τη γεωμετρία σε .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [Καταμέτρηση Σημείων σε Γεωμετρία](/gis/net/geometry-creation/count-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /th/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง LineString ASP.NET – ตรวจสอบการสัมผัสของเรขาคณิตด้วย Aspose.GIS
 
 ## บทนำ
@@ -184,11 +180,3 @@ A: โดยยืนยันว่าช่วงถนนเชื่อม�
 - [การจัดการข้อมูลเชิงพื้นที่ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [สร้างเรขาคณิต Polygon ด้วย C# และตรวจสอบการตัดกันด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [วิธีคำนวณความยาวของเรขาคณิตใน .NET ด้วย Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

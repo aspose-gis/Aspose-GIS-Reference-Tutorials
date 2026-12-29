@@ -71,10 +71,6 @@ url: /id/net/geometry-processing/replace-polygons-with-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi polygon menjadi garis dengan Aspose.GIS untuk .NET
 
 ## Pendahuluan
@@ -172,11 +168,3 @@ Dengan mengikuti langkah‑langkah ini, Anda telah mempelajari cara **mengonvers
 - [Pelajari Cara Membuat Geometri LineString dengan Aspose.GIS untuk .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Cara Membuat GeoJSON dengan Toleransi Linearitas Aspose.GIS untuk .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Cara Menerjemahkan Geometri ke WKT dengan Aspose.GIS untuk .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

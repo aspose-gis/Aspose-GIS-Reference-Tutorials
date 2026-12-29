@@ -68,10 +68,6 @@ url: /hu/net/layer-data-operations/read-geojson-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk a geojson-ot egy adatfolyamból az Aspose.GIS for .NET segítségével
 
 ## Bevezetés
@@ -174,10 +170,3 @@ Ebben az útmutatóban bemutattuk, **hogyan olvassuk a geojson-ot** egy memória
 - [Hogyan írjunk GeoJSON-t adatfolyamba az Aspose.GIS for .NET segítségével](/gis/net/layer-data-operations/write-geojson-to-stream/)
 - [Hogyan konvertáljunk GeoJSON-t GDB‑be az Aspose.GIS for .NET használatával](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [Shapefile konvertálása GeoJSON-ra az Aspose.GIS for .NET segítségével](/gis/net/layer-management/extract-features-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ url: /tr/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS ile eğimli çizgi geometrisi nasıl oluşturulur
 
 ## Giriş
@@ -229,11 +225,3 @@ C: Diğer geliştiricilere sorular sorup fikir paylaşmak için [Aspose.GIS foru
 - [Aspose.GIS for .NET'te Vektör Katmanı ve Dairesel Dizi Oluşturma](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Aspose.GIS ile vektör katmanı ve eğri çokgen oluşturma](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [WKT'yi Geometriye Dönüştür: Aspose.GIS .NET ile MultiCurve](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

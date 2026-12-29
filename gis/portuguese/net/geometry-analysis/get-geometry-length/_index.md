@@ -71,10 +71,6 @@ url: /pt/net/geometry-analysis/get-geometry-length/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como calcular o comprimento da geometria .NET com Aspose.GIS
 
 ## Introdução
@@ -202,10 +198,3 @@ Neste tutorial, abordamos **como calcular o comprimento da geometria .NET** para
 - [Aprenda a criar geometria LineString com Aspose.GIS para .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Como calcular área com Aspose.GIS para .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Como criar geometria Point e obter o tipo de geometria com Aspose.GIS para .NET](/gis/net/geometry-analysis/get-geometry-type/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

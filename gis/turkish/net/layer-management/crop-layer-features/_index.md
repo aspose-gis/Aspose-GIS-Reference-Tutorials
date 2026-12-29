@@ -38,10 +38,6 @@ url: /tr/net/layer-management/crop-layer-features/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Katman Özelliklerini Kırpma
 
 ## Giriş
@@ -157,15 +153,8 @@ Bu kılavuzu izleyerek artık Aspose.GIS for .NET ile **katman kırpma** özelli
 **Tested With:** Aspose.GIS 24.10 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.GIS for .NET ile Poligon Geometrisi Oluşturma](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Katman Özelliklerini Al – Aspose.GIS for .NET ile Katman Özellik Bilgilerini Getirme](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [C# ile Poligon Geometrisi Oluşturma ve Aspose.GIS for .NET ile Kesişimi Kontrol Etme](/gis/net/geometry-analysis/check-geometries-intersection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

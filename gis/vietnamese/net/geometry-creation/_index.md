@@ -78,10 +78,6 @@ url: /vi/net/geometry-creation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi hình học sang WKT: MultiLineString với Aspose.GIS
 
 ## Giới thiệu
@@ -272,8 +268,3 @@ A: Kiểm tra phần “Tối ưu Hiệu năng” trong tài liệu Aspose.GIS v
 **Cập nhật lần cuối:** 2026-08-13  
 **Đã kiểm tra với:** Aspose.GIS 24.12 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

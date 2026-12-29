@@ -70,10 +70,6 @@ url: /tr/net/geometry-analysis/get-geometry-length/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS ile .NET'te Geometri Uzunluğunu Hesaplama
 
 ## Giriş
@@ -201,11 +197,3 @@ Bu öğreticide, Aspose.GIS for .NET kullanarak hem hat hem de poligon geometril
 - [Aspose.GIS for .NET ile LineString Geometrisi Oluşturmayı Öğrenin](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Aspose.GIS for .NET ile Alanı Nasıl Hesaplarım](/gis/net/geometry-analysis/get-geometry-area/)
 - [Aspose.GIS for .NET ile Nokta Geometrisi Oluşturma ve Geometri Tipini Alma](/gis/net/geometry-analysis/get-geometry-type/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

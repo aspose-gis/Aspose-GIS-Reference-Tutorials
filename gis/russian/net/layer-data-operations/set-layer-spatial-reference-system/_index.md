@@ -65,10 +65,6 @@ url: /ru/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание векторного слоя и установка системы пространственных координат слоя
 
 ## Введение
@@ -190,15 +186,8 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.Shapefile))
 **Тестировано с:** Aspose.GIS 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать векторный слой и задать линейную толерантность с помощью Aspose.GIS for .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Создать векторный слой в File GDB – руководство Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [spatial reference wgs84 – Добавить слой в GDB с помощью Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

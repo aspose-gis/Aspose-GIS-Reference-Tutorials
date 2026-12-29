@@ -67,10 +67,6 @@ url: /ru/net/geometry-processing/iterate-over-geometries-in-collection/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать коллекцию геометрий и перебрать геометрии
 
 В этом практическом руководстве вы узнаете, как **create geometry collection** объекты и перебирать их элементы с помощью Aspose.GIS for .NET. Независимо от того, создаёте ли вы сервис картографии, выполняете пространственный анализ или нужно **process geospatial data** для приложения, учитывающего местоположение, показанные здесь шаблоны позволяют эффективно и чисто работать с разнородными формами.
@@ -210,11 +206,3 @@ foreach (Geometry geometry in geometryCollection)
 - [Создать геометрию MultiLineString с помощью Aspose.GIS for .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Узнать, как создать геометрию MultiPolygon с Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Как добавить точки и перебрать геометрию в .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

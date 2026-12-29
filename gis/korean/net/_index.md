@@ -52,10 +52,6 @@ url: /ko/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shapefile을 GeoJSON으로 변환하는 방법 (Aspose.GIS for .NET)
 
 ## 소개
@@ -204,10 +200,3 @@ Aspose.GIS for .NET으로 지리공간 데이터 시각화의 잠재력을 열�
 - [Aspose.GIS for .NET을 사용하여 Shapefile을 GeoJSON으로 변환하는 방법](/gis/net/layer-management/extract-features-to-geojson/)
 - [Aspose.GIS for .NET을 사용하여 GeoJSON을 File GDB로 변환하는 방법](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [Aspose.GIS를 사용하여 GeoJSON을 TopoJSON으로 변환하는 방법](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

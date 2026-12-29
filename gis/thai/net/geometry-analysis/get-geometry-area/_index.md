@@ -57,10 +57,6 @@ url: /th/net/geometry-analysis/get-geometry-area/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคำนวณพื้นที่เรขาคณิต .net ด้วย Aspose.GIS
 
 ## บทนำ
@@ -176,8 +172,6 @@ Load the geometry, invoke `GetArea()`, and read the returned double value – th
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 Console.WriteLine("{0:F}", triangle.GetArea());     // 4.50
 Console.WriteLine("{0:F}", square.GetArea());       // 4.00
@@ -189,10 +183,3 @@ Console.WriteLine("{0:F}", multiPolygon.GetArea()); // 8.50
 - [วิธีคำนวณความยาวเรขาคณิต .NET ด้วย Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [วิธีคำนวณจุดศูนย์กลางของเรขาคณิตด้วย Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [วิธีสร้างเรขาคณิต Polygon ด้วย Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

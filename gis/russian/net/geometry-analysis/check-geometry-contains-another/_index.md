@@ -69,10 +69,6 @@ url: /ru/net/geometry-analysis/check-geometry-contains-another/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # проверка точки внутри полигона c# – проверка, содержит ли геометрия другую
 
 ## Введение
@@ -219,15 +215,8 @@ A: Aspose.GIS рассматривает точки на границе как *
 **Тестировано с:** Aspose.GIS 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как создать геометрию полигона с помощью Aspose.GIS для .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Создать геометрию полигона C# и проверить пересечение с Aspose.GIS для .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Как вычислить центр тяжести геометрии с помощью Aspose.GIS для .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

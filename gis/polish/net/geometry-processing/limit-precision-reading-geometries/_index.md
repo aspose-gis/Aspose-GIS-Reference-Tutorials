@@ -64,10 +64,6 @@ url: /pl/net/geometry-processing/limit-precision-reading-geometries/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć warstwę wektorową przy użyciu Aspose.GIS dla .NET
 
 ## Wprowadzenie
@@ -219,11 +215,3 @@ A: API obsługuje tylko wbudowaną metodę `PrecisionModel.Rounding(int)`. Dla w
 - [Jak ograniczyć precyzję przy zapisywaniu geometrii przy użyciu Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Jak utworzyć warstwę wektorową z SRS przy użyciu Aspose.GIS dla .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Utwórz warstwę wektorową w pliku GDB – Samouczek Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

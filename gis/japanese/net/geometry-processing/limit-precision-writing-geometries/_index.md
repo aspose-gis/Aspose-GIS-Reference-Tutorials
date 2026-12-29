@@ -60,10 +60,6 @@ url: /ja/net/geometry-processing/limit-precision-writing-geometries/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS を使用したジオメトリの精度制限書き込み方法
 
 もし **精度を制限する方法** をお探しなら、Aspose.GIS for .NET は座標の丸めを制御するシンプルで高性能な方法を提供します。このチュートリアルでは、環境設定から出力が定義した精度ルールを遵守しているかの検証まで、全工程を順に解説します。
@@ -195,13 +191,6 @@ A: はい、Aspose.GIS は迅速なプロトタイプから高スループット
 - [GeoJSON の変換方法 – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [ジオメトリのチェック方法 – Aspose.GIS for .NET](/gis/net/geometry-analysis/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
 {
@@ -211,5 +200,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
     Console.WriteLine("{0}, {1}, {2}", point.X, point.Y, point.Z);
 }
 ```
-
-{{< /blocks/products/pf/main-wrap-class >}}

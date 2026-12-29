@@ -36,10 +36,6 @@ url: /vi/net/layer-interaction-and-data-access/interact-with-gpx-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc Lớp GPX Bằng C# với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -163,11 +159,3 @@ A: Bạn có thể mua Aspose.GIS [here](https://purchase.aspose.com/buy).
 - [Lấy Thuộc Tính Lớp – Truy xuất Thông Tin Thuộc Tính Lớp với Aspose.GIS cho .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Cách Đọc GeoJSON từ Stream với Aspose.GIS cho .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Cách Đọc Tệp MIF với Aspose.GIS](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

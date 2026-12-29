@@ -65,10 +65,6 @@ url: /ko/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.GIS로 기하학에서 정점(버텍스) 개수 세는 방법
 
 정점 개수 세기는 공간 데이터를 다룰 때 일상적인 작업입니다. 이 튜토리얼에서는 기하 객체에서 **정점 개수를 세는 방법**을 알아보고, **라인에 포인트를 추가하는 실용적인 방법**을 확인하며, Aspose.GIS .NET API가 전체 과정을 얼마나 간편하게 만드는지 배웁니다. 데이터 품질을 검증하거나 기하를 추가 분석을 위해 준비할 때, 이 패턴을 숙달하면 GIS 개발 속도를 크게 높일 수 있습니다.
@@ -178,11 +174,3 @@ A: 네, [Aspose.GIS releases page](https://releases.aspose.com/)에서 무료 �
 - [Aspose.GIS for .NET으로 LineString 기하 만들기 배우기](/gis/net/geometry-creation/create-linestring-geometry/)
 - [LineString에 포인트 추가 및 기하를 편집 가능한 형식으로 변환하기](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Aspose.GIS로 기하 내 기하 개수 세기](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /ja/net/geometry-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ジオメトリ処理
 
 ## はじめに
@@ -193,10 +189,3 @@ A: もちろんです。API では希望する小数点以下の桁数または�
 - [WKT からジオメトリへ変換: Aspose.GIS .NET の MultiCurve](/gis/net/geometry-creation/create-multicurve-geometry/)
 - [Aspose.GIS for .NET を使用した WKB ジオメトリの変換](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [.NET でジオメトリ精度を削減し Z を丸める方法](/gis/net/geometry-processing/reduce-geometry-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

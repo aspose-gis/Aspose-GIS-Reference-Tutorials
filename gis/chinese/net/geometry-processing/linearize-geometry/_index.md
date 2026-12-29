@@ -73,10 +73,6 @@ url: /zh/net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS for .NET 将曲线转换为直线（线性化几何）
 
 ## 介绍
@@ -221,10 +217,3 @@ A: 默认方法使用内部容差。若需自定义分段，可在调用 `ToLine
 - [使用容差创建 GeoJSON 的方法 Aspose.GIS for .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [使用 Aspose.GIS for .NET 将多边形转换为线](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [学习如何使用 Aspose.GIS for .NET 创建 LineString 几何](/gis/net/geometry-creation/create-linestring-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

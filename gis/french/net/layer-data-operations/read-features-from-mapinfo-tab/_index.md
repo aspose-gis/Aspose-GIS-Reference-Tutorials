@@ -37,10 +37,6 @@ url: /fr/net/layer-data-operations/read-features-from-mapinfo-tab/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment compter les entités dans les fichiers MapInfo Tab avec Aspose.GIS
 
 ## Introduction
@@ -172,10 +168,3 @@ R : Vous pouvez poser des questions et obtenir de l’aide de la communauté e
 - [Lire les entités depuis une géodatabase de fichiers dans Aspose.GIS](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [Lire les entités depuis GML dans Aspose.GIS](/gis/net/layer-data-operations/read-features-from-gml/)
 - [Obtenir les attributs de couche – Récupérer les informations d’attributs de couche avec Aspose.GIS pour .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

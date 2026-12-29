@@ -73,10 +73,6 @@ url: /hi/net/geometry-analysis/create-geometry-buffer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET का उपयोग करके ज्योमेट्री को बफ़र कैसे करें
 
 ## परिचय
@@ -238,15 +234,8 @@ for (int i = 0; i < ring.Count; ++i)
 **परीक्षित संस्करण:** Aspose.GIS for .NET (latest release)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.GIS for .NET के साथ पॉलीगॉन ज्यॉमेट्री कैसे बनाएं](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS for .NET के साथ ज्यॉमेट्रीज़ का स्थानिक ओवरलैप विश्लेषण कैसे करें](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Aspose.GIS for .NET के साथ ज्यॉमेट्री का सेंटरॉइड कैसे प्राप्त करें](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

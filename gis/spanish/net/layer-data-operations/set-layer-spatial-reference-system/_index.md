@@ -65,10 +65,6 @@ url: /es/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear capa vectorial y establecer el sistema de referencia espacial de la capa
 
 ## Introducción
@@ -192,15 +188,8 @@ R: Aspose.GIS funciona con .NET Framework 4.6+, .NET Core 3.1+, .NET 5/6/7.
 **Probado con:** Aspose.GIS 24.11 para .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Crear capa vectorial y establecer tolerancia de linealización usando Aspose.GIS para .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Crear capa vectorial en File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [referencia espacial wgs84 – Añadir capa a GDB usando Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -53,10 +53,6 @@ url: /th/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง Shapefile เป็น GeoJSON ด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -212,10 +208,3 @@ A: โครงการตัวอย่างรวมอยู่ในส�
 - [วิธีแปลง Shapefile เป็น GeoJSON ด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-management/extract-features-to-geojson/)
 - [วิธีแปลง GeoJSON เป็น File GDB ด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [วิธีแปลง GeoJSON เป็น TopoJSON ด้วย Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

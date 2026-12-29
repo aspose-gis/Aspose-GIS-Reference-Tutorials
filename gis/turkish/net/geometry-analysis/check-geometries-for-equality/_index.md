@@ -34,10 +34,6 @@ url: /tr/net/geometry-analysis/check-geometries-for-equality/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET kullanarak Geometrileri Eşitlik İçin Karşılaştırma
 
 ## Giriş
@@ -155,15 +151,8 @@ Artık Aspose.GIS for .NET kullanarak **geometrileri nasıl karşılaştıracağ
 **Test Edilen:** Aspose.GIS for .NET 24.11  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [C# ile Poligon Geometrisi Oluşturma ve Aspose.GIS for .NET ile Kesişimini Kontrol Etme](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET ile Geometrilerin Mekânsal Çakışma Analizini Nasıl Gerçekleştirirsiniz?](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Ağ Yönlendirme Kontrolü: Aspose.GIS ile Dokunan Geometriler](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

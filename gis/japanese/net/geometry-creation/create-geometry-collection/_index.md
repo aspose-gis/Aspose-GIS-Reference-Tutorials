@@ -67,10 +67,6 @@ url: /ja/net/geometry-creation/create-geometry-collection/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS を使用した .NET でジオメトリコレクションの作成方法
 
 ## はじめに
@@ -233,8 +229,3 @@ geometryCollection.Add(line);
 - [Aspose.GIS を使用した MultiPolygon ジオメトリの作成方法を学ぶ](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Aspose.GIS for .NET を使用した MultiLineString ジオメトリの作成](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Aspose.GIS で .NET の MultiPoint ジオメトリを作成](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

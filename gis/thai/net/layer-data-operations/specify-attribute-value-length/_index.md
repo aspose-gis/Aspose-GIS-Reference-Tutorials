@@ -74,10 +74,6 @@ url: /th/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างความกว้างของแอตทริบิวต์ shapefile ด้วย Aspose.GIS สำหรับ .NET
 
 ในตัวอย่างเลเยอร์เวกเตอร์นี้คุณจะได้เรียนรู้วิธี **สร้างความกว้างของแอตทริบิวต์ shapefile** เมื่อสร้าง Shapefile ด้วย Aspose.GIS สำหรับ .NET การควบคุมความยาวของแอตทริบิวต์เป็นสิ่งสำคัญสำหรับความสมบูรณ์ของข้อมูล โดยเฉพาะเมื่อแชร์ไฟล์กับเครื่องมือ GIS อื่นที่คาดหวังคอลัมน์ DBF ขนาดคงที่
@@ -190,10 +186,3 @@ Download the latest Aspose.GIS for .NET from the [download link](https://release
 - [รับแอตทริบิวต์ของเลเยอร์ – ดึงข้อมูลแอตทริบิวต์ของเลเยอร์ด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [วิธีรับค่าแอตทริบิวต์ (ค่าเริ่มต้น) ด้วย Aspose.GIS สำหรับ .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [สร้าง Vector Layer ใน File GDB – บทเรียน Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

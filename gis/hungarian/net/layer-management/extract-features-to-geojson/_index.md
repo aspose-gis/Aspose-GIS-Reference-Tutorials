@@ -62,10 +62,6 @@ url: /hu/net/layer-management/extract-features-to-geojson/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shapefile konvertálása GeoJSON formátumba az Aspose.GIS for .NET használatával
 
 ## Bevezetés
@@ -202,11 +198,3 @@ using System.Threading.Tasks;
 - [Hogyan konvertáljunk GeoJSON-t File GDB-be az Aspose.GIS for .NET használatával](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [Hogyan olvassunk GeoJSON-t stream‑ből az Aspose.GIS for .NET használatával](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Hogyan konvertáljunk GeoJSON-t TopoJSON-re az Aspose.GIS használatával](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

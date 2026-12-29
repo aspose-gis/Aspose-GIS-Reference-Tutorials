@@ -55,10 +55,6 @@ url: /ja/net/geometry-processing/specify-wkb-variant-on-translation/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET でラインストリングジオメトリと WKB バリアントを作成する
 
 ## はじめに
@@ -160,14 +156,8 @@ A: はい、同じ API は .NET Framework、.NET Core、.NET 5/6 で変更な�
 **テスト環境:** Aspose.GIS for .NET 23.9 (latest at time of writing)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.GIS for .NET を使用したジオメトリの WKB 形式への変換](/gis/net/geometry-processing/translate-geometry-to-wkb/)
 - [Aspose.GIS を使用した変換時の WKT バリアントの指定](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
 - [Aspose.GIS for .NET を使用した MultiLineString ジオメトリの作成](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

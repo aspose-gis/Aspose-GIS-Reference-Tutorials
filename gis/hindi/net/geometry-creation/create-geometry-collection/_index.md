@@ -68,10 +68,6 @@ url: /hi/net/geometry-creation/create-geometry-collection/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में Aspose.GIS का उपयोग करके जियोमेट्री कलेक्शन कैसे बनाएं
 
 ## परिचय
@@ -229,9 +225,3 @@ geometryCollection.Add(line);
 - [Aspose.GIS के साथ MultiPolygon जियोमेट्री बनाना सीखें](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Aspose.GIS for .NET का उपयोग करके MultiLineString जियोमेट्री बनाएं](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Aspose.GIS के साथ .NET में MultiPoint जियोमेट्री बनाएं](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

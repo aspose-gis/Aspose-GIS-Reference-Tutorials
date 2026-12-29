@@ -70,10 +70,6 @@ url: /nl/net/geometry-processing/translate-geometry-to-wkt/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe geometrie omzetten naar WKT met Aspose.GIS voor .NET
 
 ## Introductie
@@ -180,11 +176,3 @@ A: Vanaf versie 22.10 ondersteunt de bibliotheek Z‑ en M‑waarden, en gener
 - [Hoe punten tellen vanuit WKT met Aspose.GIS voor .NET](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [WKB‑geometrie converteren met Aspose.GIS voor .NET](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [Spatial Reference toewijzen & WKT‑variant instellen met Aspose.GIS](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

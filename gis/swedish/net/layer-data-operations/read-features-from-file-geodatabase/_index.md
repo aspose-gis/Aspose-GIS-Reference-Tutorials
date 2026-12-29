@@ -72,10 +72,6 @@ url: /sv/net/layer-data-operations/read-features-from-file-geodatabase/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs geodatabasfunktioner i .NET med Aspose.GIS
 
 ## Introduktion
@@ -199,11 +195,3 @@ Genom att följa stegen ovan vet du nu **hur man läser geodatabasfunktioner .NE
 - [Skapa File Geodatabase & sätt rutnät för GDB‑lager (Aspose.GIS)](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Hur man läser ObjectID från File GDB‑lager med Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
 - [Lär dig hämta och uppdatera lagerattribut med Aspose.GIS för .NET](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /ko/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET으로 폴리곤 지오메트리 생성 방법
 
 ## 소개  
@@ -170,15 +166,8 @@ A: 현재 이 라이브러리는 2‑D 지오메트리에 초점을 맞추고 �
 **테스트 환경:** Aspose.GIS 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.GIS를 사용한 구멍이 있는 폴리곤 생성](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [C#로 폴리곤 지오메트리 생성 및 Aspose.GIS for .NET으로 교차 확인](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET을 사용한 버퍼 생성 방법](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

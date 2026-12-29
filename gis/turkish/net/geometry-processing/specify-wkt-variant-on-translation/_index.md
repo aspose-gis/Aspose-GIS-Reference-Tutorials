@@ -60,10 +60,6 @@ url: /tr/net/geometry-processing/specify-wkt-variant-on-translation/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koordinat sistemini atayın, Aspose.GIS kullanarak WKT varyantını ayarlayın
 
 ## Giriş
@@ -170,10 +166,3 @@ Artık **koordinat sistemini atama**, uygun WKT varyantını seçme ve Aspose.GI
 - [Vektör Katmanı Oluşturma ve Mekansal Referans Sistemini Ayarlama](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Aspose.GIS for .NET ile Geometriyi WKT'ye Çevirme](/gis/net/geometry-processing/translate-geometry-to-wkt/)
 - [Aspose.GIS ile Geometrileri Yazarken Hassasiyeti Sınırlama](/gis/net/geometry-processing/limit-precision-writing-geometries/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

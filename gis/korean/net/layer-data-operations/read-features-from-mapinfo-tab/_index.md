@@ -36,10 +36,6 @@ url: /ko/net/layer-data-operations/read-features-from-mapinfo-tab/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS를 사용한 MapInfo Tab 파일에서 피처 수 세기
 
 ## 소개
@@ -171,11 +167,3 @@ A: 커뮤니티와 Aspose 엔지니어에게 질문하고 도움을 받을 수 �
 - [Aspose.GIS에서 파일 지오데이터베이스의 피처 읽기](/gis/net/layer-data-operations/read-features-from-file-geodatabase/)
 - [Aspose.GIS에서 GML 피처 읽기](/gis/net/layer-data-operations/read-features-from-gml/)
 - [레이어 속성 가져오기 – Aspose.GIS for .NET으로 레이어 속성 정보 검색](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

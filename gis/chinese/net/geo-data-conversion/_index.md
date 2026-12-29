@@ -62,10 +62,6 @@ url: /zh/net/geo-data-conversion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GeoJSON 转 Shapefile 转换 使用 Aspose.GIS for .NET
 
 ## 介绍
@@ -196,11 +192,3 @@ A: 会。API 会保留 CRS 元数据，除非您显式重新投影数据。
 - [将 Shapefile 转换为 Geojson](/gis/net/geo-data-conversion/convert-shapefile-to-geojson/)
 - [如何使用 Aspose.GIS for .NET 创建 Shapefile](/gis/net/layer-management/create-new-shapefile/)
 - [如何使用 Aspose.GIS for .NET 从流读取 GeoJSON](/gis/net/layer-data-operations/read-geojson-from-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

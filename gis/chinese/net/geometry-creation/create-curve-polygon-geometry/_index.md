@@ -92,10 +92,6 @@ url: /zh/net/geometry-creation/create-curve-polygon-geometry/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS 创建矢量图层和曲线多边形
 
 ## 简介
@@ -271,11 +267,3 @@ layer.Add(feature);
 - [在 Aspose.GIS for .NET 中创建矢量图层和圆弧串](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [如何使用 Aspose.GIS for .NET 创建带 SRS 的矢量图层](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [使用 Aspose.GIS 创建带孔的多边形几何](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

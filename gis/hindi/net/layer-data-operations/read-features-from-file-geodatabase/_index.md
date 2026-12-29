@@ -72,10 +72,6 @@ url: /hi/net/layer-data-operations/read-features-from-file-geodatabase/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में Aspose.GIS के साथ जियोडेटाबेस फीचर पढ़ें
 
 ## परिचय
@@ -201,11 +197,3 @@ A: बिल्कुल, आप [release page](https://releases.aspose.com/) �
 - [फ़ाइल जियोडेटाबेस बनाएं और GDB लेयर के लिए ग्रिड सेट करें (Aspose.GIS)](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Aspose.GIS का उपयोग करके फ़ाइल GDB लेयर से ObjectID पढ़ने का तरीका](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
 - [Aspose.GIS for .NET के साथ लेयर एट्रिब्यूट्स को रिट्रीव और अपडेट करना सीखें](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

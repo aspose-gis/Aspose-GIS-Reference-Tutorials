@@ -40,10 +40,6 @@ url: /hi/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल जियोडेटाबेस बनाएं – ऑब्जेक्ट आईडी और जियोमेट्री फ़ील्ड नाम निर्दिष्ट करें
 
 ## परिचय
@@ -155,11 +151,3 @@ A: समर्थन और समुदाय चर्चा के लिए
 - [फ़ाइल GDB में वेक्टर लेयर बनाएं – Aspose.GIS .NET ट्यूटोरियल](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Aspose.GIS में फ़ाइल GDB लेयर के लिए ग्रिड कैसे सेट करें](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Aspose.GIS में फ़ाइल GDB लेयर से ऑब्जेक्ट आईडी पढ़ें](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

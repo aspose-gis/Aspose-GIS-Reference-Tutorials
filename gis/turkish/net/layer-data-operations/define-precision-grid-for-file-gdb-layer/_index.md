@@ -76,10 +76,6 @@ url: /tr/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS'te File GDB katmanı için ızgara nasıl ayarlanır
 
 ## Giriş
@@ -237,11 +233,3 @@ C: Evet, [web sitesinden](https://releases.aspose.com/gis/net/) ücretsiz bir de
 - [Aspose.GIS for .NET ile GDB Veri Seti Nasıl Oluşturulur](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Aspose.GIS kullanarak WGS84 mekânsal referanslı File GDB Veri Setine Katman Nasıl Eklenir](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [GDB Veri Seti Oluşturma ve Katman İçin Toleransları Ayarlama](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

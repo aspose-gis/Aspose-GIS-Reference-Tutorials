@@ -58,10 +58,6 @@ url: /ru/net/layer-interaction-and-data-access/get-feature-attribute-value-defau
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить значение атрибута (по умолчанию) с Aspose.GIS для .NET
 
 ## Введение
@@ -216,15 +212,8 @@ using (var layer = Drivers.GeoJson.CreateLayer(dataDir + "data2_out.json"))
 **Тестировано с:** Aspose.GIS 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Получить атрибуты слоя – Получить информацию об атрибутах слоя с Aspose.GIS для .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Получить значение атрибута объекта с использованием динамического приведения типов](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value/)
 - [Чтение Shapefile C# – Получить все значения атрибутов объектов](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

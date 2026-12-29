@@ -66,10 +66,6 @@ url: /es/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo contar vértices en geometría con Aspose.GIS para .NET
 
 Contar vértices es una operación rutinaria cuando trabajas con datos espaciales. En este tutorial descubrirás **cómo contar vértices** en un objeto de geometría, verás una forma práctica de **agregar puntos a una línea**, y aprenderás cómo la API Aspose.GIS .NET hace que todo el proceso sea sencillo. Ya sea que estés validando la calidad de los datos o preparando la geometría para un análisis posterior, dominar este patrón acelerará tu desarrollo GIS.
@@ -189,10 +185,3 @@ A: Sí, puedes aprovechar la prueba gratuita desde la [página de lanzamientos d
 - [Aprende cómo crear geometría LineString con Aspose.GIS para .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Cómo agregar un punto a LineString y convertir la geometría a formato editable con Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Cómo contar geometrías en Geometry con Aspose.GIS](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /tr/net/geometry-creation/create-multilinestring-geometry/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET kullanarak multilinestring geometrisi oluşturma
 
 ## Giriş
@@ -173,11 +169,3 @@ C: Evet, `AddPoint(x, y, z);` ile Z değeri ekleyebilir ve geometri 3‑boyutlu 
 - [Aspose.GIS ile MultiPolygon Geometrisi Oluşturmayı Öğrenin](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Aspose.GIS for .NET ile Polygon Geometrisi Nasıl Oluşturulur](/gis/net/geometry-creation/create-polygon-geometry/)
 - [WKT'yi Geometriye Dönüştür: Aspose.GIS .NET ile MultiCurve](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

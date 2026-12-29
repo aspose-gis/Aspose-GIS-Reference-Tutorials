@@ -69,10 +69,6 @@ url: /ar/net/geometry-processing/replace-polygons-with-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل المضلع إلى خط باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -172,11 +168,3 @@ Console.WriteLine($"result: {dstGeometry.AsText()}");
 - [تعلم كيفية إنشاء هندسة LineString باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [كيفية إنشاء GeoJSON مع التسامح باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [كيفية تحويل الهندسة إلى WKT باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

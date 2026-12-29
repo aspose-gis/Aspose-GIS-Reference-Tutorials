@@ -68,10 +68,6 @@ url: /vi/net/map-rendering/import-styled-layer-descriptor/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo bản đồ có kiểu dáng asp.net bằng Aspose.GIS
 
 Nếu bạn đang xây dựng một ứng dụng web hỗ trợ GIS trên ASP.NET, **create styled map asp.net** là một yêu cầu phổ biến cho phép bạn biến dữ liệu địa lý thô thành một bản đồ hấp dẫn về mặt hình ảnh. Aspose.GIS cho .NET giúp quá trình này trở nên dễ dàng: bạn có thể nhập một tệp Styled Layer Descriptor (SLD), áp dụng các quy tắc tạo kiểu của nó và render kết quả trong vài giây. Trong vài phút tới, chúng tôi sẽ hướng dẫn mọi thứ bạn cần—từ việc thiết lập dự án đến việc render bản đồ PNG—để bạn có thể **create styled map asp.net** một cách tự tin.
@@ -195,9 +191,3 @@ A: Tham gia cộng đồng Aspose.GIS trên [forum](https://forum.aspose.com/c/g
 - [Cách thêm thành phố vào bản đồ với Aspose.GIS cho .NET](/gis/net/map-rendering/render-a-map/)
 - [Gắn nhãn các tính năng bản đồ với Aspose.GIS cho .NET](/gis/net/map-rendering/label-features-on-map/)
 - [Tạo lớp vector trong File GDB – Hướng dẫn Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

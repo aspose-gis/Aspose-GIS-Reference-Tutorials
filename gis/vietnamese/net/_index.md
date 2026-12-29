@@ -53,10 +53,6 @@ url: /vi/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi Shapefile sang GeoJSON với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -203,10 +199,3 @@ A: Các dự án mẫu được bao gồm trong phần hướng dẫn **Chuyển
 - [Cách chuyển đổi Shapefile sang GeoJSON bằng Aspose.GIS cho .NET](/gis/net/layer-management/extract-features-to-geojson/)
 - [Cách chuyển đổi GeoJSON sang File GDB bằng Aspose.GIS cho .NET](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [Cách chuyển đổi GeoJSON sang TopoJSON với Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

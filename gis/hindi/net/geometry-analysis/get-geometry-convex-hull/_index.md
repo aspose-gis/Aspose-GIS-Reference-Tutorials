@@ -73,10 +73,6 @@ url: /hi/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET के साथ कॉन्वेक्स हुल कैसे गणना करें
 
 ## परिचय
@@ -210,8 +206,3 @@ A: हाँ, आप `convexHull` ज्यामिति को `Save` मे�
 - [Aspose.GIS for .NET के साथ क्षेत्रफल कैसे गणना करें](/gis/net/geometry-analysis/get-geometry-area/)
 - [Aspose.GIS for .NET के साथ ज्यामिति का सेंटरॉइड कैसे गणना करें](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [Aspose.GIS for .NET का उपयोग करके ज्यामिति को बफ़र कैसे करें](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

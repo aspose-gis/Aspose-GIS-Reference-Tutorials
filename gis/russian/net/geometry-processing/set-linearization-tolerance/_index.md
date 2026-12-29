@@ -63,10 +63,6 @@ url: /ru/net/geometry-processing/set-linearization-tolerance/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать GeoJSON с допуском в Aspose.GIS для .NET
 
 ## Введение
@@ -189,14 +185,8 @@ layer.Add(feature);
 **Тестировано с:** Aspose.GIS 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как конвертировать GeoJSON – Aspose.GIS для .NET](/gis/net/geo-data-conversion/)
 - [Создать Vector Layer, ограничить точность с Aspose.GIS для .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Создать Vector Layer в File GDB – руководство Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

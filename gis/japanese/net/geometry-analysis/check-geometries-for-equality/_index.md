@@ -33,10 +33,6 @@ url: /ja/net/geometry-analysis/check-geometries-for-equality/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用したジオメトリの等価性比較方法
 
 ## はじめに
@@ -152,15 +148,8 @@ A: はい、一時ライセンスは [購入ページ](https://purchase.aspose.c
 **テスト環境:** Aspose.GIS for .NET 24.11  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [C# でポリゴンジオメトリを作成し、Aspose.GIS for .NET で交差をチェック](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET を使用したジオメトリの空間重なり解析方法](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [ネットワークルーティングチェック: Aspose.GIS で接触ジオメトリを確認](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

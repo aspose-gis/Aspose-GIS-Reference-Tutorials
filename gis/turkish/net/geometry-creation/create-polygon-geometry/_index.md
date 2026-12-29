@@ -61,10 +61,6 @@ url: /tr/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET ile Çokgen Geometrisi Nasıl Oluşturulur
 
 ## Giriş  
@@ -171,15 +167,8 @@ C: Kütüphane şu anda 2‑D geometrilere odaklanmıştır; 3‑D için Z‑de�
 **Test Edilen Versiyon:** Aspose.GIS 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.GIS Kullanarak Delikli Polygon Oluşturma](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [Aspose.GIS for .NET ile C# Polygon Geometrisi Oluşturma ve Kesişimi Kontrol Et](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET ile Buffer Oluşturma](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

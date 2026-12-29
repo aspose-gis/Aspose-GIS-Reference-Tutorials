@@ -75,10 +75,6 @@ url: /vi/net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi đường cong thành đường thẳng (tuyến hoá hình học) với Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -223,11 +219,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày **cách chuyển đổi 
 - [Cách tạo GeoJSON với dung sai Aspose.GIS cho .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Chuyển đổi đa giác thành đường thẳng với Aspose.GIS cho .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [Học cách tạo hình học LineString với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-linestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

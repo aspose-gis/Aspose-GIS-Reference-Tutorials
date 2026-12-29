@@ -65,10 +65,6 @@ url: /zh/net/layer-data-operations/read-features-from-gml/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS 读取 gml .net
 
 ## 介绍
@@ -206,10 +202,3 @@ A: 可以 – 您可以修改要素属性并调用 `layer.Save("output.gml", Dri
 - [使用 Aspose.GIS for .NET 读取 MapInfo MIF 文件](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
 - [使用 Aspose.GIS for .NET 在 C# 中获取 Shapefile 的所有要素属性值](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [使用 Aspose.GIS for .NET 创建带 SRS 的矢量图层](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

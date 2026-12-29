@@ -62,10 +62,6 @@ url: /ar/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مضلع من نقاط في C# واكتشاف التقاطع
 
 ## مقدمة
@@ -197,11 +193,3 @@ Console.WriteLine(geometry1.Disjoint(geometry2)); // False
 - [كيفية إنشاء هندسة مضلع باستخدام Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [كيفية إجراء تحليل تداخل مكاني للأشكال باستخدام Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [إنشاء مضلع مع هندسة ثقب باستخدام Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

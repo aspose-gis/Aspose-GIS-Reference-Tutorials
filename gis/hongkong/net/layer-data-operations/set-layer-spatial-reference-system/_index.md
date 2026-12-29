@@ -64,10 +64,6 @@ url: /zh-hant/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立向量圖層並設定圖層空間參考系統
 
 ## 簡介
@@ -191,15 +187,8 @@ A: Aspose.GIS 支援 .NET Framework 4.6 以上、.NET Core 3.1 以上、以及 .
 **測試環境：** Aspose.GIS 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.GIS for .NET 建立向量圖層並設定線性化容差](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [在 File GDB 中建立向量圖層 – Aspose.GIS .NET 教學](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [spatial reference wgs84 – 使用 Aspose.GIS 新增圖層至 GDB](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -61,10 +61,6 @@ url: /ru/net/geometry-processing/translate-geometry-to-wkb/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать wkb из linestring с помощью Aspose.GIS for .NET
 
 ## Введение
@@ -179,11 +175,3 @@ Well‑Known Binary (WKB) — это стандартизированное би
 - [Узнайте, как создать геометрию LineString с помощью Aspose.GIS for .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Создать геометрию Linestring и вариант WKB в Aspose.GIS for .NET](/gis/net/geometry-processing/specify-wkb-variant-on-translation/)
 - [Создать геометрию MultiLineString с помощью Aspose.GIS for .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

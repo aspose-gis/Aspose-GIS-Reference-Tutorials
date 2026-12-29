@@ -71,10 +71,6 @@ url: /hu/net/geometry-analysis/check-geometry-contains-another/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pont ellenőrzése poligonon belül C# – geometria tartalmazásának ellenőrzése
 
 ## Bevezetés
@@ -220,15 +216,8 @@ Ebben az útmutatóban bemutattuk a **check point inside polygon** gyakorlati me
 **Tesztelve:** Aspose.GIS 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan hozzunk létre poligon geometriát az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Poligon geometria létrehozása C#-ban és metszet ellenőrzése az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Hogyan számítsuk ki egy geometria középpontját az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

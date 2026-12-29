@@ -65,10 +65,6 @@ url: /sv/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa LineString ASP.NET – Kontroll av berörande geometrier med Aspose.GIS
 
 ## Introduktion
@@ -182,11 +178,3 @@ A: Genom att bekräfta att vägssegment endast möts vid delade slutpunkter (tou
 - [Hantera geospatial data med Aspose.GIS för .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Skapa polygongeometri C# och kontrollera korsning med Aspose.GIS för .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Hur man beräknar längden på en geometri i .NET med Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

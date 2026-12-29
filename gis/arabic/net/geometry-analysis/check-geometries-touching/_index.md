@@ -65,10 +65,6 @@ url: /ar/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء خط سلسلة ASP.NET – فحص التلامس بين الأشكال الهندسية باستخدام Aspose.GIS
 
 ## مقدمة
@@ -182,11 +178,3 @@ Console.WriteLine(geometry1.Touches(geometry4)); // False
 - [معالجة البيانات الجغرافية المكانية باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [إنشاء شكل مضلع C# والتحقق من التقاطع باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [كيفية حساب طول الشكل الهندسي في .NET باستخدام Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

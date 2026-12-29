@@ -94,10 +94,6 @@ url: /pl/net/geometry-creation/create-curve-polygon-geometry/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz warstwę wektorową i krzywą wielokąt z Aspose.GIS
 
 ## Wprowadzenie
@@ -274,11 +270,3 @@ Teraz nauczyłeś się, jak **create vector layer** i **create curve polygon** p
 - [Utwórz warstwę wektorową i Circular String w Aspose.GIS for .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Jak utworzyć warstwę wektorową z SRS przy użyciu Aspose.GIS for .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Utwórz wielokąt z otworem (Polygon with Hole) przy użyciu Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

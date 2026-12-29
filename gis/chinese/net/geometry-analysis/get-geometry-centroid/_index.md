@@ -72,10 +72,6 @@ url: /zh/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 计算几何的质心
 
 ## 介绍
@@ -215,11 +211,3 @@ A: 如有任何询问、支持或社区交流，您可以访问 Aspose.GIS 专�
 - [如何使用 Aspose.GIS for .NET 创建点几何并获取几何类型](/gis/net/geometry-analysis/get-geometry-type/)
 - [如何使用 Aspose.GIS for .NET 计算几何长度](/gis/net/geometry-analysis/get-geometry-length/)
 - [如何使用 Aspose.GIS for .NET 创建多边形几何](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

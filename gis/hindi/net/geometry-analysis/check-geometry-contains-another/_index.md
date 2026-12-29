@@ -69,10 +69,6 @@ url: /hi/net/geometry-analysis/check-geometry-contains-another/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बहुभुज के भीतर बिंदु जाँच c# – ज्यामिति में बिंदु समावेश जांच
 
 ## परिचय
@@ -219,14 +215,8 @@ A: Aspose.GIS `SpatiallyContains` मेथड के लिए सीमा प
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.GIS for .NET के साथ बहुभुज ज्यामिति कैसे बनाएं](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS for .NET के साथ बहुभुज ज्यामिति बनाएं C# और इंटरसेक्शन जांचें](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET के साथ ज्यामिति का सेंटरॉइड कैसे गणना करें](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

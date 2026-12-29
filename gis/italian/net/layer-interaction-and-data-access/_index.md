@@ -40,10 +40,6 @@ url: /it/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come modificare un layer – Interazione con i layer Aspose.GIS .NET
 
 ## Introduzione
@@ -152,10 +148,3 @@ R: No – una singola licenza Aspose.GIS copre tutti i formati supportati.
 - [Come ottenere valore attributo (Default) con Aspose.GIS per .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Leggi Shapefile C# – Filtra le feature per attributo con Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Come modificare un layer – Interazione con i layer Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

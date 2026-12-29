@@ -75,10 +75,6 @@ url: /zh/net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 WKT 转换为复合曲线几何（使用 Aspose.GIS for .NET）
 
 ## 介绍
@@ -204,11 +200,3 @@ A: 可通过 Aspose.GIS 社区论坛寻求帮助，或查阅随许可证提供�
 - [创建复合曲线几何](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [使用 Aspose.GIS for .NET 从 WKT 计数点](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [使用 Aspose.GIS for .NET 创建 MultiLineString 几何](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

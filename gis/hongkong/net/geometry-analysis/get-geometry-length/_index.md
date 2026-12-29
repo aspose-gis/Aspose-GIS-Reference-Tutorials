@@ -67,10 +67,6 @@ url: /zh-hant/net/geometry-analysis/get-geometry-length/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS 在 .NET 中計算幾何長度
 
 ## 簡介
@@ -198,10 +194,3 @@ A: 可以，Aspose.GIS for .NET 提供多種格式化選項，讓您依需求自
 - [了解如何使用 Aspose.GIS for .NET 建立 LineString 幾何](/gis/net/geometry-creation/create-linestring-geometry/)
 - [如何使用 Aspose.GIS for .NET 計算面積](/gis/net/geometry-analysis/get-geometry-area/)
 - [如何使用 Aspose.GIS for .NET 建立點幾何並取得幾何類型](/gis/net/geometry-analysis/get-geometry-type/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

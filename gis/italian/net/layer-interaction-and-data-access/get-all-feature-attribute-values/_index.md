@@ -37,10 +37,6 @@ url: /it/net/layer-interaction-and-data-access/get-all-feature-attribute-values/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recupera tutti i valori degli attributi delle feature
 
 ## Introduzione
@@ -171,9 +167,3 @@ R: Visita il [forum di supporto Aspose GIS](https://forum.aspose.com/c/gis/33) p
 - [Ottieni gli attributi del layer – Recupera le informazioni degli attributi del layer con Aspose.GIS per .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Come ottenere il valore dell'attributo (predefinito) con Aspose.GIS per .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Leggi Shapefile C# – Filtra le feature per attributo con Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

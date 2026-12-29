@@ -68,10 +68,6 @@ url: /nl/net/geometry-creation/create-geometry-collection/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een geometry collection .NET met Aspose.GIS
 
 ## Inleiding
@@ -233,9 +229,3 @@ geometryCollection.Add(line);
 - [Leer hoe je MultiPolygon-geometry maakt met Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Maak MultiLineString-geometry met Aspose.GIS voor .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Maak MultiPoint-geometry .NET met Aspose.GIS](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

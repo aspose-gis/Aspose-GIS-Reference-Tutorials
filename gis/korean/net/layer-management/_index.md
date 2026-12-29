@@ -40,10 +40,6 @@ url: /ko/net/layer-management/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET으로 파일 GDB 생성 및 레이어 관리 방법
 
 ## 소개
@@ -201,10 +197,3 @@ A: `dataset.GetLayers()`를 호출하여 반환된 컬렉션을 확인하세요;
 - [Aspose.GIS로 .NET 파일 지오데이터베이스 데이터셋 만들기](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – Aspose.GIS를 사용해 GDB에 레이어 추가](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Aspose.GIS로 File GDB 데이터셋에서 레이어 삭제하는 방법](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

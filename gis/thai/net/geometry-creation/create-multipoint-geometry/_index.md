@@ -71,10 +71,6 @@ url: /th/net/geometry-creation/create-multipoint-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเรขาคณิต MultiPoint .NET ด้วย Aspose.GIS
 
 ## บทนำ
@@ -192,11 +188,3 @@ A: ได้, มีใบอนุญาตชั่วคราวสำหร
 - [เรียนรู้วิธีสร้าง LineString Geometry ด้วย Aspose.GIS for .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [สร้าง MultiLineString Geometry ด้วย Aspose.GIS for .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [เรียนรู้วิธีสร้าง MultiPolygon Geometry ด้วย Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

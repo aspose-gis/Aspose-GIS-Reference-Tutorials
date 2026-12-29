@@ -73,10 +73,6 @@ url: /nl/net/geometry-analysis/create-geometry-buffer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe geometrie bufferen met Aspose.GIS voor .NET
 
 ## Introductie
@@ -241,15 +237,8 @@ Deze lus print elke vertex van de verkleinde polygon, waarmee de buffergeometrie
 **Getest met:** Aspose.GIS voor .NET (laatste release)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe een polygongeometrie maken met Aspose.GIS voor .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Hoe ruimtelijke overlap‑analyse van geometrieën uitvoeren met Aspose.GIS voor .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Hoe het centroid van een geometrie verkrijgen met Aspose.GIS voor .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

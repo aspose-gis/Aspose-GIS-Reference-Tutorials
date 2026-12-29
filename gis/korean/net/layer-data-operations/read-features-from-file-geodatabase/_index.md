@@ -72,10 +72,6 @@ url: /ko/net/layer-data-operations/read-features-from-file-geodatabase/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 Aspose.GIS로 지오데이터베이스 피처 읽기
 
 ## 소개
@@ -202,11 +198,3 @@ A: 물론입니다. [release page](https://releases.aspose.com/)에서 Aspose.GI
 - [파일 지오데이터베이스 생성 및 GDB 레이어에 그리드 설정 (Aspose.GIS)](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [Aspose.GIS를 사용해 파일 GDB 레이어에서 ObjectID 읽는 방법](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
 - [Aspose.GIS for .NET으로 레이어 속성 검색 및 업데이트 배우기](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

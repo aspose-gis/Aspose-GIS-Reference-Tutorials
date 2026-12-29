@@ -74,10 +74,6 @@ url: /th/net/layer-data-operations/set-tolerances-for-file-gdb-layer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างชุดข้อมูลไฟล์ GDB และตั้งค่าความคลาดเคลื่อนของเลเยอร์
 
 ## บทนำ
@@ -209,10 +205,3 @@ Aspose.GIS รองรับ **50+ spatial file formats** (รวมถึง S
 - [วิธีสร้างชุดข้อมูล GDB ด้วย Aspose.GIS for .NET](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [วิธีเพิ่มเลเยอร์ไปยังชุดข้อมูล File GDB ด้วยระบบอ้างอิงเชิงพื้นที่ WGS84 โดยใช้ Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [กำหนด Precision Grid สำหรับเลเยอร์ File Gdb](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

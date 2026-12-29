@@ -65,10 +65,6 @@ url: /vi/net/geometry-analysis/check-geometries-touching/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo line string ASP.NET – Kiểm tra Touching Geometries với Aspose.GIS
 
 ## Giới thiệu
@@ -183,11 +179,3 @@ A: Bằng cách xác nhận rằng các đoạn đường chỉ gặp nhau tại
 - [Xử lý Dữ liệu Địa không gian với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Tạo Đa giác Geometry C# và Kiểm tra Giao nhau với Aspose.GIS cho .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Cách tính Độ dài Geometry trong .NET với Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

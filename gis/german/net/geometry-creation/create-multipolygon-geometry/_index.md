@@ -54,10 +54,6 @@ url: /de/net/geometry-creation/create-multipolygon-geometry/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Multipolygon-Geometrie mit Aspose.GIS erstellt
 
 ## Einführung
@@ -165,11 +161,3 @@ Herzlichen Glückwunsch! Sie haben erfolgreich eine MultiPolygon‑Geometrie mit
 - [Wie man Polygon-Geometrie mit Aspose.GIS für .NET erstellt](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Verwenden Sie Aspose.GIS für .NET zum Erzeugen von Puffergeometrien](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [Wie man Shapefile mit Aspose.GIS für .NET erstellt](/gis/net/layer-management/create-new-shapefile/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

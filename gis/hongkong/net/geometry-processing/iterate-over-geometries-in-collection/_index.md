@@ -64,10 +64,6 @@ url: /zh-hant/net/geometry-processing/iterate-over-geometries-in-collection/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立幾何集合並遍歷幾何物件
 
 在本實作指南中，您將學習如何使用 Aspose.GIS for .NET **create geometry collection** 物件，並遍歷其成員。無論您是構建地圖服務、執行空間分析，或是需要 **process geospatial data** 以支援位置感知的應用程式，本文示範的模式都能讓您乾淨且高效地處理異構形狀。
@@ -198,11 +194,3 @@ A: 當然可以，您可透過整合自訂模組與利用提供的可擴充性�
 - [使用 Aspose.GIS for .NET 建立 MultiLineString 幾何](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [學習如何使用 Aspose.GIS 建立 MultiPolygon 幾何](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [.NET 中如何新增點並遍歷幾何](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /ru/net/geometry-analysis/check-geometries-intersection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать полигон из точек в C# и определить пересечение
 
 ## Введение
@@ -199,11 +195,3 @@ Console.WriteLine(geometry1.Disjoint(geometry2)); // False
 - [Как создать полигональную геометрию с Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Как выполнить пространственный анализ перекрытия геометрий с Aspose.GIS for .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Создать полигон с отверстием с помощью Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /cs/net/layer-data-operations/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení funkcí MapInfo TAB – operace s daty vrstvy
 
 ## Úvod
@@ -238,10 +234,3 @@ A: Po načtení `Layer` můžete zavolat `layer.Save("output.geojson", FileForma
 **Poslední aktualizace:** 2026-09-20  
 **Testováno s:** Aspose.GIS pro .NET 24.11 (nejnovější v době psaní)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

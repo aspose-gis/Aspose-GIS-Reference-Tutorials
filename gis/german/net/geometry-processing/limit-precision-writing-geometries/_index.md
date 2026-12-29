@@ -62,10 +62,6 @@ url: /de/net/geometry-processing/limit-precision-writing-geometries/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Präzision beim Schreiben von Geometrien mit Aspose.GIS begrenzt
 
 Wenn Sie sich fragen **wie man die Präzision begrenzt** beim Schreiben von Geometrien in einer .NET GIS‑Anwendung, bietet Aspose.GIS für .NET eine unkomplizierte, leistungsstarke Methode zur Steuerung der Koordinatenrundung. In diesem Tutorial führen wir Sie durch den gesamten Prozess – von der Einrichtung der Umgebung bis zur Überprüfung, dass die Ausgabe die von Ihnen definierten Präzisionsregeln einhält.
@@ -197,13 +193,6 @@ A: Ja, Aspose.GIS ist so konzipiert, dass es alles von schnellen Prototypen bis 
 - [Wie man GeoJSON konvertiert – Aspose.GIS für .NET](/gis/net/geo-data-conversion/)
 - [Wie man Geometrie prüft mit Aspose.GIS für .NET](/gis/net/geometry-analysis/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
 {
@@ -213,5 +202,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
     Console.WriteLine("{0}, {1}, {2}", point.X, point.Y, point.Z);
 }
 ```
-
-{{< /blocks/products/pf/main-wrap-class >}}

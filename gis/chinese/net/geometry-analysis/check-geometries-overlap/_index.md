@@ -36,10 +36,6 @@ url: /zh/net/geometry-analysis/check-geometries-overlap/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS 对几何体进行空间重叠分析
 
 ## 介绍
@@ -140,18 +136,11 @@ A4: 您可以从[此处](https://purchase.aspose.com/temporary-license/)获取�
 **Q5: 在哪里可以获得 Aspose.GIS for .NET 的支持？**  
 A5: 如需任何帮助或查询，请访问 Aspose.GIS 论坛[此处](https://forum.aspose.com/c/gis/33)。
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [GIS 覆盖分析 - 使用 Aspose.GIS for .NET 执行覆盖操作](/gis/net/geometry-analysis/find-geometry-overlays/)
 - [创建多边形几何体 C# 并使用 Aspose.GIS for .NET 检查相交](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [网络路由检查：使用 Aspose.GIS 检查相切几何体](/gis/net/geometry-analysis/check-geometries-touching/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

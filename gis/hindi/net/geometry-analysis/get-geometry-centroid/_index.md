@@ -74,10 +74,6 @@ url: /hi/net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET के साथ ज्यामिति का सेंटरॉइड कैसे गणना करें
 
 ## परिचय
@@ -216,11 +212,3 @@ A: हाँ। `IPoint` प्राप्त करने के बाद, �
 - [Aspose.GIS for .NET के साथ पॉइंट ज्यामिति कैसे बनाएं और ज्यामिति प्रकार प्राप्त करें](/gis/net/geometry-analysis/get-geometry-type/)
 - [Aspose.GIS के साथ .NET में ज्यामिति लंबाई कैसे गणना करें](/gis/net/geometry-analysis/get-geometry-length/)
 - [Aspose.GIS for .NET के साथ पॉलिगॉन ज्यामिति कैसे बनाएं](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

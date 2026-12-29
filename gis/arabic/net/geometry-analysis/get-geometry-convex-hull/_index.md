@@ -73,10 +73,6 @@ url: /ar/net/geometry-analysis/get-geometry-convex-hull/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حساب الغلاف المحدب باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -210,9 +206,3 @@ A: نعم، يمكنك كتابة الشكل الهندسي `convexHull` إلى 
 - [كيفية حساب المساحة باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [كيفية حساب مركز الشكل الهندسي باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
 - [كيفية إنشاء منطقة عازلة للشكل الهندسي باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

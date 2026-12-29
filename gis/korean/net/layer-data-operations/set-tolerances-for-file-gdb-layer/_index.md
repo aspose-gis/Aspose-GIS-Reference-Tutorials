@@ -73,10 +73,6 @@ url: /ko/net/layer-data-operations/set-tolerances-for-file-gdb-layer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파일 GDB 데이터셋 생성 및 레이어 허용오차 설정 방법
 
 ## 소개
@@ -216,11 +212,3 @@ Aspose.GIS는 **50개 이상의 공간 파일 형식**(Shapefile, GeoJSON, KML, 
 - [Aspose.GIS for .NET으로 GDB 데이터셋 만들기](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Aspose.GIS를 사용해 WGS84 공간 참조로 파일 GDB 데이터셋에 레이어 추가하기](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [파일 GDB 레이어에 대한 정밀도 그리드 정의](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /th/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขเลเยอร์ – Aspose.GIS .NET Layer Interaction
 
 ## บทนำ
@@ -155,10 +151,3 @@ A: ไม่ – ไลเซนส์ Aspose.GIS เพียงหนึ่ง
 - [วิธีรับค่าแอตทริบิวต์ (Default) ด้วย Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [อ่าน Shapefile C# – กรองฟีเจอร์ตามแอตทริบิวต์ด้วย Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [วิธีแก้ไขเลเยอร์ – Aspose.GIS .NET Layer Interaction](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

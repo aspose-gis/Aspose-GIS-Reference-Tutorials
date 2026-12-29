@@ -77,10 +77,6 @@ url: /pt/net/geometry-analysis/calculate-distance-between-geometries/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Calcular a Distância Entre Geometrias com Aspose.GIS
 
 ## Introdução
@@ -228,11 +224,3 @@ Calcular a distância entre geometrias é uma operação fundamental em qualquer
 - [Como Calcular o Comprimento da Geometria .NET com Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [Como Calcular Área com Aspose.GIS para .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [Como Realizar Análise de Sobreposição Espacial de Geometrias com Aspose.GIS para .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

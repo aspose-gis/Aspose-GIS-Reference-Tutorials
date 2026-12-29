@@ -61,10 +61,6 @@ url: /fr/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer une géométrie de polygone avec Aspose.GIS pour .NET
 
 ## Introduction  
@@ -171,15 +167,8 @@ R : La bibliothèque se concentre actuellement sur les géométries 2‑D ; 
 **Testé avec :** Aspose.GIS 24.11 for .NET  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Créer un polygone avec trou géométrique en utilisant Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [Créer une géométrie de polygone C# et vérifier l’intersection avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Comment créer un tampon avec Aspose.GIS pour .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

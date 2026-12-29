@@ -33,10 +33,6 @@ url: /ar/net/geometry-analysis/check-geometries-for-equality/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية مقارنة الأشكال الهندسية للتساوي باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -154,14 +150,8 @@ Console.WriteLine(geometry1.SpatiallyEquals(geometry2)); // False
 **تم الاختبار باستخدام:** Aspose.GIS لـ .NET 24.11  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء شكل مضلع C# والتحقق من التقاطع باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [كيفية إجراء تحليل التداخل المكاني للأشكال باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [فحص توجيه الشبكة: الأشكال المتلامسة باستخدام Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

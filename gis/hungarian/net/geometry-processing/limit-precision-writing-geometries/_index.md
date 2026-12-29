@@ -62,10 +62,6 @@ url: /hu/net/geometry-processing/limit-precision-writing-geometries/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korlátozhatja a pontosságot geometria írásakor az Aspose.GIS használatával
 
 Ha kíváncsi vagy **hogyan korlátozhatja a pontosságot** geometria írásakor egy .NET GIS alkalmazásban, az Aspose.GIS for .NET egyszerű, nagy‑teljesítményű módot kínál a koordináta kerekítés szabályozására. Ebben az útmutatóban végigvezetünk a teljes folyamaton – a környezet beállításától a kimenet pontossági szabályainak ellenőrzéséig.
@@ -197,12 +193,6 @@ A: Igen, az Aspose.GIS úgy van tervezve, hogy mindenféle feladatot kezeljen, a
 - [Hogyan konvertáljunk GeoJSON‑t – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [Hogyan ellenőrizzük a geometriát az Aspose.GIS for .NET használatával](/gis/net/geometry-analysis/)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
 {
@@ -212,5 +202,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.GeoJson))
     Console.WriteLine("{0}, {1}, {2}", point.X, point.Y, point.Z);
 }
 ```
-
-{{< /blocks/products/pf/main-wrap-class >}}

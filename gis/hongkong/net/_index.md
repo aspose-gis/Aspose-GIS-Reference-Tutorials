@@ -51,10 +51,6 @@ url: /zh-hant/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.GIS for .NET 將 Shapefile 轉換為 GeoJSON
 
 ## 介紹
@@ -209,10 +205,3 @@ A: 範例專案已包含於上方連結的 **GeoData 轉換** 教學章節中。
 - [如何使用 Aspose.GIS for .NET 將 Shapefile 轉換為 GeoJSON](/gis/net/layer-management/extract-features-to-geojson/)
 - [如何使用 Aspose.GIS for .NET 將 GeoJSON 轉換為 File GDB](/gis/net/layer-management/convert-geojson-layer-to-file-gdb/)
 - [如何使用 Aspose.GIS 將 GeoJSON 轉換為 TopoJSON](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

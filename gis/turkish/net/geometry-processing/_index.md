@@ -54,10 +54,6 @@ url: /tr/net/geometry-processing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometri işleme
 
 ## Giriş
@@ -194,10 +190,3 @@ C: Kesinlikle – API, istenen ondalık basamak sayısını veya bir tolerans de
 - [WKT'yi Geometriye Dönüştür: MultiCurve with Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
 - [WKB Geometrisini Aspose.GIS for .NET ile Dönüştür](/gis/net/geometry-processing/translate-geometry-from-wkb/)
 - [.NET'te Geometri Hassasiyetini Azaltma ve Z'yi Yuvarlama](/gis/net/geometry-processing/reduce-geometry-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

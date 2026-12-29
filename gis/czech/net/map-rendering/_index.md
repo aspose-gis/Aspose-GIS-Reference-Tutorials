@@ -67,10 +67,6 @@ url: /cs/net/map-rendering/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak označit mapu a importovat SLD pomocí Aspose.GIS pro .NET
 
 ## Úvod
@@ -189,11 +185,3 @@ Prozkoumejte svět vizualizace rastrových dat s Aspose.GIS pro .NET. Naučte se
 - [How to Generate SVG Map and Add Cities with Aspose.GIS for .NET](/gis/net/map-rendering/render-a-map/)
 - [How to create styled map asp.net using Aspose.GIS](/gis/net/map-rendering/import-styled-layer-descriptor/)
 - [How to Import SLD and Render Maps with Aspose.GIS for .NET](/gis/net/map-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

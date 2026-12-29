@@ -37,10 +37,6 @@ url: /cs/net/layer-management/create-vector-layer-with-srs/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit vektorovou vrstvu s SRS pomocí Aspose.GIS pro .NET
 
 ## Úvod
@@ -203,11 +199,3 @@ Nyní jste se naučili **how to create vector layer** s vlastním systémem pros
 - [Vytvořit vektorovou vrstvu a nastavit systém prostorové reference vrstvy](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Vytvořit vektorovou vrstvu v souboru GDB – Aspose.GIS .NET tutoriál](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Jak upravit vrstvu – Aspose.GIS .NET interakce vrstvy](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

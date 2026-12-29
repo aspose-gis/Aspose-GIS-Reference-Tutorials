@@ -74,10 +74,6 @@ url: /cs/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření šířky atributu shapefile pomocí Aspose.GIS pro .NET
 
 V tomto příkladu vektorové vrstvy se naučíte, jak **vytvořit šířku atributu shapefile** při generování shapefile pomocí Aspose.GIS pro .NET. Řízení délky atributu je zásadní pro integritu dat, zejména při sdílení souborů s jinými GIS nástroji, které očekávají sloupec DBF pevné velikosti.
@@ -190,10 +186,3 @@ Stáhněte si nejnovější Aspose.GIS pro .NET z [download link](https://releas
 - [Získat atributy vrstvy – Získat informace o atributech vrstvy pomocí Aspose.GIS pro .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Jak získat hodnotu atributu (výchozí) pomocí Aspose.GIS pro .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Vytvořit vektorovou vrstvu v souboru GDB – Aspose.GIS .NET tutoriál](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /pl/net/geometry-processing/iterate-over-geometries-in-collection/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kolekcję geometrii i iteruj po geometriach
 
 W tym praktycznym przewodniku nauczysz się **create geometry collection** oraz iterować po ich elementach przy użyciu Aspose.GIS dla .NET. Niezależnie od tego, czy budujesz usługę mapowania, wykonujesz analizę przestrzenną, czy potrzebujesz **process geospatial data** dla aplikacji świadomej lokalizacji, przedstawione wzorce pozwalają obsługiwać różnorodne kształty w sposób czysty i wydajny.
@@ -205,11 +201,3 @@ Opanowując, jak **create geometry collection** i iterować po jej elementach, o
 - [Utwórz geometrię MultiLineString przy użyciu Aspose.GIS dla .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
 - [Dowiedz się, jak utworzyć geometrię MultiPolygon przy użyciu Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Jak dodać punkty i iterować po geometrii w .NET](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

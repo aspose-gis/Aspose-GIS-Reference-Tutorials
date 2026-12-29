@@ -42,10 +42,6 @@ url: /vi/net/layer-management/filter-features-by-attribute/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc shapefile c# – lọc thuộc tính với Aspose.GIS
 
 ## Giới thiệu
@@ -148,10 +144,3 @@ Có, bạn có thể tìm thêm các hướng dẫn và tài liệu trên [Aspos
 - [Học cách Truy xuất và Cập nhật Thuộc tính Lớp với Aspose.GIS cho .NET](/gis/net/layer-interaction-and-data-access/)
 - [Lấy Tất cả Giá trị Thuộc tính Tính năng từ Shapefile trong C# sử dụng Aspose.GIS cho .NET](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [Tạo Shapefile mới và Sửa đổi Các tính năng Lớp – Aspose.GIS](/gis/net/layer-interaction-and-data-access/modify-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

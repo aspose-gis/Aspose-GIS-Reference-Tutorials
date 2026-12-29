@@ -36,10 +36,6 @@ url: /hu/net/layer-management/add-layer-to-file-gdb-dataset/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan adjunk hozzá réteget – térbeli referenciavonal wgs84 az Aspose.GIS-szel
 
 ## Bevezetés
@@ -155,8 +151,6 @@ A: Fedezd fel a részletes dokumentációt [here](https://reference.aspose.com/g
 **Tesztelve ezzel:** Aspose.GIS for .NET (latest stable version)  
 **Szerző:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (var layer = dataset.OpenLayer("data"))
 {
@@ -170,8 +164,3 @@ using (var layer = dataset.OpenLayer("data"))
 - [File Geodatabase .NET adathalmaz létrehozása Aspose.GIS-szel](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Vektor réteg létrehozása File GDB-ben – Aspose.GIS .NET oktatóanyag](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [File GDB adathalmaz létrehozása és toleranciák beállítása egy réteghez](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

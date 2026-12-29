@@ -75,10 +75,6 @@ url: /cs/net/geometry-processing/linearize-geometry/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod křivek na čáry (linearizace geometrie) s Aspose.GIS pro .NET
 
 ## Úvod
@@ -223,11 +219,3 @@ V tomto tutoriálu jsme pokryli **jak převést křivky na čáry** (linearizova
 - [Jak vytvořit GeoJSON s tolerancí Aspose.GIS pro .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [Převod polygonu na čáru s Aspose.GIS pro .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
 - [Naučte se, jak vytvořit geometrii LineString s Aspose.GIS pro .NET](/gis/net/geometry-creation/create-linestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ url: /hu/net/layer-data-operations/read-features-from-openstreetmap-xml/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OSM Shapefile formátumba konvertálása – Jellemzők olvasása az OpenStreetMap XML-ből az Aspose.GIS-ben
 
 ## Gyors válaszok
@@ -111,8 +107,6 @@ Igen, kérj ideiglenes licencet a [ideiglenes licenc oldalról](https://purchase
 **Tesztelve a következővel:** Aspose.GIS 24.5 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.Gis;
 using Aspose.GIS.Examples.CSharp;
@@ -153,8 +147,3 @@ foreach (Feature feature in layer)
 - [Hogyan konvertáljunk Shapefile‑t GeoJSON‑re az Aspose.GIS for .NET használatával – Átfogó oktatóanyagok](/gis/net/)
 - [Hogyan konvertáljunk GeoJSON‑t TopoJSON‑re az Aspose.GIS használatával](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Shapefile olvasása C# – Jellemzők szűrése attribútum szerint az Aspose.GIS‑szel](/gis/net/layer-management/filter-features-by-attribute/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

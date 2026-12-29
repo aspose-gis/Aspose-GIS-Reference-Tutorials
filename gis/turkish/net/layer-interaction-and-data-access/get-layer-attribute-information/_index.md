@@ -65,10 +65,6 @@ url: /tr/net/layer-interaction-and-data-access/get-layer-attribute-information/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özellikleri Nasıl Alırsınız
 
 ## Giriş
@@ -218,8 +214,3 @@ Aspose.GIS for .NET kullanarak **özellikleri nasıl alacağınızı** yeni öğ
 - [Aspose.GIS for .NET ile Özellik Değerini (Varsayılan) Alma](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Katmanı Değiştirme – Aspose.GIS .NET Katman Etkileşimi](/gis/net/layer-interaction-and-data-access/)
 - [Aspose.GIS'te File GDB Katmanından Object ID Okuma](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

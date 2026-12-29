@@ -69,10 +69,6 @@ url: /cs/net/geometry-analysis/check-geometry-contains-another/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrola bodu uvnitř polygonu c# – kontrola, zda geometrie obsahuje jinou
 
 ## Úvod
@@ -219,15 +215,8 @@ V tomto průvodci jsme ukázali praktické řešení **check point inside polygo
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak vytvořit polygonovou geometrii pomocí Aspose.GIS pro .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Vytvořit polygonovou geometrii C# a zkontrolovat průnik pomocí Aspose.GIS pro .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Jak vypočítat těžiště geometrie pomocí Aspose.GIS pro .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

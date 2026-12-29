@@ -68,10 +68,6 @@ url: /ar/net/layer-data-operations/read-object-id-from-file-gdb-layer/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة ObjectID من طبقة File GDB باستخدام Aspose.GIS
 
 ## مقدمة
@@ -204,11 +200,3 @@ Aspose.GIS لـ .NET مصمم خصيصًا لتطبيقات .NET. ومع ذلك�
 - [إنشاء طبقة متجهة في File GDB – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [تعلم استرجاع وتحديث سمات الطبقة باستخدام Aspose.GIS لـ .NET](/gis/net/layer-interaction-and-data-access/)
 - [كيفية الحصول على السمات – استرجاع معلومات سمات الطبقة باستخدام Aspose.GIS لـ .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

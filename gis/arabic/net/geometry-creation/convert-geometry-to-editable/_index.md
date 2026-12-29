@@ -75,10 +75,6 @@ url: /ar/net/geometry-creation/convert-geometry-to-editable/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة نقطة إلى خط متعدد وتحويل الهندسة إلى صيغة قابلة للتحرير باستخدام Aspose.GIS
 
 ## مقدمة
@@ -213,11 +209,3 @@ Console.WriteLine(readOnlyLine.AsText()); // LINESTRING (1 1, 2 2)
 - [تعلم كيفية إنشاء هندسة LineString باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [كيفية عد الرؤوس في الهندسة باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/count-points-in-geometry/)
 - [إنشاء مجموعة هندسية باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-geometry-collection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

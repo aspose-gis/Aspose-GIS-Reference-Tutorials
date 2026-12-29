@@ -62,10 +62,6 @@ url: /ar/net/geometry-processing/limit-precision-reading-geometries/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء طبقة متجهة باستخدام Aspose.GIS لـ .NET
 
 ## مقدمة
@@ -217,11 +213,3 @@ using (VectorLayer layer = VectorLayer.Open(path, Drivers.Shapefile, options))
 - [كيفية تحديد الدقة عند كتابة الهندسات باستخدام Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [كيفية إنشاء طبقة متجهة مع نظام الإحداثيات المرجعي باستخدام Aspose.GIS لـ .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [إنشاء طبقة متجهة في ملف GDB – درس Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /fr/net/geometry-creation/count-points-in-geometry/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment compter les sommets dans une géométrie avec Aspose.GIS pour .NET
 
 Compter les sommets est une opération courante lorsque vous travaillez avec des données spatiales. Dans ce tutoriel, vous découvrirez **comment compter les sommets** dans un objet géométrique, verrez une méthode pratique pour **ajouter des points à une ligne**, et apprendrez comment l’API Aspose.GIS .NET rend l’ensemble du processus indolore. Que vous validiez la qualité des données ou prépariez la géométrie pour une analyse ultérieure, maîtriser ce modèle accélérera votre développement SIG.
@@ -179,11 +175,3 @@ R : Oui, vous pouvez profiter de l’essai gratuit depuis la [page des version
 - [Apprendre à créer une géométrie LineString avec Aspose.GIS pour .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [Comment ajouter un point à un LineString et convertir la géométrie en format éditable avec Aspose.GIS](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Comment compter les géométries dans une géométrie avec Aspose.GIS](/gis/net/geometry-creation/count-geometries-in-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

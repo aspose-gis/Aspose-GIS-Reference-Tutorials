@@ -66,10 +66,6 @@ url: /es/net/layer-data-operations/read-features-from-gml/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo leer gml .net usando Aspose.GIS
 
 ## Introducción
@@ -207,11 +203,3 @@ Ahora tienes una receta completa y lista para producción sobre **cómo leer gml
 - [Leer archivos MapInfo MIF con Aspose.GIS para .NET](/gis/net/layer-data-operations/read-features-from-mapinfo-interchange/)
 - [Obtener todos los valores de atributos de características de un Shapefile en C# usando Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [Cómo crear una capa vectorial con SRS usando Aspose.GIS para .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

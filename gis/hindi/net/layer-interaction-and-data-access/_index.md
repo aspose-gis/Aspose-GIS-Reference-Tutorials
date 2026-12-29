@@ -40,10 +40,6 @@ url: /hi/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लेयर को संशोधित कैसे करें – Aspose.GIS .NET लेयर इंटरैक्शन
 
 ## परिचय
@@ -153,10 +149,3 @@ A: नहीं – एक ही Aspose.GIS लाइसेंस सभी स
 - [Aspose.GIS for .NET के साथ एट्रिब्यूट मान (डिफ़ॉल्ट) प्राप्त करने का तरीका](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Shapefile C# पढ़ें – Aspose.GIS के साथ एट्रिब्यूट द्वारा फीचर फ़िल्टर करें](/gis/net/layer-management/filter-features-by-attribute/)
 - [लेयर को संशोधित कैसे करें – Aspose.GIS .NET लेयर इंटरैक्शन](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

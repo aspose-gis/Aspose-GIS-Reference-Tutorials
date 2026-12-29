@@ -51,10 +51,6 @@ url: /tr/net/layer-data-operations/warp-raster-formats/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Raster hücre boyutunu al – raster formatlarını warpla
 
 ## Giriş
@@ -191,11 +187,3 @@ C: Evet, geçici bir lisansa ihtiyacınız varsa, birini [buradan](https://purch
 - [Katman Veri İşlemleri](/gis/net/layer-data-operations/)
 - [Aspose.GIS kullanarak WGS84 uzamsal referanslı File GDB Veri Setine Katman Ekleme](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Aspose.GIS for .NET ile SRS kullanan Vektör Katmanı Oluşturma](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

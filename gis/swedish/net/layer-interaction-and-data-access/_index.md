@@ -38,10 +38,6 @@ url: /sv/net/layer-interaction-and-data-access/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man modifierar lager – Aspose.GIS .NET lagerinteraktion
 
 ## Introduktion
@@ -150,10 +146,3 @@ A: Nej – en enda Aspose.GIS‑licens täcker alla stödjade format.
 - [Hur man hämtar attributvärde (standard) med Aspose.GIS för .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Läs Shapefile C# – filtrera funktioner efter attribut med Aspose.GIS](/gis/net/layer-management/filter-features-by-attribute/)
 - [Hur man modifierar lager – Aspose.GIS .NET lagerinteraktion](/gis/net/layer-interaction-and-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

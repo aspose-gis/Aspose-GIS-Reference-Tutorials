@@ -32,10 +32,6 @@ url: /tr/net/layer-management/access-features-in-topojson/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET ile TopoJSON Özelliklerini Açığa Çıkarma
 
 ## Giriş
@@ -137,15 +133,8 @@ Tebrikler! Aspose.GIS for .NET kullanarak TopoJSON özelliklerine .NET içinde b
 **Test Edilen:** Aspose.GIS 23.10 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.GIS ile GeoJSON'u TopoJSON'a Dönüştürme](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Katman Özelliklerini Al – Aspose.GIS for .NET ile Katman Özellik Bilgilerini Getirme](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Aspose.GIS for .NET ile Katman Özelliklerini Kırpma](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

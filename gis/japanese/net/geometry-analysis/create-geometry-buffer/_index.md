@@ -72,10 +72,6 @@ url: /ja/net/geometry-analysis/create-geometry-buffer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用したジオメトリのバッファリング方法
 
 ## はじめに
@@ -239,15 +235,8 @@ A: サポートは [https://forum.aspose.com/c/gis/33](https://forum.aspose.com/
 **テスト済み:** Aspose.GIS for .NET (latest release)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.GIS for .NET を使用したポリゴンジオメトリの作成方法](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Aspose.GIS for .NET を使用したジオメトリの空間重複分析の実行方法](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Aspose.GIS for .NET を使用したジオメトリの重心取得方法](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

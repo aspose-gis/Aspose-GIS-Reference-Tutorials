@@ -52,10 +52,6 @@ url: /ja/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用したジオメトリのチェック方法
 
 ## はじめに
@@ -205,14 +201,8 @@ A: もちろんです。ジオメトリチェックを実行した後、`ToGeoJs
 **Tested With:** Aspose.GIS for .NET (latest stable release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [C# でポリゴンジオメトリを作成し、Aspose.GIS for .NET で交差をチェックする](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET でジオメトリの空間重なり分析を実行する方法](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Aspose.GIS for .NET で面積を計算する方法](/gis/net/geometry-analysis/get-geometry-area/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

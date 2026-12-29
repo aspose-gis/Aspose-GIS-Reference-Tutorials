@@ -74,10 +74,6 @@ url: /es/net/layer-data-operations/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer características de MapInfo TAB – operaciones de datos de capa
 
 ## Introducción
@@ -242,10 +238,3 @@ A: Después de cargar un `Layer`, puede llamar a `layer.Save("output.geojson", F
 **Última actualización:** 2026-09-20  
 **Probado con:** Aspose.GIS para .NET 24.11 (última versión al momento de escribir)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

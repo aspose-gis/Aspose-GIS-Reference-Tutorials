@@ -41,10 +41,6 @@ url: /ko/net/layer-management/filter-features-by-attribute/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # shapefile 읽기 C# – Aspose.GIS로 속성 필터링
 
 ## 소개
@@ -146,10 +142,3 @@ Aspose 임시 라이선스 페이지에서 임시 라이선스를 받을 수 있
 - [Aspose.GIS for .NET으로 레이어 속성 검색 및 업데이트 배우기](/gis/net/layer-interaction-and-data-access/)
 - [Aspose.GIS for .NET을 사용하여 C#에서 Shapefile의 모든 피처 속성 값 가져오기](/gis/net/layer-interaction-and-data-access/get-all-feature-attribute-values/)
 - [새 Shapefile 만들기 및 레이어 피처 수정 – Aspose.GIS](/gis/net/layer-interaction-and-data-access/modify-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

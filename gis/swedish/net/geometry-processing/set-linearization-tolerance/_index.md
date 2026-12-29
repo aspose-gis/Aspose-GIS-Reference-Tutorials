@@ -63,10 +63,6 @@ url: /sv/net/geometry-processing/set-linearization-tolerance/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar GeoJSON med tolerans Aspose.GIS för .NET
 
 ## Introduktion
@@ -193,15 +189,8 @@ By following these steps you now know **how to create GeoJSON**, configure the l
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man konverterar GeoJSON – Aspose.GIS för .NET](/gis/net/geo-data-conversion/)
 - [Skapa vektorlagring, begränsa precision med Aspose.GIS för .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Skapa vektorlagring i File GDB – Aspose.GIS .NET-handledning](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

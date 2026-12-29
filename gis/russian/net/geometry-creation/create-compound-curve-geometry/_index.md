@@ -82,10 +82,6 @@ url: /ru/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать геометрию изогнутой линии с помощью Aspose.GIS
 
 ## Введение
@@ -227,11 +223,3 @@ A: Посетите [форум Aspose.GIS](https://forum.aspose.com/c/gis/33), 
 - [Создать векторный слой и круговую строку в Aspose.GIS для .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Создать векторный слой и полигон с кривой в Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Преобразовать WKT в геометрию: MultiCurve с Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

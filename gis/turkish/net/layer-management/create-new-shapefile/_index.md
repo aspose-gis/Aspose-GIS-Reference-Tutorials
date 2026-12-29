@@ -37,10 +37,6 @@ url: /tr/net/layer-management/create-new-shapefile/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni Shapefile Oluştur
 
 ## Giriş
@@ -168,11 +164,3 @@ Tebrikler! Aspose.GIS for .NET kullanarak yeni bir shapefile'i başarıyla oluş
 - [Katman Özniteliklerini Al – Aspose.GIS for .NET ile Katman Öznitelik Bilgilerini Getir](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Vektör Katmanı Oluştur ve Katman Uzamsal Referans Sistemini Ayarla](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [File GDB'de Vektör Katmanı Oluştur – Aspose.GIS .NET Öğreticisi](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -74,10 +74,6 @@ url: /hu/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Poligon belső gyűrű létrehozása lyukkal az Aspose.GIS használatával
 
 ## Bevezetés
@@ -202,11 +198,3 @@ Ideiglenes licencet az Aspose.GIS-hez a **Aspose.GIS ideiglenes licenc oldalról
 - [Hogyan hozzunk létre poligon geometriát az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Ismerje meg, hogyan hozzon létre MultiPolygon geometriát az Aspose.GIS használatával](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Poligon konvertálása vonallá az Aspose.GIS for .NET használatával](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

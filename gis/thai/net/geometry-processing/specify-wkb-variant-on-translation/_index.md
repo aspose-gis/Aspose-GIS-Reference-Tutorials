@@ -55,10 +55,6 @@ url: /th/net/geometry-processing/specify-wkb-variant-on-translation/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเรขาคณิต Linestring & ตัวแปร WKB ใน Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -160,15 +156,8 @@ A: ใช่, API เดียวกันทำงานได้บน .NET Fr
 **ทดสอบกับ:** Aspose.GIS for .NET 23.9 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [การแปลงเรขาคณิตเป็นรูปแบบ WKB ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-processing/translate-geometry-to-wkb/)
 - [ระบุตัวแปร WKT ในการแปลงโดยใช้ Aspose.GIS](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
 - [สร้างเรขาคณิต MultiLineString ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

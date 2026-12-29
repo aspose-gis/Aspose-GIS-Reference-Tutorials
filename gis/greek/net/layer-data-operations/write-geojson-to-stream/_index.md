@@ -47,10 +47,6 @@ url: /el/net/layer-data-operations/write-geojson-to-stream/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία geojson από συντεταγμένες και εγγραφή σε ροή
 
 ## Εισαγωγή
@@ -192,17 +188,8 @@ Console.WriteLine(Encoding.UTF8.GetString(memoryStream.ToArray()));
 **Δοκιμή με:** Aspose.GIS 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-
-
 ## Σχετικά σεμινάρια
 
 - [Πώς να διαβάσετε GeoJSON από ροή με Aspose.GIS για .NET](/gis/net/layer-data-operations/read-geojson-from-stream/)
 - [Πώς να μετατρέψετε GeoJSON σε TopoJSON με Aspose.GIS](/gis/net/geo-data-conversion/convert-geojson-to-topojson/)
 - [Πώς να μετατρέψετε Shapefile σε GeoJSON χρησιμοποιώντας το Aspose.GIS για .NET](/gis/net/layer-management/extract-features-to-geojson/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

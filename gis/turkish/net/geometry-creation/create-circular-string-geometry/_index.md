@@ -68,10 +68,6 @@ url: /tr/net/geometry-creation/create-circular-string-geometry/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS ile dairesel dize kullanarak shapefile oluşturma
 
 ## Giriş
@@ -223,11 +219,3 @@ Bu adımları izleyerek artık Aspose.GIS for .NET kullanarak **shapefile** nesn
 - [Aspose.GIS for .NET ile Shapefile Oluşturma](/gis/net/layer-management/create-new-shapefile/)
 - [Aspose.GIS ile vektör katmanı ve eğri çokgen oluşturma](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Aspose.GIS for .NET kullanarak SRS ile Vektör Katmanı Oluşturma](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

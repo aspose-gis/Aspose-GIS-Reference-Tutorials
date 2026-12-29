@@ -54,10 +54,6 @@ url: /vi/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giảm kích thước tệp hình học bằng cách làm tròn Z trong .NET
 
 ## Giới thiệu
@@ -183,11 +179,3 @@ A: Bạn có thể nhận hỗ trợ bằng cách truy cập [diễn đàn Aspos
 - [Cách giới hạn độ chính xác khi ghi hình học với Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Tạo lớp vector, giới hạn độ chính xác với Aspose.GIS cho .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Cách chuyển đổi hình học sang WKT với Aspose.GIS cho .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

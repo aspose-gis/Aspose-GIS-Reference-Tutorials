@@ -64,10 +64,6 @@ url: /th/net/geometry-creation/convert-coordinates/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลงองศาทศนิยมเป็น DMS ด้วย Aspose.GIS
 
 ## บทนำ
@@ -178,10 +174,3 @@ Console.WriteLine(geoRef);
 - [วิธีสร้างจุดเรขาคณิตและรับประเภทเรขาคณิตด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [วิธีแปลง GeoJSON – Aspose.GIS สำหรับ .NET](/gis/net/geo-data-conversion/)
 - [สร้าง MultiPoint Geometry .NET ด้วย Aspose.GIS](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

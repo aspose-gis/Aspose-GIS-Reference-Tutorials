@@ -64,10 +64,6 @@ url: /id/net/layer-interaction-and-data-access/get-layer-attribute-information/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendapatkan Atribut
 
 ## Pendahuluan
@@ -216,9 +212,3 @@ Anda baru saja mempelajari **cara mendapatkan atribut** menggunakan Aspose.GIS u
 - [Cara Mendapatkan Nilai Atribut (Default) dengan Aspose.GIS untuk .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Cara Memodifikasi Lapisan – Interaksi Lapisan Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
 - [Baca Object ID dari Lapisan File GDB di Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

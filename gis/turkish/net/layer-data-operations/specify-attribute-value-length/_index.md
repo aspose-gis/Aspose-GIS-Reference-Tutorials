@@ -74,10 +74,6 @@ url: /tr/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET kullanarak shapefile öznitelik genişliğini oluşturma
 
 Bu vektör katman örneğinde, Aspose.GIS for .NET ile bir Shapefile oluştururken **shapefile öznitelik genişliğini oluşturmayı** öğreneceksiniz. Öznitelik uzunluğunu kontrol etmek, veri bütünlüğü için esastır, özellikle sabit‑boyutlu DBF sütunu bekleyen diğer GIS araçlarıyla dosyaları paylaştığınızda.
@@ -190,10 +186,3 @@ En son Aspose.GIS for .NET sürümünü [download link](https://releases.aspose.
 - [Katman Özniteliklerini Al – Aspose.GIS for .NET ile Katman Öznitelik Bilgilerini Getir](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Aspose.GIS for .NET ile Öznitelik Değerini (Varsayılan) Nasıl Alınır](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [File GDB'de Vektör Katman Oluştur – Aspose.GIS .NET Öğreticisi](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

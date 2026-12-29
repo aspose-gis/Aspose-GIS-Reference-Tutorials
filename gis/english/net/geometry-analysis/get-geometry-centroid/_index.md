@@ -76,10 +76,6 @@ url: /net/geometry-analysis/get-geometry-centroid/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to compute centroid of geometry with Aspose.GIS for .NET
 
 ## Introduction
@@ -218,11 +214,3 @@ A: Yes. After obtaining the `IPoint`, you can serialize it using Aspose.GIS's `G
 - [How to Create Point Geometry and Get Geometry Type with Aspose.GIS for .NET](/gis/net/geometry-analysis/get-geometry-type/)
 - [How to Calculate Geometry Length .NET with Aspose.GIS](/gis/net/geometry-analysis/get-geometry-length/)
 - [How to Create Polygon Geometry with Aspose.GIS for .NET](/gis/net/geometry-creation/create-polygon-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /zh/net/geometry-processing/set-linearization-tolerance/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用容差创建 GeoJSON Aspose.GIS for .NET
 
 ## 介绍
@@ -188,15 +184,8 @@ A: 使用 Aspose 论坛、专用支持门户，或产品仪表板中的 “Conta
 **测试版本：** Aspose.GIS 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何转换 GeoJSON – Aspose.GIS for .NET](/gis/net/geo-data-conversion/)
 - [创建矢量图层，限制精度 – Aspose.GIS for .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [在 File GDB 中创建矢量图层 – Aspose.GIS .NET 教程](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

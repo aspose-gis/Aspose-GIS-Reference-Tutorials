@@ -48,10 +48,6 @@ url: /th/net/geometry-creation/create-multilinestring-geometry/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเรขาคณิต multilinestring ด้วย Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -173,11 +169,3 @@ Aspose.GIS สำหรับ .NET มอบ API ที่กระชับแ�
 - [เรียนรู้วิธีสร้างเรขาคณิต MultiPolygon ด้วย Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [วิธีสร้างเรขาคณิต Polygon ด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [แปลง WKT เป็นเรขาคณิต: MultiCurve ด้วย Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -95,10 +95,6 @@ url: /de/net/geometry-creation/create-curve-polygon-geometry/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von Vektorlayer und Kurvenpolygon mit Aspose.GIS
 
 ## Einleitung
@@ -274,11 +270,3 @@ Sie haben nun gelernt, wie man **create vector layer** und **create curve polygo
 - [Vektorlayer & Circular String in Aspose.GIS für .NET erstellen](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [Wie man einen Vektorlayer mit SRS in Aspose.GIS für .NET erstellt](/gis/net/layer-management/create-vector-layer-with-srs/)
 - [Polygon mit Loch‑Geometrie in Aspose.GIS erstellen](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

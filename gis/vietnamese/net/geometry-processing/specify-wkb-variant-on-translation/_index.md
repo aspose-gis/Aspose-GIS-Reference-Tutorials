@@ -55,10 +55,6 @@ url: /vi/net/geometry-processing/specify-wkb-variant-on-translation/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Hình học Linestring & Biến thể WKB trong Aspose.GIS cho .NET
 
 ## Giới thiệu
@@ -160,15 +156,8 @@ Tệp kết quả (`EWkbFile.ewkb`) có thể được nhập trực tiếp vào
 **Kiểm tra với:** Aspose.GIS for .NET 23.9 (latest at time of writing)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Chuyển đổi hình học sang định dạng WKB với Aspose.GIS cho .NET](/gis/net/geometry-processing/translate-geometry-to-wkb/)
 - [Chỉ định biến thể WKT khi chuyển đổi bằng Aspose.GIS](/gis/net/geometry-processing/specify-wkt-variant-on-translation/)
 - [Tạo hình học MultiLineString bằng Aspose.GIS cho .NET](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

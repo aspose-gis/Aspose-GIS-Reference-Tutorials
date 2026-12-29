@@ -59,10 +59,6 @@ url: /id/net/layer-management/create-new-file-gdb-dataset/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Dataset GDB dengan Aspose.GIS untuk .NET
 
 ## Pendahuluan
@@ -205,9 +201,3 @@ Anda kini telah menguasai **how to create gdb** dataset, menambahkan dua lapisan
 - [Buat Lapisan Vektor di File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Buat Dataset File GDB dan Atur Toleransi untuk Lapisan](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
 - [Cara Menghapus Lapisan dari Dataset File GDB dengan Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -61,10 +61,6 @@ url: /vi/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Hình Đa Giác Polygon với Aspose.GIS cho .NET
 
 ## Giới thiệu  
@@ -171,15 +167,8 @@ A: Thư viện hiện tập trung vào geometry 2‑D; đối với 3‑D bạn 
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các Tutorial Liên Quan
 
 - [Tạo Polygon với Geometry Lỗ bằng Aspose.GIS](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [Tạo Polygon Geometry C# và Kiểm Tra Giao Cắt với Aspose.GIS cho .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Cách Tạo Buffer Sử Dụng Aspose.GIS cho .NET](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -64,10 +64,6 @@ url: /pt/net/layer-interaction-and-data-access/get-layer-attribute-information/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Obter Atributos
 
 ## Introdução
@@ -217,9 +213,3 @@ Você acabou de aprender **como obter atributos** usando Aspose.GIS para .NET. E
 - [Como obter o valor do atributo (padrão) com Aspose.GIS para .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Como modificar camada – Interação de camada Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
 - [Ler ID de objeto de camada File GDB no Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

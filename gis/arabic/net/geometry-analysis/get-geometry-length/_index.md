@@ -68,10 +68,6 @@ url: /ar/net/geometry-analysis/get-geometry-length/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حساب طول الهندسة .NET باستخدام Aspose.GIS
 
 ## مقدمة
@@ -197,11 +193,3 @@ Console.WriteLine("{0:F}", rectangle.GetLength()); // Output: 4.00
 - [تعلم كيفية إنشاء هندسة LineString باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-creation/create-linestring-geometry/)
 - [كيفية حساب المساحة باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/get-geometry-area/)
 - [كيفية إنشاء هندسة نقطة والحصول على نوع الهندسة باستخدام Aspose.GIS لـ .NET](/gis/net/geometry-analysis/get-geometry-type/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

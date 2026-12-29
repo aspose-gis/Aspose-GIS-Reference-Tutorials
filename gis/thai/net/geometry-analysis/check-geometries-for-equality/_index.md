@@ -33,10 +33,6 @@ url: /th/net/geometry-analysis/check-geometries-for-equality/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปรียบเทียบรูปทรงเรขาคณิตเพื่อความเท่ากันโดยใช้ Aspose.GIS สำหรับ .NET
 
 ## บทนำ
@@ -154,14 +150,8 @@ A: ได้, ไลเซนส์ชั่วคราวมีให้ซื
 **ทดสอบด้วย:** Aspose.GIS for .NET 24.11  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างรูปหลายเหลี่ยม Geometry C# และตรวจสอบการตัดกันด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [วิธีทำการวิเคราะห์การทับซ้อนเชิงพื้นที่ของรูปทรงด้วย Aspose.GIS สำหรับ .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [ตรวจสอบการเชื่อมต่อเครือข่าย: รูปทรงที่สัมผัสกันด้วย Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

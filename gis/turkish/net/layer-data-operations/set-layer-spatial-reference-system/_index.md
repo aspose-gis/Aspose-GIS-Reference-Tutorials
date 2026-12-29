@@ -65,10 +65,6 @@ url: /tr/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vektör Katmanı Oluşturma ve Katman Uzamsal Referans Sistemini Ayarlama
 
 ## Giriş
@@ -192,15 +188,8 @@ A: Aspose.GIS .NET Framework 4.6+, .NET Core 3.1+, .NET 5/6/7 ile çalışır.
 **Test Edilen:** Aspose.GIS 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.GIS for .NET kullanarak Vektör Katmanı Oluşturma ve Lineerleştirme Toleransını Ayarlama](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [File GDB'de Vektör Katmanı Oluşturma – Aspose.GIS .NET Eğitimi](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [spatial reference wgs84 – Aspose.GIS kullanarak GDB'ye Katman Ekleme](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -46,10 +46,6 @@ url: /ja/net/geometry-creation/create-multilinestring-geometry/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用したマルチラインストリングジオメトリの作成
 
 ## はじめに
@@ -170,11 +166,3 @@ A: はい、`AddPoint(x, y, z);` で Z 値を追加すれば、ジオメトリ�
 - [Aspose.GIS を使用した MultiPolygon ジオメトリの作成方法を学ぶ](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [.NET 用 Aspose.GIS でポリゴンジオメトリを作成する方法](/gis/net/geometry-creation/create-polygon-geometry/)
 - [WKT をジオメトリに変換: Aspose.GIS .NET で MultiCurve](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

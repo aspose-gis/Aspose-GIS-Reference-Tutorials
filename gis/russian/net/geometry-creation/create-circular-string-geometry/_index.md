@@ -68,10 +68,6 @@ url: /ru/net/geometry-creation/create-circular-string-geometry/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать shapefile с круговой строкой Aspose.GIS
 
 ## Введение
@@ -223,11 +219,3 @@ using (VectorLayer layer = VectorLayer.Create(path, Drivers.Shapefile))
 - [Как создать Shapefile с Aspose.GIS for .NET](/gis/net/layer-management/create-new-shapefile/)
 - [Создать векторный слой и изогнутый полигон с Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Как создать векторный слой с SRS используя Aspose.GIS for .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

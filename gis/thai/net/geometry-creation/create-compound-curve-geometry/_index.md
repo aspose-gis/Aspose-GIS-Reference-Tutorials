@@ -81,10 +81,6 @@ url: /th/net/geometry-creation/create-compound-curve-geometry/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเรขาคณิตเส้นโค้งด้วย Aspose.GIS
 
 ## บทนำ
@@ -228,11 +224,3 @@ A: เยี่ยมชม [ฟอรั่ม Aspose.GIS](https://forum.aspose
 - [สร้าง Vector Layer & Circular String ใน Aspose.GIS สำหรับ .NET](/gis/net/geometry-creation/create-circular-string-geometry/)
 - [สร้าง vector layer และ curve polygon ด้วย Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [แปลง WKT เป็น Geometry: MultiCurve ด้วย Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /vi/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập lưới cho lớp File GDB trong Aspose.GIS
 
 ## Giới thiệu
@@ -237,11 +233,3 @@ A: Có, bạn có thể tải phiên bản dùng thử miễn phí từ [website
 - [Cách tạo dataset GDB với Aspose.GIS cho .NET](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Cách thêm layer vào dataset File GDB với hệ tham chiếu không gian WGS84 bằng Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Cách tạo dataset GDB và đặt tolerances cho một layer](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

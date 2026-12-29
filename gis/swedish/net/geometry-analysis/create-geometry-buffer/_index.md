@@ -72,10 +72,6 @@ url: /sv/net/geometry-analysis/create-geometry-buffer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så buffrar du geometri med Aspose.GIS för .NET
 
 ## Introduktion
@@ -237,15 +233,8 @@ A: Besök Aspose.GIS community‑forum på [https://forum.aspose.com/c/gis/33](h
 **Testat med:** Aspose.GIS for .NET (senaste version)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man skapar polygongeometri med Aspose.GIS för .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Hur man utför rumslig överlappningsanalys av geometrier med Aspose.GIS för .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Hur man får centroid av en geometri med Aspose.GIS för .NET](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

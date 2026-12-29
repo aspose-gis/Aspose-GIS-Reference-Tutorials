@@ -64,10 +64,6 @@ url: /vi/net/layer-interaction-and-data-access/get-layer-attribute-information/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy thuộc tính
 
 ## Giới thiệu
@@ -217,9 +213,3 @@ Bạn vừa học **cách lấy thuộc tính** bằng Aspose.GIS cho .NET. Kỹ
 - [Cách lấy giá trị thuộc tính (Mặc định) với Aspose.GIS cho .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Cách sửa lớp – Tương tác lớp Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
 - [Đọc Object ID từ lớp File GDB trong Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

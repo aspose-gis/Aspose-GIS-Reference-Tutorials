@@ -74,10 +74,6 @@ url: /vi/net/geometry-creation/create-polygon-with-hole-geometry/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo một vòng trong của đa giác có lỗ bằng Aspose.GIS
 
 ## Giới thiệu
@@ -202,11 +198,3 @@ Bạn có thể nhận giấy phép tạm thời cho Aspose.GIS từ **Aspose.GI
 - [Cách tạo hình đa giác với Aspose.GIS cho .NET](/gis/net/geometry-creation/create-polygon-geometry/)
 - [Học cách tạo hình MultiPolygon với Aspose.GIS](/gis/net/geometry-creation/create-multipolygon-geometry/)
 - [Chuyển đổi đa giác thành đường với Aspose.GIS cho .NET](/gis/net/geometry-processing/replace-polygons-with-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

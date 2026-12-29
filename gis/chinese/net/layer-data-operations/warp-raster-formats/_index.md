@@ -46,10 +46,6 @@ url: /zh/net/layer-data-operations/warp-raster-formats/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取栅格单元大小 – 扭曲栅格格式
 
 ## 介绍
@@ -186,11 +182,3 @@ A: 是的，如果您需要临时许可证，可以在[此处](https://purchase.
 - [图层数据操作](/gis/net/layer-data-operations/)
 - [如何使用 Aspose.GIS 将图层添加到带有空间参考 WGS84 的 File GDB 数据集](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [如何使用 Aspose.GIS for .NET 创建带有 SRS 的矢量图层](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

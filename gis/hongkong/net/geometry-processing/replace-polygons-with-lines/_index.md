@@ -67,10 +67,6 @@ url: /zh-hant/net/geometry-processing/replace-polygons-with-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS for .NET 將多邊形轉換為線段
 
 ## 簡介
@@ -168,11 +164,3 @@ A: 當然，它提供完整的文件、程式碼範例與 API 參考，適用於
 - [學習如何使用 Aspose.GIS for .NET 建立 LineString 幾何](/gis/net/geometry-creation/create-linestring-geometry/)
 - [如何使用 Aspose.GIS for .NET 以容差建立 GeoJSON](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [如何使用 Aspose.GIS for .NET 將幾何轉換為 WKT](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

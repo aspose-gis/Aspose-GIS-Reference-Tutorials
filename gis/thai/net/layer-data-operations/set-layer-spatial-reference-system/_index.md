@@ -65,10 +65,6 @@ url: /th/net/layer-data-operations/set-layer-spatial-reference-system/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเลเยอร์เวกเตอร์และตั้งค่าระบบอ้างอิงเชิงพื้นที่ของเลเยอร์
 
 ## บทนำ
@@ -192,15 +188,8 @@ A: Aspose.GIS ทำงานกับ .NET Framework 4.6+, .NET Core 3.1+, .NET
 **ทดสอบด้วย:** Aspose.GIS 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้างเลเยอร์เวกเตอร์และตั้งค่าความทนทานต่อการเชิงเส้นโดยใช้ Aspose.GIS for .NET](/gis/net/geometry-processing/set-linearization-tolerance/)
 - [สร้างเลเยอร์เวกเตอร์ใน File GDB – บทเรียน Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [spatial reference wgs84 – เพิ่มเลเยอร์ไปยัง GDB โดยใช้ Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -36,10 +36,6 @@ url: /fr/net/layer-management/add-layer-to-file-gdb-dataset/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment ajouter une couche – référence spatiale wgs84 avec Aspose.GIS
 
 ## Introduction
@@ -155,8 +151,6 @@ R : Explorez la documentation complète [ici](https://reference.aspose.com/gis
 **Testé avec :** Aspose.GIS for .NET (latest stable version)  
 **Auteur :** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (var layer = dataset.OpenLayer("data"))
 {
@@ -170,8 +164,3 @@ using (var layer = dataset.OpenLayer("data"))
 - [Créer un jeu de données File Geodatabase .NET avec Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Créer une couche vectorielle dans File GDB – Tutoriel Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Créer un jeu de données File GDB et définir les tolérances pour une couche](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

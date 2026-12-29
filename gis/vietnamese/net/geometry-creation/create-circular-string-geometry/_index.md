@@ -67,10 +67,6 @@ url: /vi/net/geometry-creation/create-circular-string-geometry/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo shapefile với chuỗi tròn Aspose.GIS
 
 ## Giới thiệu
@@ -222,11 +218,3 @@ Bằng cách thực hiện các bước này, bạn đã biết **cách tạo sh
 - [Cách tạo Shapefile với Aspose.GIS cho .NET](/gis/net/layer-management/create-new-shapefile/)
 - [Tạo vector layer và đa giác cong với Aspose.GIS](/gis/net/geometry-creation/create-curve-polygon-geometry/)
 - [Cách tạo Vector Layer với SRS sử dụng Aspose.GIS cho .NET](/gis/net/layer-management/create-vector-layer-with-srs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ url: /pt/net/layer-management/add-layer-to-file-gdb-dataset/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como adicionar camada – referência espacial wgs84 com Aspose.GIS
 
 ## Introdução
@@ -155,8 +151,6 @@ R: Explore a documentação completa [aqui](https://reference.aspose.com/gis/net
 **Testado com:** Aspose.GIS for .NET (latest stable version)  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (var layer = dataset.OpenLayer("data"))
 {
@@ -170,7 +164,3 @@ using (var layer = dataset.OpenLayer("data"))
 - [Criar conjunto de dados File Geodatabase .NET com Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Criar camada vetorial em File GDB – Tutorial Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Criar conjunto de dados File GDB e definir tolerâncias para uma camada](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

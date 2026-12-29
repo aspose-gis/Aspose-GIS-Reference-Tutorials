@@ -56,10 +56,6 @@ url: /el/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μειώσετε το μέγεθος αρχείου γεωμετρίας στρογγυλοποιώντας το Z στο .NET
 
 ## Εισαγωγή
@@ -187,11 +183,3 @@ A: Μπορείτε να λάβετε υποστήριξη επισκεπτόμ�
 - [Πώς να περιορίσετε την ακρίβεια κατά τη γραφή γεωμετριών με το Aspose.GIS](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Δημιουργία διανυσματικού στρώματος, περιορισμός ακρίβειας με το Aspose.GIS για .NET](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Πώς να μετατρέψετε τη γεωμετρία σε WKT με το Aspose.GIS για .NET](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

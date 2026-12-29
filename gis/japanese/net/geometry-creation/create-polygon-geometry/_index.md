@@ -60,10 +60,6 @@ url: /ja/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET を使用したポリゴンジオメトリの作成方法
 
 ## はじめに  
@@ -171,15 +167,8 @@ A: 現在のライブラリは 2‑D ジオメトリに焦点を当てており�
 **テスト環境:** Aspose.GIS 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.GIS を使用した穴付きポリゴンの作成](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [C# でポリゴンジオメトリを作成し、Aspose.GIS for .NET で交差をチェック](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Aspose.GIS for .NET を使用したバッファの作成方法](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -74,10 +74,6 @@ url: /sv/net/layer-data-operations/set-tolerances-for-file-gdb-layer/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar fil‑GDB‑dataset och anger lager‑toleranser
 
 ## Introduktion
@@ -216,11 +212,3 @@ I den här guiden gick vi igenom **how to create gdb**‑filer, konfigurerade ge
 - [Hur man skapar GDB‑dataset med Aspose.GIS för .NET](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [Hur man lägger till lager i fil‑GDB‑dataset med rumslig referens WGS84 med Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Definiera precision‑grid för fil‑GDB‑lager](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

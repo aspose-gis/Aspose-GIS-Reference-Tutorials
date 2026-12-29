@@ -77,10 +77,6 @@ url: /hu/net/geometry-creation/create-multicurve-geometry/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WKT átalakítása összetett görbe geometriává az Aspose.GIS for .NET
 
 ## Bevezetés
@@ -208,11 +204,3 @@ A: Lépjen kapcsolatba az Aspose.GIS közösségi fórumokon, vagy tekintse meg 
 - [Összetett Görbe Geometria Létrehozása](/gis/net/geometry-creation/create-compound-curve-geometry/)
 - [Hogyan számoljunk pontokat WKT-ből az Aspose.GIS for .NET használatával](/gis/net/geometry-processing/translate-geometry-from-wkt/)
 - [MultiLineString Geometria Létrehozása az Aspose.GIS for .NET használatával](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

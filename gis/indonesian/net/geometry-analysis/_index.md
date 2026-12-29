@@ -54,10 +54,6 @@ url: /id/net/geometry-analysis/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memeriksa geometri dengan Aspose.GIS untuk .NET
 
 ## Pendahuluan
@@ -193,15 +189,8 @@ A: Tentu saja. Setelah melakukan pemeriksaan geometri, Anda dapat mengekspor has
 **Diuji Dengan:** Aspose.GIS for .NET (latest stable release)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Geometri Poligon C# dan Periksa Interseksi dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Cara Melakukan Analisis Tumpang Tindih Spasial Geometri dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Cara Menghitung Area dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/get-geometry-area/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

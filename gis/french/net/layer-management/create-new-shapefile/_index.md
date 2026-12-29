@@ -37,10 +37,6 @@ url: /fr/net/layer-management/create-new-shapefile/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau Shapefile
 
 ## Introduction
@@ -164,11 +160,3 @@ R : Vous pouvez acheter la bibliothèque [here](https://purchase.aspose.com/bu
 - [Obtenir les attributs de couche – Récupérer les informations d'attribut de couche avec Aspose.GIS pour .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [Créer une couche vectorielle et définir le système de référence spatiale de la couche](/gis/net/layer-data-operations/set-layer-spatial-reference-system/)
 - [Créer une couche vectorielle dans un fichier GDB – Tutoriel Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

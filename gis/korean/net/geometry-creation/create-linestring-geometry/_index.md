@@ -38,10 +38,6 @@ url: /ko/net/geometry-creation/create-linestring-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET을 사용하여 라인스트링 지오메트리 생성 방법
 
 ## 소개
@@ -140,11 +136,3 @@ Aspose.GIS를 사용하면 .NET에서 `LineString`을 생성하고 조작하는 
 - [.NET에서 포인트 추가 및 지오메트리 반복 방법](/gis/net/geometry-processing/iterate-over-points-in-geometry/)
 - [Aspose.GIS for .NET을 사용하여 지오메트리 버퍼링](/gis/net/geometry-analysis/create-geometry-buffer/)
 - [Aspose.GIS for .NET을 사용하여 MultiLineString 지오메트리 생성](/gis/net/geometry-creation/create-multilinestring-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

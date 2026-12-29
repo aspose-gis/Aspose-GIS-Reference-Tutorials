@@ -61,10 +61,6 @@ url: /zh/net/geometry-analysis/get-point-on-geometry-surface/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检查点是否在多边形内部并获取表面上的点
 
 ## 简介
@@ -182,15 +178,8 @@ Console.WriteLine(polygon.SpatiallyContains(pointOnSurface)); // True
 **测试环境：** Aspose.GIS 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.GIS for .NET 创建多边形几何体](/gis/net/geometry-creation/create-polygon-geometry/)
 - [point inside polygon c# – 检查几何体是否包含另一个](/gis/net/geometry-analysis/check-geometry-contains-another/)
 - [如何使用 Aspose.GIS for .NET 计算几何体的质心](/gis/net/geometry-analysis/get-geometry-centroid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

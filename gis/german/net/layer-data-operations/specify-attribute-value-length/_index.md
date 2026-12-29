@@ -74,10 +74,6 @@ url: /de/net/layer-data-operations/specify-attribute-value-length/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shapefile-Attributbreite mit Aspose.GIS für .NET erstellen
 
 In diesem Vektor‑Layer‑Beispiel lernen Sie, wie Sie **shapefile attribute width** erstellen, wenn Sie ein Shapefile mit Aspose.GIS für .NET erzeugen. Die Kontrolle der Attributlänge ist für die Datenintegrität entscheidend, besonders beim Austausch von Dateien mit anderen GIS‑Tools, die eine feste DBF‑Spaltengröße erwarten.
@@ -190,10 +186,3 @@ Laden Sie die neueste Aspose.GIS für .NET von dem [download link](https://relea
 - [Get Layer Attributes – Retrieve Layer Attribute Information with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [How to Get Attribute Value (Default) with Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Create Vector Layer in File GDB – Aspose.GIS .NET Tutorial](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

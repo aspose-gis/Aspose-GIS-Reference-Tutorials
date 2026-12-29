@@ -62,10 +62,6 @@ url: /th/net/layer-interaction-and-data-access/get-layer-attribute-information/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการดึงแอตทริบิวต์
 
 ## บทนำ
@@ -216,8 +212,3 @@ foreach (FeatureAttribute attribute in layer.Attributes)
 - [วิธีการดึงค่าแอตทริบิวต์ (ค่าเริ่มต้น) ด้วย Aspose.GIS for .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [วิธีการแก้ไขเลเยอร์ – การโต้ตอบกับเลเยอร์ Aspose.GIS .NET](/gis/net/layer-interaction-and-data-access/)
 - [อ่าน Object ID จากเลเยอร์ File GDB ใน Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -52,10 +52,6 @@ url: /ko/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS와 함께 공간 데이터를 분석하기 – .NET 가이드
 
 Aspose.GIS 튜토리얼에 오신 것을 환영합니다. 강력한 Aspose.GIS API를 사용하여 **Aspose.GIS와 함께 공간 데이터를 분석**할 수 있는 최고의 리소스입니다. 숙련된 개발자이든 GIS 여정을 시작한 초보자이든, 이 가이드는 명확한 단계별 지침, 실용적인 팁, 실제 예제를 제공하여 원시 지리공간 파일을 실행 가능한 인사이트로 전환하도록 도와줍니다.
@@ -80,9 +76,8 @@ Aspose.GIS를 사용하면 단일 타입‑안전 API를 통해 **GIS 레이어�
 - Visual Studio 2022 또는 선호하는 .NET IDE.  
 - Aspose.GIS 라이선스(학습용 평가 라이선스로 충분).  
 
-{{% alert color="primary" %}}
-Aspose.GIS for .NET 튜토리얼과 함께 지리공간 개발의 변혁적인 여정을 시작하십시오. **geo data conversion**을 마스터하고 정밀한 **geometry creation**, 레이어 관리, 매력적인 지도 렌더링까지, 포괄적인 가이드는 지리공간 데이터를 손쉽게 조작하고 시각화할 수 있게 해줍니다. 초보자이든 숙련된 개발자이든, 단계별 튜토리얼은 Aspose.GIS의 전체 잠재력을 발휘할 수 있는 원활한 경로를 제공하여 GIS 개발의 복잡성을 자신 있게 탐색하도록 보장합니다. 오늘 바로 탐색을 시작하고 기술을 새로운 차원으로 끌어올리세요!
-{{% /alert %}}
+> [!NOTE]
+> Aspose.GIS for .NET 튜토리얼과 함께 지리공간 개발의 변혁적인 여정을 시작하십시오. **geo data conversion**을 마스터하고 정밀한 **geometry creation**, 레이어 관리, 매력적인 지도 렌더링까지, 포괄적인 가이드는 지리공간 데이터를 손쉽게 조작하고 시각화할 수 있게 해줍니다. 초보자이든 숙련된 개발자이든, 단계별 튜토리얼은 Aspose.GIS의 전체 잠재력을 발휘할 수 있는 원활한 경로를 제공하여 GIS 개발의 복잡성을 자신 있게 탐색하도록 보장합니다. 오늘 바로 탐색을 시작하고 기술을 새로운 차원으로 끌어올리세요!
 
 ## Aspose.GIS는 대용량 데이터셋을 어떻게 처리하나요?
 
@@ -147,10 +142,3 @@ A: Aspose.GIS GitHub 저장소에는 각 튜토리얼 주제별로 즉시 실행
 **마지막 업데이트:** 2026-11-12  
 **테스트 환경:** Aspose.GIS 24.11 for .NET  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

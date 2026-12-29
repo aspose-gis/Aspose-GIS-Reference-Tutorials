@@ -37,10 +37,6 @@ url: /ja/net/layer-management/crop-layer-features/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # レイヤー機能のクロップ方法
 
 ## はじめに
@@ -154,15 +150,8 @@ A: Aspose.GIS は基盤となる GDAL ドライバーが提供するすべての
 **テスト環境:** Aspose.GIS 24.10 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.GIS for .NET でポリゴンジオメトリを作成する方法](/gis/net/geometry-creation/create-polygon-geometry/)
 - [レイヤー属性の取得 – Aspose.GIS for .NET でレイヤー属性情報を取得する方法](/gis/net/layer-interaction-and-data-access/get-layer-attribute-information/)
 - [C# でポリゴンジオメトリを作成し、Aspose.GIS for .NET で交差をチェックする方法](/gis/net/geometry-analysis/check-geometries-intersection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

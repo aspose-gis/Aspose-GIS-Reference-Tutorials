@@ -48,10 +48,6 @@ url: /tr/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.GIS for .NET Kullanarak Etiketli Harita Oluşturma
 
 ## Giriş
@@ -174,8 +170,6 @@ A: Evet. `PointLabelPlacement` ile sabitleme noktalarını, kaydırmaları, dön
 **Q: Etiket oluşturmayı toplu bir işlemde otomatikleştirebilir miyim?**  
 A: Elbette. Harita render kodunu bir döngüye veya arka plan hizmetine sararak birden fazla katman veya dosyayı manuel müdahale olmadan işleyebilirsiniz.
 
-{{< blocks/products/products-backtop-button >}}
-
 **Son Güncelleme:** 2026-07-14  
 **Test Edilen Versiyon:** Aspose.GIS 24.11 for .NET  
 **Yazar:** Aspose
@@ -185,10 +179,6 @@ A: Elbette. Harita render kodunu bir döngüye veya arka plan hizmetine sararak 
 - [Aspose.GIS for .NET ile Haritaya Şehir Ekleme](/gis/net/map-rendering/render-a-map/)
 - [File GDB'de Vektör Katman Oluşturma – Aspose.GIS .NET Öğreticisi](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Aspose.GIS for .NET ile Katman Özelliklerini Kırpma](/gis/net/layer-management/crop-layer-features/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

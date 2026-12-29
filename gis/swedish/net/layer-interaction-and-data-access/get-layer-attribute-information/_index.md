@@ -64,10 +64,6 @@ url: /sv/net/layer-interaction-and-data-access/get-layer-attribute-information/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man hämtar attribut
 
 ## Introduktion
@@ -217,9 +213,3 @@ Du har just lärt dig **hur du hämtar attribut** med Aspose.GIS för .NET. Denn
 - [Hur man får attributvärde (standard) med Aspose.GIS för .NET](/gis/net/layer-interaction-and-data-access/get-feature-attribute-value-default/)
 - [Hur man modifierar lager – Aspose.GIS .NET lagerinteraktion](/gis/net/layer-interaction-and-data-access/)
 - [Läs objekt‑ID från File GDB‑lager i Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

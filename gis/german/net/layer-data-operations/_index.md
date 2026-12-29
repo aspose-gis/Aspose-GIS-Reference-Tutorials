@@ -73,10 +73,6 @@ url: /de/net/layer-data-operations/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MapInfo‑TAB‑Features lesen – Layer‑Datenoperationen
 
 ## Einführung
@@ -255,10 +251,3 @@ A: Nachdem Sie ein `Layer` geladen haben, können Sie `layer.Save("output.geojso
 **Last Updated:** 2026-09-20  
 **Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

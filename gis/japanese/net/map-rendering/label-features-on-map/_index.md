@@ -45,10 +45,6 @@ url: /ja/net/map-rendering/label-features-on-map/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.GIS for .NET を使用したラベル付きマップの作成
 
 ## はじめに
@@ -171,8 +167,6 @@ A: はい。`PointLabelPlacement` ではアンカーポイント、オフセッ�
 **Q: バッチ処理でラベル生成を自動化できますか？**  
 A: もちろんです。マップレンダリングコードをループやバックグラウンドサービスでラップすれば、複数レイヤーやファイルを手動介入なしで処理できます。
 
-{{< blocks/products/products-backtop-button >}}
-
 **Last Updated:** 2026-07-14  
 **Tested With:** Aspose.GIS 24.11 for .NET  
 **Author:** Aspose
@@ -182,11 +176,6 @@ A: もちろんです。マップレンダリングコードをループやバ�
 - [Aspose.GIS for .NET を使用してマップに都市を追加する方法](/gis/net/map-rendering/render-a-map/)
 - [File GDB にベクターレイヤーを作成 – Aspose.GIS .NET チュートリアル](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [Aspose.GIS for .NET を使用してレイヤー機能をクロップする方法](/gis/net/layer-management/crop-layer-features/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 var pointLabeling = new SimpleLabeling("name")

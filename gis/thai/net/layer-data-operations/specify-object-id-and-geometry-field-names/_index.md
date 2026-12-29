@@ -39,10 +39,6 @@ url: /th/net/layer-data-operations/specify-object-id-and-geometry-field-names/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง File Geodatabase – ระบุชื่อฟิลด์ Object ID และ Geometry
 
 ## บทนำ
@@ -154,11 +150,3 @@ using (var layer = dataset.OpenLayer("layer_name"))
 - [สร้าง Vector Layer ใน File GDB – บทเรียน Aspose.GIS .NET](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [วิธีตั้งค่า Grid สำหรับ File GDB Layer ใน Aspose.GIS](/gis/net/layer-data-operations/define-precision-grid-for-file-gdb-layer/)
 - [อ่าน Object ID จาก File GDB Layer ใน Aspose.GIS](/gis/net/layer-data-operations/read-object-id-from-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

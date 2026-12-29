@@ -50,10 +50,6 @@ url: /tr/net/geometry-processing/iterate-over-points-in-geometry/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Noktalar Eklemek ve Geometri Üzerinde Döngü Yapmak
 
 ## Giriş
@@ -158,16 +154,8 @@ C: Aspose forumları ve bilet sistemi aracılığıyla özel teknik destek sağl
 **Test Edilen Versiyon:** Aspose.GIS for .NET 24.5 (yazım zamanındaki en son sürüm)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.GIS for .NET ile Geometride Noktaları Sayma](/gis/net/geometry-creation/count-points-in-geometry/)
 - [Aspose.GIS ile LineString'e Nokta Ekleme ve Geometriyi Düzenlenebilir Formata Dönüştürme](/gis/net/geometry-creation/convert-geometry-to-editable/)
 - [Aspose.GIS for .NET ile MultiPoint Geometrisi Oluşturma](/gis/net/geometry-creation/create-multipoint-geometry/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

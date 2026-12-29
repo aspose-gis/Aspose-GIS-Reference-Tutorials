@@ -42,10 +42,6 @@ url: /el/net/layer-management/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε File GDB και να διαχειριστείτε στρώματα με το Aspose.GIS για .NET
 
 ## Εισαγωγή
@@ -185,10 +181,3 @@ A: Κλήση του `dataset.GetLayers()` και εξέταση της επισ
 - [Δημιουργία File Geodatabase .NET Dataset με Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [spatial reference wgs84 – Προσθήκη Στρώματος σε GDB χρησιμοποιώντας Aspose.GIS](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [Πώς να Διαγράψετε Στρώμα από File GDB Dataset με Aspose.GIS](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

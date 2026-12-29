@@ -35,10 +35,6 @@ url: /zh/net/layer-data-operations/remove-layers-from-file-gdb-dataset/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从文件 GDB 数据集删除图层
 
 ## 介绍
@@ -157,15 +153,8 @@ A: 请查阅 Aspose.GIS 文档获取示例数据集和其他资源。
 **测试环境:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.GIS 创建文件地理数据库 .NET 数据集](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [空间参考 wgs84 – 使用 Aspose.GIS 向 GDB 添加图层](/gis/net/layer-management/add-layer-to-file-gdb-dataset/)
 - [如何修改图层 – Aspose.GIS .NET 图层交互](/gis/net/layer-interaction-and-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

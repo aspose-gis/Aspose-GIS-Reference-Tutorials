@@ -34,10 +34,6 @@ url: /id/net/geometry-analysis/check-geometries-for-equality/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membandingkan Geometri untuk Kesetaraan menggunakan Aspose.GIS untuk .NET
 
 ## Pendahuluan
@@ -153,14 +149,8 @@ Anda kini tahu **cara membandingkan geometri** menggunakan Aspose.GIS untuk .NET
 **Diuji Dengan:** Aspose.GIS for .NET 24.11  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Geometri Poligon C# dan Periksa Interseksi dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [Cara Melakukan Analisis Overlap Spasial Geometri dengan Aspose.GIS untuk .NET](/gis/net/geometry-analysis/check-geometries-overlap/)
 - [Pemeriksaan Routing Jaringan: Geometri yang Menyentuh dengan Aspose.GIS](/gis/net/geometry-analysis/check-geometries-touching/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

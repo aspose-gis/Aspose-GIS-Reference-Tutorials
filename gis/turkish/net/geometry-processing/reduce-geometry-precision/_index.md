@@ -54,10 +54,6 @@ url: /tr/net/geometry-processing/reduce-geometry-precision/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Z'yi .NET'te yuvarlayarak geometri dosya boyutunu azaltma
 
 ## Giriş
@@ -185,11 +181,3 @@ C: [Aspose.GIS forumunu](https://forum.aspose.com/c/gis/33) ziyaret ederek veya 
 - [Aspose.GIS ile Geometri Yazarken Hassasiyeti Sınırlama](/gis/net/geometry-processing/limit-precision-writing-geometries/)
 - [Aspose.GIS for .NET ile Vektör Katmanı Oluşturma, Hassasiyeti Sınırlama](/gis/net/geometry-processing/limit-precision-reading-geometries/)
 - [Aspose.GIS for .NET ile Geometrileri WKT'ye Dönüştürme](/gis/net/geometry-processing/translate-geometry-to-wkt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ url: /zh-hant/net/layer-management/add-layer-to-file-gdb-dataset/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何新增圖層 – 空間參考 wgs84 使用 Aspose.GIS
 
 ## 介紹
@@ -153,8 +149,6 @@ A: 請於[此處](https://reference.aspose.com/gis/net/) 查看完整文件，�
 **測試環境：** Aspose.GIS for .NET (latest stable version)  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using (var layer = dataset.OpenLayer("data"))
 {
@@ -168,8 +162,3 @@ using (var layer = dataset.OpenLayer("data"))
 - [使用 Aspose.GIS 建立 File Geodatabase .NET 資料集](/gis/net/layer-management/create-new-file-gdb-dataset/)
 - [在 File GDB 中建立向量圖層 – Aspose.GIS .NET 教學](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [建立 File GDB 資料集並為圖層設定容差](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

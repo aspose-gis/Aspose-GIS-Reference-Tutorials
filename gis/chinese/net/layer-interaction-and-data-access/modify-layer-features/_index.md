@@ -57,10 +57,6 @@ url: /zh/net/layer-interaction-and-data-access/modify-layer-features/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握图层要素修改
 
 ## 介绍
@@ -201,9 +197,3 @@ using (var result = VectorLayer.Create(resultPath, Drivers.Shapefile, source.Spa
 - [如何使用 Aspose.GIS for .NET 裁剪图层要素](/gis/net/layer-management/crop-layer-features/)
 - [读取 Shapefile C# – 使用 Aspose.GIS 按属性过滤要素](/gis/net/layer-management/filter-features-by-attribute/)
 - [在 File GDB 中创建矢量图层 – Aspose.GIS .NET 教程](/gis/net/layer-management/create-file-gdb-with-single-layer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

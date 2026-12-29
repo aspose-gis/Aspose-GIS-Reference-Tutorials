@@ -59,10 +59,6 @@ url: /zh/net/geometry-creation/create-polygon-geometry/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.GIS for .NET 创建多边形几何
 
 ## 介绍  
@@ -169,15 +165,8 @@ polygon.ExteriorRing = ring;
 **测试环境：** Aspose.GIS 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.GIS 创建带孔的多边形几何](/gis/net/geometry-creation/create-polygon-with-hole-geometry/)
 - [使用 Aspose.GIS for .NET 创建多边形几何并检查交叉](/gis/net/geometry-analysis/check-geometries-intersection/)
 - [使用 Aspose.GIS for .NET 创建缓冲区](/gis/net/geometry-analysis/create-geometry-buffer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

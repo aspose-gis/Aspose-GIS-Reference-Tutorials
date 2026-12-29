@@ -59,10 +59,6 @@ url: /tr/net/layer-management/create-new-file-gdb-dataset/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.GIS for .NET ile GDB Veri Seti Nasıl Oluşturulur
 
 ## Giriş
@@ -204,9 +200,3 @@ Artık **how to create gdb** veri setlerini ustalıkla oluşturduğunuz, iki ayr
 - [File GDB'de Vektör Katmanı Oluştur – Aspose.GIS .NET Eğitimi](/gis/net/layer-management/create-file-gdb-with-single-layer/)
 - [File GDB Veri Seti Oluştur ve Katman İçin Toleransları Ayarla](/gis/net/layer-data-operations/set-tolerances-for-file-gdb-layer/)
 - [Aspose.GIS ile File GDB Veri Setinden Katman Nasıl Silinir](/gis/net/layer-data-operations/remove-layers-from-file-gdb-dataset/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}
