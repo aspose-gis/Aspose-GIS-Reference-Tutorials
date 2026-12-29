@@ -173,9 +173,9 @@ destination.Add(destinationFeature);
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-06-25  
+**परीक्षित संस्करण:** Aspose.GIS for .NET (latest release)  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

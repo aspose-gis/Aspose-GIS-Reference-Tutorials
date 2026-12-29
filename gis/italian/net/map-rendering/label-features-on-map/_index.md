@@ -170,9 +170,9 @@ A: Sì. `PointLabelPlacement` ti consente di controllare i punti di ancoraggio, 
 **Q: Posso automatizzare la generazione delle etichette in un processo batch?**  
 A: Certamente. Avvolgi il codice di rendering della mappa in un ciclo o servizio in background per elaborare più layer o file senza intervento manuale.
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-14  
+**Testato con:** Aspose.GIS 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

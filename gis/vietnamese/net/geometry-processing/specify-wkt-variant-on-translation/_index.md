@@ -155,9 +155,9 @@ Bạn đã biết cách **gán hệ tọa độ**, chọn biến thể WKT phù 
 
 ---
 
-**Last Updated:** 2026-09-15  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-15  
+**Kiểm tra với:** Aspose.GIS for .NET (latest release)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

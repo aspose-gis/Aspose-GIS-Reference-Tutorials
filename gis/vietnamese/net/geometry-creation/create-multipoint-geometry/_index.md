@@ -183,9 +183,9 @@ Bạn đã học cách **tạo hình học đa điểm .net** bằng Aspose.GIS.
 
 ---
 
-**Last Updated:** 2026-09-05  
-**Tested With:** Aspose.GIS for .NET (bản phát hành mới nhất)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-05  
+**Kiểm tra với:** Aspose.GIS for .NET (bản phát hành mới nhất)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

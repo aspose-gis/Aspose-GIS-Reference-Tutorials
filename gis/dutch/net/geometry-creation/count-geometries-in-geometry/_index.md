@@ -169,9 +169,9 @@ In deze gids hebben we **hoe geometrieën te tellen** binnen een `GeometryCollec
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-18  
+**Getest met:** Aspose.GIS 24.11 for .NET  
+**Auteur:** Aspose  
 
 ```csharp
 using Aspose.Gis.Geometries;

@@ -168,9 +168,9 @@ Load the geometry, invoke `GetArea()`, and read the returned double value – th
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-08-08  
+**ทดสอบด้วย:** Aspose.GIS 24.11 for .NET  
+**ผู้เขียน:** Aspose  
 
 ```csharp
 Console.WriteLine("{0:F}", triangle.GetArea());     // 4.50

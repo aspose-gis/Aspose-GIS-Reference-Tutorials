@@ -199,9 +199,9 @@ Ebben az oktatóanyagban megtanulta, **hogyan számítsa ki a konvex burkot** eg
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-08-08  
+**Tesztelve:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

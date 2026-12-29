@@ -175,9 +175,9 @@ Este ejemplo de capa vectorial demostró cómo **crear el ancho de atributo de s
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-10-15  
+**Probado con:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose  
 Descargue la última versión de Aspose.GIS para .NET desde el [enlace de descarga](https://releases.aspose.com/gis/net/).
 
 ## Tutoriales relacionados

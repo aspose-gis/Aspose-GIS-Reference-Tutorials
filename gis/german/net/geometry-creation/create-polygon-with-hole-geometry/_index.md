@@ -189,9 +189,9 @@ Eine temporäre Lizenz für Aspose.GIS erhalten Sie auf der **Aspose.GIS tempor�
 
 ---
 
-**Last Updated:** 2026-09-05  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-05  
+**Getestet mit:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

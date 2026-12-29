@@ -202,9 +202,9 @@ Artık **add point to linestring** işlemini nasıl yapacağınızı ve bir yaln
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-18  
+**Test Edilen Versiyon:** Aspose.GIS 24.11 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

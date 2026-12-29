@@ -206,9 +206,9 @@ De API ondersteunt alleen de ingebouwde `PrecisionModel.Rounding(int)`‑methode
 
 ---
 
-**Last Updated:** 2026-09-10  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-10  
+**Getest met:** Aspose.GIS 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

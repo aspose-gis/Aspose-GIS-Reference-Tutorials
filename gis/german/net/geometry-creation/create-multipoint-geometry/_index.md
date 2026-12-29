@@ -183,9 +183,9 @@ Sie haben nun gelernt, wie man mit Aspose.GIS **MultiPoint‑Geometrie .NET** er
 
 ---
 
-**Last Updated:** 2026-09-05  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-05  
+**Getestet mit:** Aspose.GIS for .NET (latest release)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

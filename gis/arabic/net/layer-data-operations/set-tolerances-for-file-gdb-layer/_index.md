@@ -202,7 +202,7 @@ using (var layer = dataset.CreateLayer("layer_name", options))
 
 ---
 
-**Last Updated:** 2026-10-05  
+**آخر تحديث:** 2026-10-05  
 **تم الاختبار مع:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **المؤلف:** Aspose
 

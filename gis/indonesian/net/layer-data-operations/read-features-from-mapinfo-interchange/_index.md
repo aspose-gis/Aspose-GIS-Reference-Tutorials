@@ -152,9 +152,9 @@ A: Visit the [Aspose.GIS forum](https://forum.aspose.com/c/gis/33) for community
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-15  
+**Diuji Dengan:** Aspose.GIS 24.11 for .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

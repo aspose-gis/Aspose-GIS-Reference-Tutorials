@@ -212,9 +212,9 @@ Aspose.GIS for .NET अन्य GIS लाइब्रेरीज़ के �
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-07-19  
+**परीक्षित संस्करण:** Aspose.GIS 24.11 for .NET  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

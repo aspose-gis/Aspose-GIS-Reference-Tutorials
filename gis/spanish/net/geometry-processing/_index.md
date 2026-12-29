@@ -196,9 +196,9 @@ Aprende cómo traducir geometrías espaciales al formato Well‑Known Text (WKT)
 
 ---
 
-**Last updated:** 2026-09-05  
-**Tested with:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-09-05  
+**Probado con:** Aspose.GIS for .NET 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

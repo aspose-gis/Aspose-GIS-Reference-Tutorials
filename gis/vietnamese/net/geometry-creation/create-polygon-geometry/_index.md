@@ -163,9 +163,9 @@ A: Chắc chắn. Sử dụng `FeatureWriter` với định dạng `GeoJson` đ�
 **Q: Aspose.GIS có hỗ trợ polygon 3‑D không?**  
 A: Thư viện hiện tập trung vào geometry 2‑D; đối với 3‑D bạn sẽ cần quản lý giá trị Z thủ công hoặc dùng thư viện chuyên dụng khác.
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-31  
+**Kiểm tra với:** Aspose.GIS 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ## Các Tutorial Liên Quan
 

@@ -165,9 +165,9 @@ Igen, egy [ideiglenes licenc](https://purchase.aspose.com/temporary-license/) sz
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-06-30  
+**Tesztelve:** Aspose.GIS 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

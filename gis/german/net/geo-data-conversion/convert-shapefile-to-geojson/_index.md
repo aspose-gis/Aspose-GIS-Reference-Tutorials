@@ -142,9 +142,9 @@ Durch das Befolgen dieser Schritte wissen Sie jetzt, **wie man Shapefile zu GeoJ
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-24  
+**Getestet mit:** Aspose.GIS for .NET 24.11  
+**Autor:** Aspose
 
 ```csharp
 using Aspose.Gis;

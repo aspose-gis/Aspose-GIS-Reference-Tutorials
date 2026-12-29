@@ -189,9 +189,9 @@ A: 아니요, 하나의 Aspose.GIS 라이선스로 모든 지원되는 .NET 런�
 **Q: 레이어가 올바르게 추가되었는지 어떻게 확인할 수 있나요?**  
 A: `dataset.GetLayers()`를 호출하여 반환된 컬렉션을 확인하세요; 또한 레이어를 임시 Shapefile로 내보내어 시각적으로 검증할 수도 있습니다.
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-25  
+**테스트 환경:** Aspose.GIS 24.11 for .NET  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 - [Aspose.GIS로 .NET 파일 지오데이터베이스 데이터셋 만들기](/gis/net/layer-management/create-new-file-gdb-dataset/)

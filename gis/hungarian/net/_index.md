@@ -189,7 +189,7 @@ V: Mintaprojektek a **GeoData konverzió** oktatóanyag szekcióban találhatók
 - **Gyakori buktató:** Ha nem állítja be a kimeneti koordináta‑rendszert, a web‑térképen eltolódott elemeket kaphat. Mindig ellenőrizze, hogy `writer.Options.CoordinateSystem = CoordinateSystem.Wgs84` (EPSG:4326) legyen beállítva, hacsak a célplatform nem igényel más CRS‑t.  
 - **Teljesítmény tipp:** Tömeges konverziók esetén használjon egyetlen `GeoJsonWriter` példányt, és a ciklusban hívja meg a `writer.Write(feature)`‑t; ez elkerüli a writer objektumok ismételt létrehozásának költségét.
 
-**Last Updated:** 2026-12-26  
+**Utolsó frissítés:** 2026-12-26  
 **Tesztelve a következővel:** Aspose.GIS for .NET 23.12 (latest at time of writing)  
 **Szerző:** Aspose
 

@@ -185,7 +185,7 @@ A: Aspose.GIS fornece objetos `SpatialReference`; você pode reprojetar geometri
 A: Absolutamente. Após realizar verificações de geometria, você pode exportar os resultados para GeoJSON via o helper `ToGeoJson()`.  
 *`ToGeoJson()` converte uma geometria para sua representação GeoJSON.*
 
-**Last Updated:** 2026-08-03  
+**Última atualização:** 2026-08-03  
 **Testado com:** Aspose.GIS for .NET (latest stable release)  
 **Autor:** Aspose  
 

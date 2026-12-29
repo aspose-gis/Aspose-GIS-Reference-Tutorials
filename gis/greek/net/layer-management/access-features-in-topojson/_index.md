@@ -127,9 +127,9 @@ Console.WriteLine(builder.ToString());
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.GIS 23.10 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-25  
+**Δοκιμή με:** Aspose.GIS 23.10 for .NET  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

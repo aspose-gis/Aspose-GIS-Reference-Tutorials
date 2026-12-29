@@ -144,9 +144,9 @@ A: Besök Aspose.GIS‑forumet [here](https://forum.aspose.com/c/gis/33) för su
 
 ---
 
-**Last Updated:** 2026-05-21  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-05-21  
+**Testad med:** Aspose.GIS 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

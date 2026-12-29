@@ -170,9 +170,9 @@ A: Az Aspose rendszeresen kiad frissítéseket, amelyek új formátumtámogatás
 **Q: Hogyan segíti a `Touches` metódus a hálózati útvonal-ellenőrzést?**  
 A: Azáltal, hogy megerősíti, hogy az útszakaszok csak a közös végpontokon (érintés) találkoznak, validálhatja, hogy egy útvonalhálózat helyesen van összekapcsolva, anélkül, hogy nem kívánt átfedések lennének.
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.GIS for .NET 24.11 (a legújabb a írás időpontjában)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-06-05  
+**Tesztelve:** Aspose.GIS for .NET 24.11 (a legújabb a írás időpontjában)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

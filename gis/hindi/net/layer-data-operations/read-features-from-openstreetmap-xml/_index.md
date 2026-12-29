@@ -103,9 +103,9 @@ OSM लेयर में कुल फीचर्स की संख्य�
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.GIS 24.5 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-06-10  
+**परीक्षित संस्करण:** Aspose.GIS 24.5 for .NET  
+**लेखक:** Aspose  
 
 ```csharp
 using Aspose.Gis;

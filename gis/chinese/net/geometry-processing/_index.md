@@ -181,9 +181,9 @@ A: 当然——API 允许您指定所需的小数位数或容差值。
 
 ---
 
-**Last updated:** 2026-09-05  
-**Tested with:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**最后更新：** 2026-09-05  
+**测试环境：** Aspose.GIS for .NET 24.11  
+**作者：** Aspose
 
 ## 相关教程
 

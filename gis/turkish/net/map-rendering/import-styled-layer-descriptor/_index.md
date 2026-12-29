@@ -184,9 +184,9 @@ C: Ücretsiz yardım için resmi [forumda](https://forum.aspose.com/c/gis/33) As
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-05  
+**Test Edilen Versiyon:** Aspose.GIS for .NET (latest release)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

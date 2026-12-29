@@ -199,7 +199,7 @@ A: [Aspose.GIS community forum](https://forum.aspose.com/c/gis/33)에서 지원�
 
 ---
 
-**Last Updated:** 2026-11-12  
+**마지막 업데이트:** 2026-11-12  
 **테스트 대상:** Aspose.GIS for .NET (latest release)  
 **작성자:** Aspose  
 

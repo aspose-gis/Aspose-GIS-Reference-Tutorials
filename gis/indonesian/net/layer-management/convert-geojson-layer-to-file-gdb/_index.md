@@ -156,9 +156,9 @@ Ya, Anda dapat mengamankan lisensi sementara [here](https://purchase.aspose.com/
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-20  
+**Diuji Dengan:** Aspose.GIS 24.11 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

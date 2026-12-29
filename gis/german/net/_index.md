@@ -193,9 +193,9 @@ A: Beispielprojekte sind im **GeoData Conversion**‑Tutorialabschnitt oben verl
 
 ---
 
-**Last Updated:** 2026-12-26  
-**Tested With:** Aspose.GIS for .NET 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-26  
+**Getestet mit:** Aspose.GIS for .NET 23.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

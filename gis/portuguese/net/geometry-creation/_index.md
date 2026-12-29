@@ -265,6 +265,6 @@ R: Consulte a seção “Performance Tuning” na documentação do Aspose.GIS e
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.GIS 24.12 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-08-13  
+**Testado com:** Aspose.GIS 24.12 for .NET  
+**Autor:** Aspose  

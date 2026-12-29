@@ -187,9 +187,9 @@ Tanulja meg, hogyan dolgozhat hatékonyan geospaciális adatokkal az Aspose.GIS 
 **A:** Természetesen. A geometriai ellenőrzések után exportálhatja az eredményeket GeoJSON‑ba a `ToGeoJson()` segédfüggvény segítségével.  
 *`ToGeoJson()` egy geometriát a GeoJSON reprezentációjába konvertál.*
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS for .NET (latest stable release)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-08-03  
+**Tesztelve:** Aspose.GIS for .NET (latest stable release)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

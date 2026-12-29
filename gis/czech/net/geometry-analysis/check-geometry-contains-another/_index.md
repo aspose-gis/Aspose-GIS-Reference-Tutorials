@@ -211,9 +211,9 @@ V tomto průvodci jsme ukázali praktické řešení **check point inside polygo
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-08-03  
+**Testováno s:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

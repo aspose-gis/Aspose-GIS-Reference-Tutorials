@@ -194,9 +194,9 @@ A: Yes – you can modify feature attributes and call `layer.Save("output.gml", 
 
 ---
 
-**Last Updated:** 2026-10-05  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-05  
+**Δοκιμή με:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

@@ -144,9 +144,9 @@ A: Explore the comprehensive documentation [here](https://reference.aspose.com/g
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS for .NET (latest stable version)  
-**Author:** Aspose
+**最后更新：** 2026-06-30  
+**测试环境：** Aspose.GIS for .NET (latest stable version)  
+**作者：** Aspose
 
 ```csharp
 using (var layer = dataset.OpenLayer("data"))

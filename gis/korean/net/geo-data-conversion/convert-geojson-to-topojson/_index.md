@@ -158,9 +158,9 @@ GeoJSON을 TopoJSON으로 변환하는 것은 현대 **geojson을 topojson으로
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-07-24  
+**테스트 환경:** Aspose.GIS for .NET 24.12  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

@@ -169,9 +169,9 @@ Parabéns! Você aprendeu como **converter GeoTIFF para PNG**, exportar mapas co
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-07-14  
+**Testado com:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

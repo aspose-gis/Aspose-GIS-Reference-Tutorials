@@ -137,9 +137,9 @@ A: Använd streaming‑API:t (`FeatureSet.OpenRead()`) för att bearbeta funktio
 **Q: Behöver jag en separat licens för varje GIS‑format?**  
 A: Nej – en enda Aspose.GIS‑licens täcker alla stödjade format.
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-15  
+**Testad med:** Aspose.GIS for .NET (latest release)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

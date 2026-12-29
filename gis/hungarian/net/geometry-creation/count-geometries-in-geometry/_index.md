@@ -170,9 +170,9 @@ Ebben az útmutatóban bemutattuk, hogyan **számoljuk meg a geometriákat** egy
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-08-18  
+**Tesztelve:** Aspose.GIS 24.11 for .NET  
+**Szerző:** Aspose  
 
 ```csharp
 using Aspose.Gis.Geometries;

@@ -197,9 +197,9 @@ Neste tutorial você aprendeu **como calcular convex hull** para uma geometria e
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Última atualização:** 2026-08-08  
+**Testado com:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

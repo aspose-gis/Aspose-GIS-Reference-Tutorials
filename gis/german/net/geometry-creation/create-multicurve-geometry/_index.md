@@ -195,9 +195,9 @@ A: Wenden Sie sich über die Aspose.GIS‑Community‑Foren oder konsultieren Si
 
 ---
 
-**Last Updated:** 2026-09-25  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-25  
+**Getestet mit:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

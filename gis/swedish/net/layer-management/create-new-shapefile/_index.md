@@ -153,9 +153,9 @@ A: Du kan köpa biblioteket [här](https://purchase.aspose.com/buy).
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-30  
+**Testad med:** Aspose.GIS 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

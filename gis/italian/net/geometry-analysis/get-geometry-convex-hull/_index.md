@@ -197,9 +197,9 @@ In questo tutorial hai imparato **come calcolare l'involucro convesso** per una 
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-08  
+**Testato con:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

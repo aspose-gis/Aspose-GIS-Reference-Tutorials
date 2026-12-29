@@ -248,6 +248,6 @@ A: Es sind keine externen Abhängigkeiten erforderlich; Aspose.GIS ist eine rein
 **Q: Wie schreibe ich die gelesenen Features zurück in ein anderes Format, z. B. GeoJSON?**  
 A: Nachdem Sie ein `Layer` geladen haben, können Sie `layer.Save("output.geojson", FileFormat.GeoJson);` aufrufen, um die Features zu exportieren.
 
-**Last Updated:** 2026-09-20  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-20  
+**Getestet mit:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
+**Autor:** Aspose

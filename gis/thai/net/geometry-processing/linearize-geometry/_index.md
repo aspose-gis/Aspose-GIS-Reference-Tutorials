@@ -206,9 +206,9 @@ A: วิธีเริ่มต้นใช้ tolerance ภายใน; ห�
 
 ---
 
-**Last Updated:** 2026-09-10  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-10  
+**ทดสอบด้วย:** Aspose.GIS 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

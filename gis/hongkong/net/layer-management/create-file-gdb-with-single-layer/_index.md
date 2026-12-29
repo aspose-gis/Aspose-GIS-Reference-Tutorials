@@ -164,9 +164,9 @@ using (var layer = dataset.OpenLayer("layer"))
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-06-30  
+**測試環境：** Aspose.GIS 24.11 for .NET  
+**作者：** Aspose
 
 ## 相關教學
 

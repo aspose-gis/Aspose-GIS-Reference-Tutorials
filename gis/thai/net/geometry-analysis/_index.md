@@ -184,9 +184,9 @@ A: Aspose.GIS มีอ็อบเจกต์ `SpatialReference`; คุณส
 A: แน่นอน หลังจากทำการตรวจสอบเรขาคณิตแล้ว คุณสามารถส่งออกผลลัพธ์เป็น GeoJSON ผ่านตัวช่วย `ToGeoJson()`  
 *`ToGeoJson()` แปลงเรขาคณิตเป็นรูปแบบ GeoJSON*  
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS for .NET (latest stable release)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-08-03  
+**ทดสอบด้วย:** Aspose.GIS for .NET (latest stable release)  
+**ผู้เขียน:** Aspose  
 
 ## บทเรียนที่เกี่ยวข้อง
 

@@ -176,9 +176,9 @@ Ten przykład warstwy wektorowej pokazał, jak **utworzyć szerokość atrybutu 
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-10-15  
+**Testowano z:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose  
 Pobierz najnowszą wersję Aspose.GIS dla .NET z [download link](https://releases.aspose.com/gis/net/).
 
 ## Powiązane samouczki

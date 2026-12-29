@@ -205,9 +205,9 @@ foreach (FeatureAttribute attribute in layer.Attributes)
 
 ---
 
-**Last Updated:** 2026-05-21  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Последнее обновление:** 2026-05-21  
+**Тестировано с:** Aspose.GIS for .NET (latest release)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

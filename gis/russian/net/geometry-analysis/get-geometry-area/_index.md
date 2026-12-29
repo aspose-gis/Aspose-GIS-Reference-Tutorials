@@ -167,9 +167,9 @@ var multiPolygon = new MultiPolygon { triangle, square };
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-08-08  
+**Тестировано с:** Aspose.GIS 24.11 for .NET  
+**Автор:** Aspose  
 
 ```csharp
 Console.WriteLine("{0:F}", triangle.GetArea());     // 4.50

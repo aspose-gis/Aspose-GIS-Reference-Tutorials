@@ -182,9 +182,9 @@ A: Você pode envolver o `MemoryStream` em um `GZipStream` antes de salvar para 
 **Q: Qual é o tamanho máximo de um arquivo GeoJSON que o Aspose.GIS pode manipular?**  
 A: A biblioteca pode transmitir arquivos superiores a 2 GB; o uso de memória permanece baixo porque os dados são gravados incrementalmente.
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-10-15  
+**Testado com:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais relacionados
 

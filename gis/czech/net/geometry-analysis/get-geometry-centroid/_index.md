@@ -199,9 +199,9 @@ A: Přesnost závisí na přesnosti souřadnic a projekci. U extrémně velkých
 **Q: Mohu formátovat výstup těžiště jako GeoJSON?**  
 A: Ano. Po získání `IPoint` jej můžete serializovat pomocí `GeoJsonWriter` z Aspose.GIS nebo libovolného JSON serializátoru dle vašeho výběru.
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-08  
+**Testováno s:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

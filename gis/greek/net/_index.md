@@ -193,9 +193,9 @@ A: Δείγματα έργων περιλαμβάνονται στην ενότ�
 
 ---
 
-**Last Updated:** 2026-12-26  
-**Tested With:** Aspose.GIS for .NET 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-26  
+**Δοκιμή με:** Aspose.GIS for .NET 23.12 (latest at time of writing)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά μαθήματα
 

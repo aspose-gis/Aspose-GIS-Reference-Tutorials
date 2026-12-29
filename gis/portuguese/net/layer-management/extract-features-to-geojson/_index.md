@@ -180,7 +180,7 @@ Neste tutorial exploramos o processo completo de **converter shapefile para geoj
 
 ---
 
-**Last Updated:** 2026-07-05  
+**Última atualização:** 2026-07-05  
 **Testado com:** Aspose.GIS for .NET (latest stable release)  
 **Autor:** Aspose
 

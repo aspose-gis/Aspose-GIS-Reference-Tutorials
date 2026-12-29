@@ -176,9 +176,9 @@ A: 光柵尺寸受可用記憶體限制；若影像大於 10 000 × 10 0
 
 ---
 
-**Last Updated:** 2026-08-30  
-**Tested With:** Aspose.GIS for .NET 24.10  
-**Author:** Aspose
+**最後更新：** 2026-08-30  
+**測試環境：** Aspose.GIS for .NET 24.10  
+**作者：** Aspose
 
 ## 相關教學
 

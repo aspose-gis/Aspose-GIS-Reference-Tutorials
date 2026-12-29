@@ -187,9 +187,9 @@ A: Az Aspose.GIS dokumentáció [itt](https://reference.aspose.com/gis/net/) ér
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.GIS 24.10 for .NET  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-06-20  
+**Tesztelve:** Aspose.GIS 24.10 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó tutorialok
 

@@ -149,9 +149,9 @@ A: ใช่, สามารถซื้อใบอนุญาตชั่ว
 **Q: Are there any sample datasets available for practice?**  
 A: สำรวจเอกสาร Aspose.GIS เพื่อค้นหาชุดข้อมูลตัวอย่างและทรัพยากรเพิ่มเติม.
 
-**Last Updated:** 2026-05-16  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-16  
+**ทดสอบด้วย:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

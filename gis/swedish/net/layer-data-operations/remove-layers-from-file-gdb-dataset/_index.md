@@ -149,9 +149,9 @@ A: Ja, en tillfällig licens kan köpas [här](https://purchase.aspose.com/tempo
 **Q: Finns det exempel‑dataset tillgängliga för övning?**  
 A: Utforska Aspose.GIS‑dokumentationen för exempel‑dataset och ytterligare resurser.
 
-**Last Updated:** 2026-05-16  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-16  
+**Testad med:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

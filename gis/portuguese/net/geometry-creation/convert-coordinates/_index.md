@@ -165,9 +165,9 @@ Seguindo estas etapas, você agora sabe como **converter graus decimais para dms
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-08-18  
+**Testado com:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 var geoRef = GeoConvert.AsPointText(25.5, 45.5, PointFormats.GeoRef);

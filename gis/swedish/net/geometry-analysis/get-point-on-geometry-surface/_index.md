@@ -180,9 +180,9 @@ I den här handledningen har vi lärt oss hur man **kontrollerar om en punkt lig
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-13  
+**Testad med:** Aspose.GIS 24.11 for .NET  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

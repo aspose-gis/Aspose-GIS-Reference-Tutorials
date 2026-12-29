@@ -192,7 +192,7 @@ C: Kesinlikle, özel modüller entegre ederek ve sağlanan genişletilebilirlik 
 
 ---
 
-**Last Updated:** 2026-09-05  
+**Son Güncelleme:** 2026-09-05  
 **Test Edilen:** Aspose.GIS for .NET (en son sürüm)  
 **Yazar:** Aspose
 

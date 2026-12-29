@@ -166,9 +166,9 @@ E lépések követésével most már tudja, **hogyan konvertálja a decimális f
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-08-18  
+**Tesztelve:** Aspose.GIS 24.11 for .NET  
+**Szerző:** Aspose  
 
 ```csharp
 var geoRef = GeoConvert.AsPointText(25.5, 45.5, PointFormats.GeoRef);

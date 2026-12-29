@@ -153,9 +153,9 @@ R: Você pode comprar a biblioteca [aqui](https://purchase.aspose.com/buy).
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-06-30  
+**Testado com:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

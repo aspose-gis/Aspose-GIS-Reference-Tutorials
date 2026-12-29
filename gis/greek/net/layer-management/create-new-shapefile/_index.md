@@ -155,9 +155,9 @@ A: Μπορείτε να αγοράσετε τη βιβλιοθήκη [εδώ](h
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-30  
+**Δοκιμή με:** Aspose.GIS 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

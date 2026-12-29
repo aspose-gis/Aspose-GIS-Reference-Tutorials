@@ -128,9 +128,9 @@ Gratulálunk! Sikeresen hozzáfért a TopoJSON funkciókhoz .NET-ben az Aspose.G
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.GIS 23.10 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-06-25  
+**Tesztelve:** Aspose.GIS 23.10 for .NET  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

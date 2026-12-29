@@ -205,9 +205,9 @@ Je weet nu hoe je **add point to linestring** kunt uitvoeren en een alleen‑lez
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-18  
+**Getest met:** Aspose.GIS 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

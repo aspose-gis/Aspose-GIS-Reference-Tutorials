@@ -176,9 +176,9 @@ A: Shapefile은 문자열 필드를 고정 길이로 저장하므로, 너비를 
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-10-15  
+**테스트 환경:** Aspose.GIS 24.11 for .NET  
+**작성자:** Aspose  
 최신 Aspose.GIS for .NET을 [download link](https://releases.aspose.com/gis/net/)에서 다운로드하십시오.
 
 ## 관련 튜토리얼

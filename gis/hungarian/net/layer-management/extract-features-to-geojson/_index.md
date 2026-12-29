@@ -180,7 +180,7 @@ Ebben az útmutatóban bemutattuk a **shapefile GeoJSON formátumba konvertálá
 
 ---
 
-**Last Updated:** 2026-07-05  
+**Utolsó frissítés:** 2026-07-05  
 **Tesztelve:** Aspose.GIS for .NET (latest stable release)  
 **Szerző:** Aspose
 

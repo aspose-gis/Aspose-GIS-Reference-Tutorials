@@ -233,6 +233,6 @@ A: Όχι, δεν απαιτούνται εξωτερικές εξαρτήσει
 **Q: Πώς μπορώ να γράψω τα διαβασμένα χαρακτηριστικά πίσω σε άλλη μορφή, όπως GeoJSON;**  
 A: Αφού φορτώσετε ένα `Layer`, μπορείτε να καλέσετε `layer.Save("output.geojson", FileFormat.GeoJson);` για εξαγωγή των χαρακτηριστικών.
 
-**Last Updated:** 2026-09-20  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-20  
+**Δοκιμή με:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
+**Συγγραφέας:** Aspose

@@ -214,9 +214,9 @@ W tym przewodniku przedstawiliśmy praktyczne rozwiązanie **check point inside 
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-03  
+**Testowano z:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

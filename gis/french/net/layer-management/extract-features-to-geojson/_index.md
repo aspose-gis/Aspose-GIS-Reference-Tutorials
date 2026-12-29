@@ -180,9 +180,9 @@ Dans ce tutoriel, nous avons exploré le processus complet de **conversion d’u
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.GIS for .NET (latest stable release)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-07-05  
+**Testé avec :** Aspose.GIS for .NET (latest stable release)  
+**Auteur :** Aspose
 
 ```csharp
 using Aspose.Gis;

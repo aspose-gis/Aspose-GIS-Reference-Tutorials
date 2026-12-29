@@ -149,9 +149,9 @@ A: Aspose.GIS รองรับทุกรูปแบบที่ไดรเ
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.GIS 24.10 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-07-05  
+**ทดสอบด้วย:** Aspose.GIS 24.10 for .NET  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

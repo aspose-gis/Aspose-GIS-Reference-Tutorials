@@ -201,9 +201,9 @@ Anda baru saja mempelajari **cara mendapatkan atribut** menggunakan Aspose.GIS u
 
 ---
 
-**Last Updated:** 2026-05-21  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-05-21  
+**Diuji Dengan:** Aspose.GIS for .NET (latest release)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

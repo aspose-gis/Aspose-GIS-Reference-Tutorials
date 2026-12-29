@@ -165,9 +165,9 @@ Trong hướng dẫn này chúng tôi đã trình bày cách **tạo wkb từ li
 
 ---
 
-**Last Updated:** 2026-09-20  
-**Tested With:** Aspose.GIS for .NET 23.10 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-20  
+**Kiểm tra với:** Aspose.GIS for .NET 23.10 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

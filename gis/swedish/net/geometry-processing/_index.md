@@ -182,9 +182,9 @@ A: Absolut – API‑et låter dig ange önskat antal decimaler eller ett tolera
 
 ---
 
-**Last updated:** 2026-09-05  
-**Tested with:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-05  
+**Testad med:** Aspose.GIS for .NET 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 - [Konvertera WKT till geometri: MultiCurve med Aspose.GIS .NET](/gis/net/geometry-creation/create-multicurve-geometry/)

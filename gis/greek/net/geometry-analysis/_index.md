@@ -199,9 +199,9 @@ A: Το Aspose.GIS παρέχει αντικείμενα `SpatialReference`; μ�
 A: Απολύτως. Μετά την εκτέλεση ελέγχων γεωμετρίας, μπορείτε να εξάγετε τα αποτελέσματα σε GeoJSON μέσω του βοηθητικού `ToGeoJson()`.  
 *`ToGeoJson()` μετατρέπει μια γεωμετρία στην αναπαράστασή της σε GeoJSON.*
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS for .NET (latest stable release)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-08-03  
+**Δοκιμή με:** Aspose.GIS for .NET (latest stable release)  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά tutorials
 

@@ -193,9 +193,9 @@ layer.Add(feature);
 
 ---
 
-**Last Updated:** 2026-09-25  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-25  
+**تم الاختبار مع:** Aspose.GIS 24.11 for .NET  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

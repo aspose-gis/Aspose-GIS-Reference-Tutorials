@@ -192,9 +192,9 @@ Nauczyłeś się **jak utworzyć warstwę wektorową** z niestandardowym systeme
 
 ---
 
-**Last Updated:** 2026-06-30  
+**Ostatnia aktualizacja:** 2026-06-30  
 **Testowane z:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

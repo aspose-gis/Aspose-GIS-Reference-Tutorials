@@ -184,9 +184,9 @@ Félicitations ! Vous avez appris à **obtenir les valeurs d’attribut d’en
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.GIS for .NET (latest)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-06-20  
+**Testé avec :** Aspose.GIS for .NET (latest)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

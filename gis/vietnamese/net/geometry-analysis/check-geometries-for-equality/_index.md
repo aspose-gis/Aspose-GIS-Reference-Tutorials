@@ -144,9 +144,9 @@ Bây giờ bạn đã biết **cách so sánh các hình học** bằng Aspose.G
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-05  
+**Kiểm tra với:** Aspose.GIS for .NET 24.11  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 

@@ -129,9 +129,9 @@ Tworzenie i manipulowanie `LineString` w .NET jest proste dzięki Aspose.GIS. Po
 
 ---
 
-**Last Updated:** 2026-09-25  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-25  
+**Testowano z:** Aspose.GIS for .NET 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

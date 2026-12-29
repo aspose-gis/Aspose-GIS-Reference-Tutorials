@@ -156,9 +156,9 @@ A: 임시 라이선스는 [Aspose 구매 페이지](https://purchase.aspose.com/
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-24  
+**테스트 환경:** Aspose.GIS for .NET (latest release)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

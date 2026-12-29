@@ -128,9 +128,9 @@ A: Приобретите лицензию [здесь](https://purchase.aspose.
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.GIS 23.10 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-25  
+**Тестировано с:** Aspose.GIS 23.10 for .NET  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

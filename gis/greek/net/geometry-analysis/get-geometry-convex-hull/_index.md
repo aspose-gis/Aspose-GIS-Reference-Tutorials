@@ -199,9 +199,9 @@ A: Yes, you can write the `convexHull` geometry to any supported format using th
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-08  
+**Δοκιμή με:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά tutorials
 

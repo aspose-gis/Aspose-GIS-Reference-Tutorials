@@ -197,9 +197,9 @@ In deze tutorial heb je **hoe convex hull te berekenen** voor een geometrie gele
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-08  
+**Getest met:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

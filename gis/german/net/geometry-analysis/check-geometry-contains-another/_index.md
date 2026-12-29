@@ -211,9 +211,9 @@ In diesem Leitfaden haben wir eine praktische **check point inside polygon**‑L
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-08-03  
+**Getestet mit:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

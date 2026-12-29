@@ -184,9 +184,9 @@ You now have a complete, production‑ready example that shows how to **create p
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-03  
+**ทดสอบด้วย:** Aspose.GIS 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

@@ -148,8 +148,8 @@ Artık Aspose.GIS for .NET kullanarak bir File GDB veri kümesinden **katmanı s
 **C:** Örnek veri kümeleri ve ek kaynaklar için Aspose.GIS belgelerine göz atın.
 
 **Son Güncelleme:** 2026-05-16  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Test Edilen Versiyon:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

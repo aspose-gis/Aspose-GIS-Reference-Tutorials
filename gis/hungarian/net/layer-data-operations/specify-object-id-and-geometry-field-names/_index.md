@@ -142,9 +142,9 @@ A: Látogassa meg az Aspose.GIS fórumot [itt](https://forum.aspose.com/c/gis/33
 
 ---
 
-**Last Updated:** 2026-05-21  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-05-21  
+**Tesztelve:** Aspose.GIS 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

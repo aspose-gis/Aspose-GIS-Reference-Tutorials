@@ -188,9 +188,9 @@ Genom att behärska hur man **skapar geometrisamling** och itererar över dess m
 
 ---
 
-**Last Updated:** 2026-09-05  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-05  
+**Testad med:** Aspose.GIS for .NET (latest release)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

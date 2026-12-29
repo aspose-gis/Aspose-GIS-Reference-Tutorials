@@ -172,7 +172,7 @@ A: Kunjungi [forum Aspose.GIS](https://forum.aspose.com/c/gis/33) untuk bantuan 
 
 ---
 
-**Last Updated:** 2026-06-25  
+**Terakhir Diperbarui:** 2026-06-25  
 **Diuji Dengan:** Aspose.GIS untuk .NET (rilis terbaru)  
 **Penulis:** Aspose  
 

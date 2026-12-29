@@ -159,9 +159,9 @@ A: Απόλυτα, παρέχει πλήρη τεκμηρίωση, παραδε�
 
 ---
 
-**Last Updated:** 2026-09-15  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-15  
+**Δοκιμή με:** Aspose.GIS for .NET (latest release)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

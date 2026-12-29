@@ -146,9 +146,9 @@ A: Tidak – satu lisensi Aspose.GIS mencakup semua format yang didukung.
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-15  
+**Diuji Dengan:** Aspose.GIS for .NET (latest release)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

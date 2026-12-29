@@ -234,6 +234,6 @@ C: Bir `Layer` yükledikten sonra `layer.Save("output.geojson", FileFormat.GeoJs
 
 ---
 
-**Last Updated:** 2026-09-20  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-20  
+**Test Edilen Versiyon:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
+**Yazar:** Aspose

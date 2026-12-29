@@ -188,9 +188,9 @@ Seguindo as etapas acima, você agora sabe **como ler recursos de geodatabase no
 
 ---
 
-**Last Updated:** 2026-09-30  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest)  
-**Author:** Aspose
+**Última atualização:** 2026-09-30  
+**Testado com:** Aspose.GIS for .NET 24.11 (latest)  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

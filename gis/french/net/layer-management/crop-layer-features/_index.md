@@ -149,9 +149,9 @@ En suivant ce guide, vous savez maintenant **comment recadrer une couche** effic
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.GIS 24.10 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-07-05  
+**Testé avec :** Aspose.GIS 24.10 for .NET  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

@@ -149,9 +149,9 @@ Dengan mengikuti panduan ini Anda kini mengetahui **how to crop layer** fitur se
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.GIS 24.10 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-05  
+**Diuji Dengan:** Aspose.GIS 24.10 for .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

@@ -156,9 +156,9 @@ A: Kunjungi forum dukungan Aspose GIS [di sini](https://forum.aspose.com/c/gis/3
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-15  
+**Diuji Dengan:** Aspose.GIS for .NET (latest release)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

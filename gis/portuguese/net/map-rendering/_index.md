@@ -174,9 +174,9 @@ Explore o mundo da visualização de dados raster com Aspose.GIS para .NET. Apre
 
 ---
 
-**Last Updated:** 2026-08-30  
-**Tested With:** Aspose.GIS for .NET 24.10  
-**Author:** Aspose
+**Última atualização:** 2026-08-30  
+**Testado com:** Aspose.GIS for .NET 24.10  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

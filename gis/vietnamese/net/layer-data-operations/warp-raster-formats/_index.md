@@ -177,9 +177,9 @@ A: Có, nếu bạn cần giấy phép tạm thời, bạn có thể nhận mộ
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-10  
+**Kiểm tra với:** Aspose.GIS for .NET (latest release)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

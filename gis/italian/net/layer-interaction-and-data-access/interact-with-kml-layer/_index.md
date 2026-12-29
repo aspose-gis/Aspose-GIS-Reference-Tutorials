@@ -154,9 +154,9 @@ Sì, puoi ottenere una licenza temporanea [qui](https://purchase.aspose.com/temp
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-26  
+**Testato con:** Aspose.GIS 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

@@ -171,9 +171,9 @@ A: Sí. `PointLabelPlacement` le permite controlar los puntos de anclaje, despla
 **Q: ¿Puedo automatizar la generación de etiquetas en un proceso por lotes?**  
 A: Por supuesto. Encierre el código de renderizado del mapa en un bucle o servicio en segundo plano para procesar múltiples capas o archivos sin intervención manual.
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-07-14  
+**Probado con:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

@@ -169,9 +169,9 @@ Selamat! Anda telah mempelajari cara **convert GeoTIFF to PNG**, mengekspor peta
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-14  
+**Diuji Dengan:** Aspose.GIS 24.11 for .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

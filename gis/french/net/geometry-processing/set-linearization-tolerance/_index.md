@@ -182,9 +182,9 @@ En suivant ces étapes, vous savez maintenant **comment créer du GeoJSON**, con
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-31  
+**Testé avec :** Aspose.GIS 24.11 for .NET  
+**Auteur :** Aspose  
 
 ---
 

@@ -166,9 +166,9 @@ A: สำหรับข้อมูล single‑band คุณสามาร�
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-07-14  
+**ทดสอบด้วย:** Aspose.GIS 24.11 for .NET  
+**ผู้เขียน:** Aspose  
 
 ## บทเรียนที่เกี่ยวข้อง
 

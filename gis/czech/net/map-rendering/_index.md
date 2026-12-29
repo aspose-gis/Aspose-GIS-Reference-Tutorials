@@ -176,9 +176,9 @@ Prozkoumejte svět vizualizace rastrových dat s Aspose.GIS pro .NET. Naučte se
 
 ---
 
-**Last Updated:** 2026-08-30  
-**Tested With:** Aspose.GIS for .NET 24.10  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-30  
+**Testováno s:** Aspose.GIS for .NET 24.10  
+**Autor:** Aspose
 
 ## Související tutoriály
 

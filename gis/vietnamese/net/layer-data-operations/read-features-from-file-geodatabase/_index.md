@@ -188,9 +188,9 @@ Bằng cách thực hiện các bước trên, bạn đã biết **cách đọc 
 
 ---
 
-**Last Updated:** 2026-09-30  
-**Tested With:** Aspose.GIS cho .NET 24.11 (phiên bản mới nhất)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-30  
+**Kiểm tra với:** Aspose.GIS cho .NET 24.11 (phiên bản mới nhất)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

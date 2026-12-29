@@ -212,9 +212,9 @@ Att beräkna avstånd mellan geometrier är en grundläggande operation i alla G
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-19  
+**Testad med:** Aspose.GIS 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

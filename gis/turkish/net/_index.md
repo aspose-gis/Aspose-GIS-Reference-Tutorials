@@ -193,9 +193,9 @@ C: Örnek projeler, yukarıda bağlantısı verilen **GeoData Conversion** öğr
 
 ---
 
-**Last Updated:** 2026-12-26  
-**Tested With:** Aspose.GIS for .NET 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-12-26  
+**Test Edilen Versiyon:** Aspose.GIS for .NET 23.12 (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili öğreticiler
 

@@ -177,9 +177,9 @@ Ez a vektor réteg példa bemutatta, hogyan **hozzon létre shapefile attribútu
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-10-15  
+**Tesztelve:** Aspose.GIS 24.11 for .NET  
+**Szerző:** Aspose  
 Download the latest Aspose.GIS for .NET from the [letöltési link](https://releases.aspose.com/gis/net/).
 
 ## Kapcsolódó oktatóanyagok

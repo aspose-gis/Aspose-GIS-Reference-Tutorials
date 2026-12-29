@@ -203,9 +203,9 @@ Most már rendelkezik egy teljes, termelés‑kész recepttel a **geojson‑ból
 
 ---
 
-**Last Updated:** 2026-11-12  
-**Tested with:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-11-12  
+**Tesztelve:** Aspose.GIS for .NET (latest release)  
+**Szerző:** Aspose  
 
 ---
 

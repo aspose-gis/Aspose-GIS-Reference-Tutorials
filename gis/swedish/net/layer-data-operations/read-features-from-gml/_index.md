@@ -194,9 +194,9 @@ Du har nu ett komplett, produktionsklart recept för **hur man läser gml .net**
 
 ---
 
-**Last Updated:** 2026-10-05  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-05  
+**Testad med:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

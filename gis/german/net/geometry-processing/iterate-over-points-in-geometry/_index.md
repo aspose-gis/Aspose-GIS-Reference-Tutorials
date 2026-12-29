@@ -150,9 +150,9 @@ A: Dedizierter technischer Support wird über die Aspose‑Foren und das Tickets
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.GIS for .NET 24.5 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-10  
+**Getestet mit:** Aspose.GIS for .NET 24.5 (latest at time of writing)  
+**Autor:** Aspose  
 
 ---
 

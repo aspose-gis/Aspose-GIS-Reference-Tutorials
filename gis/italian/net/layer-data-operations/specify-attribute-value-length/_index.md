@@ -176,9 +176,9 @@ Questo esempio di layer vettoriale ha dimostrato come **creare larghezza attribu
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-10-15  
+**Testato con:** Aspose.GIS 24.11 for .NET  
+**Autore:** Aspose  
 Scarica l'ultima versione di Aspose.GIS per .NET dal [download link](https://releases.aspose.com/gis/net/).
 
 ## Tutorial correlati

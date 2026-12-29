@@ -167,9 +167,9 @@ In deze tutorial hebben we laten zien hoe u **wkb maakt van linestring** met Asp
 
 ---
 
-**Last Updated:** 2026-09-20  
-**Tested With:** Aspose.GIS for .NET 23.10 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-20  
+**Getest met:** Aspose.GIS for .NET 23.10 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

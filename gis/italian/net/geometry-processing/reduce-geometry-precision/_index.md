@@ -170,9 +170,9 @@ A: Assolutamente—meno dati per vertice significano query spaziali più veloci,
 **Q: Dove posso ottenere supporto per Aspose.GIS per .NET?**  
 A: Puoi ottenere supporto visitando il [forum Aspose.GIS](https://forum.aspose.com/c/gis/33) o accedendo alla documentazione disponibile nella [riferimento API Aspose.GIS .NET](https://reference.aspose.com/gis/net/).
 
-**Last Updated:** 2026-09-10  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-10  
+**Testato con:** Aspose.GIS 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

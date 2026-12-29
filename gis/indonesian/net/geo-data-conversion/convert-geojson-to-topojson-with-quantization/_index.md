@@ -172,9 +172,9 @@ Dengan mengikuti langkah‑langkah singkat ini, Anda telah belajar cara **mengon
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-24  
+**Diuji Dengan:** Aspose.GIS for .NET 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

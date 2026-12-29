@@ -184,9 +184,9 @@ Chúc mừng! Bạn đã học thành công cách **lấy giá trị thuộc tí
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.GIS for .NET (latest)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-20  
+**Kiểm tra với:** Aspose.GIS for .NET (latest)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

@@ -197,9 +197,9 @@ Yukarıdaki adımları izleyerek artık **how to create linestring c#**, **add p
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-03  
+**Test Edilen Versiyon:** Aspose.GIS for .NET (latest release)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

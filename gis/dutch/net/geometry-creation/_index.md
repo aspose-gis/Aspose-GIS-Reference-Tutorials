@@ -248,6 +248,6 @@ A: Nee. Eén Aspose.GIS‑licentie dekt alle functies voor het maken van geometr
 **Q: Waar kan ik best‑practice‑richtlijnen voor prestaties bij grote datasets vinden?**  
 A: Bekijk de sectie “Performance Tuning” in de Aspose.GIS‑documentatie en de tutorial “Count Points in Geometry” voor efficiënte iteratie.
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.GIS 24.12 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-13  
+**Getest met:** Aspose.GIS 24.12 for .NET  
+**Auteur:** Aspose  

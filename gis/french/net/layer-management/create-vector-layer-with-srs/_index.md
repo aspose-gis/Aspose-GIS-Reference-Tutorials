@@ -191,9 +191,9 @@ Vous avez maintenant appris **comment créer une couche vectorielle** avec un sy
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-06-30  
+**Testé avec :** Aspose.GIS 24.11 for .NET (latest at time of writing)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

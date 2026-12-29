@@ -205,9 +205,9 @@ Vous savez maintenant comment **add point to linestring** et convertir une géom
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-18  
+**Testé avec :** Aspose.GIS 24.11 for .NET  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

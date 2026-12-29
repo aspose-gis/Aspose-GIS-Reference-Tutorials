@@ -133,9 +133,9 @@ Aspose.GIS รองรับรูปแบบ GIS มากกว่า 30 แ
 
 ---
 
-**Last Updated:** 2026-08-30  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-30  
+**ทดสอบด้วย:** Aspose.GIS for .NET (latest release)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

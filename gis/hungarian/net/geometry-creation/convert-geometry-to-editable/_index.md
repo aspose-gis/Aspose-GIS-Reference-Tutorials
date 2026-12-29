@@ -203,9 +203,9 @@ Most már tudod, hogyan **add point to linestring** és hogyan konvertálj egy c
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-08-18  
+**Tesztelve:** Aspose.GIS 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

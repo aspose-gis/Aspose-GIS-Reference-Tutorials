@@ -192,9 +192,9 @@ A: Вы можете купить лицензию на официальной [
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS for .NET 24.11 (or latest)  
-**Author:** Aspose
+**Последнее обновление:** 2026-06-30  
+**Тестировано с:** Aspose.GIS for .NET 24.11 (or latest)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

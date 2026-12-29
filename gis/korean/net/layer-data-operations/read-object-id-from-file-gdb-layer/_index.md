@@ -192,9 +192,9 @@ Aspose.GIS for .NET는 .NET 애플리케이션 전용으로 설계되었습니�
 
 ---
 
-**Last updated:** 2026-10-05  
-**Tested with:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-05  
+**테스트 환경:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

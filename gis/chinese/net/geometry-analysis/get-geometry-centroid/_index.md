@@ -200,9 +200,9 @@ A: 可以。在获取 `IPoint` 后，您可以使用 Aspose.GIS 的 `GeoJsonWrit
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**最后更新：** 2026-08-08  
+**测试环境：** Aspose.GIS 24.11 for .NET  
+**作者：** Aspose
 
 ## 相关教程
 

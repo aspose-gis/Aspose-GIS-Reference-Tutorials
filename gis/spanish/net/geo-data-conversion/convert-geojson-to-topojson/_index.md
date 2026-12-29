@@ -159,9 +159,9 @@ Convertir GeoJSON a TopoJSON es un paso fundamental en los pipelines modernos de
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-07-24  
+**Probado con:** Aspose.GIS for .NET 24.12  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

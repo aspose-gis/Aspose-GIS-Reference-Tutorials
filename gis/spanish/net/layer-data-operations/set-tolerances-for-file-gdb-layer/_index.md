@@ -205,7 +205,7 @@ En esta guía cubrimos **cómo crear gdb** archivos, configurar tolerancias de g
 
 ---
 
-**Last Updated:** 2026-10-05  
+**Última actualización:** 2026-10-05  
 **Probado con:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **Autor:** Aspose
 

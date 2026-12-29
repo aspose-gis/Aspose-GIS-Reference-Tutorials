@@ -261,9 +261,9 @@ Most már megtanulta, hogyan **hozzon létre vektor réteget** és **hozzon lét
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-08-24  
+**Tesztelve:** Aspose.GIS for .NET 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

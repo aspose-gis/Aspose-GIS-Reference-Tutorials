@@ -129,9 +129,9 @@ Selamat! Anda telah berhasil mengakses fitur TopoJSON .NET menggunakan Aspose.GI
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.GIS 23.10 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-25  
+**Diuji Dengan:** Aspose.GIS 23.10 for .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

@@ -140,9 +140,9 @@ A: हाँ, आप [Aspose वेबसाइट](https://releases.aspose.com/
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-07-24  
+**परीक्षित संस्करण:** Aspose.GIS for .NET 24.11  
+**लेखक:** Aspose
 
 ```csharp
 using Aspose.Gis;

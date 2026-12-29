@@ -203,7 +203,7 @@ Sie haben gerade **wie man Attribute abruft** mit Aspose.GIS für .NET gelernt. 
 
 ---
 
-**Last Updated:** 2026-05-21  
+**Zuletzt aktualisiert:** 2026-05-21  
 **Getestet mit:** Aspose.GIS for .NET (latest release)  
 **Autor:** Aspose
 

@@ -209,9 +209,9 @@ A: `SpatiallyContains` 메서드는 경계에 있는 점을 **내부**로 간주
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-08-03  
+**테스트 환경:** Aspose.GIS 24.11 for .NET  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

@@ -184,9 +184,9 @@ Herzlichen Glückwunsch! Sie haben erfolgreich gelernt, wie man **Feature‑Attr
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.GIS for .NET (latest)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-20  
+**Getestet mit:** Aspose.GIS for .NET (latest)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

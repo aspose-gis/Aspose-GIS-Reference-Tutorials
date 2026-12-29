@@ -203,9 +203,9 @@ API chỉ hỗ trợ phương thức tích hợp sẵn `PrecisionModel.Rounding(
 
 ---
 
-**Last Updated:** 2026-09-10  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-10  
+**Kiểm tra với:** Aspose.GIS 24.11 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

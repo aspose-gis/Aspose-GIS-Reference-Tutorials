@@ -228,9 +228,9 @@ for (int i = 0; i < ring.Count; ++i)
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.GIS for .NET (τελευταία έκδοση)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-05  
+**Δοκιμή με:** Aspose.GIS for .NET (τελευταία έκδοση)  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

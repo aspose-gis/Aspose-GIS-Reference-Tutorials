@@ -211,9 +211,9 @@ A: Aspose.GIS `SpatiallyContains` मेथड के लिए सीमा प
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-08-03  
+**परीक्षित संस्करण:** Aspose.GIS 24.11 for .NET  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

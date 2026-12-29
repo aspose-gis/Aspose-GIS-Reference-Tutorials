@@ -213,9 +213,9 @@ Estas prácticas te ayudan a **manejar archivos GeoJSON grandes** de manera efic
 
 ---
 
-**Last updated:** 2026-12-14  
-**Tested with:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose  
+**Última actualización:** 2026-12-14  
+**Probado con:** Aspose.GIS for .NET (latest release)  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

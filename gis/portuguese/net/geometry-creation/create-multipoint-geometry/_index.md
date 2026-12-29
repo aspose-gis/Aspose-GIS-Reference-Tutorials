@@ -183,7 +183,7 @@ Agora você aprendeu a **criar geometria multipoint .net** usando Aspose.GIS. Se
 
 ---
 
-**Last Updated:** 2026-09-05  
+**Última atualização:** 2026-09-05  
 **Testado com:** Aspose.GIS for .NET (última versão)  
 **Autor:** Aspose
 

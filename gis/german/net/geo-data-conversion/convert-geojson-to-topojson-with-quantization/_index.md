@@ -173,9 +173,9 @@ Durch die Befolgung dieser knappen Schritte haben Sie gelernt, **GeoJSON mit Qua
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-24  
+**Getestet mit:** Aspose.GIS for .NET 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -137,9 +137,9 @@ foreach (Feature feature in layer.WhereGreater("dob", new DateTime(1982, 1, 1, 0
 
 ---
 
-**Last Updated:** 2026-08-30  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-30  
+**Δοκιμή με:** Aspose.GIS for .NET (latest release)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

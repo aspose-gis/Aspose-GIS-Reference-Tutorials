@@ -181,9 +181,9 @@ A: ใช้ฟอรั่มของ Aspose, พอร์ทัลสนั�
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-31  
+**ทดสอบด้วย:** Aspose.GIS 24.11 for .NET  
+**ผู้เขียน:** Aspose  
 
 ---
 

@@ -222,9 +222,9 @@ A: Tak, możesz przekształcać geometrie pomiędzy różnymi systemami odniesie
 **Q: Czy dostępna jest wersja próbna?**  
 A: Tak, możesz pobrać darmową wersję próbną ze [strony internetowej](https://releases.aspose.com/gis/net/).
 
-**Last Updated:** 2026-09-30  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-30  
+**Testowano z:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -167,9 +167,9 @@ Postępując zgodnie z tymi krokami, teraz wiesz, jak **przekonwertować stopnie
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-18  
+**Testowano z:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 var geoRef = GeoConvert.AsPointText(25.5, 45.5, PointFormats.GeoRef);

@@ -259,9 +259,9 @@ Du har nu lärt dig hur du **skapar vektorlager** och **skapar kurvpolygon**‑g
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-24  
+**Testad med:** Aspose.GIS for .NET 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

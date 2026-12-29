@@ -188,9 +188,9 @@ Dengan mengikuti langkah‑langkah di atas, Anda kini mengetahui **cara membaca 
 
 ---
 
-**Last Updated:** 2026-09-30  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-30  
+**Diuji Dengan:** Aspose.GIS for .NET 24.11 (latest)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

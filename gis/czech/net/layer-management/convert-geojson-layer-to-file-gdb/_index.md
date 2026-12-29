@@ -156,9 +156,9 @@ Ano, dočasnou licenci můžete získat [zde](https://purchase.aspose.com/tempor
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-20  
+**Testováno s:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související návody
 

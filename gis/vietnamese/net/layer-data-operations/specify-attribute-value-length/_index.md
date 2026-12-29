@@ -176,9 +176,9 @@ Ví dụ lớp vector này đã minh họa cách **tạo độ rộng thuộc t�
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-10-15  
+**Kiểm tra với:** Aspose.GIS 24.11 for .NET  
+**Tác giả:** Aspose  
 Download the latest Aspose.GIS for .NET from the [download link](https://releases.aspose.com/gis/net/).
 
 ## Các hướng dẫn liên quan

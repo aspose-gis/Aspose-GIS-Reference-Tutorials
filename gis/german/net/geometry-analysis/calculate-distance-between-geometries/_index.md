@@ -213,9 +213,9 @@ Die Berechnung des Abstands zwischen Geometrien ist eine grundlegende Operation 
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-19  
+**Getestet mit:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

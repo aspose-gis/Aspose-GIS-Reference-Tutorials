@@ -151,9 +151,9 @@ A : Oui, vous pouvez acheter Aspose.GIS sur le site [Aspose.GIS purchase page]
 
 ---
 
-**Last Updated:** 2026-10-05  
-**Tested With:** Aspose.GIS 24.12 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-05  
+**Testé avec :** Aspose.GIS 24.12 for .NET  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

@@ -171,9 +171,9 @@ A: Вызовите `dataset.GetLayers()` и изучите полученную
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-06-25  
+**Тестировано с:** Aspose.GIS 24.11 for .NET  
+**Автор:** Aspose
 
 ## Связанные руководства
 

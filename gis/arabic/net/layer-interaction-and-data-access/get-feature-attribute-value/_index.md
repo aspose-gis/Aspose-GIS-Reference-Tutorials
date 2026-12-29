@@ -183,9 +183,9 @@ for (int i = 0; i < layer.Count; i++)
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.GIS for .NET (latest)  
-**Author:** Aspose
+**آخر تحديث:** 2026-06-20  
+**تم الاختبار مع:** Aspose.GIS for .NET (latest)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

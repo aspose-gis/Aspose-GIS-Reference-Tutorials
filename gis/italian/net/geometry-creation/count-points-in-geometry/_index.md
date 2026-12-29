@@ -164,9 +164,9 @@ A: Sì, puoi usufruire della prova gratuita dalla [Aspose.GIS releases page](htt
 
 ---
 
-**Last updated:** 2026-08-18  
-**Tested with:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-18  
+**Testato con:** Aspose.GIS for .NET 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

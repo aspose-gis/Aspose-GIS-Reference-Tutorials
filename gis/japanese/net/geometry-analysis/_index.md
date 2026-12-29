@@ -197,9 +197,9 @@ A: Aspose.GIS は `SpatialReference` オブジェクトを提供します。チ�
 A: もちろんです。ジオメトリチェックを実行した後、`ToGeoJson()` ヘルパーを使用して結果を GeoJSON にエクスポートできます。  
 *`ToGeoJson()` はジオメトリを GeoJSON 表現に変換します。*
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS for .NET (latest stable release)  
-**Author:** Aspose  
+**最終更新日:** 2026-08-03  
+**テスト環境:** Aspose.GIS for .NET (latest stable release)  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

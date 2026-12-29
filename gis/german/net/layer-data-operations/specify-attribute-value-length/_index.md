@@ -176,9 +176,9 @@ Dieses Vektor‑Layer‑Beispiel zeigte, wie man **shapefile attribute width** f
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-10-15  
+**Getestet mit:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose  
 Laden Sie die neueste Aspose.GIS für .NET von dem [download link](https://releases.aspose.com/gis/net/) herunter.
 
 ## Verwandte Tutorials

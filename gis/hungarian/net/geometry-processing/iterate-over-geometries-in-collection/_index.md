@@ -192,9 +192,9 @@ A **create geometry collection** és annak elemeinek iterálásának elsajátít
 
 ---
 
-**Last Updated:** 2026-09-05  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-09-05  
+**Tesztelve:** Aspose.GIS for .NET (latest release)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

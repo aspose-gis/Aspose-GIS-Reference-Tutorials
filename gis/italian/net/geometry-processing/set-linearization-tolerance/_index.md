@@ -183,9 +183,9 @@ Seguendo questi passaggi ora sai **come creare GeoJSON**, configurare la tollera
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-05-31  
+**Testato con:** Aspose.GIS 24.11 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

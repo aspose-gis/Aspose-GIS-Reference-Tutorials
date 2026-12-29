@@ -213,9 +213,9 @@ A: Да — используя потоковое чтение источник�
 
 ---
 
-**Last updated:** 2026-12-14  
-**Tested with:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-12-14  
+**Тестировано с:** Aspose.GIS for .NET (latest release)  
+**Автор:** Aspose  
 
 ## Похожие руководства
 

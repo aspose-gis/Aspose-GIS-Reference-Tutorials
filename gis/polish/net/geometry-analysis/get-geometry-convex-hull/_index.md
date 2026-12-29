@@ -197,9 +197,9 @@ W tym samouczku nauczyłeś się **obliczać otoczkę wypukłą** dla geometrii 
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-08  
+**Testowano z:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

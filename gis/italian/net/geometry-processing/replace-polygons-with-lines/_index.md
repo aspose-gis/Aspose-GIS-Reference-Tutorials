@@ -158,9 +158,9 @@ Seguendo questi passaggi, hai imparato come **convertire poligono in linea** e t
 
 ---
 
-**Last Updated:** 2026-09-15  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-15  
+**Testato con:** Aspose.GIS for .NET (latest release)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

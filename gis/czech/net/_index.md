@@ -192,9 +192,9 @@ A: Ukázkové projekty jsou zahrnuty v sekci tutoriálu **Konverze GeoData**, od
 
 ---
 
-**Last Updated:** 2026-12-26  
-**Tested With:** Aspose.GIS for .NET 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-12-26  
+**Testováno s:** Aspose.GIS for .NET 23.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

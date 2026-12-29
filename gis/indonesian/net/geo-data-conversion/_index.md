@@ -185,9 +185,9 @@ Tautan duplikat untuk kelengkapan.
 
 ---
 
-**Last Updated:** 2026-09-10  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-10  
+**Diuji Dengan:** Aspose.GIS for .NET 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

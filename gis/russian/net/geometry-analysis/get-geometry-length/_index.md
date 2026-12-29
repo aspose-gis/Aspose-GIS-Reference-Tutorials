@@ -186,9 +186,9 @@ Console.WriteLine("{0:F}", rectangle.GetLength()); // Output: 4.00
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-13  
+**Тестировано с:** Aspose.GIS 24.11 for .NET  
+**Автор:** Aspose
 
 ## Связанные руководства
 

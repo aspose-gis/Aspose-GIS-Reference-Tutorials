@@ -213,9 +213,9 @@ Sie haben nun gelernt, wie Sie **Geometry Collection .NET**‑Objekte mit Aspose
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-08-24  
+**Getestet mit:** Aspose.GIS for .NET 24.11  
+**Autor:** Aspose  
 
 ```csharp
 GeometryCollection geometryCollection = new GeometryCollection();

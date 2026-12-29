@@ -198,9 +198,9 @@ A: Вы можете получить поддержку на форуме со�
 
 ---
 
-**Last Updated:** 2026-11-12  
-**Tested with:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-11-12  
+**Тестировано с:** Aspose.GIS for .NET (latest release)  
+**Автор:** Aspose  
 
 ---
 

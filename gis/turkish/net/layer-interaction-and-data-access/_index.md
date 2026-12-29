@@ -139,7 +139,7 @@ Aspose.GIS for .NET'i keşfedin ve shapefile'larda katman özelliklerini zahmets
 
 ---
 
-**Last Updated:** 2026-06-15  
+**Son Güncelleme:** 2026-06-15  
 **Test Edilen:** Aspose.GIS for .NET (latest release)  
 **Yazar:** Aspose
 

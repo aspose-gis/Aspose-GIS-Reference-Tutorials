@@ -265,6 +265,6 @@ A: Check the “Performance Tuning” section in the Aspose.GIS documentation an
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.GIS 24.12 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-08-13  
+**Diuji Dengan:** Aspose.GIS 24.12 for .NET  
+**Penulis:** Aspose  

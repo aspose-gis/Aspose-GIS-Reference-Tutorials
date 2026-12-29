@@ -169,9 +169,9 @@ A: Ne, jedna licence Aspose.GIS pokrývá všechny podporované .NET runtime.
 **Q: Jak mohu ověřit, že byla moje vrstva přidána správně?**  
 A: Zavolejte `dataset.GetLayers()` a prohlédněte si vrácenou kolekci; můžete také exportovat vrstvu do dočasného Shapefile pro vizuální ověření.
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-25  
+**Testováno s:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 - [Vytvořit File Geodatabase .NET Dataset pomocí Aspose.GIS](/gis/net/layer-management/create-new-file-gdb-dataset/)

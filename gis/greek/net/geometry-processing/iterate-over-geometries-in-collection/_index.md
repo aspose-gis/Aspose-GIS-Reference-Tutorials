@@ -192,9 +192,9 @@ By mastering how to **create geometry collection** and iterate over its members,
 
 ---
 
-**Last Updated:** 2026-09-05  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-05  
+**Δοκιμή με:** Aspose.GIS for .NET (latest release)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

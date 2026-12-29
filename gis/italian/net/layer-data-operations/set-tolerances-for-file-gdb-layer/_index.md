@@ -204,9 +204,9 @@ In questa guida abbiamo coperto **come creare file gdb**, configurare le tollera
 
 ---
 
-**Last Updated:** 2026-10-05  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-05  
+**Testato con:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

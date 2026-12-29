@@ -159,9 +159,9 @@ In questa guida abbiamo coperto **come leggere geojson** da un memory stream usa
 
 ---
 
-**Last Updated:** 2026-10-05  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-05  
+**Testato con:** Aspose.GIS 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

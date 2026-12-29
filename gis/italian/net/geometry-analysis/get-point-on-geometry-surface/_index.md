@@ -181,9 +181,9 @@ In questo tutorial, abbiamo imparato come **check point inside polygon** usando 
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-08-13  
+**Testato con:** Aspose.GIS 24.11 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

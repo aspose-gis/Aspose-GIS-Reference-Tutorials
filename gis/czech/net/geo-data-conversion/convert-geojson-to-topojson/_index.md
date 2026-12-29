@@ -159,9 +159,9 @@ Převod GeoJSON na TopoJSON je základním krokem v moderních **geojson to topo
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-07-24  
+**Testováno s:** Aspose.GIS for .NET 24.12  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

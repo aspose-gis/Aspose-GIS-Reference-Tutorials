@@ -154,8 +154,8 @@ A: `GetValues` は事前に確保した配列に生の値を格納しますが�
 A: Aspose GIS の[サポートフォーラム](https://forum.aspose.com/c/gis/33)でコミュニティの支援や公式サポートを受けられます。
 
 **最終更新日:** 2026-06-15  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**テスト環境:** Aspose.GIS for .NET (latest release)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

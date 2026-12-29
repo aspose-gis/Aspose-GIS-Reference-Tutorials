@@ -149,7 +149,7 @@ A: Un supporto tecnico dedicato è fornito tramite i forum Aspose e il sistema d
 
 ---
 
-**Last Updated:** 2026-06-10  
+**Ultimo aggiornamento:** 2026-06-10  
 **Testato con:** Aspose.GIS for .NET 24.5 (latest at time of writing)  
 **Autore:** Aspose  
 

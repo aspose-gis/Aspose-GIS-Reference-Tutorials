@@ -184,9 +184,9 @@ Parabéns! Você aprendeu com sucesso como **obter valores de atributo de recurs
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.GIS for .NET (latest)  
-**Author:** Aspose
+**Última atualização:** 2026-06-20  
+**Testado com:** Aspose.GIS for .NET (latest)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

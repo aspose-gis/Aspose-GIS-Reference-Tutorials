@@ -183,9 +183,9 @@ Gefeliciteerd! Je hebt met succes geleerd hoe je **feature attribute** waarden k
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.GIS for .NET (latest)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-20  
+**Getest met:** Aspose.GIS for .NET (latest)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

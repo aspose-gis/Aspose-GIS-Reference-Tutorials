@@ -192,9 +192,9 @@ Bạn đã thành thạo **cách tạo gdb** bộ dữ liệu, thêm hai lớp r
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS for .NET 24.11 (or latest)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-30  
+**Kiểm tra với:** Aspose.GIS for .NET 24.11 (or latest)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

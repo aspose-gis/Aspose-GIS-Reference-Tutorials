@@ -197,9 +197,9 @@ A: 예, `convexHull` 기하학을 `Save` 메서드를 사용해 지원되는 모
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-08  
+**테스트 환경:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

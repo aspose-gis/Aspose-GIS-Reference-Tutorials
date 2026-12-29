@@ -163,9 +163,9 @@ Có, bạn có thể nhận một [temporary license](https://purchase.aspose.co
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-30  
+**Kiểm tra với:** Aspose.GIS 24.11 for .NET  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

@@ -188,9 +188,9 @@ Dans ce tutoriel, nous avons couvert **comment calculer la longueur de géométr
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-13  
+**Testé avec :** Aspose.GIS 24.11 for .NET  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

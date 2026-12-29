@@ -180,9 +180,9 @@ W tym samouczku nauczyliśmy się, jak **sprawdzić punkt wewnątrz wielokąta**
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-13  
+**Testowano z:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

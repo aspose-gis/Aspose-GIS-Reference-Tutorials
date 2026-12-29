@@ -210,9 +210,9 @@ In questo tutorial abbiamo coperto **come convertire curve in linee** (linearizz
 
 ---
 
-**Last Updated:** 2026-09-10  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-10  
+**Testato con:** Aspose.GIS 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

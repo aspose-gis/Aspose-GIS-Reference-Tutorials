@@ -184,9 +184,9 @@ A: Χρησιμοποιήστε τα φόρουμ της Aspose, το ειδικ
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-05-31  
+**Δοκιμή με:** Aspose.GIS 24.11 for .NET  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

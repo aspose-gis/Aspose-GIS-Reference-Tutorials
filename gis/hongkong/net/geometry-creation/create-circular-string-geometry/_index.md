@@ -198,9 +198,9 @@ using (VectorLayer layer = VectorLayer.Create(path, Drivers.Shapefile))
 
 ---
 
-**Last Updated:** 2026-08-30  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-08-30  
+**測試環境：** Aspose.GIS 24.11 for .NET  
+**作者：** Aspose  
 
 ```csharp
     feature.Geometry = circularString;

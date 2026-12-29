@@ -186,9 +186,9 @@ Console.WriteLine(geometry1.Disjoint(geometry2)); // False
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-03  
+**Δοκιμή με:** Aspose.GIS 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

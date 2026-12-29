@@ -184,7 +184,7 @@ A : Rejoignez la communauté Aspose.GIS sur le [forum](https://forum.aspose.co
 
 ---
 
-**Last Updated:** 2026-07-05  
+**Dernière mise à jour :** 2026-07-05  
 **Testé avec :** Aspose.GIS for .NET (latest release)  
 **Auteur :** Aspose
 

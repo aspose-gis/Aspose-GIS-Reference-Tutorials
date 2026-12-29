@@ -201,9 +201,9 @@ Ahora tienes una receta completa y lista para producción para **convertir geojs
 
 ---
 
-**Last Updated:** 2026-11-12  
-**Tested with:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose  
+**Última actualización:** 2026-11-12  
+**Probado con:** Aspose.GIS for .NET (latest release)  
+**Autor:** Aspose  
 
 ---
 

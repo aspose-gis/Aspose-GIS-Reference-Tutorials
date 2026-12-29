@@ -201,9 +201,9 @@ En suivant les étapes ci‑dessus, vous savez maintenant comment **créer lines
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-03  
+**Testé avec :** Aspose.GIS for .NET (latest release)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

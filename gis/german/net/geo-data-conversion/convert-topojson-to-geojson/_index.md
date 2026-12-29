@@ -158,9 +158,9 @@ In diesem Leitfaden haben wir **wie man TopoJSON in GeoJSON konvertiert** mit As
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-24  
+**Getestet mit:** Aspose.GIS for .NET (latest release)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

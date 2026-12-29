@@ -150,9 +150,9 @@ Console.WriteLine($"bounds: {bounds}");
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.GIS 24.10 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-07-05  
+**Δοκιμή με:** Aspose.GIS 24.10 for .NET  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

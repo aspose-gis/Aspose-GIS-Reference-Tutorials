@@ -194,9 +194,9 @@ Most már egy teljes, termelésre kész receptet kaptál a **hogyan olvassuk a g
 
 ---
 
-**Last Updated:** 2026-10-05  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-10-05  
+**Tesztelve:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

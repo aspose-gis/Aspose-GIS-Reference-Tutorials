@@ -144,9 +144,9 @@ A: Yes, check the [documentation](https://reference.aspose.com/gis/net/) for com
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-07-05  
+**Tesztelve:** Aspose.GIS 24.11 for .NET  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

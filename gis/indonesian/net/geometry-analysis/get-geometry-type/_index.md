@@ -178,9 +178,9 @@ Dalam panduan ini kami membahas semua yang Anda perlukan untuk **membuat geometr
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-08-13  
+**Diuji Dengan:** Aspose.GIS for .NET (latest release)  
+**Penulis:** Aspose  
 
 ```csharp
 using Aspose.Gis.Geometries;

@@ -156,9 +156,9 @@ Trong hướng dẫn này, chúng tôi đã đề cập **cách đọc geojson**
 
 ---
 
-**Last Updated:** 2026-10-05  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-05  
+**Kiểm tra với:** Aspose.GIS 24.11 for .NET  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

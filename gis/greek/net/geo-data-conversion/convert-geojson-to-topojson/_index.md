@@ -160,9 +160,9 @@ VectorLayer.Convert(sampleGeoJsonPath, Drivers.GeoJson, outputFilePath, Drivers.
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET 24.12  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-07-24  
+**Δοκιμή με:** Aspose.GIS for .NET 24.12  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικές Εκπαιδεύσεις
 

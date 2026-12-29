@@ -158,9 +158,9 @@ A: Visit the Aspose GIS [support forum](https://forum.aspose.com/c/gis/33) for c
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-15  
+**परीक्षित संस्करण:** Aspose.GIS for .NET (latest release)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

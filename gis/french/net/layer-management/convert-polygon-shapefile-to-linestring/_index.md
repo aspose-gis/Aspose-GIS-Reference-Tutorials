@@ -177,9 +177,9 @@ R : Consultez le [forum Aspose.GIS](https://forum.aspose.com/c/gis/33) pour l�
 
 ---
 
-**Last Updated:** 2026-06-25  
+**Dernière mise à jour :** 2026-06-25  
 **Testé avec :** Aspose.GIS for .NET (dernière version)  
-**Author:** Aspose  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

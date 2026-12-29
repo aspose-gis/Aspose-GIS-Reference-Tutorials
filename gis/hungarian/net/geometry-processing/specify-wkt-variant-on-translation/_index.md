@@ -157,9 +157,9 @@ Most már tudja, hogyan **rendelje hozzá a koordináta‑rendszert**, válassza
 
 ---
 
-**Last Updated:** 2026-09-15  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-09-15  
+**Tesztelve:** Aspose.GIS for .NET (latest release)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

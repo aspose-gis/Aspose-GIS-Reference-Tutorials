@@ -180,9 +180,9 @@ A: もちろんです。API では希望する小数点以下の桁数または�
 
 ---
 
-**Last updated:** 2026-09-05  
-**Tested with:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**最終更新日:** 2026-09-05  
+**テスト環境:** Aspose.GIS for .NET 24.11  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

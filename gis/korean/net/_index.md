@@ -191,9 +191,9 @@ Aspose.GIS for .NET으로 지리공간 데이터 시각화의 잠재력을 열�
 
 ---
 
-**Last Updated:** 2026-12-26  
-**Tested With:** Aspose.GIS for .NET 23.12 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-12-26  
+**테스트 환경:** Aspose.GIS for .NET 23.12 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

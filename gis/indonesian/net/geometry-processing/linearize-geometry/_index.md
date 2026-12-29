@@ -210,9 +210,9 @@ Dalam tutorial ini kami membahas **cara mengonversi kurva menjadi garis** (linea
 
 ---
 
-**Last Updated:** 2026-09-10  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-10  
+**Diuji Dengan:** Aspose.GIS 24.11 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

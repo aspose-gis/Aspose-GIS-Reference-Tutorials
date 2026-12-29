@@ -184,9 +184,9 @@ Tebrikler! Aspose.GIS for .NET ile **açık tip dönüştürme** ve **dinamik ti
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.GIS for .NET (latest)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-20  
+**Test Edilen Versiyon:** Aspose.GIS for .NET (latest)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

@@ -208,9 +208,9 @@ Aspose.GIS şu anda aynı `XYPrecisionModel`'i her iki eksene de uygular.
 ### Özel bir yuvarlama fonksiyonu ayarlamak mümkün mü?
 API yalnızca yerleşik `PrecisionModel.Rounding(int)` metodunu destekler. Özel mantık için, koordinatları okuduktan sonra sonradan işlemek gerekir.
 
-**Last Updated:** 2026-09-10  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-10  
+**Test Edilen Versiyon:** Aspose.GIS 24.11 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

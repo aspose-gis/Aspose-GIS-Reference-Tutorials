@@ -154,9 +154,9 @@ A: Een volledig functionele gratis proefversie kan worden gedownload [hier](http
 **Q: Waar kan ik ondersteuning krijgen voor Aspose.GIS?**  
 A: Je kunt vragen stellen en hulp krijgen van de community en Aspose‑engineers op het [Aspose.GIS‑forum](https://forum.aspose.com/c/gis/33).
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.GIS voor .NET (latest release)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-10  
+**Getest met:** Aspose.GIS voor .NET (latest release)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

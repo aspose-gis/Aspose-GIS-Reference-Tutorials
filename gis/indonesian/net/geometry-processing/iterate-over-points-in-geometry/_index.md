@@ -150,9 +150,9 @@ A: Dukungan teknis khusus disediakan melalui forum Aspose dan sistem tiket, mema
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.GIS for .NET 24.5 (latest at time of writing)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-10  
+**Diuji Dengan:** Aspose.GIS for .NET 24.5 (latest at time of writing)  
+**Penulis:** Aspose  
 
 ---
 

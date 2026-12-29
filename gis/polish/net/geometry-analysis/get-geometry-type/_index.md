@@ -178,9 +178,9 @@ W tym przewodniku omówiliśmy wszystko, co potrzebne do **utworzenia geometrii 
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-13  
+**Testowano z:** Aspose.GIS for .NET (latest release)  
+**Autor:** Aspose  
 
 ```csharp
 using Aspose.Gis.Geometries;

@@ -179,9 +179,9 @@ Styled Layer Descriptor (SLD) هو ملف XML معيار OGC يخبر محرك G
 
 ---
 
-**Last Updated:** 2026-08-30  
-**Tested With:** Aspose.GIS for .NET 24.10  
-**Author:** Aspose
+**آخر تحديث:** 2026-08-30  
+**تم الاختبار مع:** Aspose.GIS for .NET 24.10  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

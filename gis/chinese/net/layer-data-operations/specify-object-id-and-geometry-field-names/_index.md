@@ -140,9 +140,9 @@ A: 请访问 Aspose.GIS 论坛 [here](https://forum.aspose.com/c/gis/33) 获取�
 
 ---
 
-**Last Updated:** 2026-05-21  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**最后更新：** 2026-05-21  
+**测试环境：** Aspose.GIS 24.11 for .NET  
+**作者：** Aspose
 
 ## 相关教程
 

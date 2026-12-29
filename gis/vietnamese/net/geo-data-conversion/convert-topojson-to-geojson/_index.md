@@ -158,9 +158,9 @@ Trong hướng dẫn này chúng tôi đã trình bày **cách chuyển đổi T
 
 ---
 
-**Last Updated:** 2026-07-24  
+**Cập nhật lần cuối:** 2026-07-24  
 **Được kiểm tra với:** Aspose.GIS for .NET (bản phát hành mới nhất)  
-**Author:** Aspose
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

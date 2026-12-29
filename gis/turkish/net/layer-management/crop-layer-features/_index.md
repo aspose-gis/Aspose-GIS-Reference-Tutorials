@@ -149,9 +149,9 @@ Bu kılavuzu izleyerek artık Aspose.GIS for .NET ile **katman kırpma** özelli
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.GIS 24.10 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-05  
+**Test Edilen Versiyon:** Aspose.GIS 24.10 for .NET  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

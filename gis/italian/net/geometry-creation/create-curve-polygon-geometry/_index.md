@@ -261,9 +261,9 @@ Hai ora imparato a **creare layer vettoriale** e a **creare geometria di poligon
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-24  
+**Testato con:** Aspose.GIS for .NET 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

@@ -168,9 +168,9 @@ A: Från och med version 22.10 stödjer biblioteket Z‑ och M‑värden, och 
 
 ---
 
-**Last Updated:** 2026-09-15  
-**Tested With:** Aspose.GIS for .NET 23.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-15  
+**Testad med:** Aspose.GIS for .NET 23.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

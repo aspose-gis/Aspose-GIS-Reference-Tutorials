@@ -193,9 +193,9 @@ A: Μπορείτε να αγοράσετε άδεια στη επίσημη [pu
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS for .NET 24.11 (or latest)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-30  
+**Δοκιμή με:** Aspose.GIS for .NET 24.11 (or latest)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

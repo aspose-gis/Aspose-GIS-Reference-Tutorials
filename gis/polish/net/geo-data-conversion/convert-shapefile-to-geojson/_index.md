@@ -143,9 +143,9 @@ Postępując zgodnie z tymi krokami, teraz wiesz **jak efektywnie konwertować s
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-24  
+**Testowano z:** Aspose.GIS for .NET 24.11  
+**Autor:** Aspose
 
 ```csharp
 using Aspose.Gis;

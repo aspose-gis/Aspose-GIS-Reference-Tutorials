@@ -201,9 +201,9 @@ Ora disponi di una ricetta completa, pronta per la produzione, per **convertire 
 
 ---
 
-**Last Updated:** 2026-11-12  
-**Tested with:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-11-12  
+**Testato con:** Aspose.GIS for .NET (latest release)  
+**Autore:** Aspose  
 
 ---
 

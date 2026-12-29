@@ -173,9 +173,9 @@ Bu özlü adımları izleyerek **GeoJSON'u TopoJSON'a kuantizasyonlu** şekilde 
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-24  
+**Test Edilen Versiyon:** Aspose.GIS for .NET 24.11  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

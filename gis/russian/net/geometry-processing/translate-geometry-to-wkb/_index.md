@@ -166,9 +166,9 @@ Well‑Known Binary (WKB) — это стандартизированное би
 
 ---
 
-**Last Updated:** 2026-09-20  
-**Tested With:** Aspose.GIS for .NET 23.10 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-20  
+**Тестировано с:** Aspose.GIS for .NET 23.10 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

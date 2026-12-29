@@ -145,6 +145,6 @@ A5: W razie pomocy lub pytań odwiedź forum Aspose.GIS [tutaj](https://forum.as
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-05  
+**Testowano z:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose

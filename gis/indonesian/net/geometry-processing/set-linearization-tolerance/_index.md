@@ -182,9 +182,9 @@ Dengan mengikuti langkah‑langkah ini Anda kini tahu **cara membuat GeoJSON**, 
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-05-31  
+**Diuji Dengan:** Aspose.GIS 24.11 for .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

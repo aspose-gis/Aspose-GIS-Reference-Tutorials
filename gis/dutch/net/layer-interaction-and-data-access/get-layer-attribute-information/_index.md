@@ -201,8 +201,8 @@ Je hebt zojuist **how to get attributes** geleerd met Aspose.GIS for .NET. Deze 
 
 ---
 
-**Last Updated:** 2026-05-21  
-**Tested With:** Aspose.GIS for .NET (latest release)  
+**Laatst bijgewerkt:** 2026-05-21  
+**Getest met:** Aspose.GIS for .NET (latest release)  
 **Auteur:** Aspose
 
 ## Gerelateerde tutorials

@@ -176,9 +176,9 @@ Console.WriteLine(polygon.SpatiallyContains(pointOnSurface)); // True
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-08-13  
+**تم الاختبار مع:** Aspose.GIS 24.11 for .NET  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 

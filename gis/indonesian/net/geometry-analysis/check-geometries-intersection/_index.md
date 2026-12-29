@@ -186,9 +186,9 @@ Anda sekarang memiliki contoh lengkap yang siap produksi yang menunjukkan cara *
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-03  
+**Diuji Dengan:** Aspose.GIS 24.11 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -159,9 +159,9 @@ foreach (Feature feature in layer)
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-10  
+**Δοκιμή με:** Aspose.GIS for .NET (latest release)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

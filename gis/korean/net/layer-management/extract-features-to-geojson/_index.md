@@ -179,7 +179,7 @@ A: 제품은 [여기](https://purchase.aspose.com/buy)에서 구매할 수 있�
 
 ---
 
-**Last Updated:** 2026-07-05  
+**마지막 업데이트:** 2026-07-05  
 **테스트 환경:** Aspose.GIS for .NET (latest stable release)  
 **작성자:** Aspose
 

@@ -210,9 +210,9 @@ I den här handledningen har vi gått igenom **hur man konverterar kurvor till l
 
 ---
 
-**Last Updated:** 2026-09-10  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-10  
+**Testad med:** Aspose.GIS 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

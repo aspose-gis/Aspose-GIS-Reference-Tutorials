@@ -161,9 +161,9 @@ Ja, je kunt een Z‑waarde toevoegen met `AddPoint(x, y, z);` en de geometry wor
 
 ---
 
-**Last Updated:** 2026-09-25  
-**Tested With:** Aspose.GIS voor .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-25  
+**Getest met:** Aspose.GIS voor .NET 24.11 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

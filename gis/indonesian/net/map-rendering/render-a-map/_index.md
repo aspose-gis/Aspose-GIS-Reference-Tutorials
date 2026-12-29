@@ -143,9 +143,9 @@ A: Ya, periksa [dokumentasi](https://reference.aspose.com/gis/net/) untuk pandua
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.GIS 24.11 untuk .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-05  
+**Diuji Dengan:** Aspose.GIS 24.11 untuk .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

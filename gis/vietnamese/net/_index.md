@@ -190,9 +190,9 @@ A: Các dự án mẫu được bao gồm trong phần hướng dẫn **Chuyển
 - **Cạm bẫy thường gặp:** Quên thiết lập hệ tọa độ đầu ra có thể gây ra các đối tượng lệch trên bản đồ web. Luôn kiểm tra `writer.Options.CoordinateSystem = CoordinateSystem.Wgs84` (EPSG:4326) trừ khi nền tảng mục tiêu yêu cầu CRS khác.  
 - **Mẹo hiệu năng:** Đối với chuyển đổi hàng loạt, tái sử dụng một thể hiện `GeoJsonWriter` duy nhất và gọi `writer.Write(feature)` trong vòng lặp; cách này tránh chi phí tạo lại đối tượng writer liên tục.
 
-**Last Updated:** 2026-12-26  
-**Tested With:** Aspose.GIS for .NET 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-12-26  
+**Kiểm tra với:** Aspose.GIS for .NET 23.12 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

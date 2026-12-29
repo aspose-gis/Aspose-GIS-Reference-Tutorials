@@ -233,6 +233,6 @@ Explore o poder do Aspose.GIS para .NET! Escreva GeoJSON para um stream sem esfo
 
 ---
 
-**Last Updated:** 2026-09-20  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Última atualização:** 2026-09-20  
+**Testado com:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
+**Autor:** Aspose

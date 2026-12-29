@@ -158,9 +158,9 @@ Seguindo estes passos, você aprendeu como **converter polígono em linha** e ef
 
 ---
 
-**Last Updated:** 2026-09-15  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Última atualização:** 2026-09-15  
+**Testado com:** Aspose.GIS for .NET (latest release)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

@@ -166,9 +166,9 @@ Neste tutorial demonstramos como **criar wkb a partir de linestring** usando Asp
 
 ---
 
-**Last Updated:** 2026-09-20  
-**Tested With:** Aspose.GIS for .NET 23.10 (latest at time of writing)  
-**Author:** Aspose
+**Última atualização:** 2026-09-20  
+**Testado com:** Aspose.GIS for .NET 23.10 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

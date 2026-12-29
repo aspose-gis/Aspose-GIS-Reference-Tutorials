@@ -190,7 +190,7 @@ Nyní jste se naučili **how to create vector layer** s vlastním systémem pros
 
 ---
 
-**Last Updated:** 2026-06-30  
+**Poslední aktualizace:** 2026-06-30  
 **Testováno s:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
 **Autor:** Aspose
 

@@ -179,9 +179,9 @@ En este tutorial, hemos aprendido cómo **comprobar punto dentro del polígono**
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-08-13  
+**Probado con:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

@@ -188,9 +188,9 @@ A: Ναι, το Aspose.GIS για .NET παρέχει διάφορες επιλ�
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-13  
+**Δοκιμή με:** Aspose.GIS 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

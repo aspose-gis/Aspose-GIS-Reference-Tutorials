@@ -186,9 +186,9 @@ Du har nu ett komplett, produktionsklart exempel som visar hur man **skapar poly
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-03  
+**Testad med:** Aspose.GIS 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

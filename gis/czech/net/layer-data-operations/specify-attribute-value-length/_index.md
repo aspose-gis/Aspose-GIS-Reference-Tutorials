@@ -176,9 +176,9 @@ Tento příklad vektorové vrstvy ukázal, jak **vytvořit šířku atributu sha
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-10-15  
+**Testováno s:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose  
 Stáhněte si nejnovější Aspose.GIS pro .NET z [download link](https://releases.aspose.com/gis/net/).
 
 ## Související tutoriály

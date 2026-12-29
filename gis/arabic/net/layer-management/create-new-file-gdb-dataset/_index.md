@@ -192,9 +192,9 @@ Console.WriteLine(dataset.LayersCount); // Output: 2
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS for .NET 24.11 (or latest)  
-**Author:** Aspose
+**آخر تحديث:** 2026-06-30  
+**تم الاختبار مع:** Aspose.GIS for .NET 24.11 (or latest)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

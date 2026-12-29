@@ -186,9 +186,9 @@ Agora você tem um exemplo completo e pronto para produção que mostra como **c
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-08-03  
+**Testado com:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

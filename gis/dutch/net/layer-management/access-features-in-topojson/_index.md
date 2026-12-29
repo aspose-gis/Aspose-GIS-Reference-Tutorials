@@ -128,9 +128,9 @@ Gefeliciteerd! Je hebt met succes TopoJSON-functies .NET benaderd met Aspose.GIS
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.GIS 23.10 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-25  
+**Getest met:** Aspose.GIS 23.10 for .NET  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

@@ -188,9 +188,9 @@ Artık Aspose.GIS for .NET kullanarak özel bir mekansal referans sistemiyle **v
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-30  
+**Test Edilen Versiyon:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

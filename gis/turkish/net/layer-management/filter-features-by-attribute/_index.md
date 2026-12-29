@@ -137,9 +137,9 @@ Evet, daha fazla öğretici ve dokümantasyonu [Aspose.GIS reference](https://re
 
 ---
 
-**Last Updated:** 2026-08-30  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-30  
+**Test Edilen Versiyon:** Aspose.GIS for .NET (latest release)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

@@ -190,9 +190,9 @@ En suivant les étapes ci‑dessus, vous savez maintenant **comment lire les ent
 
 ---
 
-**Last Updated:** 2026-09-30  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-30  
+**Testé avec :** Aspose.GIS for .NET 24.11 (latest)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

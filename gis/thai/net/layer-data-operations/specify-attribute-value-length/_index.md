@@ -176,9 +176,9 @@ A: Shapefile เก็บฟิลด์สตริงด้วยความ�
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-10-15  
+**ทดสอบด้วย:** Aspose.GIS 24.11 for .NET  
+**ผู้เขียน:** Aspose  
 Download the latest Aspose.GIS for .NET from the [download link](https://releases.aspose.com/gis/net/).
 
 ## บทเรียนที่เกี่ยวข้อง

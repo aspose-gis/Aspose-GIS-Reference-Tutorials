@@ -199,7 +199,7 @@ A: 您可以在 Aspose.GIS 社区论坛获取支持，链接为 [Aspose.GIS comm
 
 ---
 
-**Last Updated:** 2026-11-12  
+**最后更新：** 2026-11-12  
 **已测试于:** Aspose.GIS for .NET (latest release)  
 **作者：** Aspose  
 

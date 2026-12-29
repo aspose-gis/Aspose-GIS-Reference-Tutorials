@@ -180,7 +180,7 @@ Anda kini telah belajar cara **membuat geometri multipoint .NET** menggunakan As
 
 **Terakhir Diperbarui:** 2026-09-05  
 **Diuji Dengan:** Aspose.GIS untuk .NET (rilis terbaru)  
-**Author:** Aspose
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

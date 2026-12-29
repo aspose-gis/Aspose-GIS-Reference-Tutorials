@@ -159,9 +159,9 @@ Aspose.GIS for .NET जटिल रेखा जियोमेट्री क
 ### क्या Aspose.GIS MultiLineString के लिए 3D कोऑर्डिनेट्स सपोर्ट करता है?
 हाँ, आप `AddPoint(x, y, z);` के साथ Z मान जोड़ सकते हैं और जियोमेट्री 3‑डायमेंशनल रूप में संग्रहीत होगी।
 
-**Last Updated:** 2026-09-25  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-25  
+**परीक्षित संस्करण:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

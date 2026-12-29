@@ -149,9 +149,9 @@ Korzystając z tego przewodnika, teraz wiesz **jak przyciąć warstwę** efektyw
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.GIS 24.10 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-05  
+**Testowano z:** Aspose.GIS 24.10 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

@@ -147,9 +147,9 @@ Sie wissen jetzt **wie man Geometrien vergleicht** mit Aspose.GIS für .NET, vom
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-05  
+**Getestet mit:** Aspose.GIS for .NET 24.11  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

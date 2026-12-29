@@ -158,9 +158,9 @@ Genom att följa dessa steg har du lärt dig hur man **convert polygon to line**
 
 ---
 
-**Last Updated:** 2026-09-15  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-15  
+**Testad med:** Aspose.GIS for .NET (latest release)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

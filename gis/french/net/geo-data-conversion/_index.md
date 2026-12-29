@@ -187,9 +187,9 @@ Duplicate link for completeness.
 
 ---
 
-**Last Updated:** 2026-09-10  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-10  
+**Testé avec :** Aspose.GIS for .NET 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

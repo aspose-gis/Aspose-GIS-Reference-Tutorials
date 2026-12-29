@@ -123,6 +123,6 @@ A: Ideiglenes licencet [itt](https://purchase.aspose.com/temporary-license/) sze
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.GIS for .NET (latest version as of May 2026)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-05-05  
+**Tesztelve:** Aspose.GIS for .NET (latest version as of May 2026)  
+**Szerző:** Aspose  

@@ -150,9 +150,9 @@ A: Soporte técnico dedicado se brinda a través de los foros de Aspose y el sis
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.GIS for .NET 24.5 (latest at time of writing)  
-**Author:** Aspose  
+**Última actualización:** 2026-06-10  
+**Probado con:** Aspose.GIS for .NET 24.5 (latest at time of writing)  
+**Autor:** Aspose  
 
 ---
 

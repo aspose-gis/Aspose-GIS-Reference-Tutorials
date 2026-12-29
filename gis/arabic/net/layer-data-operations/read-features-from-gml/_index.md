@@ -193,9 +193,9 @@ Aspose.GIS يدعم **50+ تنسيقات إدخال وإخراج** – بما ف
 
 ---
 
-**Last Updated:** 2026-10-05  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-05  
+**تم الاختبار مع:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
+**المؤلف:** Aspose
 
 ## الدروس ذات الصلة
 

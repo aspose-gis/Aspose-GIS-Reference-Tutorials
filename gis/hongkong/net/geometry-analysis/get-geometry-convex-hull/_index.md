@@ -196,7 +196,7 @@ A: 可以，您可使用 `Save` 方法將 `convexHull` 幾何寫入任何支援�
 
 ---
 
-**Last Updated:** 2026-08-08  
+**最後更新：** 2026-08-08  
 **測試環境:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
 **作者:** Aspose
 

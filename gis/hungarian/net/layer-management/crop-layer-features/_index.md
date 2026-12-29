@@ -149,9 +149,9 @@ Ezzel az útmutatóval most már hatékonyan tudja **hogyan vágjunk le réteget
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.GIS 24.10 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-07-05  
+**Tesztelve:** Aspose.GIS 24.10 for .NET  
+**Szerző:** Aspose  
 
 ## Kapcsolódó bemutatók
 

@@ -184,9 +184,9 @@ A: Aspose.GIS działa z .NET Framework 4.6+, .NET Core 3.1+, .NET 5/6/7.
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-15  
+**Testowano z:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

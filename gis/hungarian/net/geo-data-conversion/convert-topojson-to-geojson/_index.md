@@ -158,9 +158,9 @@ Ebben az útmutatóban bemutattuk, **hogyan konvertáljuk a TopoJSON-t GeoJSON-r
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-07-24  
+**Tesztelve:** Aspose.GIS for .NET (latest release)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

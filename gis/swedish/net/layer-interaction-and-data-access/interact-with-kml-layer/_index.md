@@ -154,9 +154,9 @@ Ja, du kan skaffa en tillfällig licens [här](https://purchase.aspose.com/tempo
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-05-26  
+**Testad med:** Aspose.GIS 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

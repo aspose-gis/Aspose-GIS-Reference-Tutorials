@@ -153,9 +153,9 @@ A: Você pode obter suporte no fórum Aspose.GIS: [Aspose.GIS forum](https://for
 
 ---
 
-**Last Updated:** 2026-09-30  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Última atualização:** 2026-09-30  
+**Testado com:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

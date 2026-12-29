@@ -172,9 +172,9 @@ Bằng cách làm theo các bước ngắn gọn này, bạn đã học cách **
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-24  
+**Kiểm tra với:** Aspose.GIS for .NET 24.11  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

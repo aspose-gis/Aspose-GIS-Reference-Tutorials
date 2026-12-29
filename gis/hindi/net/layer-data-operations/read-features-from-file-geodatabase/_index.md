@@ -188,9 +188,9 @@ A: बिल्कुल, आप [release page](https://releases.aspose.com/) �
 
 ---
 
-**Last Updated:** 2026-09-30  
-**Tested With:** Aspose.GIS for .NET 24.11 (latest)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-30  
+**परीक्षित संस्करण:** Aspose.GIS for .NET 24.11 (latest)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

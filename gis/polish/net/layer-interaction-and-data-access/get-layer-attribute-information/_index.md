@@ -202,7 +202,7 @@ Właśnie nauczyłeś się **jak uzyskać atrybuty** przy użyciu Aspose.GIS for
 
 ---
 
-**Last Updated:** 2026-05-21  
+**Ostatnia aktualizacja:** 2026-05-21  
 **Testowano z:** Aspose.GIS for .NET (latest release)  
 **Autor:** Aspose
 

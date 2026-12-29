@@ -191,9 +191,9 @@ Artık **how to create gdb** veri setlerini ustalıkla oluşturduğunuz, iki ayr
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS for .NET 24.11 (or latest)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-30  
+**Test Edilen Versiyon:** Aspose.GIS for .NET 24.11 (or latest)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

@@ -192,9 +192,9 @@ Sie haben nun **wie man ein gdb**‑Datensätze erstellt, zwei unterschiedliche 
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS for .NET 24.11 (or latest)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-30  
+**Getestet mit:** Aspose.GIS for .NET 24.11 (or latest)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

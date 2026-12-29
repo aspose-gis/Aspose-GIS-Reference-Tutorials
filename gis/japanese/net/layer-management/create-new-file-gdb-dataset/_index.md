@@ -192,7 +192,7 @@ A: 公式の [purchase page](https://purchase.aspose.com/buy) からライセン
 
 ---
 
-**Last Updated:** 2026-06-30  
+**最終更新日:** 2026-06-30  
 **テスト環境:** Aspose.GIS for .NET 24.11 (または最新)  
 **作者:** Aspose
 

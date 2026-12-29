@@ -212,9 +212,9 @@ Het berekenen van afstand tussen geometrieën is een fundamentele bewerking in e
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-19  
+**Getest met:** Aspose.GIS 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

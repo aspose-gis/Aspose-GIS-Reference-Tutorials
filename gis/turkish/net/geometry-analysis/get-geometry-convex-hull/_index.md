@@ -197,7 +197,7 @@ Bu öğreticide bir geometri için **konveks kabuğun nasıl hesaplanacağını*
 
 ---
 
-**Last Updated:** 2026-08-08  
+**Son Güncelleme:** 2026-08-08  
 **Test Edilen:** Aspose.GIS 24.11 for .NET (yazım zamanındaki en son sürüm)  
 **Yazar:** Aspose
 

@@ -151,9 +151,9 @@ layer.Add(thirdFeature);
 **Q: ฉันจะซื้อ Aspose.GIS สำหรับ .NET ได้จากที่ไหน?**  
 **A:** คุณสามารถซื้อไลบรารีได้จาก [ที่นี่](https://purchase.aspose.com/buy)  
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-06-30  
+**ทดสอบด้วย:** Aspose.GIS 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

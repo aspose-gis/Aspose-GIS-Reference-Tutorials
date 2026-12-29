@@ -166,9 +166,9 @@ A: 对于单波段数据，您可以使用 `SingleBandColor`，或让引擎应�
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-07-14  
+**测试环境：** Aspose.GIS 24.11 for .NET  
+**作者：** Aspose  
 
 ## 相关教程
 

@@ -135,7 +135,7 @@ Sì, puoi trovare altri tutorial e documentazione su [Aspose.GIS reference](http
 
 ---
 
-**Last Updated:** 2026-08-30  
+**Ultimo aggiornamento:** 2026-08-30  
 **Testato con:** Aspose.GIS per .NET (ultima release)  
 **Autore:** Aspose
 

@@ -198,9 +198,9 @@ En este tutorial has aprendido **cómo calcular el casco convexo** para una geom
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Última actualización:** 2026-08-08  
+**Probado con:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

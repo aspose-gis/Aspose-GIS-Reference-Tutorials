@@ -204,9 +204,9 @@ Genom att följa dessa steg vet du nu **hur man skapar shapefile**‑objekt och 
 
 ---
 
-**Last Updated:** 2026-08-30  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-30  
+**Testad med:** Aspose.GIS 24.11 for .NET  
+**Författare:** Aspose  
 
 ```csharp
     feature.Geometry = circularString;

@@ -192,9 +192,9 @@ Du har nu bemästrat **hur man skapar gdb**‑dataset, lagt till två olika lage
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS for .NET 24.11 (or latest)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-30  
+**Testad med:** Aspose.GIS for .NET 24.11 (or latest)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

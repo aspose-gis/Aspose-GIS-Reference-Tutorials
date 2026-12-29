@@ -191,9 +191,9 @@ A: 示例项目已包含在上方链接的 **GeoData 转换** 教程章节中。
 
 ---
 
-**Last Updated:** 2026-12-26  
-**Tested With:** Aspose.GIS for .NET 23.12（撰写时的最新版本）  
-**Author:** Aspose
+**最后更新：** 2026-12-26  
+**测试环境：** Aspose.GIS for .NET 23.12（撰写时的最新版本）  
+**作者：** Aspose
 
 ## 相关教程
 

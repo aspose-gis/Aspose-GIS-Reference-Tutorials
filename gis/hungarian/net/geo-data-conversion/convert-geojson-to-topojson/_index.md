@@ -160,9 +160,9 @@ A GeoJSON‑t TopoJSON‑re konvertálni alapvető lépés a modern **geojson to
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET 24.12  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-07-24  
+**Tesztelve:** Aspose.GIS for .NET 24.12  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

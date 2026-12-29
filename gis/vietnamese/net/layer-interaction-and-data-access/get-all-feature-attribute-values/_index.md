@@ -158,9 +158,9 @@ A: Truy cập diễn đàn hỗ trợ Aspose GIS [tại đây](https://forum.asp
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.GIS cho .NET (phiên bản mới nhất)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-15  
+**Kiểm tra với:** Aspose.GIS cho .NET (phiên bản mới nhất)  
+**Tác giả:** Aspose
 
 ## Hướng Dẫn Liên Quan
 

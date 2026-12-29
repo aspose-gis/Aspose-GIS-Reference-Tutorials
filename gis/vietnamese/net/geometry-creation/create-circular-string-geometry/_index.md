@@ -201,9 +201,9 @@ Bằng cách thực hiện các bước này, bạn đã biết **cách tạo sh
 
 ---
 
-**Last Updated:** 2026-08-30  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-08-30  
+**Kiểm tra với:** Aspose.GIS 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ```csharp
     feature.Geometry = circularString;

@@ -172,9 +172,9 @@ A: 커뮤니티 지원 및 공식 지원을 위해 [Aspose.GIS forum](https://fo
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-06-25  
+**테스트 환경:** Aspose.GIS for .NET (latest release)  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

@@ -166,9 +166,9 @@ weight: 23
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-08-18  
+**Тестировано с:** Aspose.GIS 24.11 for .NET  
+**Автор:** Aspose  
 
 ```csharp
 using Aspose.Gis.Geometries;

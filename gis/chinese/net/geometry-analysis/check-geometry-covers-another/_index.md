@@ -198,9 +198,9 @@ Console.WriteLine(point.CoveredBy(line)); // True
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**最后更新：** 2026-08-03  
+**测试环境：** Aspose.GIS for .NET (latest release)  
+**作者：** Aspose
 
 ## 相关教程
 

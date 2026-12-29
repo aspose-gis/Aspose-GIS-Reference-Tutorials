@@ -193,9 +193,9 @@ Most már megtanulta, **hogyan hozhat létre vektor réteget** egy egyedi térbe
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-06-30  
+**Tesztelve:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

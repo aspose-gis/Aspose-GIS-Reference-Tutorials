@@ -204,9 +204,9 @@ Ezeknek a lépéseknek a követésével most már tudod, **hogyan hozhatsz létr
 
 ---
 
-**Last Updated:** 2026-08-30  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-08-30  
+**Tesztelve:** Aspose.GIS 24.11 for .NET  
+**Szerző:** Aspose  
 
 ```csharp
     feature.Geometry = circularString;

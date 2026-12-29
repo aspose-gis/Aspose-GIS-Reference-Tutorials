@@ -177,9 +177,9 @@ I den här guiden har vi gått igenom allt du behöver för att **skapa punktgeo
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-13  
+**Testad med:** Aspose.GIS for .NET (latest release)  
+**Författare:** Aspose  
 
 ```csharp
 using Aspose.Gis.Geometries;

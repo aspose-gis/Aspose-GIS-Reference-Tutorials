@@ -186,9 +186,9 @@ A: เยี่ยมชม [Aspose.GIS support forum](https://forum.aspose.com/
 **Q: ฉันจะหาเอกสารของ Aspose.GIS ได้จากที่ไหน?**  
 A: เอกสารของ Aspose.GIS มีให้ที่ [here](https://reference.aspose.com/gis/net/)
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.GIS 24.10 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-06-20  
+**ทดสอบด้วย:** Aspose.GIS 24.10 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

@@ -195,9 +195,9 @@ R : Contactez les forums communautaires Aspose.GIS ou consultez les ressources
 
 ---
 
-**Last Updated:** 2026-09-25  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-25  
+**Testé avec :** Aspose.GIS 24.11 for .NET  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

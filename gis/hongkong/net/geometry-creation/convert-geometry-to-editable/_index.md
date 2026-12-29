@@ -199,9 +199,9 @@ Console.WriteLine(readOnlyLine.AsText()); // LINESTRING (1 1, 2 2)
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-08-18  
+**測試環境：** Aspose.GIS 24.11 for .NET  
+**作者：** Aspose
 
 ## 相關教學
 

@@ -173,9 +173,9 @@ A: Shapefile 以固定長度儲存字串欄位，寬度增加會直接依記錄�
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-10-15  
+**測試環境：** Aspose.GIS 24.11 for .NET  
+**作者：** Aspose  
 從 [download link](https://releases.aspose.com/gis/net/) 下載最新的 Aspose.GIS for .NET。
 
 ## 相關教學

@@ -161,7 +161,7 @@ Sim, você pode adicionar um valor Z com `AddPoint(x, y, z);` e a geometria ser�
 
 ---
 
-**Last Updated:** 2026-09-25  
+**Última atualização:** 2026-09-25  
 **Testado com:** Aspose.GIS para .NET 24.11 (mais recente no momento da escrita)  
 **Autor:** Aspose
 

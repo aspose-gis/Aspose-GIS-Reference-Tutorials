@@ -199,9 +199,9 @@ Door de bovenstaande stappen te volgen, weet je nu hoe je **linestring c#** maak
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-03  
+**Getest met:** Aspose.GIS for .NET (latest release)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -169,9 +169,9 @@ A: はい、[Aspose.GIS releases page](https://releases.aspose.com/) から機�
 
 ---
 
-**Last updated:** 2026-08-18  
-**Tested with:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**最終更新日:** 2026-08-18  
+**テスト環境:** Aspose.GIS for .NET 24.11  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

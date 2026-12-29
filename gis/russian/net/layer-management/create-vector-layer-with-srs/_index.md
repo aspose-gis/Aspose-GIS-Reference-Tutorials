@@ -189,7 +189,7 @@ Aspose.GIS поддерживает Z‑координаты; просто ис�
 
 ---
 
-**Last Updated:** 2026-06-30  
+**Последнее обновление:** 2026-06-30  
 **Тестировано с:** Aspose.GIS 24.11 for .NET (latest at time of writing)  
 **Автор:** Aspose
 

@@ -203,9 +203,9 @@ En suivant ces étapes, vous savez maintenant **comment créer des objets shapef
 
 ---
 
-**Last Updated:** 2026-08-30  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-08-30  
+**Testé avec :** Aspose.GIS 24.11 for .NET  
+**Auteur :** Aspose  
 
 ```csharp
     feature.Geometry = circularString;

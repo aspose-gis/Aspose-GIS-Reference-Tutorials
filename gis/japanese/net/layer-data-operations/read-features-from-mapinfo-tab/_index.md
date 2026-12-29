@@ -156,9 +156,9 @@ A: 完全に機能する無料トライアルを [here](https://releases.aspose.
 **Q: Aspose.GIS のサポートはどこで受けられますか？**  
 A: コミュニティと Aspose エンジニアが参加する [Aspose.GIS forum](https://forum.aspose.com/c/gis/33) で質問や支援を受けられます。
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.GIS for .NET（最新リリース）  
-**Author:** Aspose
+**最終更新日:** 2026-06-10  
+**テスト環境:** Aspose.GIS for .NET（最新リリース）  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

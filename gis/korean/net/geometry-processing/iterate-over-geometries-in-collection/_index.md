@@ -191,9 +191,9 @@ A: 물론입니다. 커스텀 모듈을 통합하고 제공되는 확장성을 �
 
 ---
 
-**Last Updated:** 2026-09-05  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-05  
+**테스트 환경:** Aspose.GIS for .NET (latest release)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

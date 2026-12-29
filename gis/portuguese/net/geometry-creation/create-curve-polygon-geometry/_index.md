@@ -259,9 +259,9 @@ Você aprendeu agora como **criar camada vetorial** e **criar geometria de polí
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-08-24  
+**Testado com:** Aspose.GIS for .NET 24.11  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

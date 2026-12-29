@@ -213,9 +213,9 @@ Calcular a distância entre geometrias é uma operação fundamental em qualquer
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-07-19  
+**Testado com:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

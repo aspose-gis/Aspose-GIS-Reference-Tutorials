@@ -259,9 +259,9 @@ layer.Add(feature);
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-24  
+**테스트 환경:** Aspose.GIS for .NET 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

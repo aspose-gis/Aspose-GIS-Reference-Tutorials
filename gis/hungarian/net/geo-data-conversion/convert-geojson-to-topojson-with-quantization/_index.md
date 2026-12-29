@@ -173,9 +173,9 @@ Ezeknek a tömör lépéseknek a követésével megtanulta, hogyan **konvertálj
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET 24.11  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-07-24  
+**Tesztelve:** Aspose.GIS for .NET 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó bemutatók
 

@@ -202,9 +202,9 @@ Al seguir estos pasos ahora sabe **cómo crear shapefile** objetos y enriquecerl
 
 ---
 
-**Last Updated:** 2026-08-30  
-**Tested With:** Aspose.GIS 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-08-30  
+**Probado con:** Aspose.GIS 24.11 for .NET  
+**Autor:** Aspose  
 
 ```csharp
     feature.Geometry = circularString;

@@ -187,9 +187,9 @@ A: De Aspose.GIS‑documentatie is beschikbaar [hier](https://reference.aspose.c
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.GIS 24.10 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-20  
+**Getest met:** Aspose.GIS 24.10 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

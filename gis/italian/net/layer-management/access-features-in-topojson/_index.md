@@ -129,9 +129,9 @@ Congratulazioni! Hai accesso con successo alle funzionalità TopoJSON .NET usand
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.GIS 23.10 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-25  
+**Testato con:** Aspose.GIS 23.10 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

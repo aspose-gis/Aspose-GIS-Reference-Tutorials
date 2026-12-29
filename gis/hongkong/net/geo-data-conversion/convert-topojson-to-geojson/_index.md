@@ -156,9 +156,9 @@ A: 臨時授權可於 [Aspose 購買頁面](https://purchase.aspose.com/temporar
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.GIS for .NET (latest release)  
-**Author:** Aspose
+**最後更新：** 2026-07-24  
+**測試環境：** Aspose.GIS for .NET (latest release)  
+**作者：** Aspose
 
 ## 相關教學
 

@@ -193,7 +193,7 @@ Masz teraz kompletny, gotowy do produkcji przepis na **jak odczytać gml .net** 
 
 ---
 
-**Last Updated:** 2026-10-05  
+**Ostatnia aktualizacja:** 2026-10-05  
 **Testowano z:** Aspose.GIS for .NET 24.11 (latest at time of writing)  
 **Autor:** Aspose
 

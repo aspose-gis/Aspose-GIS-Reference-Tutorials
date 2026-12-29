@@ -199,7 +199,7 @@ Dans ce tutoriel, vous avez appris **comment calculer l’enveloppe convexe** po
 
 ---
 
-**Last Updated:** 2026-08-08  
+**Dernière mise à jour :** 2026-08-08  
 **Testé avec:** Aspose.GIS 24.11 pour .NET (dernière version au moment de la rédaction)  
 **Auteur:** Aspose
 
