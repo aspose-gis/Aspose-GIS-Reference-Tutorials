@@ -113,13 +113,11 @@ line.AddPoint(-98.65, 12.65);
 ### 问：是否有社区论坛可以获取 Aspose.GIS 的帮助？
 答：有，您可以访问 Aspose.GIS 论坛获取社区支持并与其他用户交流：[Aspose.GIS Forum](https://forum.aspose.com/c/gis/33)。
 
-**附加问答**
+### 我可以将 LineString 导出为 GeoJSON 吗？
+完全可以。在添加完所有点后使用 `line.Save("output.geojson", ExportFormat.GeoJson);`。
 
-**问：我可以将 LineString 导出为 GeoJSON 吗？**  
-答：完全可以。在添加完所有点后使用 `line.Save("output.geojson", ExportFormat.GeoJson);`。
-
-**问：如何计算 LineString 的长度？**  
-答：调用 `double length = line.Length;` —— API 会返回坐标系单位下的长度。
+### 如何计算 LineString 的长度？
+调用 `double length = line.Length;` —— API 会返回坐标系单位下的长度。
 
 ## 结论
 使用 Aspose.GIS 在 .NET 中创建和操作 `LineString` 非常简便。按照上述步骤，您可以快速 **向线串添加点** 并将几何体集成到更大的 GIS 工作流中。进一步探索 Aspose.GIS 文档，了解空间查询、几何转换和格式转换等高级操作。

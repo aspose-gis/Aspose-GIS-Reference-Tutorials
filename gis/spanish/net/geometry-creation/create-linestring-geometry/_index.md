@@ -118,13 +118,11 @@ Aspose.GIS publica actualizaciones regularmente para mejorar el rendimiento, añ
 ### Q: ¿Existe un foro comunitario donde pueda obtener ayuda con Aspose.GIS?
 Sí, puedes visitar el [Foro de Aspose.GIS](https://forum.aspose.com/c/gis/33) para obtener soporte de la comunidad y conectar con otros usuarios.
 
-**Preguntas y respuestas adicionales**
+### ¿Puedo exportar el LineString a GeoJSON?
+Por supuesto. Usa `line.Save("output.geojson", ExportFormat.GeoJson);` después de añadir todos los puntos.
 
-**Q: ¿Puedo exportar el LineString a GeoJSON?**  
-A: Por supuesto. Usa `line.Save("output.geojson", ExportFormat.GeoJson);` después de añadir todos los puntos.
-
-**Q: ¿Cómo calculo la longitud del LineString?**  
-A: Llama a `double length = line.Length;` – la API devuelve la longitud en las unidades de tu sistema de coordenadas.
+### ¿Cómo calculo la longitud del LineString?
+Llama a `double length = line.Length;` – la API devuelve la longitud en las unidades de tu sistema de coordenadas.
 
 ## Conclusión
 Crear y manipular un `LineString` en .NET es sencillo con Aspose.GIS. Siguiendo los pasos anteriores puedes **añadir puntos a un LineString** rápidamente e integrar la geometría en flujos de trabajo GIS más amplios. Explora la documentación completa de Aspose.GIS para descubrir operaciones avanzadas como consultas espaciales, transformaciones de geometría y conversiones de formatos.

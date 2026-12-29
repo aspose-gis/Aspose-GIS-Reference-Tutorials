@@ -194,20 +194,20 @@ Aspose.GIS for .NET proporciona interoperabilidad con otras bibliotecas GIS, per
 ### ¿Está disponible el soporte técnico para usuarios de Aspose.GIS para .NET?
 Sí, los usuarios de Aspose.GIS for .NET pueden acceder al soporte técnico a través de los [foros de Aspose](https://forum.aspose.com/c/gis/33).
 
-**Q: ¿Qué tan precisa es la distancia devuelta por `GetDistanceTo`?**  
-A: El método usa aritmética de doble precisión y sigue la especificación OGC Simple Features, proporcionando una precisión submetro para coordenadas planas típicas.
+### ¿Qué tan precisa es la distancia devuelta por `GetDistanceTo`?
+El método usa aritmética de doble precisión y sigue la especificación OGC Simple Features, proporcionando una precisión submetro para coordenadas planas típicas.
 
-**Q: ¿Puedo calcular la distancia entre un `Point` y un `Polygon`?**  
-A: Sí—simplemente llame a `point.GetDistanceTo(polygon)` (o al revés) y Aspose.GIS devolverá la distancia más corta desde el punto al borde del polígono.
+### ¿Puedo calcular la distancia entre un `Point` y un `Polygon`?
+Sí—simplemente llame a `point.GetDistanceTo(polygon)` (o al revés) y Aspose.GIS devolverá la distancia más corta desde el punto al borde del polígono.
 
-**Q: ¿La API admite cálculos de distancia por lotes?**  
-A: Aunque no existe un método único por lotes, puede iterar sobre colecciones de geometrías y reutilizar la misma llamada `GetDistanceTo` de manera eficiente.
+### ¿La API admite cálculos de distancia por lotes?
+Aunque no existe un método único por lotes, puede iterar sobre colecciones de geometrías y reutilizar la misma llamada `GetDistanceTo` de manera eficiente.
 
-**Q: ¿Qué ocurre si las geometrías se intersectan?**  
-A: El método devuelve `0.0` porque la distancia más corta entre geometrías intersectadas es cero.
+### ¿Qué ocurre si las geometrías se intersectan?
+El método devuelve `0.0` porque la distancia más corta entre geometrías intersectadas es cero.
 
-**Q: ¿Hay una forma de obtener los puntos más cercanos en cada geometría?**  
-A: Sí—use `Geometry.GetNearestPoints(Geometry other)` que devuelve una tupla con los puntos más cercanos en ambas geometrías.
+### ¿Hay una forma de obtener los puntos más cercanos en cada geometría?
+Sí—use `Geometry.GetNearestPoints(Geometry other)` que devuelve una tupla con los puntos más cercanos en ambas geometrías.
 
 ## Conclusión
 Calcular la distancia entre geometrías es una operación fundamental en cualquier aplicación .NET con soporte GIS. Siguiendo los pasos anteriores ahora sabe **cómo calcular la distancia** usando Aspose.GIS, cómo **usar Aspose** para crear y manipular geometrías, y cómo obtener la **distancia a la geometría** con una única llamada de método. Experimente con diferentes formas, sistemas de coordenadas y conjuntos de datos más grandes para ver cómo esta capacidad puede impulsar su próximo proyecto de análisis espacial.

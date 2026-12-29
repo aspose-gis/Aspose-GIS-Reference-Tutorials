@@ -115,13 +115,11 @@ Aspose.GIS 會定期發布更新，以提升效能、加入新功能，並修正
 ### Q: 有沒有社群論壇可以取得 Aspose.GIS 的協助？
 有，你可以前往 Aspose.GIS 論壇取得社群支援並與其他使用者交流：[Aspose.GIS Forum](https://forum.aspose.com/c/gis/33)。
 
-**額外問答**
+### 我可以將 LineString 匯出為 GeoJSON 嗎？
+當然可以。加入所有點後，使用 `line.Save("output.geojson", ExportFormat.GeoJson);`。
 
-**Q: 我可以將 LineString 匯出為 GeoJSON 嗎？**  
-A: 當然可以。加入所有點後，使用 `line.Save("output.geojson", ExportFormat.GeoJson);`。
-
-**Q: 如何計算 LineString 的長度？**  
-A: 呼叫 `double length = line.Length;` — API 會以你的座標系統單位回傳長度。
+### 如何計算 LineString 的長度？
+呼叫 `double length = line.Length;` — API 會以你的座標系統單位回傳長度。
 
 ## 結論
 使用 Aspose.GIS 在 .NET 中建立與操作 `LineString` 十分簡單。依照上述步驟，你即可快速 **將點加入線串**，並將此幾何整合至更大的 GIS 工作流程中。探索更完整的 Aspose.GIS 文件，可了解空間查詢、幾何轉換、格式轉換等進階操作。

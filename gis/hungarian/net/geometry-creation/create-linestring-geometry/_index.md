@@ -117,13 +117,11 @@ Az Aspose.GIS rendszeresen kiad frissítéseket a teljesítmény javítása, új
 ### Q: Van közösségi fórum, ahol segítséget kaphatok az Aspose.GIS-szel kapcsolatban?
 Igen, meglátogathatod az Aspose.GIS fórumot a közösségi támogatásért és más felhasználókkal való kapcsolattartásért: [Aspose.GIS Forum](https://forum.aspose.com/c/gis/33).
 
-**További kérdések és válaszok**
+### Exportálhatom a LineString-et GeoJSON formátumba?
+Természetesen. Használd a `line.Save("output.geojson", ExportFormat.GeoJson);` parancsot minden pont hozzáadása után.
 
-**Q: Exportálhatom a LineString-et GeoJSON formátumba?**  
-A: Természetesen. Használd a `line.Save("output.geojson", ExportFormat.GeoJson);` parancsot minden pont hozzáadása után.
-
-**Q: Hogyan számíthatom ki a LineString hosszát?**  
-A: Hívd meg a `double length = line.Length;` kifejezést – az API a hosszúságot a koordináta-rendszered egységeiben adja vissza.
+### Hogyan számíthatom ki a LineString hosszát?
+Hívd meg a `double length = line.Length;` kifejezést – az API a hosszúságot a koordináta-rendszered egységeiben adja vissza.
 
 ## Összegzés
 A `LineString` létrehozása és manipulálása .NET-ben egyszerű az Aspose.GIS-szel. A fenti lépések követésével gyorsan **pontokat adhatsz hozzá egy linestringhez**, és beépítheted a geometriát nagyobb GIS munkafolyamatokba. Fedezd fel az Aspose.GIS dokumentációt, hogy megismerd a fejlett műveleteket, mint például térbeli lekérdezések, geometriai transzformációk és formátumkonverziók.

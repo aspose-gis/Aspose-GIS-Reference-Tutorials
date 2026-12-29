@@ -114,13 +114,11 @@ Aspose.GIS는 성능 향상, 새로운 기능 추가 및 보고된 문제 수정
 ### Q: Aspose.GIS에 대한 도움을 받을 수 있는 커뮤니티 포럼이 있나요?
 예, Aspose.GIS 포럼에서 커뮤니티 지원을 받을 수 있으며 다른 사용자와 연결할 수 있습니다: [Aspose.GIS Forum](https://forum.aspose.com/c/gis/33).
 
-**추가 Q&A**
+### LineString을 GeoJSON으로 내보낼 수 있나요?
+물론입니다. 모든 포인트를 추가한 후 `line.Save("output.geojson", ExportFormat.GeoJson);`를 사용하십시오.
 
-**Q: LineString을 GeoJSON으로 내보낼 수 있나요?**  
-A: 물론입니다. 모든 포인트를 추가한 후 `line.Save("output.geojson", ExportFormat.GeoJson);`를 사용하십시오.
-
-**Q: LineString의 길이를 어떻게 계산합니까?**  
-A: `double length = line.Length;`를 호출하십시오 – API는 좌표계 단위로 길이를 반환합니다.
+### LineString의 길이를 어떻게 계산합니까?
+`double length = line.Length;`를 호출하십시오 – API는 좌표계 단위로 길이를 반환합니다.
 
 ## 결론
 Aspose.GIS를 사용하면 .NET에서 `LineString`을 생성하고 조작하는 것이 간단합니다. 위 단계들을 따르면 포인트를 빠르게 라인스트링에 추가하고 지오메트리를 더 큰 GIS 워크플로에 통합할 수 있습니다. 공간 쿼리, 지오메트리 변환, 포맷 변환 등 고급 작업을 위해 Aspose.GIS 문서를 탐색해 보세요.

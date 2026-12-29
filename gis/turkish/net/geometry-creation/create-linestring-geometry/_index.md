@@ -114,13 +114,11 @@ Aspose.GIS, performansı artırmak, yeni özellikler eklemek ve bildirilen sorun
 ### Q: Aspose.GIS ile ilgili yardım alabileceğim bir topluluk forumu var mı?
 Evet, topluluk desteği ve diğer kullanıcılarla iletişim kurmak için Aspose.GIS forumunu ziyaret edebilirsiniz: [Aspose.GIS Forum](https://forum.aspose.com/c/gis/33).
 
-**Ekstra Soru&Cevap**
+### LineString'i GeoJSON olarak dışa aktarabilir miyim?
+Kesinlikle. Tüm noktaları ekledikten sonra `line.Save("output.geojson", ExportFormat.GeoJson);` kullanın.
 
-**S: LineString'i GeoJSON olarak dışa aktarabilir miyim?**  
-C: Kesinlikle. Tüm noktaları ekledikten sonra `line.Save("output.geojson", ExportFormat.GeoJson);` kullanın.
-
-**S: LineString'in uzunluğunu nasıl hesaplarım?**  
-C: `double length = line.Length;` çağırın – API, uzunluğu koordinat sisteminizin birimlerinde döndürür.
+### LineString'in uzunluğunu nasıl hesaplarım?
+`double length = line.Length;` çağırın – API, uzunluğu koordinat sisteminizin birimlerinde döndürür.
 
 ## Sonuç
 Aspose.GIS ile .NET'te bir `LineString` oluşturmak ve manipüle etmek oldukça basittir. Yukarıdaki adımları izleyerek **linestring'e nokta ekleyebilir** ve geometriyi daha büyük GIS iş akışlarına hızlıca entegre edebilirsiniz. Mekansal sorgular, geometri dönüşümleri ve format dönüşümleri gibi gelişmiş işlemleri keşfetmek için Aspose.GIS belgelerine göz atın.
